@@ -1,42 +1,43 @@
 {
   "artifacts": {
-    "CONTINUATION.md": "96e14cb058eaa723a1fbb180de5308b0ff8072c214ca416b1177d94926e6c7a8",
+    "CONTINUATION.md": "7cb7a706e94e738f9af437e0747e318d959da6c59907ac50ddc181856eac8e5a",
     "KOREAN-LOCALIZATION.md": "782a2d05417a35c18be15746f4a89f8ea312220834a4f97b94be104c57383512",
-    "ProbablyStolenKo.Localization.dll": "a6122dcc64179e032df8518e4523fbb7f69a1681100cb5326d79f259361c6ca9",
-    "README.md": "bc7154225ad38b6c3072102731a5a69d0d005774ec079ae60b83fa0e1d35069e",
-    "managed-ko-runtime.json": "7261e47b6a7f3a7e247c50350daac4bb7be99d78530361bd86ee068abd782aba",
-    "manifest.xml": "56e582dfcd440410886ca200d764f8d5f65940cc3656b7d2d7009d21a6a4efd7",
-    "parr0t-release-checkpoint.json": "d34390f920f933b1de4eebe17ad0fe290dd59de6546b23fdcde8a57bde335a12",
+    "ProbablyStolenKo.Localization.dll": "081d33a022b5beca25a0d6ba471af2e5dffcc82f1626a17bc0948141bb063d6a",
+    "README.md": "e1b3d85081102d04cae73befc38a0896fb19567c4a526f646da473ec733caf7d",
+    "managed-ko-runtime.json": "02fe92bcf0008e20a342367c02f3acaacd5c0aa90bfe4c85666b597c95ef6fc3",
+    "manifest.xml": "ed332ae63bec7c203607f20ed3614f0521294fe7fe7e6197e44c42a062d8b29f",
+    "parr0t-release-checkpoint.json": "d448d545f95b1873f97943a1c08c187ff36fc6e04ea4fa277a1aeb5b15f0a239",
     "preview.png": "1f08108ba5776a36ad8a65998dad638bf21679f12ab766d796f4c8ccff995d39",
     "src/ProbablyStolenKo.Localization/AquaSenseCompositionOverlay.cs": "f6ea3166c205f599eb357f6ad763e00b866b61a8b6645ae7d2a3d611d2913a35",
     "src/ProbablyStolenKo.Localization/ClaimsLanguageOverlay.cs": "958e08d1cb39723a481a750ad0dffc1210de1f1f238c55bfe091ad85c3657f68",
-    "src/ProbablyStolenKo.Localization/GeneratedManagedBindings.cs": "1c9a1a274a8f8435e0d093f02207a1355f6144262c3bb554de122dca30e79a09",
+    "src/ProbablyStolenKo.Localization/GeneratedManagedBindings.cs": "14147c0400011a947fa4830418a6b0041b4fda465d4acc5e4231b0fb17db9471",
     "src/ProbablyStolenKo.Localization/HologramPreferenceLayout.cs": "058b55182fb94d309d2068993a119dff3847fb2be24d850cbe6de2589c6863fc",
     "src/ProbablyStolenKo.Localization/KitchenLanguageOverlay.cs": "4d36ccf23d127604ee77f83086724ab8b20aa76a9df1e5b7b7b0038f81ffa43d",
     "src/ProbablyStolenKo.Localization/LabelerTextOverlay.cs": "62de6a03cb34e8f7971c97b2afbed02489fc916dbedebfecca2202c40b04f411",
     "src/ProbablyStolenKo.Localization/LiquidScannerOverlay.cs": "4c591cb84ed221d09cc0e5d22139ae116db6c38dc5cc83668b3281cbc75238b6",
     "src/ProbablyStolenKo.Localization/ManagedDisplayOverlay.cs": "fbeeae41c7bc0d37765943dba518ecd18d25e5b8e5cd403c0c85fa7b25944d0e",
-    "src/ProbablyStolenKo.Localization/ManagedLiteralOverlay.cs": "00d67a07994c216c63c408e633f1196a2ee6710d7522f8ae618a222efbcc3e26",
+    "src/ProbablyStolenKo.Localization/ManagedLiteralOverlay.cs": "39a0c751152e3293434a17d14a966496503fbd2b62ea2091b732d961793b1fd8",
     "src/ProbablyStolenKo.Localization/ModuleEffectTextOverlay.cs": "5aad19a0909def53d5da8c66cc03ce03d0deea7d0a30615ef2bce1beda699ab2",
-    "src/ProbablyStolenKo.Localization/PerksFriendlyTalkOverlay.cs": "9247316b4ff4e32022f797aa8ed85321f89ec4c882929c5d7ad32c29a9161457",
+    "src/ProbablyStolenKo.Localization/PerksConfigOverlay.cs": "378748d9d8873622b2dac425410f4ab59e019421b60a695f3f679f3f7b14161b",
+    "src/ProbablyStolenKo.Localization/PerksFriendlyTalkOverlay.cs": "e862dc9773b5bbb35443cc9a78aaed8fc508e5c7ac1a55a82e90e06cc694c84a",
     "src/ProbablyStolenKo.Localization/ProbablyStolenKo.Localization.csproj": "9d672fbec6c147d75cb2e51f3118b503a8a83332e1cd4556f1cf53bc3ee52ad2",
-    "src/ProbablyStolenKo.Localization/ProbablyStolenKoBridge.cs": "0f06fada5188cc59f3f45e2c03811ec72c33359a93902ca5fd89d321fd5f14b5",
+    "src/ProbablyStolenKo.Localization/ProbablyStolenKoBridge.cs": "7a3de59595d48f2806344a0d61b118bcf1c5cd78af52de645cdd7622f95190f0",
     "src/ProbablyStolenKo.Localization/SpaceCoffeeSceneOverlay.cs": "fa4f8538a6b6aa17c9010c2b7ed3dad9b3ded3caad4bc73937459e42d5394bc6",
-    "src/ProbablyStolenKo.Localization/WorkshopOverlay.cs": "4efe4a67676ce29ae66047281ff56d62fee13919eb2db82aca54593ebd977ab3",
+    "src/ProbablyStolenKo.Localization/WorkshopOverlay.cs": "efd3c09228fb8ecde691424304d6e2a8782e107b4d6f1397d82016540837c9f5",
     "tools/Release-TestGate.ps1": "18408720a95323b4ef95d992e9d318f4ea09d4801f303d25d881e6307cb53af2",
-    "workshop-ko-runtime.json": "eca9a9ea1056cb3ffb317e75b85991544c7bd83c7c1460a25ddf4dbcde247e3c",
+    "workshop-ko-runtime.json": "f08f783efb13cb50bd63d793631c6a3de276ba3249a127f2f802171cbe3c4b80",
     "workshop/description.bbcode.txt": "366810c4c2635a2ec8644f484be3aa3fea323eeb09466027d145127b012e009e"
   },
   "contracts": {
-    "generated_bindings": 505,
-    "generated_refresh": 6,
-    "generated_routes": 1241,
-    "generated_static_patches": 505,
+    "generated_bindings": 546,
+    "generated_refresh": 7,
+    "generated_routes": 1271,
+    "generated_static_patches": 546,
     "generated_unsupported": 0,
-    "managed_entries": 27666,
+    "managed_entries": 28377,
     "managed_targets": 38,
-    "workshop_entries": 17548,
-    "workshop_mods": 20
+    "workshop_entries": 17641,
+    "workshop_mods": 21
   },
   "dependencies": {
     "dotnet_target_framework": "netstandard2.1",
@@ -151,20 +152,20 @@
   "parr0t": {
     "branch": "sdk-unity-2021.3",
     "checkpoint_release_id": "local-r30",
-    "checkpoint_scope": "Direct assigned-model update wave 2026-11-18. The tracked runtime payloads, generated bindings, and checkpoint entries are authoritative; source-absent exclusions are not routed. Local follow-ups add 365 CSV entries and 385 managed entries, correct 22 existing CSV entries, and revise 88 Agri dialogue and choice rows against the original Korean Translation. Only three managed assemblies are re-attested using exact pre-update binaries.",
-    "checkpoint_target_count": 31660,
+    "checkpoint_scope": "Direct assigned-model translation review through 1.0.51. The checkpoint records reviewed native and managed translation deltas; the runtime payloads and generated bindings define the exact active coverage. Eight changed managed DLLs were re-attested. The previous identities remain for Claims & Uprisings, GoFishing, Upper Levels and Korean Translation.",
+    "checkpoint_target_count": 33418,
     "commit": "5cc62680c02156b8487de6b306714b0064a260b4"
   },
   "release": {
-    "commit": "d069b0579d8719739daf950aa7f4ea4a46a5cef9",
+    "commit": "9524b4f48d0150bff2fc2323005689324e33656e",
     "game_version": "0.46D",
-    "version": "1.0.50"
+    "version": "1.0.51"
   },
   "schema": "probably-translated.continuation/v1",
   "trees": {
     "Languages": {
-      "files": 74,
-      "sha256": "245b5fd2d89e8a82b68d8837f8f181ac7ac8a05eb157d68840b96c1124b2b526"
+      "files": 107,
+      "sha256": "899f678a71b86f6967fcd8bd2e1885cf251ba478bd94f8b44e90a6f59fe92d80"
     },
     "loading-ui": {
       "files": 2,
@@ -179,8 +180,8 @@
       "sha256": "6f12b7545d9916b55602cabe8fd3edf79a998c7c83f2f83045e4c616f6fffc58"
     },
     "workshop-overlays": {
-      "files": 20,
-      "sha256": "c33b24f8b5caff7f39992d194941895032c009298ffda83ec8862c18b0fd041f"
+      "files": 21,
+      "sha256": "cc2fdfe1c526cd8809c5da8f4f0921d876657cf5385adb69b4dcfe721ae97565"
     }
   }
 }
