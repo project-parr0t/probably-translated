@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.district.middle.theft.description>거점에 들키지 않고 잠입하거나 발각된 뒤 수비대를 물리치면 {0}–{1}크레딧 상당의 현지 물자 상자를 가져옵니다. 생존력이 높을수록 발각될 확률이 낮아집니다.</yexiaoyang.district.middle.theft.description>
+  <yexiaoyang.district.middle.theft.stolen>{0}에서 절도에 성공해 {1}크레딧 상당의 현지 물자 상자를 가져왔습니다.</yexiaoyang.district.middle.theft.stolen>
+</LanguageData>

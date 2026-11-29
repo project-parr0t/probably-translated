@@ -109,4 +109,56 @@
   <yexiaoyang.YexiaoyangPawn.dialogueLines.minister.security.09.text>아니요. 무슨 일이 있었는지 전혀 모르겠습니다.</yexiaoyang.YexiaoyangPawn.dialogueLines.minister.security.09.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.minister.security.10.text>아무튼, 오래 사십시오.</yexiaoyang.YexiaoyangPawn.dialogueLines.minister.security.10.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.minister.security.after.text>공공 자원 낭비하는 데는 너만 한 사람이 없다니까.</yexiaoyang.YexiaoyangPawn.dialogueLines.minister.security.after.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.01.text>좋은 아침이야, 장관님. 중층 구역 지도는 벌써 봤겠지?</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.01.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.02.text>왼쪽 아래 승강기 요새는 네 부하들이 조용히 점령해 뒀어.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.02.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.03.text>이제 상층 구역에서 쳐들어오려면 그 관문을 거쳐야 해.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.03.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.04.text>거기만 지키면 하층 구역은 안전해.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.04.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.05.text>반대로 거길 뺏기면 하층 구역의 네 거점은 어디든 습격당할 수 있어.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.05.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.06.text>중층 구역 수비대엔 메크가 있어. 정예 병력이지. 제일 낮은 등급도 12레벨이야.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.06.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.07.text>회전 선로 화물장을 지나면 바로 메크 제조 공장이야. 어서 점령해. 손에 넣으면 메크 만드는 법을 알려 줄게.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.07.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.08.text>한 대 더 만들고 싶어? 본체만 만드는 데 이틀이 걸려. 낡은 팔이랑 다리도 하나당 작업대에서 하루씩 걸리고. 다리 하나라도 빠지면 걸으려 들지도 않아.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.08.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.09.text>낡은 공장엔 작업대가 하나뿐이야. 남의 장갑 구경하느라 정신 팔려도 네 공장에 작업대 하나 더 들이는 건 잊지 마.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.09.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.10.text>장비는 팔에 있는 칸만큼 실을 수 있어. 총이랑 구경에 맞는 탄약을 넣어 줘. 빈손이면 어쩌냐고? 주먹이 있잖아.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.10.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.11.text>‘불사조 급강하’ 보이지? 8칸 안에 있는 빈칸을 골라. 메크가 내려앉으면 바로 옆에 있던 적들이 괜히 가까이 섰다고 후회할걸.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.11.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.12.text>자, 꼬마 {fruitName}. 화물장에 가 봐. 나 돌아갈 때 탈 승강기는 남겨 두고.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.12.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.01.text>쉽지 않은 싸움이었지?</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.01.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.02.text>원래 계층을 한 단계 올라간다는 게 그래.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.02.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.03.text>하층 구역에선 네가 뭘 하든,</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.03.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.04.text>위에 계신 높으신 분들은 신경도 안 썼어.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.04.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.05.text>아무리 소란을 피워도,</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.05.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.06.text>그 대가를 치르는 건 하층 구역 사람들이었으니까.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.06.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.07.text>그런데 네가 중층 구역을 노리기 시작하자 얘기가 달라졌어.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.07.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.08.text>중층 구역은 사실상</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.08.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.09.text>위에 있는 의원들 사유 재산이나 다름없거든.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.09.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.10.text>실은 말이야.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.10.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.11.text>나 며칠 전에 상층 구역 의회에 다녀왔어.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.11.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.12.text>의원 수백 명이 아직도 목이 쉬도록 싸우고 있더라.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.12.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.13.text>어떤 의원들은 모성에 연락해서</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.13.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.14.text>널 무장 반란범으로 규정하자고 해.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.14.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.15.text>그런데 정거장 총독은 그러면 모성에서 자길 무능하다고 볼 거라 생각해.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.15.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.16.text>어찌어찌 너를 진압하더라도,</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.16.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.17.text>변방 행성 어디로 보내서 개척이나 시키겠지.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.17.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.18.text>그런 덴 정말 무서워.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.18.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.19.text>폭주하는 기계에, 벌레 떼에, 식인종까지 있다니까.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.19.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.20.text>그러니 외부에서 지원군이 올 걱정은 안 해도 돼.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.20.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.21.text>애초에 총독은 수도에 도움을 청할 생각이 없어.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.21.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.22.text>마음이 바뀌어도 이젠 시간이 없고.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.22.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.23.text>그리고 네가 의회를 장악하고 나면,</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.23.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.24.text>누가 총독이든 상관없어.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.24.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.25.text>공화국에 충성을 맹세하고</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.25.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.26.text>십일조만 제때 내면,</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.26.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.27.text>그쪽은 누가 정거장을 다스리든 신경 안 쓰거든.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.27.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.28.text>……내가 무슨 말 하려는지 알지?</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.28.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.29.text>상층 구역으로 가는 길은 완전히 막혔어.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.29.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.30.text>그러니 기다리자.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.30.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.31.text>아, 그리고 네 보안대 대원들 말인데,</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.31.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.32.text>전부 메크로 바뀌었잖아. 인정할 건 인정해야지.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.32.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.33.text>하층 구역에 순식간에 질서가 잡혔더라니까!</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.33.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.34.text>……그 버튼 누르기만 해 봐!</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.34.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.loss.01.text>장관님, 나 승강기 타고 올라가려 했거든. 문이 열리자마자 안에 있던 사람이 통행증을 보여 달래. 우리 요새 어떻게 된 거야?</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.loss.01.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.loss.02.text>이젠 그쪽도 승강기 통로로 내려올 수 있어. 하층 구역에 있는 네 거점들이 다시 위험해진 거야.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.loss.02.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.loss.03.text>정거장 지도를 열고 중층 구역을 골라. 왼쪽 아래에 있는 승강기 요새부터 되찾아야 다른 거점도 공격할 수 있어.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.loss.03.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.loss.04.text>이번엔 문 지킬 사람을 남겨 둬. 다음에 너 보러 올 때 통행증까지 발급받고 싶진 않거든.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.loss.04.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.retaken.01.text>승강기 요새를 뺏긴 걸 두고 한바탕 잔소리할 준비까지 했는데, 와 보니 문 앞에 다시 우리 사람들이 있네.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.retaken.01.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.retaken.02.text>빠르긴 하네. 승강기에 병력 좀 남겨 두고, 중층 구역 안쪽으로 계속 들어가자.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.retaken.02.text>
 </LanguageData>

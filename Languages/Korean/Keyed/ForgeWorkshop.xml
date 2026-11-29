@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.forge.assembly.done>의수가 완성되었습니다. 배출함에서 꺼내세요.</yexiaoyang.forge.assembly.done>
+  <yexiaoyang.forge.assembly.missing>의수 골격을 넣은 뒤 외피를 장착하세요. 제어 인터페이스, 장갑, 칼날은 선택 사항입니다.</yexiaoyang.forge.assembly.missing>
+  <yexiaoyang.forge.manual.assembly.body>가운데에 의수 골격을 놓고 외피를 장착하면 조립할 수 있습니다. 외피를 장착한 뒤 제어 인터페이스, 장갑, 칼날을 추가할 수 있습니다. 부품을 장착할 때마다 미리보기가 갱신됩니다.&#10;칩 없이 조립한 의수도 장착할 수 있습니다. 이 경우 제어 인터페이스는 미지정으로 표시됩니다. 장갑과 칼날은 동시에 사용할 수 있습니다. 완성된 의수의 상태는 골격의 상태를 따릅니다. 장착 보너스는 아이템 툴팁에서 확인하세요.</yexiaoyang.forge.manual.assembly.body>
+  <yexiaoyang.forge.manual.assembly.title>의수 조립 설명서</yexiaoyang.forge.manual.assembly.title>
+  <yexiaoyang.forge.manual.backpacks.body>제작할 배낭을 선택하고 확정한 뒤 투입구에 {material} 자재를 넣으세요. 수납 공간 10칸당 {material} 1개가 필요하며, 30칸당 하룻밤이 걸립니다. 두 수치 모두 올림합니다. 제작은 밤에 진행됩니다.&#10;성능 모듈은 밤마다 작업 진척도를 높이고, 효율 모듈은 제작 시간을 줄입니다. 완성된 배낭을 꺼내면 같은 모델을 다시 만들 수 있습니다. {material} 자재를 빼서 남은 양이 부족해지면 작업이 중단됩니다. 작업실의 고정 전기료는 하룻밤에 100크레딧입니다.</yexiaoyang.forge.manual.backpacks.body>
+  <yexiaoyang.forge.manual.backpacks.title>배낭 제작 설명서</yexiaoyang.forge.manual.backpacks.title>
+  <yexiaoyang.forge.manual.manufacture.body>전원이 켜진 작업대는 한 회차를 시작할 때마다 철괴 3개를 확보하고 순도와 품질을 기록합니다. 기본 속도로는 하룻밤씩 3일이 걸리며, 골격 1~3개와 무작위 부품 1~10개가 나옵니다.&#10;성능 및 효율 모듈을 쓰면 밤마다 처리할 수 있는 작업량이 늘어납니다. 작업량이 남으면 같은 밤에 다음 생산도 진행합니다. 완성품은 배출함에 자리가 있는 만큼 들어갑니다. 자리가 나면 배출 대기품도 배출함으로 옮겨집니다. 대기 중인 완성품이 있으면 새 생산을 시작하지 않습니다.&#10;철괴의 순도가 높거나 품질 보너스가 크면 골격 상태가 좋아지고, 더 많은 골격과 희귀한 부품이 나올 확률이 높아집니다. 작업실의 고정 전기료는 하룻밤에 100크레딧입니다.</yexiaoyang.forge.manual.manufacture.body>
+  <yexiaoyang.forge.manual.manufacture.title>의수 부품 제작 설명서</yexiaoyang.forge.manual.manufacture.title>
+  <yexiaoyang.forge.night.bag>배낭 제작 작업대에서 {name} 제작을 마쳤습니다.</yexiaoyang.forge.night.bag>
+  <yexiaoyang.forge.night.hand>의수 부품 제작 작업대에서 골격 {frames}개와 부품 {count}개를 만들었습니다.</yexiaoyang.forge.night.hand>
+  <yexiaoyang.forge.part.aluminum>알루미늄 합금 외피</yexiaoyang.forge.part.aluminum>
+  <yexiaoyang.forge.part.aluminum.desc>의수용 알루미늄 합금 외피입니다. 생존력 +100.</yexiaoyang.forge.part.aluminum.desc>
+  <yexiaoyang.forge.part.armor>의수 장갑</yexiaoyang.forge.part.armor>
+  <yexiaoyang.forge.part.armor.desc>손바닥과 손목을 보호합니다. 생존력 +200.</yexiaoyang.forge.part.armor.desc>
+  <yexiaoyang.forge.part.blade>의수 칼날</yexiaoyang.forge.part.blade>
+  <yexiaoyang.forge.part.blade.desc>의수 옆면에 장착하는 칼날입니다. 근접 화력 +200.</yexiaoyang.forge.part.blade.desc>
+  <yexiaoyang.forge.part.carbon>탄소 복합재 외피</yexiaoyang.forge.part.carbon>
+  <yexiaoyang.forge.part.carbon.desc>의수용 탄소 복합재 외피입니다. 화력 +50.</yexiaoyang.forge.part.carbon.desc>
+  <yexiaoyang.forge.part.core>의수 골격</yexiaoyang.forge.part.core>
+  <yexiaoyang.forge.part.core.desc>외피를 장착할 수 있는 의수 골격입니다. 조립한 의수의 상태는 골격의 상태를 따릅니다.</yexiaoyang.forge.part.core.desc>
+  <yexiaoyang.forge.part.emg>EMG 칩</yexiaoyang.forge.part.emg>
+  <yexiaoyang.forge.part.emg.desc>표준 근전도 제어를 제공합니다. 화력 +20.</yexiaoyang.forge.part.emg.desc>
+  <yexiaoyang.forge.part.emg_plus>EMG+ 칩</yexiaoyang.forge.part.emg_plus>
+  <yexiaoyang.forge.part.emg_plus.desc>향상된 근전도 제어를 제공합니다. 화력 +60.</yexiaoyang.forge.part.emg_plus.desc>
+  <yexiaoyang.forge.part.gold>금도금 외피</yexiaoyang.forge.part.gold>
+  <yexiaoyang.forge.part.gold.desc>의수용 금도금 외피입니다. 생존력 +300.</yexiaoyang.forge.part.gold.desc>
+  <yexiaoyang.forge.part.neural>신경 인터페이스 칩</yexiaoyang.forge.part.neural>
+  <yexiaoyang.forge.part.neural.desc>신경 제어 인터페이스를 제공합니다. 화력 +100.</yexiaoyang.forge.part.neural.desc>
+  <yexiaoyang.forge.status.backpack_material>{material} ×{count} 더 필요합니다.</yexiaoyang.forge.status.backpack_material>
+  <yexiaoyang.forge.status.hand_output>배출함에 골격 {frames}개와 부품 {count}개가 있습니다.</yexiaoyang.forge.status.hand_output>
+  <yexiaoyang.forge.status.hand_pending>완성품 {count}개가 배출을 기다리고 있습니다. 배출함을 비우면 완성품이 나오고 생산이 재개됩니다.</yexiaoyang.forge.status.hand_pending>
+  <yexiaoyang.forge.status.material>자재가 {count}개 더 필요합니다.</yexiaoyang.forge.status.material>
+  <yexiaoyang.forge.status.output>계속하려면 완성품을 꺼내세요.</yexiaoyang.forge.status.output>
+  <yexiaoyang.forge.status.select>먼저 배낭을 선택하고 확정하세요.</yexiaoyang.forge.status.select>
+  <yexiaoyang.forge.status.working>{progress}% 완료. 밤에 작업을 계속합니다.</yexiaoyang.forge.status.working>
+  <yexiaoyang.ui.console.regression.forge_help>의수 제작과 조립, 배낭, 장비, 전투를 테스트하고 이번 저장 세션에서 작업실 활동을 기록합니다.</yexiaoyang.ui.console.regression.forge_help>
+</LanguageData>

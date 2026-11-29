@@ -109,4 +109,17 @@
   <yexiaoyang.character.minister.security.09>아니요. 무슨 일이 있었는지 전혀 모르겠습니다.</yexiaoyang.character.minister.security.09>
   <yexiaoyang.character.minister.security.10>아무튼, 오래 사십시오.</yexiaoyang.character.minister.security.10>
   <yexiaoyang.character.minister.security.after>공공 자원 낭비하는 데는 너만 한 사람이 없다니까.</yexiaoyang.character.minister.security.after>
+  <yexiaoyang.character.middle.briefing.01>좋은 아침이야, 장관님. 중층 구역 지도는 벌써 봤겠지?</yexiaoyang.character.middle.briefing.01>
+  <yexiaoyang.character.middle.briefing.02>왼쪽 아래 승강기 요새는 네 부하들이 조용히 점령해 뒀어.</yexiaoyang.character.middle.briefing.02>
+  <yexiaoyang.character.middle.briefing.03>이제 상층 구역에서 쳐들어오려면 그 관문을 거쳐야 해.</yexiaoyang.character.middle.briefing.03>
+  <yexiaoyang.character.middle.briefing.04>거기만 지키면 하층 구역은 안전해.</yexiaoyang.character.middle.briefing.04>
+  <yexiaoyang.character.middle.briefing.05>반대로 거길 뺏기면 하층 구역의 네 거점은 어디든 습격당할 수 있어.</yexiaoyang.character.middle.briefing.05>
+  <yexiaoyang.character.middle.briefing.06>중층 구역 수비대엔 메크가 있어. 정예 병력이지. 제일 낮은 등급도 12레벨이야.</yexiaoyang.character.middle.briefing.06>
+  <yexiaoyang.character.middle.briefing.07>회전 선로 화물장을 지나면 바로 메크 제조 공장이야. 어서 점령해. 손에 넣으면 메크 만드는 법을 알려 줄게.</yexiaoyang.character.middle.briefing.07>
+  <yexiaoyang.character.middle.loss.01>장관님, 나 승강기 타고 올라가려 했거든. 문이 열리자마자 안에 있던 사람이 통행증을 보여 달래. 우리 요새 어떻게 된 거야?</yexiaoyang.character.middle.loss.01>
+  <yexiaoyang.character.middle.loss.02>이젠 그쪽도 승강기 통로로 내려올 수 있어. 하층 구역에 있는 네 거점들이 다시 위험해진 거야.</yexiaoyang.character.middle.loss.02>
+  <yexiaoyang.character.middle.loss.03>정거장 지도를 열고 중층 구역을 골라. 왼쪽 아래에 있는 승강기 요새부터 되찾아야 다른 거점도 공격할 수 있어.</yexiaoyang.character.middle.loss.03>
+  <yexiaoyang.character.middle.loss.04>이번엔 문 지킬 사람을 남겨 둬. 다음에 너 보러 올 때 통행증까지 발급받고 싶진 않거든.</yexiaoyang.character.middle.loss.04>
+  <yexiaoyang.character.middle.retaken.01>승강기 요새를 뺏긴 걸 두고 한바탕 잔소리할 준비까지 했는데, 와 보니 문 앞에 다시 우리 사람들이 있네.</yexiaoyang.character.middle.retaken.01>
+  <yexiaoyang.character.middle.retaken.02>빠르긴 하네. 승강기에 병력 좀 남겨 두고, 중층 구역 안쪽으로 계속 들어가자.</yexiaoyang.character.middle.retaken.02>
 </LanguageData>

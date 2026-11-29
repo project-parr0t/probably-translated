@@ -47,4 +47,8 @@
   <yexiaoyang.ui.console.items_added>{itemName} ×{amount} 획득.</yexiaoyang.ui.console.items_added>
   <yexiaoyang.ui.console.item_inventory_full>소지품 공간이 부족해 물품을 지급하지 않았습니다.</yexiaoyang.ui.console.item_inventory_full>
   <yexiaoyang.ui.console.neural_cores_help>기본 게임의 신경 코어 모듈 (제한 해제)을 5개 지급합니다.</yexiaoyang.ui.console.neural_cores_help>
+  <yexiaoyang.ui.console.forceclose_closed>가게가 영업 중이 아닙니다.</yexiaoyang.ui.console.forceclose_closed>
+  <yexiaoyang.ui.console.forceclose_done>가게를 강제로 닫는 중입니다. 셔터가 완전히 내려가면 time.nextday를 사용하세요.</yexiaoyang.ui.console.forceclose_done>
+  <yexiaoyang.ui.console.forceclose_help>카운터에 있거나 줄을 선 필수 손님을 건너뛰고 강제로 영업 종료</yexiaoyang.ui.console.forceclose_help>
+  <yexiaoyang.ui.console.forge.cloth_help>배낭 제작용 재료 받기: {material}</yexiaoyang.ui.console.forge.cloth_help>
 </LanguageData>

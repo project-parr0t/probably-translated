@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.forge.status.power>작업실에 전원이 들어오지 않아 야간 생산이 중단되었습니다.</yexiaoyang.forge.status.power>
+  <yexiaoyang.forge.tooltip.bag.input>투입된 {material}: {units}/{cost} | 회차당 배낭 1개 제작</yexiaoyang.forge.tooltip.bag.input>
+  <yexiaoyang.forge.tooltip.bag.modules>모듈 | 성능 {performance}% (야간 진척도) | 적용 효율 {efficiency}% (시간 단축) | 배낭 품질은 고정</yexiaoyang.forge.tooltip.bag.modules>
+  <yexiaoyang.forge.tooltip.bag.recipe>선택한 제작법: {name} | 수납 공간: {cells}칸</yexiaoyang.forge.tooltip.bag.recipe>
+  <yexiaoyang.forge.tooltip.hand.duration>기본 소요 기간 {base}박 | 현재 모듈 적용 시 새 생산에 {current}박 소요</yexiaoyang.forge.tooltip.hand.duration>
+  <yexiaoyang.forge.tooltip.hand.input>투입된 철괴 {units}/{cost} | 회차당 골격 1~3개와 부품 1~10개 생산</yexiaoyang.forge.tooltip.hand.input>
+  <yexiaoyang.forge.tooltip.hand.modules>모듈 | 성능 {performance}% (야간 진척도) | 적용 효율 {efficiency}% (시간 단축) | 품질 점수 보정 {quality}</yexiaoyang.forge.tooltip.hand.modules>
+  <yexiaoyang.forge.tooltip.hand.power>고정 전기료: 하룻밤에 {fee}크레딧</yexiaoyang.forge.tooltip.hand.power>
+  <yexiaoyang.forge.tooltip.hand.progress>진척도 {progress}% | 하룻밤당 {work}점 | 완료까지 약 {remaining}박</yexiaoyang.forge.tooltip.hand.progress>
+  <yexiaoyang.forge.tooltip.hand.quality>철괴 평균 순도 등급 {purity} | 품질 점수 {score}/100 (골격 수량과 상태, 부품 추첨에 영향)</yexiaoyang.forge.tooltip.hand.quality>
+  <yexiaoyang.forge.tooltip.hand.reserved>확보한 철괴 {count}개 | 기록된 순도 등급 {purity}, 품질 점수 {score}/100</yexiaoyang.forge.tooltip.hand.reserved>
+</LanguageData>

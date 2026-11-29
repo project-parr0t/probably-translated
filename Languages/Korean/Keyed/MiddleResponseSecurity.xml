@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.middle_response.arrest.goods.01>대통령님, 물품 이상 신고를 접수했습니다.</yexiaoyang.middle_response.arrest.goods.01>
+  <yexiaoyang.middle_response.arrest.goods.02>문제의 물품을 등록 중입니다…… 등록 완료.</yexiaoyang.middle_response.arrest.goods.02>
+  <yexiaoyang.middle_response.arrest.goods.03>검사를 위해 동행해 주십시오. 같은 해명은 한 번만 입력하면 됩니다.</yexiaoyang.middle_response.arrest.goods.03>
+  <yexiaoyang.middle_response.arrest.merchant.01>대통령님, 명령을 접수했습니다.</yexiaoyang.middle_response.arrest.merchant.01>
+  <yexiaoyang.middle_response.arrest.merchant.02>상인이 대통령님의 심기를 거슬렀을 가능성이 감지됐습니다. 해명하십시오.</yexiaoyang.middle_response.arrest.merchant.02>
+  <yexiaoyang.middle_response.arrest.merchant.03>해명을 기록했습니다. 이제 내무부의 조사를 받으셔야 합니다.</yexiaoyang.middle_response.arrest.merchant.03>
+  <yexiaoyang.middle_response.arrest.merchant.04>협조하십시오. 저희에게는 일을 좋게 넘기는 프로그램이 없습니다.</yexiaoyang.middle_response.arrest.merchant.04>
+  <yexiaoyang.middle_response.arrest.resident.01>대통령님이 비상 버튼을 누르셨습니다. 신호 확인.</yexiaoyang.middle_response.arrest.resident.01>
+  <yexiaoyang.middle_response.arrest.resident.02>확인 완료. 대상은 수배 명단에 없습니다.</yexiaoyang.middle_response.arrest.resident.02>
+  <yexiaoyang.middle_response.arrest.resident.03>대통령의 명령을 접수했습니다. 계산대에서 물러나 저희와 동행하십시오.</yexiaoyang.middle_response.arrest.resident.03>
+  <yexiaoyang.middle_response.arrest.wanted.01>대통령님이 손님 한 명을 신고하셨습니다.</yexiaoyang.middle_response.arrest.wanted.01>
+  <yexiaoyang.middle_response.arrest.wanted.02>수배 기록 대조 중…… 신원 일치.</yexiaoyang.middle_response.arrest.wanted.02>
+  <yexiaoyang.middle_response.arrest.wanted.03>체포 명령을 확인했습니다. 협조하십시오. 추격 절차를 추가할 필요는 없습니다.</yexiaoyang.middle_response.arrest.wanted.03>
+  <yexiaoyang.middle_response.report.aug.01>대통령님의 오그 경보를 접수했습니다.</yexiaoyang.middle_response.report.aug.01>
+  <yexiaoyang.middle_response.report.aug.02>현장 재확인 중…… 대상은 이미 떠났습니다.</yexiaoyang.middle_response.report.aug.02>
+  <yexiaoyang.middle_response.report.aug.03>추적 요청을 등록했습니다. 버튼을 다시 눌러도 대기 순서는 앞당겨지지 않습니다.</yexiaoyang.middle_response.report.aug.03>
+  <yexiaoyang.middle_response.report.aug.04>대통령님, 현장 확인을 마쳤습니다.</yexiaoyang.middle_response.report.aug.04>
+  <yexiaoyang.middle_response.shot.aug.01>대통령님의 오그 경보를 감지했습니다.</yexiaoyang.middle_response.shot.aug.01>
+  <yexiaoyang.middle_response.shot.aug.02>스캔 완료. 대상이 오그임을 확인했습니다.</yexiaoyang.middle_response.shot.aug.02>
+  <yexiaoyang.middle_response.shot.aug.03>대상이 응답을 멈췄습니다. 추가 검사는 필요 없습니다.</yexiaoyang.middle_response.shot.aug.03>
+  <yexiaoyang.middle_response.shot.aug.04>대통령님, 현장은 저희가 처리하겠습니다.</yexiaoyang.middle_response.shot.aug.04>
+  <yexiaoyang.middle_response.shot.human.01>대통령님의 오그 경보를 감지했습니다. 스캔 중</yexiaoyang.middle_response.shot.human.01>
+  <yexiaoyang.middle_response.shot.human.02>......</yexiaoyang.middle_response.shot.human.02>
+  <yexiaoyang.middle_response.shot.human.03>오그가 아닙니다. 실제 인간입니다.</yexiaoyang.middle_response.shot.human.03>
+  <yexiaoyang.middle_response.shot.human.04>다만 인간의 예절에 따르면,</yexiaoyang.middle_response.shot.human.04>
+  <yexiaoyang.middle_response.shot.human.05>이럴 때는 ‘잘 죽이셨습니다’라고 말해야 합니다.</yexiaoyang.middle_response.shot.human.05>
+  <yexiaoyang.middle_response.shot.human.06>그러므로 잘 죽이셨습니다, 대통령님.</yexiaoyang.middle_response.shot.human.06>
+  <yexiaoyang.middle_response.shot.wanted.01>대통령님의 경보를 감지했습니다.</yexiaoyang.middle_response.shot.wanted.01>
+  <yexiaoyang.middle_response.shot.wanted.02>생체 정보 대조 중…… 수배 기록 발견.</yexiaoyang.middle_response.shot.wanted.02>
+  <yexiaoyang.middle_response.shot.wanted.03>수배 대상의 신원을 확인했습니다. ‘해당 인물 없음’은 더 이상 선택할 수 없습니다.</yexiaoyang.middle_response.shot.wanted.03>
+  <yexiaoyang.middle_response.shot.wanted.04>대통령님, 후속 절차는 저희가 진행하겠습니다.</yexiaoyang.middle_response.shot.wanted.04>
+</LanguageData>

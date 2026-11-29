@@ -28,9 +28,9 @@ namespace ProbablyStolenKo
 
     internal sealed class WorkshopPayloadCatalog
     {
-        private const string ExpectedFingerprint = "ff930ed246b9cc5763d5bc6e5d2ba8dfb184fd02a4bf6e514f1f35a4ad87ebcc";
-        private const int ExpectedEntries = 17548;
-        private const int ExpectedMods = 20;
+        private const string ExpectedFingerprint = "10c5d8e562b27a5bdd5991043c51cd987ee798f54b29bfcde44dce46713242e4";
+        private const int ExpectedEntries = 17641;
+        private const int ExpectedMods = 21;
         private static readonly IReadOnlyDictionary<string, string> ExpectedWorkshopItems =
             new Dictionary<string, string>(StringComparer.Ordinal)
             {
@@ -54,6 +54,7 @@ namespace ProbablyStolenKo
                 ["local.uv-coverage"] = "3835898349",
                 ["vanilla_chem_ext"] = "3832077837",
                 ["local.hologram_trade"] = "3837476079",
+                ["charles_chemistry_items"] = "3838151650",
             };
 
         private WorkshopPayloadCatalog(string locale, IReadOnlyDictionary<string, WorkshopModPayload> mods, int count)

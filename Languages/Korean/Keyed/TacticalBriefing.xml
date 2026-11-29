@@ -14,4 +14,5 @@
   <yexiaoyang.tactical.briefing.confirm>결과 확정</yexiaoyang.tactical.briefing.confirm>
   <yexiaoyang.tactical.briefing.manual_restart>직접 전투</yexiaoyang.tactical.briefing.manual_restart>
   <yexiaoyang.tactical.briefing.casualties>쓰러짐: 아군 {player} / 적군 {enemy} · 아군 사망: {deaths}</yexiaoyang.tactical.briefing.casualties>
+  <yexiaoyang.tactical.battle.camera_controls>WASD로 화면 이동 · 마우스 휠로 확대/축소</yexiaoyang.tactical.battle.camera_controls>
 </LanguageData>

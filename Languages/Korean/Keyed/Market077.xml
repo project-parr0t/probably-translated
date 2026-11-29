@@ -13,4 +13,5 @@
   <yexiaoyang.market.ammunition.piercing>철갑탄</yexiaoyang.market.ammunition.piercing>
   <yexiaoyang.market.ammunition.nonlethal>비살상탄</yexiaoyang.market.ammunition.nonlethal>
   <yexiaoyang.market.ammunition.description>{caliber} 총기에 쓰는 탄약 한 발입니다.</yexiaoyang.market.ammunition.description>
+  <yexiaoyang.soldier.ammo.insufficient>구경이 맞는 탄약은 있지만 발사하기에는 부족합니다. 필요한 구경: {calibers}.</yexiaoyang.soldier.ammo.insufficient>
 </LanguageData>

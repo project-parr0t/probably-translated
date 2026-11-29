@@ -80,6 +80,7 @@ def main() -> int:
     state["artifacts"].setdefault("src/ProbablyStolenKo.Localization/LiquidScannerOverlay.cs", "")
     state["artifacts"].setdefault("src/ProbablyStolenKo.Localization/ModuleEffectTextOverlay.cs", "")
     state["artifacts"].setdefault("src/ProbablyStolenKo.Localization/PerksFriendlyTalkOverlay.cs", "")
+    state["artifacts"].setdefault("src/ProbablyStolenKo.Localization/PerksConfigOverlay.cs", "")
     state["artifacts"].setdefault("src/ProbablyStolenKo.Localization/KitchenLanguageOverlay.cs", "")
     state["trees"].setdefault("loading-ui", {})
     for relative in state["artifacts"]:

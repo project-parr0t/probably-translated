@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.traits.auto_upgrade>특성 자동 선택</yexiaoyang.traits.auto_upgrade>
+  <yexiaoyang.traits.auto_upgrade_tooltip>병사의 무기와 직업(근접 또는 원거리)에 따라 특성을 자동으로 고릅니다. 희귀 특성, 직업에 맞는 긍정적 특성, 기타 긍정적 특성 순으로 우선합니다. 긍정적 특성이 없을 때만 다시 뽑습니다.</yexiaoyang.traits.auto_upgrade_tooltip>
+</LanguageData>

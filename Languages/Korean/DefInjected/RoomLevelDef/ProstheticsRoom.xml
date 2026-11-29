@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.ProstheticsRoom.Basic.abilitySummary>의수 부품 제작과 조립, 배낭 제작.</yexiaoyang.ProstheticsRoom.Basic.abilitySummary>
+  <yexiaoyang.ProstheticsRoom.Basic.description>부품을 제작하고 사이버네틱 의수를 조립하며 배낭을 만듭니다.</yexiaoyang.ProstheticsRoom.Basic.description>
+  <yexiaoyang.ProstheticsRoom.Basic.label>사이버네틱 의수 작업실</yexiaoyang.ProstheticsRoom.Basic.label>
+  <yexiaoyang.ProstheticsRoom.Basic.storageGroups.assembly_armor.label>장갑</yexiaoyang.ProstheticsRoom.Basic.storageGroups.assembly_armor.label>
+  <yexiaoyang.ProstheticsRoom.Basic.storageGroups.assembly_blade.label>칼날</yexiaoyang.ProstheticsRoom.Basic.storageGroups.assembly_blade.label>
+  <yexiaoyang.ProstheticsRoom.Basic.storageGroups.assembly_chip.label>제어 인터페이스</yexiaoyang.ProstheticsRoom.Basic.storageGroups.assembly_chip.label>
+  <yexiaoyang.ProstheticsRoom.Basic.storageGroups.assembly_core.label>의수 골격</yexiaoyang.ProstheticsRoom.Basic.storageGroups.assembly_core.label>
+  <yexiaoyang.ProstheticsRoom.Basic.storageGroups.assembly_output.label>조립된 의수</yexiaoyang.ProstheticsRoom.Basic.storageGroups.assembly_output.label>
+  <yexiaoyang.ProstheticsRoom.Basic.storageGroups.assembly_shell.label>외피</yexiaoyang.ProstheticsRoom.Basic.storageGroups.assembly_shell.label>
+  <yexiaoyang.ProstheticsRoom.Basic.storageGroups.bag_input.label>투입구</yexiaoyang.ProstheticsRoom.Basic.storageGroups.bag_input.label>
+  <yexiaoyang.ProstheticsRoom.Basic.storageGroups.bag_modules.label>모듈</yexiaoyang.ProstheticsRoom.Basic.storageGroups.bag_modules.label>
+  <yexiaoyang.ProstheticsRoom.Basic.storageGroups.bag_output.label>완성된 배낭</yexiaoyang.ProstheticsRoom.Basic.storageGroups.bag_output.label>
+  <yexiaoyang.ProstheticsRoom.Basic.storageGroups.cabinet.label>보관함</yexiaoyang.ProstheticsRoom.Basic.storageGroups.cabinet.label>
+  <yexiaoyang.ProstheticsRoom.Basic.storageGroups.hand_input.label>철괴</yexiaoyang.ProstheticsRoom.Basic.storageGroups.hand_input.label>
+  <yexiaoyang.ProstheticsRoom.Basic.storageGroups.hand_modules.label>모듈</yexiaoyang.ProstheticsRoom.Basic.storageGroups.hand_modules.label>
+  <yexiaoyang.ProstheticsRoom.Basic.storageGroups.hand_output.label>완성된 부품</yexiaoyang.ProstheticsRoom.Basic.storageGroups.hand_output.label>
+  <yexiaoyang.ProstheticsRoom.Basic.storageGroups.hand_pending.label>배출 대기품</yexiaoyang.ProstheticsRoom.Basic.storageGroups.hand_pending.label>
+  <yexiaoyang.ProstheticsRoom.Basic.storageGroups.hand_reserved.label>확보한 철괴</yexiaoyang.ProstheticsRoom.Basic.storageGroups.hand_reserved.label>
+  <yexiaoyang.ProstheticsRoom.Basic.upgradeText>12,000크레딧을 들여 3일간 공사한 뒤 작업실을 엽니다.</yexiaoyang.ProstheticsRoom.Basic.upgradeText>
+</LanguageData>

@@ -21,4 +21,5 @@
   <yexiaoyang.tactical.battle.forecast_hit_per_shot>탄환당 명중률</yexiaoyang.tactical.battle.forecast_hit_per_shot>
   <yexiaoyang.tactical.journal.hit_result>{actor}: {target} 공격 · 무기 {weapon}. 명중! 피해 {damage}.</yexiaoyang.tactical.journal.hit_result>
   <yexiaoyang.tactical.journal.miss_result>{actor}: {target} 공격 · 무기 {weapon}. 빗나감! 피해 {damage}.</yexiaoyang.tactical.journal.miss_result>
+  <yexiaoyang.tactical.journal.d100> D100 결과 {roll} ({threshold} 이하면 명중).</yexiaoyang.tactical.journal.d100>
 </LanguageData>

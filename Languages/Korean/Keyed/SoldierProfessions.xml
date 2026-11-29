@@ -13,9 +13,9 @@
   <yexiaoyang.soldier.profession.tank.name>중장병</yexiaoyang.soldier.profession.tank.name>
   <yexiaoyang.soldier.profession.tank.skill>충격 대비</yexiaoyang.soldier.profession.tank.skill>
   <yexiaoyang.soldier.profession.tank.master_name>숙련 중장병</yexiaoyang.soldier.profession.tank.master_name>
-  <yexiaoyang.soldier.profession.tank.summary>생존력 +100%&#10;피해 감소 +20%&#10;배낭 칸 수 −50%</yexiaoyang.soldier.profession.tank.summary>
+  <yexiaoyang.soldier.profession.tank.summary>생존력 +200%&#10;피해 감소 +20%&#10;배낭 칸 수 −50%</yexiaoyang.soldier.profession.tank.summary>
   <yexiaoyang.soldier.profession.tank.description>방호와 충격 흡수에 특화된 병과입니다. 중장갑과 휴대용 방패를 갖춰 최전선에 적합합니다.</yexiaoyang.soldier.profession.tank.description>
-  <yexiaoyang.soldier.profession.tank.effects>생존력 +100%&#10;피해 감소 +20%&#10;배낭 칸 수 −50% (올림)</yexiaoyang.soldier.profession.tank.effects>
+  <yexiaoyang.soldier.profession.tank.effects>생존력 +200%&#10;피해 감소 +20%&#10;배낭 칸 수 −50% (올림)</yexiaoyang.soldier.profession.tank.effects>
   <yexiaoyang.soldier.profession.tank.master_effects>생존력 +50%&#10;피해 감소 +30%</yexiaoyang.soldier.profession.tank.master_effects>
   <yexiaoyang.soldier.profession.sniper.name>명사수</yexiaoyang.soldier.profession.sniper.name>
   <yexiaoyang.soldier.profession.sniper.skill>사냥꾼의 시야</yexiaoyang.soldier.profession.sniper.skill>

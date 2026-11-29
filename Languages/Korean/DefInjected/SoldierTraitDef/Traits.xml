@@ -185,7 +185,7 @@
   <yexiaoyang.trait.arrogant.effect>임무에 직접 배치하거나 처음 주둔시킬 때 본인보다 3레벨 이상 낮은 병력과 함께 배치할 수 없습니다. 이미 시작된 거점 방어에는 정상적으로 참여할 수 있습니다. 가상 지역 민병대는 영향을 받지 않습니다.</yexiaoyang.trait.arrogant.effect>
   <yexiaoyang.trait.seeing_red.label>눈이 뒤집힘</yexiaoyang.trait.seeing_red.label>
   <yexiaoyang.trait.seeing_red.description>피를 보면 은밀하게 움직일 생각 따윈 까맣게 잊고 분쇄기처럼 밀고 나갑니다. 물론 언젠가 그 성질 때문에 죽겠죠.</yexiaoyang.trait.seeing_red.description>
-  <yexiaoyang.trait.seeing_red.effect>적을 쓰러뜨리면 즉시 후속 공격을 한 번 합니다(전투당 최대 3회). 탄약은 정상적으로 소모합니다. 후속 공격으로 적을 쓰러뜨려도 다음 후속 공격이 발동하지 않습니다. 받는 피해 +25%.</yexiaoyang.trait.seeing_red.effect>
+  <yexiaoyang.trait.seeing_red.effect>전술 전투에서는 자신의 차례에 적을 쓰러뜨리면 10 AP를 회복합니다. 턴당 1회, 전투당 최대 3회 발동합니다. 기존 전투 모드에서는 즉시 후속 공격을 1회 하며, 후속 공격은 연쇄 발동하지 않습니다. 받는 피해 +25%.</yexiaoyang.trait.seeing_red.effect>
   <yexiaoyang.trait.last_stand.label>★최후의 방어선</yexiaoyang.trait.last_stand.label>
   <yexiaoyang.trait.last_stand.description>모두 쓰러지고 나서야 뼛속에 있던 괴물이 깨어납니다. 하층 폭동 때 혼자 문 하나를 끝까지 지켰고, 살아 돌아왔습니다.</yexiaoyang.trait.last_stand.description>
   <yexiaoyang.trait.last_stand.effect>끝까지 서 있는 마지막 아군 병력이 되면 전투 종료까지 화력이 100% 오르고 최대 생존력의 50%만큼 회복합니다. 최대치를 넘길 수 없으며 전투당 한 번만 발동합니다. 가상 지역 민병대는 발동 판정에서 제외합니다. 본인이 쓰러졌거나 영구 사망한 상태에서는 발동하지 않습니다.</yexiaoyang.trait.last_stand.effect>

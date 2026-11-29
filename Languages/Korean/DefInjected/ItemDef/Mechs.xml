@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.MechPart.1.left_arm.label>노후형 · 왼팔</yexiaoyang.MechPart.1.left_arm.label>
+  <yexiaoyang.MechPart.1.left_leg.label>노후형 · 왼다리</yexiaoyang.MechPart.1.left_leg.label>
+  <yexiaoyang.MechPart.1.right_arm.label>노후형 · 오른팔</yexiaoyang.MechPart.1.right_arm.label>
+  <yexiaoyang.MechPart.1.right_leg.label>노후형 · 오른다리</yexiaoyang.MechPart.1.right_leg.label>
+  <yexiaoyang.MechPart.2.left_arm.label>제식형 · 왼팔</yexiaoyang.MechPart.2.left_arm.label>
+  <yexiaoyang.MechPart.2.left_leg.label>제식형 · 왼다리</yexiaoyang.MechPart.2.left_leg.label>
+  <yexiaoyang.MechPart.2.right_arm.label>제식형 · 오른팔</yexiaoyang.MechPart.2.right_arm.label>
+  <yexiaoyang.MechPart.2.right_leg.label>제식형 · 오른다리</yexiaoyang.MechPart.2.right_leg.label>
+  <yexiaoyang.MechPart.3.left_arm.label>중장형 · 왼팔</yexiaoyang.MechPart.3.left_arm.label>
+  <yexiaoyang.MechPart.3.left_leg.label>중장형 · 왼다리</yexiaoyang.MechPart.3.left_leg.label>
+  <yexiaoyang.MechPart.3.right_arm.label>중장형 · 오른팔</yexiaoyang.MechPart.3.right_arm.label>
+  <yexiaoyang.MechPart.3.right_leg.label>중장형 · 오른다리</yexiaoyang.MechPart.3.right_leg.label>
+  <yexiaoyang.MechPart.4.left_arm.label>전술 대응형 · 왼팔</yexiaoyang.MechPart.4.left_arm.label>
+  <yexiaoyang.MechPart.4.left_leg.label>전술 대응형 · 왼다리</yexiaoyang.MechPart.4.left_leg.label>
+  <yexiaoyang.MechPart.4.right_arm.label>전술 대응형 · 오른팔</yexiaoyang.MechPart.4.right_arm.label>
+  <yexiaoyang.MechPart.4.right_leg.label>전술 대응형 · 오른다리</yexiaoyang.MechPart.4.right_leg.label>
+  <yexiaoyang.MechSalvage.description>메크의 가슴에서 떼어 낸 장갑판, 베어링, 구리 전선입니다. 철판에는 아직 일련번호가 찍혀 있습니다. 고물상에서는 전부 같은 저울에 올라갑니다.</yexiaoyang.MechSalvage.description>
+  <yexiaoyang.MechSalvage.label>메크 회수 부품</yexiaoyang.MechSalvage.label>
+</LanguageData>

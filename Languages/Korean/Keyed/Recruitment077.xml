@@ -14,4 +14,7 @@
   <yexiaoyang.report.category.territory>영토</yexiaoyang.report.category.territory>
   <yexiaoyang.report.category.facilities>시설</yexiaoyang.report.category.facilities>
   <yexiaoyang.report.category.recruitment>모집</yexiaoyang.report.category.recruitment>
+  <yexiaoyang.ui.console.recruit_tomorrow_help>예샤오양, 예샤오위, 다람쥐 눠눠 중 조건을 충족하는 인물이 반드시 내일 모집 목록에 나타나게 합니다.</yexiaoyang.ui.console.recruit_tomorrow_help>
+  <yexiaoyang.ui.console.recruit_tomorrow_result>내일 모집을 예약했습니다. 예샤오양, 예샤오위, 다람쥐 눠눠 중 모집된 적이 없고 아직 목록에 없는 인물이 나타납니다.</yexiaoyang.ui.console.recruit_tomorrow_result>
+  <yexiaoyang.ui.console.recruit_tomorrow_unavailable>먼저 지휘소를 잠금 해제하고 병사 명단을 불러오세요.</yexiaoyang.ui.console.recruit_tomorrow_unavailable>
 </LanguageData>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.tactical.battle.flanked>협공당함</yexiaoyang.tactical.battle.flanked>
+  <yexiaoyang.tactical.personal.field_shield>역장 방패</yexiaoyang.tactical.personal.field_shield>
+  <yexiaoyang.tactical.personal.field_shield_detail>30 AP를 소모하고 현재 턴을 즉시 종료합니다. 자신의 다음 턴이 시작될 때까지 받는 피해가 50% 감소합니다. 재사용 대기시간: 2턴.</yexiaoyang.tactical.personal.field_shield_detail>
+</LanguageData>

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "inventory_fingerprint": "ff930ed246b9cc5763d5bc6e5d2ba8dfb184fd02a4bf6e514f1f35a4ad87ebcc",
+  "inventory_fingerprint": "10c5d8e562b27a5bdd5991043c51cd987ee798f54b29bfcde44dce46713242e4",
   "scope": "installed_workshop_mod_korean_overlay_20261118_direct_review",
   "locale": "ko",
   "base_game_entries": 0,
@@ -15,7 +15,7 @@
     "Pen_mod_pipette": {
       "workshop_item_id": "3829409725",
       "csv_path": "workshop-overlays/3829409725/Localization/ko.csv",
-      "entry_count": 129
+      "entry_count": 118
     },
     "brewing_expansion": {
       "workshop_item_id": "3829730904",
@@ -74,7 +74,7 @@
     "traits_probably_fun": {
       "workshop_item_id": "3834226532",
       "csv_path": "workshop-overlays/3834226532/Localization/ko.csv",
-      "entry_count": 69
+      "entry_count": 79
     },
     "combat_contracts": {
       "workshop_item_id": "3834364038",
@@ -108,13 +108,18 @@
     "vanilla_chem_ext": {
       "workshop_item_id": "3832077837",
       "csv_path": "workshop-overlays/3832077837/Localization/ko.csv",
-      "entry_count": 592
+      "entry_count": 615
     },
     "local.hologram_trade": {
       "workshop_item_id": "3837476079",
       "csv_path": "workshop-overlays/3837476079/Localization/ko.csv",
       "entry_count": 75
+    },
+    "charles_chemistry_items": {
+      "workshop_item_id": "3838151650",
+      "csv_path": "workshop-overlays/3838151650/Localization/ko.csv",
+      "entry_count": 71
     }
   },
-  "entry_count": 17548
+  "entry_count": 17641
 }

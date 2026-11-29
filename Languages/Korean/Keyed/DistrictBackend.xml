@@ -56,11 +56,13 @@
   <yexiaoyang.district.action.theft>절도</yexiaoyang.district.action.theft>
   <yexiaoyang.district.action.theft.desc>잠입 병력의 생존력이 높으면 들킬 확률이 낮아집니다. 성공하면 자원과 물품을 얻고, 들키면 평판이 떨어지고 전투가 벌어집니다.</yexiaoyang.district.action.theft.desc>
   <yexiaoyang.district.action.raid>습격</yexiaoyang.district.action.raid>
-  <yexiaoyang.district.action.raid.desc>항상 전체 경비 병력의 약 3분의 1과 전투를 벌입니다. 이기면 자원, 10×20칸 전리품 상자 1개, 적의 장비를 얻습니다.</yexiaoyang.district.action.raid.desc>
+  <yexiaoyang.district.action.raid.desc>항상 전체 경비 병력의 약 3분의 1과 전투를 벌입니다. 이기면 자원과 10×20칸 전리품 상자 1개를 얻습니다. 적 장비는 각각 50% 확률로 전리품에 포함되며, 장비의 총 가치는 최대 5,000크레딧입니다. 상자 가치는 거점 전체의 추정 화력을 100 단위로 내림한 값입니다. 자원과 노획 장비는 별도로 계산합니다.</yexiaoyang.district.action.raid.desc>
   <yexiaoyang.district.action.trade>거래</yexiaoyang.district.action.trade>
   <yexiaoyang.district.action.trade.desc>병력을 보내 지역 수요에 따라 화물을 자원이나 크레딧으로 교환합니다. 1인당 최대 1,000개를 운반할 수 있습니다.</yexiaoyang.district.action.trade.desc>
   <yexiaoyang.district.action.occupy>점령</yexiaoyang.district.action.occupy>
-  <yexiaoyang.district.action.occupy.desc>주둔 병력 전체를 공격합니다. 이기면 구역을 점령하고 대량의 자원, 10×20칸 전리품 상자 2개, 적의 장비를 얻습니다. 일일 수입과 건설이 해금됩니다.</yexiaoyang.district.action.occupy.desc>
+  <yexiaoyang.district.action.occupy.desc>주둔 병력 전체를 공격합니다. 이기면 구역을 점령하고 대량의 자원과 10×20칸 전리품 상자 2개를 얻으며, 일일 수입과 건설이 해금됩니다. 적 장비는 각각 50% 확률로 전리품에 포함되며, 장비의 총 가치는 최대 5,000크레딧입니다.</yexiaoyang.district.action.occupy.desc>
   <yexiaoyang.district.action.purchase>인수</yexiaoyang.district.action.purchase>
   <yexiaoyang.district.action.purchase.desc>크레딧을 내고 구역을 평화롭게 인수합니다. 지역 평판 200이 필요합니다. 보안대는 기본 게임의 보안대 세력 평판도 200 필요합니다.</yexiaoyang.district.action.purchase.desc>
+  <yexiaoyang.district.clean_one>거점마다 한 번에 병사 한 명만 청소에 배정할 수 있습니다.</yexiaoyang.district.clean_one>
+  <yexiaoyang.district.raid_crate_target>보상 상자 목표 가치: {0}크레딧.</yexiaoyang.district.raid_crate_target>
 </LanguageData>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.character.middle.alarm.01>대통령의 비상 버튼 작동 감지……</yexiaoyang.character.middle.alarm.01>
+  <yexiaoyang.character.middle.alarm.02>경보 확인 중……</yexiaoyang.character.middle.alarm.02>
+  <yexiaoyang.character.middle.alarm.03>경보 확인 완료……</yexiaoyang.character.middle.alarm.03>
+  <yexiaoyang.character.middle.alarm.04>분홍색 털을 가진 탄소 기반 생명체……</yexiaoyang.character.middle.alarm.04>
+  <yexiaoyang.character.middle.alarm.05>대통령 암살 미수 혐의가 있다……</yexiaoyang.character.middle.alarm.05>
+  <yexiaoyang.character.middle.alarm.06>즉시 무장을 해제하고 항복하라!</yexiaoyang.character.middle.alarm.06>
+  <yexiaoyang.character.middle.alarm.07>뭐? 잠깐, 잠깐, 잠깐!</yexiaoyang.character.middle.alarm.07>
+  <yexiaoyang.character.middle.alarm.08>너희 대통령이랑 난 친구야!</yexiaoyang.character.middle.alarm.08>
+  <yexiaoyang.character.middle.alarm.09>그냥 장난친 거라고!</yexiaoyang.character.middle.alarm.09>
+  <yexiaoyang.character.middle.alarm.10>용의자의 반론 감지.</yexiaoyang.character.middle.alarm.10>
+  <yexiaoyang.character.middle.alarm.11>분석 중……</yexiaoyang.character.middle.alarm.11>
+  <yexiaoyang.character.middle.alarm.12>친구는 비상 버튼을 누르지 않는다.</yexiaoyang.character.middle.alarm.12>
+  <yexiaoyang.character.middle.alarm.13>인간 사회학과 불일치.</yexiaoyang.character.middle.alarm.13>
+  <yexiaoyang.character.middle.alarm.14>반론 기각.</yexiaoyang.character.middle.alarm.14>
+  <yexiaoyang.character.middle.alarm.15>두 번째 경고다!</yexiaoyang.character.middle.alarm.15>
+  <yexiaoyang.character.middle.alarm.16>발톱 내려놓으라고 했다!</yexiaoyang.character.middle.alarm.16>
+  <yexiaoyang.character.middle.alarm.17>젠장, 몸에 붙어 있잖아! 이걸 어떻게 내려놔?</yexiaoyang.character.middle.alarm.17>
+  <yexiaoyang.character.middle.alarm.18>이 커다란 깡통들아! 사람 좀 불러와!</yexiaoyang.character.middle.alarm.18>
+  <yexiaoyang.character.middle.alarm.19>최후 경고다!</yexiaoyang.character.middle.alarm.19>
+  <yexiaoyang.character.middle.alarm.20>불응 시 치명적 무력 사용을 승인한다!</yexiaoyang.character.middle.alarm.20>
+  <yexiaoyang.character.middle.alarm.21>그래, 실컷 웃어라,</yexiaoyang.character.middle.alarm.21>
+  <yexiaoyang.character.middle.alarm.22>‘위대하신 대통령님’.</yexiaoyang.character.middle.alarm.22>
+  <yexiaoyang.character.middle.alarm.23>아무튼 상층 구역은 아직 다 못 만들었어!</yexiaoyang.character.middle.alarm.23>
+  <yexiaoyang.character.middle.alarm.24>좋아요 눌러 주면 좀 더 빨리 끝낼지도 몰라!</yexiaoyang.character.middle.alarm.24>
+  <yexiaoyang.character.middle.alarm.25>[장전음]</yexiaoyang.character.middle.alarm.25>
+  <yexiaoyang.character.middle.alarm.26>난 간다!</yexiaoyang.character.middle.alarm.26>
+  <yexiaoyang.character.middle.alarm.name.left>대테러 기동대 메크 X-01</yexiaoyang.character.middle.alarm.name.left>
+  <yexiaoyang.character.middle.alarm.name.right>대테러 기동대 메크 X-02</yexiaoyang.character.middle.alarm.name.right>
+</LanguageData>

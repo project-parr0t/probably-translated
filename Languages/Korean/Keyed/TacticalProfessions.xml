@@ -8,6 +8,8 @@
   <yexiaoyang.tactical.profession.unit>레벨 {level} · 체력 {hp}/{max}</yexiaoyang.tactical.profession.unit>
   <yexiaoyang.tactical.profession.skill_tank>10 AP를 소모합니다. 기술을 사용한 칸을 중심으로 3×3 범위 안의 다른 아군이 받는 피해가 75% 감소합니다. 사용자는 줄여 준 피해의 절반을 대신 받습니다. 사용자의 다음 턴까지 지속됩니다. 재사용 대기: 1턴.</yexiaoyang.tactical.profession.skill_tank>
   <yexiaoyang.tactical.profession.skill_sniper>10 AP를 소모합니다. 8칸 안의 적에게 표식을 남깁니다. 표식이 붙은 적은 전투가 끝날 때까지 피해를 50% 더 받습니다. 재사용 대기: 2턴.</yexiaoyang.tactical.profession.skill_sniper>
-  <yexiaoyang.tactical.profession.skill_melee>20 AP를 소모합니다. 6칸 안에 있는 적의 바로 뒤 빈 칸으로 뛰어들어 한 번 공격합니다. 재사용 대기: 1턴.</yexiaoyang.tactical.profession.skill_melee>
+  <yexiaoyang.tactical.profession.skill_melee>20 AP를 소모합니다. 6칸 안에 있는 적에게 인접한 칸 중 도달 가능한 곳으로 뛰어들어 근접 공격을 한 번 합니다. 이미 인접해 있으면 제자리에서 공격합니다. 재사용 대기: 1턴.</yexiaoyang.tactical.profession.skill_melee>
   <yexiaoyang.tactical.profession.skill_log>{actor}: {skill} 사용 → {target} · {ap} AP 소모</yexiaoyang.tactical.profession.skill_log>
+  <yexiaoyang.tactical.battle.melee_confirm>다시 우클릭해 근접 공격 · 총 {ap} AP</yexiaoyang.tactical.battle.melee_confirm>
+  <yexiaoyang.tactical.battle.melee_cost>이동 + 근접 공격 · {ap} AP</yexiaoyang.tactical.battle.melee_cost>
 </LanguageData>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.nuonuo.found>{name}: {item} 발견, 배낭에 보관</yexiaoyang.nuonuo.found>
+  <yexiaoyang.nuonuo.purified>{name}: 배낭에 있던 의약품 {count}개 정제</yexiaoyang.nuonuo.purified>
+  <yexiaoyang.nuonuo.queued>{name}: {item} 발견, 배낭에 자리가 없어 따로 보관</yexiaoyang.nuonuo.queued>
+</LanguageData>

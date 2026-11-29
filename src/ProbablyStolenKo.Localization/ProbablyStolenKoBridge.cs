@@ -32,6 +32,7 @@ namespace ProbablyStolenKo
         private ModuleEffectTextOverlay _moduleEffectTextOverlay;
         private readonly HologramPreferenceLayout _hologramPreferenceLayout = new HologramPreferenceLayout();
         private readonly PerksFriendlyTalkOverlay _perksFriendlyTalkOverlay = new PerksFriendlyTalkOverlay();
+        private readonly PerksConfigOverlay _perksConfigOverlay = new PerksConfigOverlay();
         private readonly KitchenLanguageOverlay _kitchenLanguageOverlay = new KitchenLanguageOverlay();
         private readonly LiquidScannerOverlay _liquidScannerOverlay = new LiquidScannerOverlay();
         private readonly AquaSenseCompositionOverlay _aquaSenseCompositionOverlay = new AquaSenseCompositionOverlay();
@@ -247,6 +248,14 @@ namespace ProbablyStolenKo
                 {
                     _log.Error("Perks friendly talk overlay failed: " + error.Message);
                 }
+                try
+                {
+                    _perksConfigOverlay.Apply();
+                }
+                catch (Exception error)
+                {
+                    _log.Error("Perks settings overlay failed: " + error.Message);
+                }
             }
             if (StringComparer.Ordinal.Equals(loaded.Manifest.ID, HologramPreferenceLayout.TargetModId))
             {
@@ -318,6 +327,7 @@ namespace ProbablyStolenKo
             _claimsLanguageOverlay?.Restore();
             _hologramPreferenceLayout.Restore();
             _perksFriendlyTalkOverlay.Restore();
+            _perksConfigOverlay.Restore();
             try { _kitchenLanguageOverlay.Restore(); }
             catch (Exception error) { _log.Error("Kitchen language overlay removal failed: " + error.Message); }
             try { _aquaSenseCompositionOverlay.Restore(); }

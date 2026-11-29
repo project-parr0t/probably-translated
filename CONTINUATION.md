@@ -82,6 +82,10 @@ The 1.0.49 Workshop follow-up covers AI Emporium 1.3.79's two new Claude apprais
 
 The 1.0.50 CSV update covers GoFishing 2.6.1's tournament and nautilite views, AI Emporium 1.3.81's surplus-harvest options and revised Claude lines, Upper Levels 0.9.31.6's crate, navy, and profession traits, and Vanilla Chemistry Expansion 1.11.1's Cartel merchant setting and updated equipment text. It checks the published source keys and their localized display paths; it does not re-attest a full managed assembly inventory for those versions.
 
+The next installed-source review covers Smart Inventory Arrange 3.17.77, Probably a Farm Story 2.0.14, Probably Mined 0.4.0, Gun Mod Tarkov 1.7.1, Perks: Probably Fun 0.9.794, Pen's Pipette 1.1.5, Vanilla Chemistry Expansion 1.11.1, and Claims & Uprisings 1.6.6. Mined uses both managed text routes and a native CSV for book pages and the wanted notice. Pipette 1.1.5 was the installed build and no longer exposes the container-binding keys. Perks keeps preset values unchanged while localizing their displayed labels.
+
+Claims adds 748 indexed translations, revises 22 and removes one retired key; its 2,877 Korean XML keys match the current indexed English set. Keep its previous full-source fingerprint until the remaining diagnostic paths and shared rows lacking prior English evidence can be reviewed. The existing GoFishing and Upper Levels CSVs cover the same source builds reviewed for 1.0.50; the exact assemblies for their older managed pins and the Korean Translation pin were not available for comparison.
+
 ## Cro pack coexistence
 
 The [Cro pack's maintained support list](https://gall.dcinside.com/mgallery/board/view/?id=probablystolen&no=1248) supersedes its Steam description for coverage. Match source mods by Workshop item ID, not the display name. Enable both packs and all seven overlaps when running a coexistence check; GoFishing and Fishing Cuisine Expansion list each other as prerequisites. Include Perks: Probably Fun as a non-overlapping control.

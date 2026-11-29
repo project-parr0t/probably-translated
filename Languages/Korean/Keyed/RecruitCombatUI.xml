@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.tactical.personal.half_action>AP 소모량 절반</yexiaoyang.tactical.personal.half_action>
+  <yexiaoyang.tactical.personal.half_pending>다음 턴의 첫 이동, 공격 또는 기술 사용 시 AP를 절반만 소모합니다. 이동 시에는 확정한 전체 경로에 적용됩니다.</yexiaoyang.tactical.personal.half_pending>
+  <yexiaoyang.tactical.personal.half_ready>이번 턴의 첫 이동, 공격 또는 기술 사용 시 AP를 절반만 소모합니다. 이동 시에는 확정한 전체 경로에 적용됩니다.</yexiaoyang.tactical.personal.half_ready>
+  <yexiaoyang.tactical.personal.half_turn>다음 턴 AP 절반</yexiaoyang.tactical.personal.half_turn>
+  <yexiaoyang.tactical.personal.half_turn_detail>실험용 시약의 영향을 받은 유닛은 해당 턴에 AP를 절반만 사용할 수 있습니다.</yexiaoyang.tactical.personal.half_turn_detail>
+  <yexiaoyang.tactical.personal.healed>체력 +{amount}</yexiaoyang.tactical.personal.healed>
+  <yexiaoyang.tactical.personal.leap>파괴의 도약</yexiaoyang.tactical.personal.leap>
+  <yexiaoyang.tactical.personal.leap_detail>6칸 이내의 적을 선택해 옆의 빈칸으로 도약합니다. 기본 피해는 자신의 근접 화력과 같습니다. 재사용 대기시간: 2턴.</yexiaoyang.tactical.personal.leap_detail>
+  <yexiaoyang.tactical.personal.power_detail>화력 {change}%. 적용된 턴이 끝날 때까지 지속됩니다.</yexiaoyang.tactical.personal.power_detail>
+  <yexiaoyang.tactical.personal.power_down>화력 감소</yexiaoyang.tactical.personal.power_down>
+  <yexiaoyang.tactical.personal.power_up>화력 증가</yexiaoyang.tactical.personal.power_up>
+  <yexiaoyang.tactical.personal.reagent>실험용 시약</yexiaoyang.tactical.personal.reagent>
+  <yexiaoyang.tactical.personal.reagent_detail>6칸 이내에 던져 착탄 지점과 인접 칸에 영향을 줍니다. 아군은 체력 회복, 화력 증가, 다음 턴 첫 행동의 AP 소모량 반감 중 하나를 얻습니다. 적은 피해를 입거나, 화력이 감소하거나, 다음 턴에 AP가 절반으로 줄어듭니다. 효과는 대상마다 무작위로 정해집니다. 턴당 한 번 사용할 수 있습니다.</yexiaoyang.tactical.personal.reagent_detail>
+  <yexiaoyang.tactical.personal.reagent_pick>우클릭으로 던지기 · {ap} AP</yexiaoyang.tactical.personal.reagent_pick>
+</LanguageData>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.mechshop.accepted>작업 주문을 접수했습니다.</yexiaoyang.mechshop.accepted>
+  <yexiaoyang.mechshop.bays>작업 공간 {working} / {total}</yexiaoyang.mechshop.bays>
+  <yexiaoyang.mechshop.bench>조립용 갠트리</yexiaoyang.mechshop.bench>
+  <yexiaoyang.mechshop.benchhint>기체를 선택하거나 팔다리를 교체하거나 작업을 주문하세요.</yexiaoyang.mechshop.benchhint>
+  <yexiaoyang.mechshop.body.1>뮬 메크</yexiaoyang.mechshop.body.1>
+  <yexiaoyang.mechshop.body.2>워든 메크</yexiaoyang.mechshop.body.2>
+  <yexiaoyang.mechshop.body.3>램 메크</yexiaoyang.mechshop.body.3>
+  <yexiaoyang.mechshop.bodyspec>빈 기체: 화력 {fire}, 내구도 {hp}. 출격하려면 조립 탭에서 기체를 선택하고 양팔과 양다리를 장착하세요.</yexiaoyang.mechshop.bodyspec>
+  <yexiaoyang.mechshop.calibration>공장 보정 {quality}</yexiaoyang.mechshop.calibration>
+  <yexiaoyang.mechshop.calibration.arm>적재 공간 +{bonus}칸 · 근접 화력 +{bonus}%</yexiaoyang.mechshop.calibration.arm>
+  <yexiaoyang.mechshop.calibration.body>기본 화력 +{bonus}% · 내구도 +{hp}%</yexiaoyang.mechshop.calibration.body>
+  <yexiaoyang.mechshop.calibration.leg>AP +{bonus} · 내구도 +{bonus}%</yexiaoyang.mechshop.calibration.leg>
+  <yexiaoyang.mechshop.cargo.left>좌현 적재대</yexiaoyang.mechshop.cargo.left>
+  <yexiaoyang.mechshop.cargo.right>우현 적재대</yexiaoyang.mechshop.cargo.right>
+  <yexiaoyang.mechshop.closed>승강기 요새와 메크 공장을 장악하세요.</yexiaoyang.mechshop.closed>
+  <yexiaoyang.mechshop.dismantle>해체</yexiaoyang.mechshop.dismantle>
+  <yexiaoyang.mechshop.dismantle_body>기체를 메크 자재 한 묶음으로 해체합니다. 자재 묶음, 장착된 팔다리, 적재물은 모두 배낭에 들어갑니다.</yexiaoyang.mechshop.dismantle_body>
+  <yexiaoyang.mechshop.dismantle_busy>이 메크는 임무 중입니다. 복귀한 뒤 해체하세요.</yexiaoyang.mechshop.dismantle_busy>
+  <yexiaoyang.mechshop.dismantle_confirm>해체 확인</yexiaoyang.mechshop.dismantle_confirm>
+  <yexiaoyang.mechshop.dismantle_failed>해체하지 못했습니다. 메크 상세 정보를 다시 열어 시도하세요.</yexiaoyang.mechshop.dismantle_failed>
+  <yexiaoyang.mechshop.dismantle_space>배낭 공간이 부족합니다. 메크를 해체하기 전에 자리를 비우세요.</yexiaoyang.mechshop.dismantle_space>
+  <yexiaoyang.mechshop.dismantle_title>{mech}: 해체할까요?</yexiaoyang.mechshop.dismantle_title>
+  <yexiaoyang.mechshop.dossier_vitals>내구도 {hp}&#10;적재 공간 {cells}칸</yexiaoyang.mechshop.dossier_vitals>
+  <yexiaoyang.mechshop.emptyfleet>격납고에 기체가 없습니다. 기체 탭에서 하나를 선택하세요.</yexiaoyang.mechshop.emptyfleet>
+  <yexiaoyang.mechshop.full>모든 작업 공간 사용 중</yexiaoyang.mechshop.full>
+  <yexiaoyang.mechshop.grade.1>노후형</yexiaoyang.mechshop.grade.1>
+  <yexiaoyang.mechshop.grade.2>제식형</yexiaoyang.mechshop.grade.2>
+  <yexiaoyang.mechshop.grade.3>중장형</yexiaoyang.mechshop.grade.3>
+  <yexiaoyang.mechshop.idle>빈 작업 공간</yexiaoyang.mechshop.idle>
+  <yexiaoyang.mechshop.incomplete>팔다리 장착 대기 중</yexiaoyang.mechshop.incomplete>
+  <yexiaoyang.mechshop.instructions>공장을 점령하면 노후형 팔다리 4개를 장착한 메크를 한 대 얻습니다. 새 기체는 위쪽 선택 목록에 추가됩니다. 완성한 부품은 왼쪽 보관함에 들어갑니다. 인벤토리에서 부품을 누른 채 끌어 맞는 장착부에 놓으세요. 빼려면 반대로 끌어 놓으세요. 메크가 정면을 보고 있으므로 화면 왼쪽에 메크의 오른팔이 나타납니다.&#10;&#10;병사 화면에서 메크의 인벤토리를 열어 적재물을 관리하세요. 다리는 AP를 제공합니다. 원거리 사격을 하려면 총기와 그에 맞는 탄약을 실으세요. 팔다리를 모두 장착한 메크는 병사들과 함께 공격이나 방어에 참가할 수 있습니다.&#10;&#10;기체와 부품은 같은 작업 공간을 사용합니다. 시설을 업그레이드하면 제작이 빨라지고 성능이 좋아지며 여러 주문을 동시에 처리할 수 있습니다. 요새나 공장을 빼앗기면 되찾을 때까지 생산이 중단됩니다.</yexiaoyang.mechshop.instructions>
+  <yexiaoyang.mechshop.item.arm>적재 공간이 {amount}칸 늘어납니다. 부품을 교체하기 전에 사라질 공간을 비우세요.</yexiaoyang.mechshop.item.arm>
+  <yexiaoyang.mechshop.item.leg>AP를 {amount}만큼 제공합니다. 양다리의 AP가 합산됩니다.</yexiaoyang.mechshop.item.leg>
+  <yexiaoyang.mechshop.left_arm>왼팔</yexiaoyang.mechshop.left_arm>
+  <yexiaoyang.mechshop.left_leg>왼다리</yexiaoyang.mechshop.left_leg>
+  <yexiaoyang.mechshop.locker>부품 보관함</yexiaoyang.mechshop.locker>
+  <yexiaoyang.mechshop.lockerfull>보관함 가득 참</yexiaoyang.mechshop.lockerfull>
+  <yexiaoyang.mechshop.lockerhint>완성한 팔다리는 여기에 들어갑니다. 물품을 넣거나 꺼내세요.</yexiaoyang.mechshop.lockerhint>
+  <yexiaoyang.mechshop.loss.arm>근접 화력 −{melee} · 내구도 −{hp}</yexiaoyang.mechshop.loss.arm>
+  <yexiaoyang.mechshop.loss.fire>화력 −{fire}</yexiaoyang.mechshop.loss.fire>
+  <yexiaoyang.mechshop.loss.leg>AP −{ap} · 내구도 −{hp}</yexiaoyang.mechshop.loss.leg>
+  <yexiaoyang.mechshop.manual>운용 설명서</yexiaoyang.mechshop.manual>
+  <yexiaoyang.mechshop.melee>근접 화력 {value}</yexiaoyang.mechshop.melee>
+  <yexiaoyang.mechshop.mismatch>기체 등급이 너무 낮아 부품 성능이 {percent}% 감소합니다.</yexiaoyang.mechshop.mismatch>
+  <yexiaoyang.mechshop.noarm>팔을 장착하면 적재 공간을 확보할 수 있습니다.</yexiaoyang.mechshop.noarm>
+  <yexiaoyang.mechshop.noparts>보관함에 맞는 부품이 없습니다. 새로 만들거나 부품을 보관함에 돌려놓으세요.</yexiaoyang.mechshop.noparts>
+  <yexiaoyang.mechshop.openpack>화물 적재</yexiaoyang.mechshop.openpack>
+  <yexiaoyang.mechshop.order>{name} · {days}일 남음</yexiaoyang.mechshop.order>
+  <yexiaoyang.mechshop.part>{grade} · {slot}</yexiaoyang.mechshop.part>
+  <yexiaoyang.mechshop.part_ap>행동력 +{value} AP</yexiaoyang.mechshop.part_ap>
+  <yexiaoyang.mechshop.part_cells>적재 공간 +{value}칸</yexiaoyang.mechshop.part_cells>
+  <yexiaoyang.mechshop.part_common>보정: 근접 및 원거리 화력 +{value}</yexiaoyang.mechshop.part_common>
+  <yexiaoyang.mechshop.part_hp>내구도 +{value}</yexiaoyang.mechshop.part_hp>
+  <yexiaoyang.mechshop.part_note>메크 부품입니다. 기체보다 등급이 한 단계 높을 때마다 이 부품의 전투 보너스가 20%씩 감소합니다.</yexiaoyang.mechshop.part_note>
+  <yexiaoyang.mechshop.quote>제작 기간  {days}일</yexiaoyang.mechshop.quote>
+  <yexiaoyang.mechshop.ranged>원거리 화력 {value}</yexiaoyang.mechshop.ranged>
+  <yexiaoyang.mechshop.ready>작전 가능</yexiaoyang.mechshop.ready>
+  <yexiaoyang.mechshop.remove>분리하여 보관함으로 보내기</yexiaoyang.mechshop.remove>
+  <yexiaoyang.mechshop.return>중층 구역 지도로 돌아가기</yexiaoyang.mechshop.return>
+  <yexiaoyang.mechshop.right_arm>오른팔</yexiaoyang.mechshop.right_arm>
+  <yexiaoyang.mechshop.right_leg>오른다리</yexiaoyang.mechshop.right_leg>
+  <yexiaoyang.mechshop.short>자재 부족</yexiaoyang.mechshop.short>
+  <yexiaoyang.mechshop.start>제작 시작</yexiaoyang.mechshop.start>
+  <yexiaoyang.mechshop.stats>Lv {level}    근접 화력 {fire}    내구도 {hp}    AP {ap}    적재 공간 {cells}칸</yexiaoyang.mechshop.stats>
+  <yexiaoyang.mechshop.tab.0>조립</yexiaoyang.mechshop.tab.0>
+  <yexiaoyang.mechshop.tab.1>기체</yexiaoyang.mechshop.tab.1>
+  <yexiaoyang.mechshop.tab.2>부품</yexiaoyang.mechshop.tab.2>
+  <yexiaoyang.mechshop.test>공장 기록: 기체 {frames}대, 주문 {jobs}건.</yexiaoyang.mechshop.test>
+  <yexiaoyang.mechshop.unavailable>부품을 교체할 수 없습니다.</yexiaoyang.mechshop.unavailable>
+  <yexiaoyang.mechshop.unload>양쪽 적재대에 걸친 화물을 포함해 이 팔에 실린 화물을 먼저 내리세요.</yexiaoyang.mechshop.unload>
+</LanguageData>

@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import hashlib
 import json
 from dataclasses import dataclass
 from pathlib import Path
@@ -61,6 +62,17 @@ def is_korean_locale(path: Path) -> bool:
     return name == "ko" or name.startswith("ko-") or "korean" in name
 
 
+def referenced_strings(value: object):
+    if isinstance(value, str):
+        yield value
+    elif isinstance(value, dict):
+        for child in value.values():
+            yield from referenced_strings(child)
+    elif isinstance(value, list):
+        for child in value:
+            yield from referenced_strings(child)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--workshop-root", required=True, type=Path)
@@ -71,6 +83,7 @@ def main() -> int:
     root = args.root.resolve()
     workshop_root = args.workshop_root.resolve()
     catalog = json.loads((root / "workshop-ko-runtime.json").read_text(encoding="utf-8"))
+    managed = json.loads((root / "managed-ko-runtime.json").read_text(encoding="utf-8"))["targets"]
     report: dict[str, object] = {"schema": "probably-translated.workshop-coverage/v1", "mods": {}}
     missing_total = 0
 
@@ -107,10 +120,24 @@ def main() -> int:
                 source_keys.update(parsed.keys)
                 source_visible.update(parsed.visible_keys)
 
+        managed_keys: set[str] = set()
+        # Mined's ModText.Get covers the ordinary CSV lookups; books read the overlay directly.
+        if mod_id == "charles_chemistry_items":
+            target = managed[mod_id]
+            identity = target["source_identity"]
+            assembly = item_root / identity["assembly_relative_path"]
+            if assembly.is_file() and hashlib.sha256(assembly.read_bytes()).hexdigest() == identity["assembly_sha256"]:
+                for route in target["routes"]:
+                    if (route["type"], route["method"], route["mode"], route["argument_index"]) == (
+                        "ModText", "Get", "result_by_argument", 0
+                    ):
+                        managed_keys.update(key for key, text in route["entries"].items() if text.strip())
+                for book in (item_root / "Books").glob("*.json"):
+                    managed_keys.difference_update(referenced_strings(json.loads(book.read_text(encoding="utf-8-sig"))))
         # Exclude malformed one-character extraction fragments, not visible strings.
         if mod_id == "traits_probably_fun":
             source_visible.difference_update({"N", "И", "名", "이"})
-        missing = sorted(source_visible - overlay - native_korean)
+        missing = sorted(source_visible - overlay - native_korean - managed_keys)
         stale = sorted(overlay - source_keys)
         missing_total += len(missing)
         report["mods"][mod_id] = {
@@ -119,6 +146,7 @@ def main() -> int:
             "source_keys": len(source_keys),
             "overlay": len(overlay),
             "native_ko": len(native_korean),
+            "managed_ko": len((managed_keys & source_visible) - overlay - native_korean),
             "missing": len(missing),
             "stale": len(stale),
             "malformed_source_records": malformed,

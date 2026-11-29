@@ -20,4 +20,8 @@
   <yexiaoyang.CommandPost.MilitaryBase.Roster.label>병력 명부</yexiaoyang.CommandPost.MilitaryBase.Roster.label>
   <yexiaoyang.CommandPost.MilitaryBase.Map.label>하층 구역 지도</yexiaoyang.CommandPost.MilitaryBase.Map.label>
   <yexiaoyang.CommandPost.MilitaryBase.Renovation.label>개조</yexiaoyang.CommandPost.MilitaryBase.Renovation.label>
+  <yexiaoyang.CommandPost.Basic.Automation.label>자동 임무 배정</yexiaoyang.CommandPost.Basic.Automation.label>
+  <yexiaoyang.CommandPost.Center.Automation.label>자동 임무 배정</yexiaoyang.CommandPost.Center.Automation.label>
+  <yexiaoyang.CommandPost.Improved.Automation.label>자동 임무 배정</yexiaoyang.CommandPost.Improved.Automation.label>
+  <yexiaoyang.CommandPost.MilitaryBase.Automation.label>자동 임무 배정</yexiaoyang.CommandPost.MilitaryBase.Automation.label>
 </LanguageData>

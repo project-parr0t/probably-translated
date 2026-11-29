@@ -590,3 +590,26 @@ still_detached,응축기를 분리했습니다.
 still_detach,응축기 분리
 setting_cartel_peer,카르텔 상인: 동업자
 setting_cartel_peer_tooltip,켜면 카르텔 네트워크 가입 후 동업자가 가끔 가게에 들러 금지품을 팝니다.\n끄면 동업자가 더 이상 찾아오지 않습니다. 카르텔 확장을 켰을 때만 적용되며 기본값은 켜짐입니다.
+condenser_vent,증기 배출
+condenser_vented,증기실을 비웠습니다.
+hose_above_ml,공급 용기에 액체가 {0} mL보다 많을 때만 흐릅니다.
+hose_above_ml_off,공급 용기 부피 조건: 꺼짐
+hose_above_pct,공급 용기가 {0}%를 초과해 차 있을 때만 흐릅니다.
+hose_above_pct_off,공급 용기 비율 조건: 꺼짐
+hose_below_ml,받는 용기에 액체가 {0} mL보다 적을 때만 흐릅니다.
+hose_below_ml_off,받는 용기 부피 조건: 꺼짐
+hose_below_pct,받는 용기가 {0}% 미만으로 차 있을 때만 흐릅니다.
+hose_below_pct_off,받는 용기 비율 조건: 꺼짐
+hose_conditions,이송 조건
+hose_desc,밸브가 달린 호스입니다. 액체 용기에 끌어다 놓아 한쪽 끝을 연결한 다음 다른 용기에 연결하세요.\n먼저 연결한 용기에서 나중에 연결한 용기로 액체가 설정한 속도로 계속 흐릅니다.\n호스를 우클릭해 ‘설정’에서 이송 속도를 조절할 수 있습니다. 연결된 용기를 우클릭하고 ‘분리’를 선택하면 호스를 회수합니다.
+hose_detach,분리
+hose_end_missing,(다른 쪽 끝이 매장에 없음)
+hose_fed_by,호스: {0}에서 액체를 받는 중
+hose_feeds,"호스: {0}(으)로 초당 {1} mL 이송"
+hose_half_hint,한쪽 끝이 {0}에 연결되어 있습니다. 다른 액체 용기에 끌어다 놓으면 연결되고 같은 용기에 다시 놓으면 분리됩니다.
+hose_limit,이송 한도: {0} mL
+hose_limit_off,이송 한도: 꺼짐
+hose_moved,이송량: {0} / {1} mL
+hose_name,이송 호스
+hose_rate,초당 {0} mL 이송
+still_btn_vent,증기 배출

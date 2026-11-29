@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.DistrictSite.mid_control.label>중앙 관제소</yexiaoyang.DistrictSite.mid_control.label>
+  <yexiaoyang.DistrictSite.mid_control.ownerLabel>대테러 기동대</yexiaoyang.DistrictSite.mid_control.ownerLabel>
+  <yexiaoyang.DistrictSite.mid_depot.label>장갑 열차 차량기지</yexiaoyang.DistrictSite.mid_depot.label>
+  <yexiaoyang.DistrictSite.mid_depot.ownerLabel>중층 구역 국방군</yexiaoyang.DistrictSite.mid_depot.ownerLabel>
+  <yexiaoyang.DistrictSite.mid_freight.label>회전대 화물역</yexiaoyang.DistrictSite.mid_freight.label>
+  <yexiaoyang.DistrictSite.mid_freight.ownerLabel>중층 구역 갱단</yexiaoyang.DistrictSite.mid_freight.ownerLabel>
+  <yexiaoyang.DistrictSite.mid_habitat.label>노동자 순환로</yexiaoyang.DistrictSite.mid_habitat.label>
+  <yexiaoyang.DistrictSite.mid_habitat.ownerLabel>중층 구역 보안대</yexiaoyang.DistrictSite.mid_habitat.ownerLabel>
+  <yexiaoyang.DistrictSite.mid_lift.label>승강기 요새</yexiaoyang.DistrictSite.mid_lift.label>
+  <yexiaoyang.DistrictSite.mid_lift.ownerLabel>중층 구역 보안대</yexiaoyang.DistrictSite.mid_lift.ownerLabel>
+  <yexiaoyang.DistrictSite.mid_mech_factory.label>메크 제조 공장</yexiaoyang.DistrictSite.mid_mech_factory.label>
+  <yexiaoyang.DistrictSite.mid_mech_factory.ownerLabel>중층 구역 보안대</yexiaoyang.DistrictSite.mid_mech_factory.ownerLabel>
+  <yexiaoyang.DistrictSite.mid_port.label>순환항 조선소</yexiaoyang.DistrictSite.mid_port.label>
+  <yexiaoyang.DistrictSite.mid_port.ownerLabel>대테러 기동대</yexiaoyang.DistrictSite.mid_port.ownerLabel>
+  <yexiaoyang.DistrictSite.mid_power.label>변환소</yexiaoyang.DistrictSite.mid_power.label>
+  <yexiaoyang.DistrictSite.mid_power.ownerLabel>중층 구역 국방군</yexiaoyang.DistrictSite.mid_power.ownerLabel>
+  <yexiaoyang.DistrictSite.mid_relay.label>중계탑</yexiaoyang.DistrictSite.mid_relay.label>
+  <yexiaoyang.DistrictSite.mid_relay.ownerLabel>중층 구역 국방군</yexiaoyang.DistrictSite.mid_relay.ownerLabel>
+  <yexiaoyang.DistrictSite.mid_water.label>응축수 처리장</yexiaoyang.DistrictSite.mid_water.label>
+  <yexiaoyang.DistrictSite.mid_water.ownerLabel>중층 구역 갱단</yexiaoyang.DistrictSite.mid_water.ownerLabel>
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.forge.ui.assemble>사이버네틱 의수 조립</yexiaoyang.forge.ui.assemble>
+  <yexiaoyang.forge.ui.assembly>사이버네틱 의수 조립 작업대</yexiaoyang.forge.ui.assembly>
+  <yexiaoyang.forge.ui.assembly_order>의수 골격을 먼저 넣은 뒤 외피를 장착하세요. 제어 인터페이스, 장갑, 칼날은 선택 사항입니다.</yexiaoyang.forge.ui.assembly_order>
+  <yexiaoyang.forge.ui.backpack_busy>제작법을 바꾸려면 현재 배낭 제작부터 마치세요.</yexiaoyang.forge.ui.backpack_busy>
+  <yexiaoyang.forge.ui.backpack_choice>선택한 배낭: {backpack}</yexiaoyang.forge.ui.backpack_choice>
+  <yexiaoyang.forge.ui.backpack_details>{cells}칸 · {material} ×{cost} · {days}일</yexiaoyang.forge.ui.backpack_details>
+  <yexiaoyang.forge.ui.backpacks>배낭 제작 작업대</yexiaoyang.forge.ui.backpacks>
+  <yexiaoyang.forge.ui.cancel_backpack>취소</yexiaoyang.forge.ui.cancel_backpack>
+  <yexiaoyang.forge.ui.change_backpack>제작법 변경</yexiaoyang.forge.ui.change_backpack>
+  <yexiaoyang.forge.ui.choose_backpack>제작할 배낭 선택</yexiaoyang.forge.ui.choose_backpack>
+  <yexiaoyang.forge.ui.confirm_backpack>제작법 확정</yexiaoyang.forge.ui.confirm_backpack>
+  <yexiaoyang.forge.ui.manufacture>사이버네틱 의수 제작기</yexiaoyang.forge.ui.manufacture>
+</LanguageData>

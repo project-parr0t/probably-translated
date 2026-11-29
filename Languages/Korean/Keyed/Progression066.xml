@@ -10,7 +10,7 @@
   <yexiaoyang.progression.rank.8>소령</yexiaoyang.progression.rank.8>
   <yexiaoyang.progression.rank.9>중령</yexiaoyang.progression.rank.9>
   <yexiaoyang.progression.xp.label>경험치: {current}/{required}</yexiaoyang.progression.xp.label>
-  <yexiaoyang.progression.xp.maximum>최대 레벨 9에 도달했습니다.</yexiaoyang.progression.xp.maximum>
+  <yexiaoyang.progression.xp.maximum>최대 레벨 {level}에 도달했습니다.</yexiaoyang.progression.xp.maximum>
   <yexiaoyang.progression.xp.hint>임무를 완수하면 경험치를 얻습니다. 전투의 경험치가 가장 많고, 충분히 모으면 자동으로 레벨이 오릅니다.
 패배하면 경험치와 레벨 1을 잃습니다. 1레벨 아래로는 떨어지지 않습니다.</yexiaoyang.progression.xp.hint>
   <yexiaoyang.progression.xp.estimate>이 작전의 1인당 예상 경험치: {experience}.</yexiaoyang.progression.xp.estimate>
@@ -20,7 +20,7 @@
   <yexiaoyang.progression.result.gain>{soldier}: 경험치 +{experience}.</yexiaoyang.progression.result.gain>
   <yexiaoyang.progression.result.promoted>{soldier}: 경험치 +{experience}, {rank}({level}레벨) 진급.</yexiaoyang.progression.result.promoted>
   <yexiaoyang.progression.result.loss>{soldier}: 경험치 −{experience}, 현재 {rank}({level}레벨).</yexiaoyang.progression.result.loss>
-  <yexiaoyang.progression.result.maximum>{soldier}: 최고 계급 {rank}(9레벨)에 도달했습니다.</yexiaoyang.progression.result.maximum>
+  <yexiaoyang.progression.result.maximum>{soldier}: 최고 계급 {rank}({level}레벨)에 도달했습니다.</yexiaoyang.progression.result.maximum>
   <yexiaoyang.progression.hostile_only_combat>이 세력과는 돌이킬 수 없이 적대 중입니다. 습격이나 점령만 가능하며 일반 거래나 작업은 할 수 없습니다.</yexiaoyang.progression.hostile_only_combat>
   <yexiaoyang.progression.return_pending>인원이 {site}에 머물고 있습니다. 내일 복귀합니다.</yexiaoyang.progression.return_pending>
   <yexiaoyang.progression.report.returned>{site}에서 돌아온 인원: {soldiers}.</yexiaoyang.progression.report.returned>
@@ -51,4 +51,23 @@
   <yexiaoyang.progression.rank.8.description>세력의 버팀목입니다. 풍부한 경험과 침착한 대처로 신뢰를 쌓았고, 화력과 생존력이 두루 뛰어납니다.</yexiaoyang.progression.rank.8.description>
   <yexiaoyang.progression.rank.9.description>전당포의 최정예이자 최고 계급입니다. 모든 능력이 뛰어나고 지휘관의 두터운 신임을 받아 중책을 맡을 수 있습니다.</yexiaoyang.progression.rank.9.description>
   <yexiaoyang.progression.career.origin>이전 직업: {career}</yexiaoyang.progression.career.origin>
+  <yexiaoyang.progression.mech_level>조립 레벨</yexiaoyang.progression.mech_level>
+  <yexiaoyang.progression.mech_locked>공격이나 방어 임무에 배정하려면 메크 제조 공장에서 조립을 마치세요.</yexiaoyang.progression.mech_locked>
+  <yexiaoyang.progression.rank.10>대령</yexiaoyang.progression.rank.10>
+  <yexiaoyang.progression.rank.10.description>정거장의 여러 구역에 걸친 작전을 지휘합니다.</yexiaoyang.progression.rank.10.description>
+  <yexiaoyang.progression.rank.11>준장</yexiaoyang.progression.rank.11>
+  <yexiaoyang.progression.rank.11.description>정거장의 여러 구역에 걸친 작전을 지휘합니다.</yexiaoyang.progression.rank.11.description>
+  <yexiaoyang.progression.rank.12>소장</yexiaoyang.progression.rank.12>
+  <yexiaoyang.progression.rank.12.description>정거장의 여러 구역에 걸친 작전을 지휘합니다.</yexiaoyang.progression.rank.12.description>
+  <yexiaoyang.progression.rank.13>중장</yexiaoyang.progression.rank.13>
+  <yexiaoyang.progression.rank.13.description>정거장의 여러 구역에 걸친 작전을 지휘합니다.</yexiaoyang.progression.rank.13.description>
+  <yexiaoyang.progression.rank.14>대장</yexiaoyang.progression.rank.14>
+  <yexiaoyang.progression.rank.14.description>정거장의 여러 구역에 걸친 작전을 지휘합니다.</yexiaoyang.progression.rank.14.description>
+  <yexiaoyang.progression.rank.15>정거장 원수</yexiaoyang.progression.rank.15>
+  <yexiaoyang.progression.rank.15.description>정거장의 여러 구역에 걸친 작전을 지휘합니다.</yexiaoyang.progression.rank.15.description>
+  <yexiaoyang.soldier.profession.mech.description>조립을 마친 메크는 습격, 점령, 주둔, 방어 임무를 수행할 수 있습니다. 본체와 팔다리 네 개에 따라 메크의 레벨이 결정됩니다.</yexiaoyang.soldier.profession.mech.description>
+  <yexiaoyang.soldier.profession.mech.name>전투 메크</yexiaoyang.soldier.profession.mech.name>
+  <yexiaoyang.soldier.profession.mech.punch>메크 주먹질</yexiaoyang.soldier.profession.mech.punch>
+  <yexiaoyang.soldier.profession.mech.skill>불사조 급강하</yexiaoyang.soldier.profession.mech.skill>
+  <yexiaoyang.tactical.profession.skill_mech>35 AP를 소모해 8칸 이내의 빈칸으로 도약합니다. 착지 지점에 인접한 모든 적에게 기본 근접 화력의 75%만큼 피해를 줍니다. 재사용 대기시간: 3턴.</yexiaoyang.tactical.profession.skill_mech>
 </LanguageData>

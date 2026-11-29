@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.middle.console.appointment>먼저 예샤오양이 장관 임명을 알리러 올 때 대화를 끝까지 들으세요.</yexiaoyang.middle.console.appointment>
+  <yexiaoyang.middle.console.assertions>메크 전투 및 제작품 배송 검증 {count}개를 통과했습니다.</yexiaoyang.middle.console.assertions>
+  <yexiaoyang.middle.console.fleet_failed>메크를 지급하지 못했습니다. 현재 저장 데이터를 사용할 수 있는지 확인하고 다시 시도하세요.</yexiaoyang.middle.console.fleet_failed>
+  <yexiaoyang.middle.console.fleet_granted>메크 3대가 병력 명부에 추가됐습니다. 각 메크에는 동급의 양팔과 양다리가 모두 장착돼 있습니다.</yexiaoyang.middle.console.fleet_granted>
+  <yexiaoyang.middle.console.queued>브리핑을 예약했습니다. 영업 중에 예샤오양을 만나세요.</yexiaoyang.middle.console.queued>
+  <yexiaoyang.ui.console.lower.all>하층 구역 거점을 모두 점령하고 중층행 승강기 해금</yexiaoyang.ui.console.lower.all>
+  <yexiaoyang.ui.console.mech.all>각 등급의 메크를 한 대씩 지급 (동급 사지 부품 4개 장착)</yexiaoyang.ui.console.mech.all>
+  <yexiaoyang.ui.console.mech.check>메크 전투 및 상자에 담긴 단분자검 배송 검증</yexiaoyang.ui.console.mech.check>
+  <yexiaoyang.ui.console.mech.finish>현재 공장에서 진행 중인 제작 주문 완료</yexiaoyang.ui.console.mech.finish>
+  <yexiaoyang.ui.console.mech.gift>아직 받지 않은 첫 메크 받기</yexiaoyang.ui.console.mech.gift>
+  <yexiaoyang.ui.console.middle.briefing>예샤오양의 중층 구역 브리핑 다시 예약</yexiaoyang.ui.console.middle.briefing>
+  <yexiaoyang.ui.console.middle.factory>승강기 요새, 화물역, 메크 제조 공장 점령</yexiaoyang.ui.console.middle.factory>
+  <yexiaoyang.ui.console.middle.finish>중층 구역 거점을 모두 점령하고 최종장 시작</yexiaoyang.ui.console.middle.finish>
+  <yexiaoyang.ui.console.middle.fort.loss>승강기 요새 함락 모의 실행</yexiaoyang.ui.console.middle.fort.loss>
+  <yexiaoyang.ui.console.middle.fort.retake>승강기 요새 탈환</yexiaoyang.ui.console.middle.fort.retake>
+  <yexiaoyang.ui.console.middle.siege>다음 날 중층 구역 습격 예약</yexiaoyang.ui.console.middle.siege>
+</LanguageData>

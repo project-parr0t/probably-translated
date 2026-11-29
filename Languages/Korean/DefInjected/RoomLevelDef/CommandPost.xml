@@ -16,4 +16,7 @@
 업그레이드: 50,000크레딧, 1일.</yexiaoyang.CommandPost.Improved.cardText>
   <yexiaoyang.CommandPost.Center.label>지휘 본부</yexiaoyang.CommandPost.Center.label>
   <yexiaoyang.CommandPost.MilitaryBase.label>군 지휘 기지</yexiaoyang.CommandPost.MilitaryBase.label>
+  <yexiaoyang.CommandPost.Center.abilitySummary>3레벨 지휘 본부에서는 최대 9레벨의 병사를 모집할 수 있습니다.</yexiaoyang.CommandPost.Center.abilitySummary>
+  <yexiaoyang.CommandPost.Center.cardText>3레벨 지휘 본부에서는 최대 9레벨의 병사를 모집할 수 있습니다.</yexiaoyang.CommandPost.Center.cardText>
+  <yexiaoyang.CommandPost.Center.description>3레벨 지휘 본부에서는 최대 9레벨의 병사를 모집할 수 있습니다.</yexiaoyang.CommandPost.Center.description>
 </LanguageData>

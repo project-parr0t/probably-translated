@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.dispatch.action>자동 수행 임무</yexiaoyang.dispatch.action>
+  <yexiaoyang.dispatch.charity>기부</yexiaoyang.dispatch.charity>
+  <yexiaoyang.dispatch.choose>왼쪽에서 임무를 골라 수행 장소를 지정하세요.</yexiaoyang.dispatch.choose>
+  <yexiaoyang.dispatch.clean>청소</yexiaoyang.dispatch.clean>
+  <yexiaoyang.dispatch.destination>수행 장소</yexiaoyang.dispatch.destination>
+  <yexiaoyang.dispatch.empty>임무를 배정할 수 있는 병사가 없습니다.</yexiaoyang.dispatch.empty>
+  <yexiaoyang.dispatch.failed>임무 배정을 저장하지 못했습니다. 다시 선택해 주세요.</yexiaoyang.dispatch.failed>
+  <yexiaoyang.dispatch.mech>메크는 전투와 주둔 임무만 수행할 수 있습니다.</yexiaoyang.dispatch.mech>
+  <yexiaoyang.dispatch.none>자동 배정 없음</yexiaoyang.dispatch.none>
+  <yexiaoyang.dispatch.random>무작위</yexiaoyang.dispatch.random>
+  <yexiaoyang.dispatch.rule>매일 정산 전에 이 병사가 지정한 장소에서 임무를 수행합니다. ‘무작위’를 선택하면 매일 임무를 수행할 수 있는 장소 중 한 곳을 고릅니다. 식량이 부족하면 그날은 임무를 건너뜁니다.</yexiaoyang.dispatch.rule>
+  <yexiaoyang.dispatch.tax>세금 징수</yexiaoyang.dispatch.tax>
+  <yexiaoyang.dispatch.theft>절도</yexiaoyang.dispatch.theft>
+  <yexiaoyang.dispatch.title>자동 임무 배정</yexiaoyang.dispatch.title>
+  <yexiaoyang.dispatch.trait_blocked>이 병사는 ‘{trait}’ 특성 때문에 이 임무를 수행할 수 없습니다.</yexiaoyang.dispatch.trait_blocked>
+</LanguageData>
