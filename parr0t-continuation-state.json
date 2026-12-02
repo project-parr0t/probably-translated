@@ -304,9 +304,9 @@
     "commit": "5cc62680c02156b8487de6b306714b0064a260b4"
   },
   "release": {
-    "commit": "9524b4f48d0150bff2fc2323005689324e33656e",
+    "commit": "239366e2ab4f367fe6fd027dadf1f33e9b8db775",
     "game_version": "0.46D",
-    "version": "1.0.51"
+    "version": "1.0.52"
   },
   "schema": "probably-translated.continuation/v1",
   "trees": {
