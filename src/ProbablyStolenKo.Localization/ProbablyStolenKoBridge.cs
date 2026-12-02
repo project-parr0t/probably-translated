@@ -32,10 +32,18 @@ namespace ProbablyStolenKo
         private ModuleEffectTextOverlay _moduleEffectTextOverlay;
         private readonly HologramPreferenceLayout _hologramPreferenceLayout = new HologramPreferenceLayout();
         private readonly PerksFriendlyTalkOverlay _perksFriendlyTalkOverlay = new PerksFriendlyTalkOverlay();
-        private readonly PerksConfigOverlay _perksConfigOverlay = new PerksConfigOverlay();
+        private readonly ModConfigDisplayOverlay _configDisplayOverlay = new ModConfigDisplayOverlay();
         private readonly KitchenLanguageOverlay _kitchenLanguageOverlay = new KitchenLanguageOverlay();
         private readonly LiquidScannerOverlay _liquidScannerOverlay = new LiquidScannerOverlay();
         private readonly AquaSenseCompositionOverlay _aquaSenseCompositionOverlay = new AquaSenseCompositionOverlay();
+        private readonly SmartCompatibilityOverlay _smartCompatibilityOverlay = new SmartCompatibilityOverlay();
+        private readonly ChemistryGuideLinksOverlay _chemistryGuideLinksOverlay = new ChemistryGuideLinksOverlay();
+        private readonly GunsmithLanguageOverlay _gunsmithLanguageOverlay = new GunsmithLanguageOverlay();
+        private readonly UpperLanguageOverlay _upperLanguageOverlay = new UpperLanguageOverlay();
+        private readonly ClaimsDisplayOverlay _claimsDisplayOverlay = new ClaimsDisplayOverlay();
+        private readonly FishingDisplayOverlay _fishingDisplayOverlay = new FishingDisplayOverlay();
+        private readonly ModLoadErrorOverlay _modLoadErrorOverlay = new ModLoadErrorOverlay();
+        private bool _hasLocalizedViewTargets;
         private ModLog _log;
         private bool _enabled;
         private bool _activated;
@@ -73,7 +81,9 @@ namespace ProbablyStolenKo
             try { _liquidScannerOverlay.Apply(); }
             catch (Exception error) { _log.Error("Liquid scanner text overlay failed: " + error.Message); }
             _moduleEffectTextOverlay.Apply();
-            _patchLoadingOverlay = ManagedPatchLoadingOverlay.Create(_managedOverlay, _manifest.ID, _log);
+            try { _modLoadErrorOverlay.Apply(); }
+            catch (Exception error) { _log.Error("Mod load error display overlay failed: " + error.Message); }
+            _patchLoadingOverlay = ManagedPatchLoadingOverlay.Create(_managedOverlay, _manifest.ID, _log, RefreshLocalizedViews);
             if (!_assetsSubscribed)
             {
                 ModHook.OnModAssetsLoaded += OnModAssetsLoaded;
@@ -248,14 +258,63 @@ namespace ProbablyStolenKo
                 {
                     _log.Error("Perks friendly talk overlay failed: " + error.Message);
                 }
+            }
+            if (ModConfigDisplayOverlay.Supports(loaded.Manifest.ID))
+            {
                 try
                 {
-                    _perksConfigOverlay.Apply();
+                    _configDisplayOverlay.Apply();
                 }
                 catch (Exception error)
                 {
-                    _log.Error("Perks settings overlay failed: " + error.Message);
+                    _log.Error("Mod settings display overlay failed: " + error.Message);
                 }
+            }
+            if (loaded.Manifest.ID == SmartCompatibilityOverlay.TargetModId)
+            {
+                try { _smartCompatibilityOverlay.Apply(loaded); }
+                catch (Exception error) { _log.Error("Smart compatibility display overlay failed: " + error.Message); }
+            }
+            else if (loaded.Manifest.ID == ChemistryGuideLinksOverlay.TargetModId)
+            {
+                try
+                {
+                    _chemistryGuideLinksOverlay.Apply(loaded);
+                    _hasLocalizedViewTargets = true;
+                }
+                catch (Exception error) { _log.Error("Chemistry guide link overlay failed: " + error.Message); }
+            }
+            else if (loaded.Manifest.ID == GunsmithLanguageOverlay.TargetModId)
+            {
+                try
+                {
+                    _gunsmithLanguageOverlay.Apply(loaded);
+                    _hasLocalizedViewTargets = true;
+                }
+                catch (Exception error) { _log.Error("Gunsmith display overlay failed: " + error.Message); }
+            }
+            else if (loaded.Manifest.ID == UpperLanguageOverlay.TargetModId)
+            {
+                try
+                {
+                    _upperLanguageOverlay.Apply(loaded);
+                    _hasLocalizedViewTargets = true;
+                }
+                catch (Exception error) { _log.Error("Upper Levels display overlay failed: " + error.Message); }
+            }
+            else if (loaded.Manifest.ID == ClaimsDisplayOverlay.TargetModId)
+            {
+                try
+                {
+                    _claimsDisplayOverlay.Apply(loaded);
+                    _hasLocalizedViewTargets = true;
+                }
+                catch (Exception error) { _log.Error("Claims display overlay failed: " + error.Message); }
+            }
+            else if (loaded.Manifest.ID == FishingDisplayOverlay.TargetModId)
+            {
+                try { _fishingDisplayOverlay.Apply(loaded); }
+                catch (Exception error) { _log.Error("Fishing display overlay failed: " + error.Message); }
             }
             if (StringComparer.Ordinal.Equals(loaded.Manifest.ID, HologramPreferenceLayout.TargetModId))
             {
@@ -305,10 +364,28 @@ namespace ProbablyStolenKo
             }
         }
 
+        private void RefreshLocalizedViews()
+        {
+            if (!_activated || (!_hasLocalizedViewTargets && !_managedOverlay.HasDisplayRefreshWork)) return;
+            var locale = LocHelper.GetCurrentLocaleCode();
+            try { _managedOverlay.RefreshDisplayedText(locale); }
+            catch (Exception error) { _log.Error("Managed display refresh failed: " + error.Message); }
+            if (!_hasLocalizedViewTargets) return;
+            try { _chemistryGuideLinksOverlay.Refresh(locale); }
+            catch (Exception error) { _log.Error("Chemistry guide refresh failed: " + error.Message); }
+            try { _gunsmithLanguageOverlay.Refresh(locale); }
+            catch (Exception error) { _log.Error("Gunsmith display refresh failed: " + error.Message); }
+            try { _upperLanguageOverlay.Refresh(locale); }
+            catch (Exception error) { _log.Error("Upper Levels display refresh failed: " + error.Message); }
+            try { _claimsDisplayOverlay.Refresh(locale); }
+            catch (Exception error) { _log.Error("Claims display refresh failed: " + error.Message); }
+        }
+
         public void OnDisable()
         {
             _activated = false;
             _enabled = false;
+            _hasLocalizedViewTargets = false;
             RestoreLabelerText();
             try { _liquidScannerOverlay.Restore(); }
             catch (Exception error) { _log.Error("Liquid scanner text overlay removal failed: " + error.Message); }
@@ -327,13 +404,28 @@ namespace ProbablyStolenKo
             _claimsLanguageOverlay?.Restore();
             _hologramPreferenceLayout.Restore();
             _perksFriendlyTalkOverlay.Restore();
-            _perksConfigOverlay.Restore();
+            _configDisplayOverlay.Restore();
+            _smartCompatibilityOverlay.Restore();
             try { _kitchenLanguageOverlay.Restore(); }
             catch (Exception error) { _log.Error("Kitchen language overlay removal failed: " + error.Message); }
             try { _aquaSenseCompositionOverlay.Restore(); }
             catch (Exception error) { _log.Error("AquaSense component name overlay removal failed: " + error.Message); }
             _manifestOverlay?.Restore();
-            WorkshopOverlayEngine.Restore(_workshopCatalog, _workshopOriginals);
+            try { WorkshopOverlayEngine.Restore(_workshopCatalog, _workshopOriginals); }
+            finally
+            {
+                try { _chemistryGuideLinksOverlay.Restore(); }
+                catch (Exception error) { _log.Error("Chemistry guide overlay removal failed: " + error.Message); }
+                try { _gunsmithLanguageOverlay.Restore(); }
+                catch (Exception error) { _log.Error("Gunsmith display overlay removal failed: " + error.Message); }
+                try { _upperLanguageOverlay.Restore(); }
+                catch (Exception error) { _log.Error("Upper Levels display overlay removal failed: " + error.Message); }
+                try { _claimsDisplayOverlay.Restore(); }
+                catch (Exception error) { _log.Error("Claims display overlay removal failed: " + error.Message); }
+                try { _fishingDisplayOverlay.Restore(); }
+                catch (Exception error) { _log.Error("Fishing display overlay removal failed: " + error.Message); }
+                _modLoadErrorOverlay.Restore();
+            }
         }
 
         private void RestoreLabelerText()

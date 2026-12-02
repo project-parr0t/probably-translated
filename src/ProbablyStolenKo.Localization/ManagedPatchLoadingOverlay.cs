@@ -37,6 +37,7 @@ namespace ProbablyStolenKo
         private readonly Dictionary<char, Glyph> _glyphs = new Dictionary<char, Glyph>();
         private ManagedLiteralOverlay _patches;
         private ModLog _log;
+        private Action _refreshLocalizedViews;
         private string _manifestId;
         private Texture2D _logo;
         private Texture2D _fontAtlas;
@@ -54,7 +55,8 @@ namespace ProbablyStolenKo
         internal static ManagedPatchLoadingOverlay Create(
             ManagedLiteralOverlay patches,
             string manifestId,
-            ModLog log)
+            ModLog log,
+            Action refreshLocalizedViews)
         {
             if (patches == null) throw new ArgumentNullException(nameof(patches));
             if (string.IsNullOrWhiteSpace(manifestId)) throw new ArgumentException("Manifest ID is required.", nameof(manifestId));
@@ -66,6 +68,7 @@ namespace ProbablyStolenKo
             overlay._patches = patches;
             overlay._manifestId = manifestId;
             overlay._log = log;
+            overlay._refreshLocalizedViews = refreshLocalizedViews;
             return overlay;
         }
 
@@ -78,6 +81,7 @@ namespace ProbablyStolenKo
         {
             RestoreInput();
             _patches = null;
+            _refreshLocalizedViews = null;
             if (_logo != null) Destroy(_logo);
             if (_fontAtlas != null) Destroy(_fontAtlas);
             _logo = null;
@@ -93,6 +97,8 @@ namespace ProbablyStolenKo
                 RestoreInput();
                 return;
             }
+            if (_completionAllowed && !_patches.HasPendingWork) _refreshLocalizedViews?.Invoke();
+
 
             if (!_visible && _patches.HasPendingWork)
             {

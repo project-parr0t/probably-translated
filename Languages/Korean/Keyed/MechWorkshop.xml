@@ -70,4 +70,6 @@
   <yexiaoyang.mechshop.test>공장 기록: 기체 {frames}대, 주문 {jobs}건.</yexiaoyang.mechshop.test>
   <yexiaoyang.mechshop.unavailable>부품을 교체할 수 없습니다.</yexiaoyang.mechshop.unavailable>
   <yexiaoyang.mechshop.unload>양쪽 적재대에 걸친 화물을 포함해 이 팔에 실린 화물을 먼저 내리세요.</yexiaoyang.mechshop.unload>
+  <yexiaoyang.mechshop.part.unknown_description>이 물품이 어떤 역할을 하는지는 확실하지 않지만, 메크의 부품인 것은 분명합니다.
+지금은 판매만 할 수 있습니다. 아니면 보관해 두었다가 중층 구역에 도착한 뒤 다른 용도가 있는지 살펴볼 수도 있습니다.</yexiaoyang.mechshop.part.unknown_description>
 </LanguageData>

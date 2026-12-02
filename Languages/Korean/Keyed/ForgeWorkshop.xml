@@ -36,4 +36,6 @@
   <yexiaoyang.forge.status.select>먼저 배낭을 선택하고 확정하세요.</yexiaoyang.forge.status.select>
   <yexiaoyang.forge.status.working>{progress}% 완료. 밤에 작업을 계속합니다.</yexiaoyang.forge.status.working>
   <yexiaoyang.ui.console.regression.forge_help>의수 제작과 조립, 배낭, 장비, 전투를 테스트하고 이번 저장 세션에서 작업실 활동을 기록합니다.</yexiaoyang.ui.console.regression.forge_help>
+  <yexiaoyang.forge.disassemble_space>분해할 공간이 부족합니다. 의수가 조립된 상태로 남아 있습니다. 부품을 모두 넣을 공간을 확보하세요.</yexiaoyang.forge.disassemble_space>
+  <yexiaoyang.forge.disassemble_failed>의수 분해에 실패했습니다.</yexiaoyang.forge.disassemble_failed>
 </LanguageData>

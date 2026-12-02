@@ -2,93 +2,93 @@
 name_youda,유다
 news_shortage_1,"하층부, 심각한 의약품 부족"
 news_shortage_2,의약품 부족
-news_shortage_3,군이 대량의 의료 물자를 징발한 후
+news_shortage_3,군이 대량의 의료 물자를 징발한 뒤 하층 구역의 의료 물자가 부족해졌다. 여러 진료소가 더는 분노병 환자를 받을 수 없는 상황이다.
 news_weapon_1,무기 수요 증가
-news_weapon_2,최근 하층부에서 소규모 봉기가 일어났다. 사태는 여전히 통제되고 있다
+news_weapon_2,최근 하층 구역에서 소규모 봉기가 일어났다. 사태는 여전히 통제되고 있지만 정거장 전역에서 무기 수요가 늘었다.
 news_outbreak_1,하층부에서 분노병 사례 보고
-news_outbreak_2,광란병 발병
-news_outbreak_3,통제 불능 사례
+news_outbreak_2,분노병 발병
+news_outbreak_3,하층 구역에서 통제 불능의 공격적인 행동을 보이는 환자가 계속 발생하고 있다. 보안대와 보건 당국은 개별 사례일 뿐이라며 주민들에게 침착함을 유지할 것을 당부했다.
 news_quarantine_1,하층부 출입 제한 조치 시행
 news_quarantine_2,경미한 봉쇄
-news_quarantine_3,광란병 사례가 계속 증가함에 따라
+news_quarantine_3,분노병 환자가 계속 늘어나자 보안대는 하층 구역 일부 지역의 출입을 통제하고 의료 물자 일부를 징발하겠다고 밝혔다.
 news_quarantine2_1,하층부 재봉쇄
 news_quarantine2_2,경미한 봉쇄
 news_quarantine2_3,광폭증 환자가 다시 늘고 있습니다. 보안국은 하층 구역의 출입 제한을 다시 시행하고 상층과 하층 사이의 순찰을 강화했습니다.
-eleanor_warn_1,저기
-eleanor_warn_2,난 요즘 잘 지내고 있어.
-eleanor_warn_3,그런데 사람을 난폭하게 만드는 이상한 병이 있다는 얘길 들었어...
-eleanor_warn_4,아직은 심각해 보이지 않아.
-eleanor_warn_5,식량을 좀 사고 싶어.
+eleanor_warn_1,"사장님, 오랜만이에요—"
+eleanor_warn_2,전 요즘 잘 지내고 있어요.
+eleanor_warn_3,그런데 사람을 난폭하게 만드는 이상한 병이 있다는 얘길 들었어요...
+eleanor_warn_4,아직은 심각해 보이지 않지만 조심하세요.
+eleanor_warn_5,식량이나 탄약을 좀 사고 싶은데 괜찮을까요?
 soldier_buy_1,여기에 쓸 만한 무기와 장비가 있다고 들었다.
 soldier_buy_2,괜한 생각은 마. 요즘 총과 탄약이 더 필요해져서
 soldier_buy_3,여기서 비축해 두려는 것뿐이야.
 soldier_buy_4,돈은 문제없어.
-soldier_warning_1,이봐.
+soldier_warning_1,"이봐, 충고 하나 하지."
 soldier_warning_2,하층 사람들에게 너무 많이 주지 마. 네 몫도 좀 남겨 둬.
 soldier_warning_3,전할 말은 여기까지입니다. 경계를 늦추지 마십시오.
 eleanor_outbreak_1,보스... 너무 늦어서 미안해.
-eleanor_outbreak_2,전에 말했던 그 병이 점점 심해지고 있어.
-eleanor_outbreak_3,우리 쪽 사람들이 여럿 쓰러졌어
-eleanor_outbreak_4,그러다 깨어나면 눈에 보이는 사람은 닥치는 대로 공격해.
-eleanor_outbreak_5,진료소도 약이 바닥나고 있고
-eleanor_outbreak_6,상층부에서 의료 물자를 사들이고 있다는 소문도 들려.
-eleanor_outbreak_7,약이 필요해. 조금이라도 시간을 벌 수 있는 거라면 뭐든 좋아.
-eleanor_outbreak_8,다만... 지금은 정말 돈이 빠듯해.
+eleanor_outbreak_2,전에 말했던 그 병이 점점 심해지고 있어요.
+eleanor_outbreak_3,우리 쪽 사람들이 벌써 여럿 쓰러졌어요.
+eleanor_outbreak_4,그러다 깨어나면 눈에 보이는 사람은 닥치는 대로 공격해요.
+eleanor_outbreak_5,진료소도 약이 바닥나고 있어요.
+eleanor_outbreak_6,상층 구역에서 의료 물자를 사들이고 있다는 소문도 들려요.
+eleanor_outbreak_7,약이 필요해요. 조금이라도 시간을 벌 수 있는 거라면 뭐든 좋아요.
+eleanor_outbreak_8,다만... 지금은 정말 돈이 빠듯해요.
 eleanor_outbreak_9,가져가. 좋은 값에 줄게.
-eleanor_outbreak_10,...고마워
-eleanor_outbreak_11,역시 넌 믿을 수 있을 줄 알았어. 이 은혜는 잊지 않을게.
-eleanor_outbreak_12,미안해
-eleanor_outbreak_13,이해해. 널 원망하진 않아.
+eleanor_outbreak_10,"...고마워요, 사장님."
+eleanor_outbreak_11,역시 사장님은 믿을 수 있을 줄 알았어요. 이 은혜는 잊지 않을게요.
+eleanor_outbreak_12,미안하지만 그럴 여유는 없어.
+eleanor_outbreak_13,이해해요. 사장님을 원망하진 않아요.
 soldier_quarantine_1,또 만났군.
 soldier_quarantine_2,이번엔 솔직히 말하지.
-soldier_quarantine_3,명령은 총기를 전부 압수하라는 거다
-soldier_quarantine_4,총은 안 돼
+soldier_quarantine_3,"하층 구역에 있는 총과 탄약, 의료용품을 전부 거둬들이라는 명령이다."
+soldier_quarantine_4,총도 없고 약도 없으면
 soldier_quarantine_5,그러면 놈들은 더 이상 맞서 싸울 수단이 없어.
 soldier_quarantine_6,듣자 하니 요즘 하층 구역 사람들과 꽤 가까이 지낸다던데.
-soldier_quarantine_7,네가 가진 의료 물자
+soldier_quarantine_7,"네가 가진 의료 물자와 무기, 탄약 말인데."
 soldier_quarantine_8,또 만났군.
 soldier_quarantine_9,이번에는 단도직입적으로 말하지.
-soldier_quarantine_10,명령은 총기를 모조리 압수하라는 거다
-soldier_quarantine_11,총도 없고
+soldier_quarantine_10,"하층 구역에 있는 총과 탄약, 의료용품을 전부 거둬들이라는 명령이다."
+soldier_quarantine_11,총도 없고 약도 없으면
 soldier_quarantine_12,그러면 놈들은 더 이상 맞서 싸울 수단이 없어.
-soldier_quarantine_13,네가 가진 의료 물자
+soldier_quarantine_13,"네가 가진 의료 물자와 무기, 탄약 말인데."
 soldier_quarantine_14,전부 사들이지. 원하는 값을 말해.
 soldier_quarantine_15,좋아.
 soldier_quarantine_16,현명한 선택이야.
-soldier_quarantine_17,미안하지만
+soldier_quarantine_17,미안하지만 그 물건들은 팔 수 없어.
 soldier_quarantine_18,...마음대로 해. 후회하지 않길 바라지.
 serpico_1,오랜만이네요.
 serpico_2,잘 지내고 계신 것 같네요.
 serpico_3,저는 이 광폭증을 처리하러 여기까지 내려왔어요.
-serpico_4,솔직히
-serpico_5,상층에서도 꽤 심상치 않아 보이는 사람들을 내려보냈지만
+serpico_4,솔직히 이런 건 저도 처음 봐요.
+serpico_5,상층 구역에서도 꽤 심상치 않아 보이는 사람들을 내려보냈는데
 serpico_6,별로 신경 쓰진 않았어요.
 serpico_7,조심하라고 말해 주러 왔어요.
 serpico_8,그리고... 온 김에 먹을 것도 좀 사려고요.
-georgio_1,"안녕, 친구!"
+georgio_1,"안녕하신가, 친구!"
 georgio_2,"자네의 절친한 친구, 조르지오라네!"
 georgio_3,"조르지오가 수상한 비밀을 하나 들었는데,"
 georgio_4,친구한테는 공짜로 알려 주지!
-georgio_5,윗선에서 개입해서
+georgio_5,상층 구역이 이번 일에 개입해서
 georgio_6,내일... 하층을 봉쇄한다더군.
 georgio_7,"미리 쟁여 두게, 친구!"
 eleanor_disappointed_1,사장님... 얘기 들었어요.
 eleanor_disappointed_2,누가 군인들이 사장님 가게에서 약 상자를 실어 나르는 걸 봤대요.
-eleanor_disappointed_3,그 약이 이곳에 남아 있었다면
-eleanor_disappointed_4,진료소에는 알약 한 알도 남지 않아서
+eleanor_disappointed_3,그 약이 하층 구역에 남아 있었다면 우린 며칠은 더 버틸 수 있었을 거예요.
+eleanor_disappointed_4,지금 진료소에는 약 한 알도 남지 않아서
 eleanor_disappointed_5,환자들을 묶어 둘 수밖에 없어요.
 eleanor_disappointed_6,사장님은 그들과 다를 줄 알았어요.
 eleanor_disappointed_7,좋아… 약이 조금 남아 있어.
-eleanor_disappointed_8,…고마워.
-eleanor_disappointed_9,이 정도면 몇 사람은 버틸 수 있을 거야.
-eleanor_disappointed_10,아까 한 말… 미안해.
+eleanor_disappointed_8,…고마워요.
+eleanor_disappointed_9,이 정도면 몇 사람은 버틸 수 있을 거예요.
+eleanor_disappointed_10,아까 한 말… 미안해요.
 eleanor_disappointed_11,전에 한 번 도와줬잖아. 나도 장사를 해야 해.
-eleanor_disappointed_12,…알겠어.
-eleanor_disappointed_13,몸조심해.
+eleanor_disappointed_12,…알겠어요.
+eleanor_disappointed_13,"몸조심하세요, 사장님."
 soldier_raid_1,팔려는 물건이 꽤 대단하군.
 soldier_raid_2,이제 큰일 났군.
 soldier_raid_3,<i>*흰 의료 상자를 압수한다*</i>
-joe_1,꼬마야
+joe_1,"꼬마야, 정말 큰일을 저질렀구나."
 joe_2,나라도 저건 다루기 힘들겠어.
 joe_3,운이 좋았어요… 그게 최악은 아니었거든요.
 joe_4,다음에는 더 조심하기
@@ -97,18 +97,18 @@ name_researcher,수상한 연구원
 researcher_1,안녕하세요… 연구원입니다.
 researcher_2,아래쪽에 유명한 가게가 있다고 들었습니다. 여기가 맞군요.
 researcher_3,아주… 골치 아픈 일이 있습니다.
-researcher_4,위쪽에서 문제가 생겨서
+researcher_4,상층 구역에서 좀 곤란한 일이 생겨서요.
 researcher_5,그럼 안전하게 보관할 수 있도록 당신에게 맡기고 싶어요.
-researcher_6,제가 찾으러 오면
-researcher_7,좋음
-researcher_8,고맙습니다.
-researcher_9,하지만 몰래 팔아버리면
+researcher_6,제가 찾으러 오면 충분히 사례하겠습니다.
+researcher_7,"좋아, 맡아 줄게."
+researcher_8,정말 고맙습니다.
+researcher_9,하지만 저 몰래 팔아 버리시면
 researcher_10,그러면 우리 둘 다 큰일 날 거예요.
-researcher_11,죄송합니다
+researcher_11,미안하지만 그런 골칫거리는 사양할게.
 soldier_search_1,또 만났군. 물어볼 게 있어.
 soldier_search_2,최근 방호복을 입은 연구원을 본 적 있나?
 soldier_search_3,위쪽에서 꽤나 ‘중요한’ 걸 훔쳤지.
-soldier_search_4,그를 봤다면
+soldier_search_4,그자를 봤거나 그런 물건을 맡았다면
 soldier_search_5,지금 말해. 곤란해지진 않을 거야.
 soldier_search_6,현명한 선택을 하길 바라네.
 soldier_search_7,(상자 건네기)
@@ -118,11 +118,11 @@ soldier_search_10,보상이다. 받아.
 soldier_search_11,그를 봤어.
 soldier_search_12,좋아. 쓸 만한 정보군.
 soldier_search_13,제보 대가다.
-soldier_search_14,다시 보면
+soldier_search_14,다시 보거든 우리에게 알려 줘.
 soldier_search_15,눈여겨보겠어.
 soldier_search_16,…좋아.
 soldier_search_17,이 수배 포스터를 가지고 있어.
-soldier_search_18,그를 보면
+soldier_search_18,그자를 보면 신고해.
 researcher_return_1,…또 만났군요.
 researcher_return_2,밖은 상층 군인들로 가득
 researcher_return_3,제가 맡겨 둔 물건은 괜찮나요?
@@ -131,17 +131,17 @@ researcher_return_5,…또 만났네요.
 researcher_return_6,밖을 가득 채운 상층 군인들
 researcher_return_7,잠깐 여기 숨어 있을게요. 곧 떠날게요.
 researcher_arrest_1,잠깐… 여기서 뭐 하는 거야?!
-researcher_arrest_2,찾았다.
+researcher_arrest_2,"찾았다, 유다."
 researcher_arrest_3,위쪽에 가서 물건 얘기를 하자.
-eleanor_thanks_1,보스
+eleanor_thanks_1,"사장님, 얘기 들었어요."
 eleanor_thanks_2,군인들을 돌려보냈다면서요.
-eleanor_thanks_3,혁명군이 이것을 전해 달라고 했어요.
-eleanor_thanks_4,제가 진 빚은
+eleanor_thanks_3,혁명군이 감사의 뜻으로 전해 달라고 한 선물이에요.
+eleanor_thanks_4,제가 개인적으로 진 빚도 언젠가 꼭 갚을게요.
 soldier_threat_1,또 만났군.
-soldier_threat_2,위쪽 사람들은 알고 있어
+soldier_threat_2,위쪽 사람들은 알고 있어.
 soldier_threat_3,네가 혁명군과 하층 사람들을 도왔다는 걸.
 soldier_threat_4,그 결정을 후회할지도 모르겠군.
-soldier_threat_5,다음번엔
+soldier_threat_5,다음번엔 올바른 선택을 하길 바라지.
 crime_1,정거장 전체를 위험에 빠뜨리는 금지 물품 소지
 item_white_box_1,흰 의료 상자
 item_white_box_2,노란 방호복을 입은 사람이 건넸다. 다른 상자와는 전혀 다르게 생겼다. 큰일에 휘말릴 것 같은 느낌이다.
@@ -151,28 +151,28 @@ option_section,재난의 날
 option_chinese,중국어 텍스트
 option_chinese_simplified,간체
 option_chinese_traditional,번체
-option_chinese_tooltip,게임 언어가 중국어일 때
+option_chinese_tooltip,게임 언어가 중국어일 때 Disaster Day의 이야기를 간체와 번체 중 어느 쪽으로 표시할지 정합니다.
 rage_guide_open,또 만났군.
-rage_guide_open_friendly,또 만났군
+rage_guide_open_friendly,"또 만났군, 사장."
 rage_guide_1,미리 알려줄 게 있어.
 rage_guide_2,빨간 제복의 보안 요원들이 요즘 영 미덥지 못해.
 rage_guide_3,감염자 몇 명을 놓친 모양이야.
 rage_guide_4,다행히… 아직은 분노병뿐이야.
 rage_guide_5,이 분노병 식별 안내서를 가지고 있어.
 rage_guide_6,분노병 환자는 눈이 붉고 뺨이 상기돼 있으며
-rage_guide_7,공격적으로 말해.
-rage_guide_8,그런 손님이 나타나면
+rage_guide_7,말투가 사납고 예의라곤 없지.
+rage_guide_8,그런 손님이 나타나면 안내서에 적힌 번호로 전화해.
 rage_guide_9,라이트하우스 방역팀이 와서 데려갈 거야.
 rage_guide_good_1,그동안 우리를 꽤 도와줬어.
 rage_guide_good_2,그러니 다른 사람은 받지 못할 걸 줘야겠어.
 rage_guide_good_3,<i>*흰 의료 상자를 내려놓는다*</i>
 rage_guide_good_4,잠겨 있지 않아. 열어 봐.
-rage_guide_good_5,일단은
-rage_guide_good_6,분노병이라면… 적어도 대처할 수 있는 병이야.
+rage_guide_good_5,일단은 상황이 통제되고 있어.
+rage_guide_good_6,분노병이라면… 적어도 천천히 대처할 수 있는 병이야.
 rage_guide_ok_1,그때 도와줘서 고마워.
 rage_guide_ok_2,이건 내 개인적인 선물이야. 받아.
 rage_guide_ok_3,<i>*시냅스 주사기 두 개와 이뮤니백스 하나를 건넨다*</i>
-rage_guide_plain_1,아무튼
+rage_guide_plain_1,아무튼 조심해.
 rage_guide_plain_2,<i>*돌아서 떠난다*</i>
 item_rage_guide_1,분노병 식별 안내서
 item_rage_guide_2,상층 군인이 남긴 안내서입니다. 라이트하우스의 문장과 방역 핫라인이 적혀 있습니다.
@@ -182,51 +182,46 @@ guide_title,분노병 식별 안내서
 guide_sign_eyes,충혈된 눈
 guide_sign_cheeks,상기된 뺨
 guide_sign_rash,붉은 발진
-guide_nonvisual,"-말투가 유난히 사납습니다.
--무례하고 예의가 없습니다.
--쉽게 짜증을 냅니다.
--사소한 일에도 화를 냅니다.
-
-※외모와 말투 양쪽에 증상이 나타나야 분노병입니다."
+guide_nonvisual,-말투가 유난히 사납습니다.\n-무례하고 예의가 없습니다.\n-쉽게 짜증을 냅니다.\n-사소한 일에도 화를 냅니다.\n\n※외관상 증상과 말투·행동의 증상이 모두 나타나야 분노병입니다.
 name_hazmat,라이트하우스 대응 요원
 name_operator,라이트하우스 교환원
 name_lower_resident,하층 주민
 hazmat_arrest_1,라이트하우스 방역팀입니다. 검사할 테니 가만히 계세요.
 hazmat_arrest_2,뭐 하는 거야?! 나한테 손대지 마!
 hazmat_arrest_3,저항한다. 전기 충격을 줘.
-hazmat_arrest_4,악
+hazmat_arrest_4,"악, 악, 아아악...!"
 hazmat_arrest_5,이제부터는 저희가 맡겠습니다.
 hotline_1,라이트하우스 방역 핫라인입니다.
 hotline_2,상황이 어떻습니까?
 hotline_report,분노병일지도 모르는 손님이 있습니다.
-hotline_nobody_1,…계산대에 아무도 없는데요
+hotline_nobody_1,...지금 계산대에 아무도 없지 않나요?
 hotline_nobody_2,괜한 전화는 삼가 주세요.
 hotline_refuse_1,그 사람은 저희가 담당할 일이 아닙니다.
 hotline_refuse_2,관할 기관에 연락해 주세요.
 hotline_dispatch_1,알겠습니다. 팀이 출동 중입니다.
-hotline_dispatch_2,그 자리에 붙잡아 두세요
-hotline_nevermind,아무것도 아니에요.
+hotline_dispatch_2,상대를 그 자리에 머물게 하고 자극하지 마세요.
+hotline_nevermind,"아니에요, 잘못 걸었어요."
 hotline_bye,알겠습니다. 무슨 일이 생기면 연락 주세요.
 rude_1,뭘 쳐다봐? 빨리 해.
 rude_2,시끄러워… 여긴 왜 이렇게 시끄러운 거야…
 rude_3,사기꾼들. 가격 내려!
 rude_4,한마디만 더 하면 이 허름한 가게를 박살 내 버리겠어.
-rude_5,어이
-rude_6,너한테 시간 낭비할 여유 없어
+rude_5,"어이, 귀먹었어? 뭐야?"
+rude_6,"너한테 시간 낭비할 여유 없어, 알아들어?"
 rude_7,여긴 대체 뭐 이런 곳이야? 제대로 된 약도 없잖아!
 rude_8,잔말
 rude_ask_medicine,약 줘. 약 내놔. 지금 당장.
-lookalike_drunk_1,*딸꾹*... 미안해요.
-lookalike_drunk_2,얼굴이 온통 빨개졌어
+lookalike_drunk_1,*딸꾹*... 미안해요. 어젯밤에 너무 많이 마셔서요.
+lookalike_drunk_2,"얼굴이 새빨갛죠? 하하, 제가 술이 약해서요."
 lookalike_drunk_3,진통제 좀 구해 주실 수 있나요? 머리가 너무 아파요.
-lookalike_tired_1,미안해요.
-lookalike_tired_2,집에 아픈 사람 있음
+lookalike_tired_1,미안해요. 이틀째 잠을 못 잤어요.
+lookalike_tired_2,집에 아픈 사람이 있어서 계속 돌보고 있거든요.
 lookalike_tired_3,도움이 될 만한 약이 있나요? 고마워요.
 slip_title,라이트하우스 방역 안내문
 slip_right,신고해 주셔서 감사합니다.\n크레딧으로 직접 보상할 수 없으니 감사의 뜻으로 이것을 받아 주세요.
 slip_wrong,잘못된 사람을 신고하셨습니다.\n다음에는 잘 살펴보고 올바르게 신고해 주세요.
 item_unknown_blood_1,정체불명의 혈액
-item_unknown_blood_2,봉투는 흔한 푸른 혈액과 아주 비슷해 보인다
+item_unknown_blood_2,"포장은 일반적인 ""푸른 피"" 팩과 아주 비슷하지만 더 맑고 어쩐지 더 순수해 보인다.\n겉보기와 달리 손에 닿는 감촉은 온찜질 팩처럼 따뜻하다.\n아주 고급 의료용품인 모양이다."
 manufacturer_lighthouse,라이트하우스 생물연구센터
 type_controlled,관리 대상
 item_lighthouse_slip_1,라이트하우스 안내문
@@ -245,7 +240,7 @@ rude_19,셋까지 센다. 넘겨.
 rude_20,쳇 · 또 쓸모없는 녀석
 rude_ask_2,가장 좋은 약을 꺼내 줘.
 rude_ask_3,진통제. 있는 대로 전부.
-rude_ask_4,빨리 약 내놔
+rude_ask_4,빨리 약 내놔. 더는 못 참겠어.
 rude_ask_5,"말은 그만해. 약을 파는 거야, 안 파는 거야?"
 name_lighthouse_staff,라이트하우스 직원
 hotline_blocked_1,…이 번호는 이제 네 신고를 받지 않아.

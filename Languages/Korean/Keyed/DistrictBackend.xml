@@ -40,11 +40,11 @@
   <yexiaoyang.district.report.victory>{0} 전투에 승리해 전리품을 받았습니다. 계산대에 들어가지 않은 물품은 공간이 생기면 도착합니다.</yexiaoyang.district.report.victory>
   <yexiaoyang.district.report.defeat>{0} 전투에서 패배했습니다. 병력은 복귀했지만 장비를 빼앗겨 회복이 필요합니다.</yexiaoyang.district.report.defeat>
   <yexiaoyang.district.action.clean>청소</yexiaoyang.district.action.clean>
-  <yexiaoyang.district.action.clean.desc>병력을 보내 내 영토를 청소합니다. 위험은 없으며 1인당 식량 20포인트를 소모합니다. 다음 날 번영도에 따라 크레딧을 받고 번영도가 조금 오릅니다.</yexiaoyang.district.action.clean.desc>
+  <yexiaoyang.district.action.clean.desc>병력을 보내 내 영토를 청소합니다. 위험은 없으며 1인당 식량 20포인트를 소모합니다. 다음 날 번영도에 따라 크레딧을 받고 번영도가 조금 오릅니다. 거점마다 한 번에 병력 한 명만 청소할 수 있습니다.</yexiaoyang.district.action.clean.desc>
   <yexiaoyang.district.action.garrison>주둔</yexiaoyang.district.action.garrison>
   <yexiaoyang.district.action.garrison.desc>병력을 주둔시켜 지역 방어 화력을 높입니다. 주둔 병력은 하루에 1인당 식량 20포인트를 소모합니다.</yexiaoyang.district.action.garrison.desc>
   <yexiaoyang.district.action.recall>주둔 병력 철수</yexiaoyang.district.action.recall>
-  <yexiaoyang.district.action.recall.desc>현지 주둔 병력을 철수시킵니다. 돌아오는 데 하룻밤이 걸립니다.</yexiaoyang.district.action.recall.desc>
+  <yexiaoyang.district.action.recall.desc>선택한 현지 주둔 병력을 철수시킵니다. 다음 날 복귀합니다. 아무도 선택하지 않으면 주둔 병력 전원을 철수시킵니다.</yexiaoyang.district.action.recall.desc>
   <yexiaoyang.district.action.tax>강제 징세</yexiaoyang.district.action.tax>
   <yexiaoyang.district.action.tax.desc>2,000크레딧과 식량·자재 각각 500포인트를 거둬들입니다. 지역 평판이 100, 번영도가 30 하락합니다. 7일에 한 번만 가능합니다.</yexiaoyang.district.action.tax.desc>
   <yexiaoyang.district.action.charity>기부</yexiaoyang.district.action.charity>
@@ -54,7 +54,7 @@
   <yexiaoyang.district.action.scavenge>수거</yexiaoyang.district.action.scavenge>
   <yexiaoyang.district.action.scavenge.desc>병력을 보내 고철을 찾습니다. 하룻밤 뒤에 자재 포인트를 가져옵니다. 폐품 처리장에서는 더 많이 얻습니다.</yexiaoyang.district.action.scavenge.desc>
   <yexiaoyang.district.action.theft>절도</yexiaoyang.district.action.theft>
-  <yexiaoyang.district.action.theft.desc>잠입 병력의 생존력이 높으면 들킬 확률이 낮아집니다. 성공하면 자원과 물품을 얻고, 들키면 평판이 떨어지고 전투가 벌어집니다.</yexiaoyang.district.action.theft.desc>
+  <yexiaoyang.district.action.theft.desc>잠입 병력의 생존력이 높으면 들킬 확률이 낮아집니다. 성공하면 자원과 물품을 얻고, 들키면 평판이 떨어지고 전투가 벌어집니다. 훔친 물품의 총가치는 3,000크레딧 미만입니다.</yexiaoyang.district.action.theft.desc>
   <yexiaoyang.district.action.raid>습격</yexiaoyang.district.action.raid>
   <yexiaoyang.district.action.raid.desc>항상 전체 경비 병력의 약 3분의 1과 전투를 벌입니다. 이기면 자원과 10×20칸 전리품 상자 1개를 얻습니다. 적 장비는 각각 50% 확률로 전리품에 포함되며, 장비의 총 가치는 최대 5,000크레딧입니다. 상자 가치는 거점 전체의 추정 화력을 100 단위로 내림한 값입니다. 자원과 노획 장비는 별도로 계산합니다.</yexiaoyang.district.action.raid.desc>
   <yexiaoyang.district.action.trade>거래</yexiaoyang.district.action.trade>

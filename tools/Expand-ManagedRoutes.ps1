@@ -263,23 +263,16 @@ foreach ($targetEntry in $root['targets'].GetEnumerator()) {
                     }
                     $sameNameCount = @($type.Methods | Where-Object Name -eq $method.Name).Count
                     $completeSignature = $null -eq $issue -and $expressions.Count -eq $method.Parameters.Count
-                    $staticSignature = $null -eq $issue
-                    foreach ($expression in $expressions) {
-                        if (-not $expression.StartsWith('typeof(global::', [StringComparison]::Ordinal) -or
-                            -not $expression.EndsWith(')', [StringComparison]::Ordinal)) {
-                            $staticSignature = $false
-                        }
-                    }
                     if ($method.Name -eq '.cctor') {
                         $kind = 'StaticPatch'
                         $staticPatchCount++
                     } elseif ($method.Name -eq '.ctor') {
-                        if ($method.Parameters.Count -eq 0 -or $staticSignature) {
+                        # TargetMethod resolves Type[] at runtime; closed generics need no attribute representation.
+                        if ($completeSignature) {
                             $kind = 'StaticPatch'
                             $staticPatchCount++
                         } else {
                             $kind = 'Unsupported'
-                            $issue = 'Harmony constructor patch requires statically representable parameter types'
                             $unsupportedCount++
                         }
                     } elseif ($sameNameCount -eq 1 -or $completeSignature) {

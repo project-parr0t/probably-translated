@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "inventory_fingerprint": "10c5d8e562b27a5bdd5991043c51cd987ee798f54b29bfcde44dce46713242e4",
+  "inventory_fingerprint": "ccf7f2774c6c185027b965536ccb7fdfe08620671f9bff3b12304d4f8ca74f24",
   "scope": "installed_workshop_mod_korean_overlay_20261118_direct_review",
   "locale": "ko",
   "base_game_entries": 0,
@@ -10,7 +10,7 @@
     "ps-fishing-gameplay": {
       "workshop_item_id": "3829110153",
       "csv_path": "workshop-overlays/3829110153/Localization/ko.csv",
-      "entry_count": 3938
+      "entry_count": 4027
     },
     "Pen_mod_pipette": {
       "workshop_item_id": "3829409725",
@@ -50,7 +50,7 @@
     "gunsmith_expansion": {
       "workshop_item_id": "3834619049",
       "csv_path": "workshop-overlays/3834619049/Localization/ko.csv",
-      "entry_count": 546
+      "entry_count": 1049
     },
     "containers_plus": {
       "workshop_item_id": "3837147782",
@@ -69,12 +69,12 @@
     "upper_levels": {
       "workshop_item_id": "3838944803",
       "csv_path": "workshop-overlays/3838944803/Localization/ko.csv",
-      "entry_count": 4450
+      "entry_count": 5594
     },
     "traits_probably_fun": {
       "workshop_item_id": "3834226532",
       "csv_path": "workshop-overlays/3834226532/Localization/ko.csv",
-      "entry_count": 79
+      "entry_count": 83
     },
     "combat_contracts": {
       "workshop_item_id": "3834364038",
@@ -108,7 +108,7 @@
     "vanilla_chem_ext": {
       "workshop_item_id": "3832077837",
       "csv_path": "workshop-overlays/3832077837/Localization/ko.csv",
-      "entry_count": 615
+      "entry_count": 637
     },
     "local.hologram_trade": {
       "workshop_item_id": "3837476079",
@@ -121,5 +121,5 @@
       "entry_count": 71
     }
   },
-  "entry_count": 17641
+  "entry_count": 19403
 }

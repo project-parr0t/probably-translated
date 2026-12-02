@@ -2,6 +2,7 @@
 <LanguageFiles>
   <li>Languages/Korean/DefInjected/DistrictBuildingDef/Buildings.xml</li>
   <li>Languages/Korean/DefInjected/DistrictBuildingDef/MiddleCampaign.xml</li>
+  <li>Languages/Korean/DefInjected/DistrictBulletinArticleDef/BulletinArticles.xml</li>
   <li>Languages/Korean/DefInjected/DistrictSiteDef/MiddleCampaign.xml</li>
   <li>Languages/Korean/DefInjected/DistrictSiteDef/Sites.xml</li>
   <li>Languages/Korean/DefInjected/HotspotDef/BrewingRoom.xml</li>
@@ -57,6 +58,7 @@
   <li>Languages/Korean/Keyed/DistrictBalance081.xml</li>
   <li>Languages/Korean/Keyed/DistrictMarket064.xml</li>
   <li>Languages/Korean/Keyed/DistrictTribute.xml</li>
+  <li>Languages/Korean/Keyed/FactoryProduction.xml</li>
   <li>Languages/Korean/Keyed/DistrictUI.xml</li>
   <li>Languages/Korean/Keyed/ForgeWorkshop.xml</li>
   <li>Languages/Korean/Keyed/ForgeWorkshopTestCommands.xml</li>

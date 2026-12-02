@@ -10,6 +10,8 @@
   </GameVersions>
   <Prerequisites>
     <Mod>chiqingsan.AquaSense</Mod>
+    <Mod>korean_translation_rnin</Mod>
+    <Mod>ps-fishing-gameplay</Mod>
     <Mod>smart_inventory_arrange</Mod>
     <Mod>asteroid_crate_reveal</Mod>
     <Mod>visual_probe_20261031_three</Mod>
@@ -18,7 +20,9 @@
     <Mod>agri_expansion</Mod>
     <Mod>user.realtimeclock</Mod>
     <Mod>cs_weapon_case</Mod>
+    <Mod>traits_probably_fun</Mod>
     <Mod>asteroid_in_game_mod_settings</Mod>
+    <Mod>gunsmith_expansion</Mod>
     <Mod>eleanor_rescue</Mod>
     <Mod>charles_chemistry_items</Mod>
     <Mod>va11halla</Mod>
@@ -30,6 +34,8 @@
     <Mod>vanilla_chem_ext</Mod>
     <Mod>local.hologram_trade</Mod>
     <Mod>xiaowo_kitchen_business</Mod>
+    <Mod>probably_helpful</Mod>
+    <Mod>upper_levels</Mod>
   </Prerequisites>
   <Assemblies>
     <Assembly>ProbablyStolenKo.Localization.dll</Assembly>

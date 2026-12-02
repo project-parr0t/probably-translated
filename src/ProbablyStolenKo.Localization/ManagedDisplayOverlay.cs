@@ -1,5 +1,7 @@
 using System;
 using System.Collections.Generic;
+using System.Reflection;
+using System.Reflection.Emit;
 using HarmonyLib;
 using TMPro;
 
@@ -22,6 +24,8 @@ namespace ProbablyStolenKo
         private const string HarmonyId = "probably-stolen-ko-localization.managed-display";
         private static ManagedDisplayOverlay _active;
         private static bool _installing;
+        private static FieldInfo _debugNameField;
+        private static Func<object, string> _debugSource;
 
         private readonly HashSet<string> _appliedTargets = new HashSet<string>(StringComparer.Ordinal);
         private readonly HashSet<string> _conflicts = new HashSet<string>(StringComparer.Ordinal);
@@ -31,6 +35,11 @@ namespace ProbablyStolenKo
             new Dictionary<string, string>(StringComparer.Ordinal);
         private DisplayReplacement[] _embeddedSnapshot = Array.Empty<DisplayReplacement>();
         private Harmony _harmony;
+        private readonly Dictionary<string, IReadOnlyDictionary<string, string>> _debugNames =
+            new Dictionary<string, IReadOnlyDictionary<string, string>>(StringComparer.Ordinal);
+        private Action _rebuildDebugPanels;
+        private string _debugLocale;
+        private bool _debugRebuildNeeded;
 
         internal void ApplyTarget(string modId, ManagedTarget target)
         {
@@ -72,6 +81,11 @@ namespace ProbablyStolenKo
             }
             _snapshot = next;
             RebuildEmbeddedSnapshot();
+            if (target.DisplayReplacements.Count != 0)
+            {
+                _debugNames[modId] = target.DisplayReplacements;
+                _debugRebuildNeeded = true;
+            }
             _appliedTargets.Add(modId);
         }
 
@@ -85,12 +99,16 @@ namespace ProbablyStolenKo
             {
                 harmony.CreateClassProcessor(typeof(TmpTextSetterPatch)).Patch();
                 harmony.CreateClassProcessor(typeof(TmpSetTextPatch)).Patch();
+                InstallDebugProjection(harmony);
                 _harmony = harmony;
             }
             catch
             {
                 if (ReferenceEquals(_active, this)) _active = null;
                 harmony.UnpatchAll(harmony.Id);
+                _debugNameField = null;
+                _debugSource = null;
+                _rebuildDebugPanels = null;
                 throw;
             }
             finally
@@ -132,6 +150,77 @@ namespace ProbablyStolenKo
                 replacements.Add(new DisplayReplacement(replacement.Key, replacement.Value));
             replacements.Sort((left, right) => right.Source.Length.CompareTo(left.Source.Length));
             _embeddedSnapshot = replacements.ToArray();
+        }
+
+        private void InstallDebugProjection(Harmony harmony)
+        {
+            var panel = typeof(ModHelper).Assembly.GetType("CustomUIDebugPanel", true);
+            var entry = panel.GetNestedType("Entry", BindingFlags.Public | BindingFlags.NonPublic);
+            var definition = panel.GetNestedType("PanelDef", BindingFlags.Public | BindingFlags.NonPublic);
+            _debugNameField = entry?.GetField("name", BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
+            var owner = entry?.GetField("source", BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
+            if (_debugNameField == null || _debugNameField.FieldType != typeof(string) ||
+                owner == null || owner.FieldType != typeof(string) || definition == null)
+                throw new MissingMemberException("Unsupported native debug display contract.");
+            var getter = new DynamicMethod("KoreanDebugEntryOwner", typeof(string), new[] { typeof(object) },
+                typeof(ManagedDisplayOverlay).Module, true);
+            var il = getter.GetILGenerator();
+            il.Emit(OpCodes.Ldarg_0);
+            il.Emit(OpCodes.Castclass, entry);
+            il.Emit(OpCodes.Ldfld, owner);
+            il.Emit(OpCodes.Ret);
+            _debugSource = (Func<object, string>)getter.CreateDelegate(typeof(Func<object, string>));
+            _rebuildDebugPanels = (Action)Delegate.CreateDelegate(typeof(Action),
+                (MethodInfo)ModReflect.Target(panel, "RebuildIfOpen", Type.EmptyTypes));
+            var patch = new HarmonyMethod(typeof(ManagedDisplayOverlay), nameof(ProjectDebugNames));
+            harmony.Patch(ModReflect.Target(panel, "BuildCategoryColumn",
+                new[] { typeof(CustomUIBuilder), definition, typeof(string) }), transpiler: patch);
+            harmony.Patch(ModReflect.Target(panel, "ApplySearch", new[] { definition }), transpiler: patch);
+        }
+
+        private static IEnumerable<CodeInstruction> ProjectDebugNames(IEnumerable<CodeInstruction> instructions)
+        {
+            var helper = new HarmonyMethod(typeof(ManagedDisplayOverlay), nameof(DebugName)).method;
+            var matches = 0;
+            foreach (var instruction in instructions)
+            {
+                if (instruction.opcode == OpCodes.Ldfld && Equals(instruction.operand, _debugNameField))
+                {
+                    var duplicate = new CodeInstruction(OpCodes.Dup);
+                    duplicate.MoveLabelsFrom(instruction);
+                    duplicate.blocks.AddRange(instruction.blocks);
+                    instruction.blocks.Clear();
+                    yield return duplicate;
+                    yield return instruction;
+                    yield return new CodeInstruction(OpCodes.Call, helper);
+                    matches++;
+                }
+                else yield return instruction;
+            }
+            if (matches != 1) throw new InvalidOperationException("Expected one native debug name display/search read.");
+        }
+
+        private static string DebugName(object entry, string original)
+        {
+            var active = _active;
+            if (active == null || original == null) return original;
+            var owner = _debugSource(entry);
+            if (owner != null && active._debugNames.TryGetValue(owner, out var names) &&
+                names.TryGetValue(original, out var translated) && LocHelper.GetCurrentLocaleCode() == "ko")
+                return translated;
+            return original;
+        }
+
+        internal bool HasRefreshWork => _debugNames.Count != 0;
+
+        internal void Refresh(string locale)
+        {
+            if (_debugNames.Count == 0 || _rebuildDebugPanels == null ||
+                (!_debugRebuildNeeded && StringComparer.Ordinal.Equals(locale, _debugLocale))) return;
+            _debugLocale = locale;
+            _debugRebuildNeeded = false;
+            // Native rebuild preserves panel search, position and visibility; registered names/actions stay raw.
+            _rebuildDebugPanels();
         }
 
         private static bool CanTranslateDisplayedValue(string mode)
@@ -208,6 +297,7 @@ namespace ProbablyStolenKo
 
         internal void Restore()
         {
+            var rebuild = _debugNames.Count == 0 ? null : _rebuildDebugPanels;
             if (_harmony != null)
             {
                 _harmony.UnpatchAll(_harmony.Id);
@@ -219,6 +309,13 @@ namespace ProbablyStolenKo
             _embeddedSnapshot = Array.Empty<DisplayReplacement>();
             _conflicts.Clear();
             _appliedTargets.Clear();
+            _debugNames.Clear();
+            _debugNameField = null;
+            _debugSource = null;
+            _rebuildDebugPanels = null;
+            _debugLocale = null;
+            _debugRebuildNeeded = false;
+            rebuild?.Invoke();
         }
 
         [HarmonyPatch(typeof(TMP_Text), "set_text")]

@@ -6,6 +6,15 @@
 
 `parr0t-release-checkpoint.json` retains release ID `local-r30` for SDK compatibility, but its source inventory now includes the directly reviewed 2026-11-18 target identities. The tracked runtime JSON and CSV files remain authoritative for runtime composition; the checkpoint supplies deterministic source/target fingerprints and must be updated together with those payloads rather than used to reconstruct them.
 
+## 2026-12-02 current-DLL review
+
+The current pass reviews eleven installed managed targets against bound local inventories. Read-time aliases cover CS weapon, visitor, case and derived-model names without rewriting catalog identities. The managed display overlays preserve raw diagnostics, stored names, player-entered text and selection keys. The current chemistry guide has 36 link targets and seven new cultured-meat note keys.
+
+Perks' latest source reverses the Vanessa option getter to its actual suppression flag. The Korean caption and help now describe blocking visits, and the correctly quoted overlay supplies the otherwise malformed native Korean Millions description. The parody title and its option reference remain `데이 아 밀리언즈`.
+
+Verification uses the game's Mono: seven reachable managed-consumer scenarios passed, and the CS/Agri lookup proof passed 61,982 assertions. These are not live Unity GUI, animator, input-focus or save/player proofs. All-target Harmony installation cannot be certified in the standalone Mono host because native Unity class initializers require the engine; failed or timed-out attempts must not be reported as passing. Runtime JSON/CSV payloads and the refreshed checkpoint remain the authoritative continuation inputs.
+
+
 ## 2026-11-18 direct-model review inventory
 
 The ten-target update wave is recorded under `localization_review` in `parr0t-continuation-state.json`. Its per-target `reviewed-direct.json` SHA-256 values, integrated counts, direct assigned-model provenance, and categorical source-absent exclusions are the deterministic resume boundary. Only those reviewed-direct artifacts were accepted; the deleted contaminated Agri artifact is not a source and must not be recreated.
@@ -85,6 +94,18 @@ The 1.0.50 CSV update covers GoFishing 2.6.1's tournament and nautilite views, A
 The next installed-source review covers Smart Inventory Arrange 3.17.77, Probably a Farm Story 2.0.14, Probably Mined 0.4.0, Gun Mod Tarkov 1.7.1, Perks: Probably Fun 0.9.794, Pen's Pipette 1.1.5, Vanilla Chemistry Expansion 1.11.1, and Claims & Uprisings 1.6.6. Mined uses both managed text routes and a native CSV for book pages and the wanted notice. Pipette 1.1.5 was the installed build and no longer exposes the container-binding keys. Perks keeps preset values unchanged while localizing their displayed labels.
 
 Claims adds 748 indexed translations, revises 22 and removes one retired key; its 2,877 Korean XML keys match the current indexed English set. Keep its previous full-source fingerprint until the remaining diagnostic paths and shared rows lacking prior English evidence can be reviewed. The existing GoFishing and Upper Levels CSVs cover the same source builds reviewed for 1.0.50; the exact assemblies for their older managed pins and the Korean Translation pin were not available for comparison.
+
+## 2026-12-02 local maintenance (not published)
+
+The local worktree retains release version 1.0.51. This update is not a new published release. The current Workshop CSV pass adds 1,760 keys, revises existing translations, replaces the 14 obsolete Containers+ prefixed keys, and removes three overrides now owned by native Korean. It covers the new Gunsmith range and auction text, Upper Levels perfume and Act 2 branches, GoFishing duel medicine and return notes, Vanilla Chemistry cultured meat, and adjacent Disaster Day dialogue in Eleanor’s established polite register. Kristin’s newly added supplier and collector dialogue uses one consistent polite register, including the shared customer responses.
+
+Claims & Uprisings 1.8.12 adds 116 indexed keys, updates one changed-source row and 43 current-source corrections, and retires the night-only action restriction. The Korean language index resolves all 2,992 current keys through the source mod’s actual XML loader, including the factory delivery terminal. The manufacturing manual follows the implemented repeated nightly work budget and conditional stock supply where the English catalog is stale.
+
+The managed update binds the new farm trade/wine text before composition, keeps the two prerequisite-label contexts distinct, and translates handbook bodies before pagination without replacing the shared source arrays. It updates female shorthorn milk ages/yields and storage capacity, migrates Smart Inventory and farm callback names, repairs the Korean Joe/Kai business-card rename, and localizes the Helpful modules panel and new console feedback. The two new target-scoped reflection routes declare Upper Levels and Probably Helpful as prerequisites.
+
+Seven changed managed source identities were refreshed after their source/call inventories and routes were reviewed. Full managed-source attestation remains pending for GoFishing, Gunsmith, Upper Levels, and Claims: their previous complete bound baselines were unavailable or previously incomplete. Their older full-source pins are deliberately retained; current catalog/route review is not represented as a complete binary-to-binary delta. Do not use `--record` to clear this limitation.
+
+Offline game-Mono proof loaded both runtime catalogs, resolved 597 generated targets, applied 88 changed bindings, exercised farm translation before composition/pagination with English preserved, and loaded all 2,992 Korean XML entries through Claims’ native loader. Changed translation rows passed placeholder/image/gap-token integrity checks. The headless probe emitted an unavailable Unity `GameObject.activeSelf` internal-call warning; it is not an in-game visual, layout, or initialization proof. No game installation, game launch, commit, push, or publication was performed.
 
 ## Cro pack coexistence
 

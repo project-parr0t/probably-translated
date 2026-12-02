@@ -44,7 +44,7 @@
   <yexiaoyang.YexiaoyangPawn.dialogueLines.security.03.text>의회에서 오신……</yexiaoyang.YexiaoyangPawn.dialogueLines.security.03.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.security.04.text>어쩐 일로 여기 계십니까? 이 전당포 주인과 잘 아시는 사이입니까?</yexiaoyang.YexiaoyangPawn.dialogueLines.security.04.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.security.05.text>……아, 네. 이 가게가…… 참 흥미로워서요.</yexiaoyang.YexiaoyangPawn.dialogueLines.security.05.text>
-  <yexiaoyang.YexiaoyangPawn.dialogueLines.security.06.text>이 가게가 그분의 관심을 받다니요.</yexiaoyang.YexiaoyangPawn.dialogueLines.security.06.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.security.06.text>이 가게에 관심을 주시다니요.</yexiaoyang.YexiaoyangPawn.dialogueLines.security.06.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.security.07.text>혹시 사인 한 장 받을 수 있겠습니까? 제가 정말, 정말 팬입니다.</yexiaoyang.YexiaoyangPawn.dialogueLines.security.07.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.security.08.text>어, 고맙습니다만 잠시……</yexiaoyang.YexiaoyangPawn.dialogueLines.security.08.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.security.09.text>아, 아! 물론입니다. 하시던 일 하십시오. 어서요.</yexiaoyang.YexiaoyangPawn.dialogueLines.security.09.text>
@@ -90,10 +90,10 @@
   <yexiaoyang.YexiaoyangPawn.dialogueLines.minister.intro.23.text>네 권력을 실컷 누려 봐.</yexiaoyang.YexiaoyangPawn.dialogueLines.minister.intro.23.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.minister.intro.24.text>……응?</yexiaoyang.YexiaoyangPawn.dialogueLines.minister.intro.24.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.minister.intro.25.text>중층 구역 말이야?</yexiaoyang.YexiaoyangPawn.dialogueLines.minister.intro.25.text>
-  <yexiaoyang.YexiaoyangPawn.dialogueLines.minister.intro.26.text>중층 구역과 하층 구역을 잇는 통로가 임시로 봉쇄됐어.</yexiaoyang.YexiaoyangPawn.dialogueLines.minister.intro.26.text>
-  <yexiaoyang.YexiaoyangPawn.dialogueLines.minister.intro.27.text>통로가 다시 열리면,</yexiaoyang.YexiaoyangPawn.dialogueLines.minister.intro.27.text>
-  <yexiaoyang.YexiaoyangPawn.dialogueLines.minister.intro.28.text>내가 알려 줄게.</yexiaoyang.YexiaoyangPawn.dialogueLines.minister.intro.28.text>
-  <yexiaoyang.YexiaoyangPawn.dialogueLines.minister.intro.29.text>플레이해 줘서 고마워. 일단 이 모드는 여기까지야.</yexiaoyang.YexiaoyangPawn.dialogueLines.minister.intro.29.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.minister.intro.26.text>오는 길에 확인했는데, 누군가 드디어 승강기 문에 붙은 봉인지를 떼어 냈더라.</yexiaoyang.YexiaoyangPawn.dialogueLines.minister.intro.26.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.minister.intro.27.text>이제 지휘소의 우주 정거장 지도를 누르면 중층 구역을 선택할 수 있어.</yexiaoyang.YexiaoyangPawn.dialogueLines.minister.intro.27.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.minister.intro.28.text>내일 다시 와서 구체적으로 어떻게 하는지 알려 줄게.</yexiaoyang.YexiaoyangPawn.dialogueLines.minister.intro.28.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.minister.intro.29.text>아! 가기 전에 작은 부탁 하나만 해도 될까?</yexiaoyang.YexiaoyangPawn.dialogueLines.minister.intro.29.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.minister.intro.30.text>잠깐 시간이 된다면,</yexiaoyang.YexiaoyangPawn.dialogueLines.minister.intro.30.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.minister.intro.31.text>Steam 창작마당에서 좋아요를 눌러 줘.</yexiaoyang.YexiaoyangPawn.dialogueLines.minister.intro.31.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.minister.intro.32.text>모드 순위에 정말 큰 도움이 돼.</yexiaoyang.YexiaoyangPawn.dialogueLines.minister.intro.32.text>

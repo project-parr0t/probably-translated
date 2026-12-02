@@ -48,7 +48,7 @@
   <yexiaoyang.ui.manual.quick_transfer>조작 화면을 여러 개 열 수 있습니다. Shift, Alt 또는 Ctrl을 누른 채 보관함의 물품을 클릭하면 마지막으로 클릭한 화면으로 옮깁니다. 장면의 설비로 물품을 끌면 알맞은 슬롯에 자동으로 넣습니다.</yexiaoyang.ui.manual.quick_transfer>
   <yexiaoyang.ui.night.construction_completed>{roomName} 개조가 끝났습니다. 오늘 밤은 방 요금이 없으며, 고정 설비는 내일 밤부터 가동합니다.</yexiaoyang.ui.night.construction_completed>
   <yexiaoyang.ui.night.construction_remaining>{roomName} 개조가 {days}일 남았습니다. 오늘 밤은 방 요금이 없습니다.</yexiaoyang.ui.night.construction_remaining>
-  <yexiaoyang.ui.night.dependencies_missing>{roomName}: 필요한 물품이 없어 설비를 멈췄습니다.</yexiaoyang.ui.night.dependencies_missing>
+  <yexiaoyang.ui.night.dependencies_missing>{roomName}: 필요한 물품 데이터를 불러올 수 없어 설비를 멈췄습니다.</yexiaoyang.ui.night.dependencies_missing>
   <yexiaoyang.ui.night.facility_failed>{roomName}: 시설이 작동하지 않았습니다. 기존 물품은 그대로입니다.</yexiaoyang.ui.night.facility_failed>
   <yexiaoyang.ui.night.facility_summary>{roomName}: 오늘 밤 기본 기계 {worked}대 가동. 방 전력 요금: {fee} 크레딧(고정 기계 전력 포함).</yexiaoyang.ui.night.facility_summary>
   <yexiaoyang.ui.night.facility_summary_pending>{roomName}: 오늘 밤 기본 기계 {worked}대 가동. 방 전력 요금: {fee} 크레딧(고정 기계 전력 포함). 꺼내지 않은 생산품 {pending}개가 있어 새 작업을 멈췄습니다.</yexiaoyang.ui.night.facility_summary_pending>

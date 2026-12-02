@@ -8,7 +8,7 @@
   <yexiaoyang.command.tutorial.street_sales.05>근데 원래 가격의 70%밖에 못 받아.</yexiaoyang.command.tutorial.street_sales.05>
   <yexiaoyang.command.tutorial.street_sales.06>진짜 한몫 잡고 싶으면 하던 거나 해. 전당포 열라고.</yexiaoyang.command.tutorial.street_sales.06>
   <yexiaoyang.district.action.assistance>군사 지원</yexiaoyang.district.action.assistance>
-  <yexiaoyang.district.action.assistance.desc>로비스트에게 5,000크레딧과 작전 인원의 식량을 지불해 보안대가 미점령 구역의 갱단을 타격하도록 합니다. 대상 화력은 50% 감소하고 3일간 병력을 보충하지 못합니다.</yexiaoyang.district.action.assistance.desc>
+  <yexiaoyang.district.action.assistance.desc>로비스트에게 5,000크레딧과 작전 인원의 식량을 지불해 보안대가 미점령 구역의 갱단을 타격하도록 합니다. 3일간 대상 화력이 50% 감소하고 병력 보충이 중단됩니다.</yexiaoyang.district.action.assistance.desc>
   <yexiaoyang.district.action.beg>거리 구걸</yexiaoyang.district.action.beg>
   <yexiaoyang.district.action.beg.desc>패거리를 보내 구걸하면 모든 세력의 웃음거리가 되지만 윗동네 사람들이 불쌍히 여길 수도 있습니다. 밤마다 1인당 식량 20을 소모합니다. 15크레딧과 보안대 관계 +5를 얻고, 병력마다 5% 확률로 물자를 찾습니다.</yexiaoyang.district.action.beg.desc>
   <yexiaoyang.district.action.bottle>병입 공장</yexiaoyang.district.action.bottle>

@@ -8,7 +8,7 @@
   <yexiaoyang.district.siege.militia>지역 민병대 {0}</yexiaoyang.district.siege.militia>
   <yexiaoyang.district.siege.status>{0}의 포위 공격을 받고 있습니다. 적 화력: {1}. 대응 기한: {2}일.</yexiaoyang.district.siege.status>
   <yexiaoyang.district.siege.started>{0}이(가) 화력 {2}의 {1}에게 포위됐습니다. {3}일 동안 버틸 수 있습니다. 지도에서 방어를 편성하세요.</yexiaoyang.district.siege.started>
-  <yexiaoyang.district.siege.lost>방어 기한을 넘겨 {0}이(가) {1}에게 넘어갔습니다.</yexiaoyang.district.siege.lost>
+  <yexiaoyang.district.siege.lost>자동 방어 전투에서 패배해 {0}이(가) {1}에게 넘어갔습니다.</yexiaoyang.district.siege.lost>
   <yexiaoyang.district.siege.saved>{0}의 포위 공격을 격퇴했습니다.</yexiaoyang.district.siege.saved>
   <yexiaoyang.district.siege.loss_result>{0}이(가) {1}에게 넘어갔습니다.</yexiaoyang.district.siege.loss_result>
   <yexiaoyang.district.siege.no_defenders>투입할 병력이나 방어 시설이 없습니다. 지원군을 배정하세요.</yexiaoyang.district.siege.no_defenders>

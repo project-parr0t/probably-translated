@@ -29,14 +29,13 @@ dsp_buddy_end_choice_yes,"좋아, 내가 열게."
 dsp_preset_numeral_tooltip,"시작 프리셋 창의 슬롯 번호를 I, II, III…로 표시합니다. 끄면 1, 2, 3…으로 표시합니다."
 dsp_gathering_storm_description,수배범이 나타날 확률이 크게 높아집니다. 모든 수배범을 만나거나 그중 한 명을 신고하거나 쏘면 효과가 끝납니다.
 dsp_hydro_alcohol_smooth_name,알코올 급수
-dsp_hydro_alcohol_smooth_description,"수도관 수경재배가 유행하면서 하이드로리드와 뉴트리프루트, 발효 블룸베리가 급수 시설을 뒤덮었습니다. 중금속의 90%와 화학 오염물의 40%는 전분으로, 화학 오염물의 또 다른 40%와 그 밖의 불순물의 50%는 알코올로 바뀝니다."
 dsp_blood_donor_redeem_done,혈액 팩을 교환했습니다. 매점에서 쓸 수 있는 잔액이 40 늘었습니다.
 dsp_around_world_80_description,"도입부를 건너뛴 경우에만 사용할 수 있습니다. 80일째에 시작하며, 이후 일주일 동안 첫 80일의 모든 이벤트를 겪습니다. 시작 자금에 400 크레딧이 더해지고 모든 세력의 평판이 15씩 오릅니다. 경고: 버그가 발생할 수 있습니다."
 dsp_blood_donor_description,"하루에 한 번, 매점에서 헌혈하거나 소지한 혈액 팩을 우클릭해 헌혈할 수 있습니다. 헌혈하면 혈액 팩을 하나 받고 다음 날 일반 손님이 한 명 줄어듭니다. 혈액 팩은 매점 토큰 40개로 교환할 수 있습니다. ‘와일드의 매점’ 특성이 있으면 대신 와일드의 호의 40을 얻습니다."
 dsp_blood_donor_done,헌혈 완료: 혈액 팩을 하나 받았습니다. 내일은 일반 손님이 한 명 줄어듭니다.
 dsp_blood_donor_no_space,혈액 팩을 둘 자리가 없습니다.
 dsp_blood_donor_row_done,오늘 헌혈 완료
-dsp_unlicensed_description,영업 허가증을 받기 전까지 무역위원회 관리가 3일째부터 7일마다 방문합니다.
+dsp_unlicensed_description,대신 무역 위원회 직원이 5일 차에 찾아옵니다.
 dsp_wild_ration_description,식량 배급표는 와일드의 호의로 교환됩니다. 매점에서 물건을 살 때 와일드의 호의를 사용합니다.
 dsp_universal_liquid_description,"누드카를 드라이버, 플라즈마 절단기, 전선 절단기 또는 고급 모듈 추출기 대신 쓸 수 있습니다. 시작할 때 누드카 두 병을 받습니다."
 dsp_beer_hall_orator_name,맥주집 연설가
@@ -45,8 +44,7 @@ dsp_manifest_destiny_description,"현재 일수만큼 행운이 오릅니다(최
 dsp_double_minded_name,오락가락
 dsp_double_minded_description,"홀수 날에는 여성 손님과, 짝수 날에는 남성 손님과 거래할 때 5% 보너스를 받습니다."
 dsp_berserker_description,드림 더스트를 복용하면 밤에 몽유 증상이 나타납니다. 가벼운 부상은 행동에 지장을 주지 않습니다.
-dsp_vampire_description,혈액 팩을 정기적으로 마시지 않으면 거래 보정치가 -8%가 됩니다. ‘푸른 피’ 팩을 마시면 다시 목마를 때까지 ‘외교 수완’ 특성을 얻습니다.
-dsp_vampire_penalty,갈증: 거래 보정 -X%
+dsp_vampire_penalty,갈증
 dsp_fifth_republic_description,"매주 ‘보안대 예산 증액’ 이벤트가 발생합니다. 이벤트가 발생한 날에는 반드시 불시 검문이 있습니다."
 dsp_nine_eleven_description,"자판기와 급수 자판기가 설치된 상태로 시작합니다. 예전에 루를 신고한 적이 있고, 루는 곧 돌아옵니다."
 dsp_new_world_description,보안대의 이름이 애정부로 바뀝니다. 애정부의 평판 보상과 불이익은 기본 게임과 다르며 검문을 하지 않습니다.
@@ -65,7 +63,7 @@ dsp_jackie_chan_description,같은 보관함에 든 잡동사니를 우클릭해
 dsp_jackie_done,"잡동사니 {0}개(가치 {1})를 조합했습니다. 제작한 무기: {2}"
 dsp_jackie_no_junk,조합하려면 잡동사니가 두 개 이상 필요합니다.
 dsp_jackie_no_weapon,이 잡동사니로는 근접 무기를 만들 수 없습니다.
-dsp_hawaii_training_description,게임 시작 시 특성 포인트 합계가 -2인 무작위 특성 3개를 얻습니다.\n게임 시작 시 한 번만 발동하는 특성은 추첨에서 제외됩니다. 하와이에서 배운 게 다 좋은 건 아닙니다.
+dsp_hawaii_training_description,포인트 비용의 합계가 -2인 무작위 특성 3개를 가지고 시작합니다. Traits: Probably Fun에 속하지 않은 특성을 우선 선택합니다.
 dsp_star_crossed_description,4주 동안 매주 시작할 때 200크레딧과 무작위 특성 1개를 얻습니다.\n받는 특성의 포인트는 0점에서 -3점까지 매주 1점씩 내려갑니다.\n게임 시작 시 한 번만 발동하는 특성은 추첨에서 제외됩니다.
 dsp_selfbuilt_dispute_paid,"여기 2,000 크레딧입니다. 이제 소유권 증서는 제 겁니다."
 dsp_selfbuilt_dispute_choice,"[소유권 분쟁을 해결한다 (2,000 크레딧)]"
@@ -76,4 +74,10 @@ dsp_labor_cost_description,와일드의 네트워크와 야간 서비스 이용 
 dsp_keen_nose_description,진행 중인 이벤트마다 거래 보너스가 2%씩 오릅니다. 시작할 때 절반 남은 SYNC 신경활성 향수 한 병을 받습니다.
 dsp_wild_ration_name,와일드의 매점
 dsp_new_world_rep_requisition_desc,애정부의 징발 담당관이 가끔 방문해 식량과 의료 물자를 매입합니다.
-dsp_money_laundering_description,"시작할 때 210 크레딧을 받고 2,100 크레딧의 빚을 집니다. 빚을 갚을 때마다 상환액만큼 범죄 혐의 수치가 낮아지고 와일드의 호의를 300 얻습니다."
+dsp_option_share_cigarette_menu_off,「담배 한 대 나눔」 우클릭 메뉴 표시
+dsp_option_share_cigarette_menu_off_tooltip,켜면 우클릭 메뉴에 담배를 나눠 주는 항목이 표시됩니다. 끄면 해당 항목을 추가하지 않습니다. 특성 자체의 예산·평판 효과는 계속 적용됩니다. 메뉴에 「-」가 불필요하게 표시되는 문제를 피할 때 사용할 수 있습니다.
+dsp_option_vanessa_off,바네사 방문 차단 (AI 모듈 상인)
+dsp_option_vanessa_off_tooltip,켜면 AI 모듈 상인 바네사가 방문하지 않습니다. 끄면 「데이 아 밀리언즈」 특성으로 평소처럼 방문합니다. 개조체 두 배 등 다른 특성 효과에는 영향을 주지 않습니다.
+dsp_preset_rename_label,이름: 
+dsp_theyre_millions_name,데이 아 밀리언즈
+dsp_theyre_millions_description,"개조체의 수가 두 배가 되지만, 개조체를 처치했을 때 얻는 보안대 평판과 크레딧 보상은 절반으로 줄어듭니다.\n개조체가 등장한 다음 날부터 1주일 동안 개조체 광풍 이벤트가 시작됩니다.\n2026년 11월 7일 판매량 100만 장 돌파 기념."

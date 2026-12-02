@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.trait.assimilation_effect.description>리본으로 감싼 날카로운 뼈 날개가 한 쌍 있습니다.</yexiaoyang.trait.assimilation_effect.description>
-  <yexiaoyang.trait.assimilation_effect.effect>근접 화력 +200. 적을 쓰러뜨리면 자신의 AP 상한까지 적의 남은 AP를 흡수합니다.</yexiaoyang.trait.assimilation_effect.effect>
+  <yexiaoyang.trait.assimilation_effect.effect>근접 화력 ×1.5 (비무장 공격 포함)</yexiaoyang.trait.assimilation_effect.effect>
   <yexiaoyang.trait.assimilation_effect.label>동화</yexiaoyang.trait.assimilation_effect.label>
   <yexiaoyang.trait.devastation_leap.description>뼈 날개로 도약해 착지와 동시에 적을 내리칩니다.</yexiaoyang.trait.devastation_leap.description>
   <yexiaoyang.trait.devastation_leap.effect>30 AP를 소모해 6칸 이내에 있는 적 옆의 빈칸으로 도약합니다. 대상 하나에게 자신의 근접 화력만큼 기본 피해를 줍니다. 재사용 대기시간: 2턴.</yexiaoyang.trait.devastation_leap.effect>

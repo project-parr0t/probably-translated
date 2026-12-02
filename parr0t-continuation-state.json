@@ -1,48 +1,108 @@
 {
   "artifacts": {
-    "CONTINUATION.md": "7cb7a706e94e738f9af437e0747e318d959da6c59907ac50ddc181856eac8e5a",
-    "KOREAN-LOCALIZATION.md": "782a2d05417a35c18be15746f4a89f8ea312220834a4f97b94be104c57383512",
-    "ProbablyStolenKo.Localization.dll": "081d33a022b5beca25a0d6ba471af2e5dffcc82f1626a17bc0948141bb063d6a",
-    "README.md": "e1b3d85081102d04cae73befc38a0896fb19567c4a526f646da473ec733caf7d",
-    "managed-ko-runtime.json": "02fe92bcf0008e20a342367c02f3acaacd5c0aa90bfe4c85666b597c95ef6fc3",
-    "manifest.xml": "ed332ae63bec7c203607f20ed3614f0521294fe7fe7e6197e44c42a062d8b29f",
-    "parr0t-release-checkpoint.json": "d448d545f95b1873f97943a1c08c187ff36fc6e04ea4fa277a1aeb5b15f0a239",
+    "CONTINUATION.md": "359d369c0cc3147283f72f7d1eb379cc19cdf67526c8e78adafa983ddd248134",
+    "KOREAN-LOCALIZATION.md": "72204da930f1f3cf061d025f52ba34bcdbd10c72c71a5f3c0d47dad82f5e037a",
+    "ProbablyStolenKo.Localization.dll": "a54dea707e7659cb9b439d8e288566a5b11f55c94729c1cf6a12116b0bfe4b42",
+    "README.md": "e0a73400f8983c334305ef3b2e24ece45b6eb16c9e630a43349f118c52e0d0d9",
+    "managed-ko-runtime.json": "b347892173504ab70a8efd5510ba852db436d23f3a4ddf383ab40ee2bd3f597c",
+    "manifest.xml": "28073e081f7531ed8150c9d3ececcb2f1532fbf6e306f125c2929b21beabd1e4",
+    "parr0t-release-checkpoint.json": "e460ae7c7cecb7b51467c86b6dabd25ce6f8884518ed9d0e7c6441f8d1913dab",
     "preview.png": "1f08108ba5776a36ad8a65998dad638bf21679f12ab766d796f4c8ccff995d39",
     "src/ProbablyStolenKo.Localization/AquaSenseCompositionOverlay.cs": "f6ea3166c205f599eb357f6ad763e00b866b61a8b6645ae7d2a3d611d2913a35",
+    "src/ProbablyStolenKo.Localization/ChemistryGuideLinksOverlay.cs": "18cbd75b5cb8e1f2366c93d799f87f91959cad4a1358b0351a416364846eb19a",
+    "src/ProbablyStolenKo.Localization/ClaimsDisplayOverlay.cs": "ae5fc652280bca0819a9e858dee2934e17dba6fbbab6e7523bbab3adf1d21108",
     "src/ProbablyStolenKo.Localization/ClaimsLanguageOverlay.cs": "958e08d1cb39723a481a750ad0dffc1210de1f1f238c55bfe091ad85c3657f68",
-    "src/ProbablyStolenKo.Localization/GeneratedManagedBindings.cs": "14147c0400011a947fa4830418a6b0041b4fda465d4acc5e4231b0fb17db9471",
+    "src/ProbablyStolenKo.Localization/FishingDisplayOverlay.cs": "359fc6859585d5e36b27bce8a5650467f5fc8c0c3f5d8af4c73773477af59e29",
+    "src/ProbablyStolenKo.Localization/GeneratedManagedBindings.cs": "dfca8046e46dfcb28f5960cc2dc6568e26830a155667375b1592ed901fbc0df1",
+    "src/ProbablyStolenKo.Localization/GunsmithLanguageOverlay.cs": "1997dbbc13eb5b71f1b46c4e1a1f5d71a9fa60514c9c42e385f22224e144a8f0",
     "src/ProbablyStolenKo.Localization/HologramPreferenceLayout.cs": "058b55182fb94d309d2068993a119dff3847fb2be24d850cbe6de2589c6863fc",
     "src/ProbablyStolenKo.Localization/KitchenLanguageOverlay.cs": "4d36ccf23d127604ee77f83086724ab8b20aa76a9df1e5b7b7b0038f81ffa43d",
     "src/ProbablyStolenKo.Localization/LabelerTextOverlay.cs": "62de6a03cb34e8f7971c97b2afbed02489fc916dbedebfecca2202c40b04f411",
     "src/ProbablyStolenKo.Localization/LiquidScannerOverlay.cs": "4c591cb84ed221d09cc0e5d22139ae116db6c38dc5cc83668b3281cbc75238b6",
-    "src/ProbablyStolenKo.Localization/ManagedDisplayOverlay.cs": "fbeeae41c7bc0d37765943dba518ecd18d25e5b8e5cd403c0c85fa7b25944d0e",
-    "src/ProbablyStolenKo.Localization/ManagedLiteralOverlay.cs": "39a0c751152e3293434a17d14a966496503fbd2b62ea2091b732d961793b1fd8",
+    "src/ProbablyStolenKo.Localization/ManagedDisplayOverlay.cs": "1aba275acfb7283a5f506c2af7826943924007e8eb8cd4125022a9b1b8ccd321",
+    "src/ProbablyStolenKo.Localization/ManagedLiteralOverlay.cs": "6ac872a7f67118221e8daf5163ba57879d95769e9433dac6957a76eea46417a5",
+    "src/ProbablyStolenKo.Localization/ManagedPatchLoadingOverlay.cs": "21c614d1a0e7a86195fe3c1caf07d3f268200c4c3d91ca01a3c823d84775b532",
+    "src/ProbablyStolenKo.Localization/ManifestOverlay.cs": "0372677197c9e005621fed98903c20edb231d8a14de8e8553b334774a64d1b82",
+    "src/ProbablyStolenKo.Localization/ModConfigDisplayOverlay.cs": "75e6655a7c329f448d55c0f43825bbabdb9685bb6aef0b2ce2fe319cda006091",
+    "src/ProbablyStolenKo.Localization/ModLoadErrorOverlay.cs": "93c4e45104401a442ff867f7459ace6bae9892afcf9fb764f50b2858933cc703",
     "src/ProbablyStolenKo.Localization/ModuleEffectTextOverlay.cs": "5aad19a0909def53d5da8c66cc03ce03d0deea7d0a30615ef2bce1beda699ab2",
-    "src/ProbablyStolenKo.Localization/PerksConfigOverlay.cs": "378748d9d8873622b2dac425410f4ab59e019421b60a695f3f679f3f7b14161b",
     "src/ProbablyStolenKo.Localization/PerksFriendlyTalkOverlay.cs": "e862dc9773b5bbb35443cc9a78aaed8fc508e5c7ac1a55a82e90e06cc694c84a",
     "src/ProbablyStolenKo.Localization/ProbablyStolenKo.Localization.csproj": "9d672fbec6c147d75cb2e51f3118b503a8a83332e1cd4556f1cf53bc3ee52ad2",
-    "src/ProbablyStolenKo.Localization/ProbablyStolenKoBridge.cs": "7a3de59595d48f2806344a0d61b118bcf1c5cd78af52de645cdd7622f95190f0",
+    "src/ProbablyStolenKo.Localization/ProbablyStolenKoBridge.cs": "4d3c82305a01fa25596232ec02f8d0a86b6429650b52b9fc98a040dc4a1a582e",
+    "src/ProbablyStolenKo.Localization/SmartCompatibilityOverlay.cs": "7e8f36d4e0480e330a92de87f7089fc72bd377088e27a6d90a14fe701f4c74b8",
     "src/ProbablyStolenKo.Localization/SpaceCoffeeSceneOverlay.cs": "fa4f8538a6b6aa17c9010c2b7ed3dad9b3ded3caad4bc73937459e42d5394bc6",
-    "src/ProbablyStolenKo.Localization/WorkshopOverlay.cs": "efd3c09228fb8ecde691424304d6e2a8782e107b4d6f1397d82016540837c9f5",
+    "src/ProbablyStolenKo.Localization/UpperLanguageOverlay.cs": "ebb2073303067e47d2223095e10bf08de7da3ca2cc68fcb987286f9e68f176d3",
+    "src/ProbablyStolenKo.Localization/Va11RecipeOverlay.cs": "ee2a076aa8e028e2a39be8028e45288cac96f0c480fdbbee637133d097a62dbf",
+    "src/ProbablyStolenKo.Localization/WorkshopOverlay.cs": "cf20435b2836b0f9bbf0647b6b32bcd62309dc82c73691a5c9444e39bf8383b5",
     "tools/Release-TestGate.ps1": "18408720a95323b4ef95d992e9d318f4ea09d4801f303d25d881e6307cb53af2",
-    "workshop-ko-runtime.json": "f08f783efb13cb50bd63d793631c6a3de276ba3249a127f2f802171cbe3c4b80",
+    "workshop-ko-runtime.json": "87031eb06fbf75a37ff906a69779530f4b336277c6f7caf6297c07992ee47dd6",
     "workshop/description.bbcode.txt": "366810c4c2635a2ec8644f484be3aa3fea323eeb09466027d145127b012e009e"
   },
   "contracts": {
-    "generated_bindings": 546,
+    "generated_bindings": 1055,
     "generated_refresh": 7,
-    "generated_routes": 1271,
-    "generated_static_patches": 546,
+    "generated_routes": 1794,
+    "generated_static_patches": 1055,
     "generated_unsupported": 0,
-    "managed_entries": 28377,
+    "managed_entries": 32892,
     "managed_targets": 38,
-    "workshop_entries": 17641,
+    "workshop_entries": 19403,
     "workshop_mods": 21
   },
   "dependencies": {
     "dotnet_target_framework": "netstandard2.1",
     "mono_cecil_nupkg_sha256": "d2a23832aaa948ba9a01acc42b5726e34c5f995958f1b30d45c0e7c70b3a72d5",
     "mono_cecil_version": "0.11.6"
+  },
+  "local_maintenance": {
+    "base_release_version": "1.0.51",
+    "claims_added": 116,
+    "claims_changed_source": 1,
+    "claims_current_index_keys": 2992,
+    "claims_existing_corrections": 43,
+    "csv_added": 1760,
+    "csv_removed": 17,
+    "csv_reviewed_identities": 1960,
+    "date": "2026-12-02",
+    "managed_reviewed_groups": 324,
+    "offline_native_proof": {
+      "agri_precomposition_and_pagination": true,
+      "changed_bindings_applied": 88,
+      "claims_xml_keys_loaded": 2992,
+      "english_preserved": true,
+      "generated_targets_resolved": 597,
+      "headless_unity_internal_call_warning": "GameObject.activeSelf",
+      "in_game_visual_verified": false
+    },
+    "published": false,
+    "review_artifact_sha256": {
+      "agri-managed.reviewed.json": "d7c5f63dd69c7b70325b5921f9c5d7f30a0739cef38572c152b7e282cec4b0ad",
+      "agri-supplement.reviewed.json": "1548152834d2fe3dedbed1abafc2b2e1e83c6fa12ed5051bb84d1f1e7723eef6",
+      "claims-corrections.reviewed.json": "8763787c99607b84c1ca31681a357f7087d6e7d6a8234204f42fb22d7addb62d",
+      "claims-new.reviewed.json": "859d9f9910dd8428f3b959474e2113bcf8b1237b386b8a53a3a8b207ae41efc1",
+      "csv-loader-extra.reviewed.json": "7cc3aeddcf03e0af2bedd138ff82e4d501b5953013bf7475a62539063045a280",
+      "disaster-adjacent.reviewed.json": "2959321b94180cc6d9fad75738c6a14baa5653f1caad0d9746677fb5adac33b4",
+      "gunsmith.reviewed.json": "620bb228dec743d593452c9a02f80565d4fb68e8a071fe6ddbf0b61df3597368",
+      "main-managed.reviewed.json": "45a398edaa017f2027ac32d3e2adbeb81ee1eb70cecb946f07628eb330d6aa68",
+      "manifest.reviewed.json": "7b93a5a61cb3357b167fa812a677cd5064b23032133fdde6d2fea3e8acca4ee4",
+      "small-mods.reviewed.json": "d0a05b9a2ff00732d5da11e5df648003c2485b1ca661fb82b5e2facd7b8b47af",
+      "upper-equipment.reviewed.json": "c009edd1a3290c6163f9aca4d5e0d20583a2367bc649ebab4a819fde459fac8e",
+      "upper-perfume.reviewed.json": "ee9de36859d1a7ed45f6248f840400dec4a961dfba5f65c2fafa7bf87b24ee60",
+      "upper-register.reviewed.json": "f0413842aad1c83e036d46c8d1590c66775c33200bc31c0314230e4ee870190d",
+      "upper-story.reviewed.json": "a4efb140949080f0daa802c3f26f6b99dd79ba1107f0254036dde0e1b0afac29"
+    },
+    "source_guard_absent_optional": 2,
+    "source_guard_note": "Retained previous full-source pins for these four targets; current catalog/route review is not complete binary-delta attestation.",
+    "source_guard_pending": [
+      "ps-fishing-gameplay",
+      "gunsmith_expansion",
+      "upper_levels",
+      "yexiaoyang.InteriorExpansion"
+    ],
+    "source_guard_verified": 32,
+    "status": "local_current_catalog_and_route_changes_verified",
+    "translation_token_checks": 2444,
+    "translation_token_issues": 0
   },
   "localization_review": {
     "assigned_model_only": true,
@@ -57,6 +117,93 @@
       "probably-helpful": {
         "reviewed_metadata_and_non_runtime_artwork_identities": 5,
         "runtime_routes": 0
+      }
+    },
+    "current_dll_pass_20261202": {
+      "external_translation_tools_used": false,
+      "local_bound_source_only": true,
+      "model": "opencodex/gpt-6.1-sol",
+      "parody_title": "데이 아 밀리언즈",
+      "targets": {
+        "agri_expansion": {
+          "assembly_sha256": "665ad48d7b1361e6f493936336aaa4b1737a0e54f9b1f2cd5587150fdcab12f0",
+          "inventory_sha256": "bead8def66430362c0aa59e0526ea138a1e2a5057d5f4abb97ea79244f5f0355",
+          "literal_occurrences": 10651,
+          "method_count": 4450
+        },
+        "cs_weapon_case": {
+          "assembly_sha256": "4e9e4e29eaebdfbf2b89f306092420c0feb12863c818a9942dfe03e0385f1a16",
+          "inventory_sha256": "4c82db9589ab4d4bc4c1e64661887e88b8245b9cb5566d185a1ed35181e46d5d",
+          "literal_occurrences": 151869,
+          "method_count": 4516
+        },
+        "gunsmith_expansion": {
+          "assembly_sha256": "6b4d7b2a9abe7c7beb47a6a8e3a12762e1c9f1ab1a607bb93a52987d9a8ff5e2",
+          "inventory_sha256": "2a8fc8ed674476b17d87df33bd563ab2a24a8673d1de5446a91c8f0de654031a",
+          "literal_occurrences": 6927,
+          "method_count": 2683
+        },
+        "korean_translation_rnin": {
+          "assembly_sha256": "0bf22c6988b1b708cc61e67256589c0d362e07a2b001f8b22908641c1a9e7f3e",
+          "inventory_sha256": "7bb82a2e0280e5a9f6a20ea70ee175456993596f18ab34cfff098d444c09e4c9",
+          "literal_occurrences": 117,
+          "method_count": 73
+        },
+        "probably_helpful": {
+          "assembly_sha256": "8c20626d444c65f33a1ce2e6463e8ae116706e5dc9078f5dc0a0a114767b64de",
+          "inventory_sha256": "a05c4f9dddcb48bdac8bfd790cdf1d9317a0b268a4d5257c1dcb41297e3e5c22",
+          "literal_occurrences": 174,
+          "method_count": 494
+        },
+        "ps-fishing-gameplay": {
+          "assembly_sha256": "bb3c8eb6635f870d5df9a28d46c9266301a62877baf4a76a955fed668f29c05c",
+          "inventory_sha256": "de5f4975ae5204089fa015be4190898214877153844af95339a9af2e385753ae",
+          "literal_occurrences": 13894,
+          "method_count": 13362
+        },
+        "smart_inventory_arrange": {
+          "assembly_sha256": "3af264e07ffa77a97bd460f107456c34854caaec0f2f447a38028f00a70a6a49",
+          "inventory_sha256": "a20376fa993dfe339c22d7efc1370cacd884cf242203a9a0874d547b8eee5d6d",
+          "literal_occurrences": 7479,
+          "method_count": 15272
+        },
+        "traits_probably_fun": {
+          "assembly_sha256": "65456b001593295ef4b5e06f57d8c11edf9a81c94b20a5156017b3ddf84d1bc1",
+          "inventory_sha256": "54150f6f4f1a97b12487c68336176bbf47d6415484929dd278e5b09fc392b445",
+          "literal_occurrences": 8947,
+          "method_count": 2377
+        },
+        "upper_levels": {
+          "assembly_sha256": "1ddfb8816c627fc893830b6aef79e2a958767e2ab94490c89065d2dacb73ae8d",
+          "inventory_sha256": "24f342fed6460169875bb5bacbb88aa1b9a546791e991d45ca22e90ca0909374",
+          "literal_occurrences": 15955,
+          "method_count": 5629
+        },
+        "vanilla_chem_ext": {
+          "assembly_sha256": "7a980d41d6481c93c207a4b15c44ce38b664a5f3cc7fa82e818b0dcdd665c670",
+          "inventory_sha256": "8d898bb14261dbf8987409e7aab775ff519988f68f5a79ae356b1bdeca12e104",
+          "literal_occurrences": 4820,
+          "method_count": 1857
+        },
+        "yexiaoyang.InteriorExpansion": {
+          "assembly_sha256": "32ecf651635f54e8aa2fc59fcabe9d657bd6c325c01f0b11e5656c991bcd79b3",
+          "inventory_sha256": "81e8be05e1af58ff02c572444e4c6ede204ca9ede43c8442f1c81fa3ecab8820",
+          "literal_occurrences": 11194,
+          "method_count": 9628
+        }
+      },
+      "verification": {
+        "all_target_harmony_installation": "not_certified_outside_Unity; engine-native initializers caused failures/timeouts",
+        "cs_agri_lookup_assertions": 61982,
+        "current_source_guard": {
+          "absent_optional": 2,
+          "installed": 36
+        },
+        "full_generated_binding_count": 1055,
+        "live_gui_animator_save_player_scenarios": "not_exercised",
+        "managed_consumer_cases": 7,
+        "managed_consumer_failures": 0,
+        "unsupported_generated_bindings": 0
       }
     },
     "date": "2026-11-18",
@@ -153,7 +300,7 @@
     "branch": "sdk-unity-2021.3",
     "checkpoint_release_id": "local-r30",
     "checkpoint_scope": "Direct assigned-model translation review through 1.0.51. The checkpoint records reviewed native and managed translation deltas; the runtime payloads and generated bindings define the exact active coverage. Eight changed managed DLLs were re-attested. The previous identities remain for Claims & Uprisings, GoFishing, Upper Levels and Korean Translation.",
-    "checkpoint_target_count": 33418,
+    "checkpoint_target_count": 39995,
     "commit": "5cc62680c02156b8487de6b306714b0064a260b4"
   },
   "release": {
@@ -164,8 +311,8 @@
   "schema": "probably-translated.continuation/v1",
   "trees": {
     "Languages": {
-      "files": 107,
-      "sha256": "899f678a71b86f6967fcd8bd2e1885cf251ba478bd94f8b44e90a6f59fe92d80"
+      "files": 109,
+      "sha256": "511b9e20e2c495d2e84e10838244b930c21eebef87a23e61ea1f21feb7e36434"
     },
     "loading-ui": {
       "files": 2,
@@ -181,7 +328,7 @@
     },
     "workshop-overlays": {
       "files": 21,
-      "sha256": "cc2fdfe1c526cd8809c5da8f4f0921d876657cf5385adb69b4dcfe721ae97565"
+      "sha256": "422847c2b33d91ba4b499f3a075b046be25ee34aef4b1ef77f39a904e5ab3344"
     }
   }
 }

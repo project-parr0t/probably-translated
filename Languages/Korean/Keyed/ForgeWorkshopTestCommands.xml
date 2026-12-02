@@ -7,4 +7,6 @@
   <yexiaoyang.ui.console.forge.kit_done>의수 시험용 상자를 인벤토리에 넣었습니다. 골격 1개, 부품 8개, 저순도·중간 순도·고순도 철괴가 각각 3개씩 들어 있습니다.</yexiaoyang.ui.console.forge.kit_done>
   <yexiaoyang.ui.console.forge.kit_help>의수 골격 1개, 부품 8개, 저순도·중간 순도·고순도 철괴가 각각 3개씩 든 상자를 받습니다.</yexiaoyang.ui.console.forge.kit_help>
   <yexiaoyang.ui.console.forge.kit_name>의수 시험용 상자</yexiaoyang.ui.console.forge.kit_name>
+  <yexiaoyang.ui.console.forge.disassembly_help>드라이버와 부품을 모두 장착한 시험용 의수를 받습니다.</yexiaoyang.ui.console.forge.disassembly_help>
+  <yexiaoyang.ui.console.forge.disassembly_done>드라이버와 시험용 의수를 소지품에 넣었습니다.</yexiaoyang.ui.console.forge.disassembly_done>
 </LanguageData>

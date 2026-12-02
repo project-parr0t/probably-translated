@@ -87,8 +87,8 @@ namespace ProbablyStolenKo
 
     internal sealed class ManagedLiteralCatalog
     {
-        private const string ExpectedFingerprint = "5ccdc7951c01f0e330e23c2bf4369de08c5b56c95412d327ea3d68c827a7301a";
-        private const int ExpectedEntries = 28377;
+        private const string ExpectedFingerprint = "c78e00112654cab211fddcfd994f26b3d05c449ecfddfc85c3568d054cc66e34";
+        private const int ExpectedEntries = 32892;
         private static readonly IReadOnlyDictionary<string, string> ExpectedWorkshopItems =
             new Dictionary<string, string>(StringComparer.Ordinal)
             {
@@ -472,6 +472,10 @@ namespace ProbablyStolenKo
                 entries);
             return true;
         }
+
+        internal bool HasDisplayRefreshWork => _displayOverlay.HasRefreshWork;
+
+        internal void RefreshDisplayedText(string locale) => _displayOverlay.Refresh(locale);
 
         internal void ProcessPending(int millisecondBudget)
         {

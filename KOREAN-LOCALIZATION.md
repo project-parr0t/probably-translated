@@ -1,6 +1,6 @@
 # 한국어 용어집과 번역 지침
 
-기준: Steam 창작마당 [Korean Translation (한국어 번역)](https://steamcommunity.com/sharedfiles/filedetails/?id=3828896687), `korean_translation_rnin` 1.0.10, 게임 0.46D. 근거는 설치본의 `Data/ko.tsv`이며, 아래 `분류:키`는 그 파일을 다시 확인할 때 쓰는 식별자다. 확인한 파일의 SHA-256: `6677b4246fc4ce912a1764d40ce13a1530997850145e78354432d8c6474c1d96`. 이 문서는 확인된 용어만 정리한다. 원본 카탈로그나 대사 전문은 배포하지 않는다.
+기준: Steam 창작마당 [Korean Translation (한국어 번역)](https://steamcommunity.com/sharedfiles/filedetails/?id=3828896687), `korean_translation_rnin` 1.0.11, 게임 0.46D. 근거는 설치본의 `Data/ko.tsv`이며, 아래 `분류:키`는 그 파일을 다시 확인할 때 쓰는 식별자다. 확인한 파일의 SHA-256: `6677b4246fc4ce912a1764d40ce13a1530997850145e78354432d8c6474c1d96`. 이 문서는 확인된 용어만 정리한다. 원본 카탈로그나 대사 전문은 배포하지 않는다.
 
 ## 인물·세력·장소
 

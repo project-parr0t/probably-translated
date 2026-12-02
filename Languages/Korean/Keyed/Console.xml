@@ -51,4 +51,8 @@
   <yexiaoyang.ui.console.forceclose_done>가게를 강제로 닫는 중입니다. 셔터가 완전히 내려가면 time.nextday를 사용하세요.</yexiaoyang.ui.console.forceclose_done>
   <yexiaoyang.ui.console.forceclose_help>카운터에 있거나 줄을 선 필수 손님을 건너뛰고 강제로 영업 종료</yexiaoyang.ui.console.forceclose_help>
   <yexiaoyang.ui.console.forge.cloth_help>배낭 제작용 재료 받기: {material}</yexiaoyang.ui.console.forge.cloth_help>
+  <yexiaoyang.ui.console.production_tablet_help>하층 구역 자원을 수령할 영토 배송 단말기를 받습니다.</yexiaoyang.ui.console.production_tablet_help>
+  <yexiaoyang.ui.console.production_tablet_done>영토 배송 단말기가 소지품이나 가게 뒤쪽 카운터에 배치되었습니다.</yexiaoyang.ui.console.production_tablet_done>
+  <yexiaoyang.ui.console.production_tablet_existing>소지품이나 보관함에 영토 배송 단말기가 이미 있습니다.</yexiaoyang.ui.console.production_tablet_existing>
+  <yexiaoyang.ui.console.production_tablet_pending>소지품과 카운터에 공간이 없습니다. 단말기는 따로 보관했습니다. 공간을 확보한 뒤 이 명령을 다시 실행하세요.</yexiaoyang.ui.console.production_tablet_pending>
 </LanguageData>
