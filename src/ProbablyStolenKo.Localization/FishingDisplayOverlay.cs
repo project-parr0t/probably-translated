@@ -10,9 +10,8 @@ namespace ProbablyStolenKo
     {
         internal const string TargetModId = "ps-fishing-gameplay";
         private const string Owner = "probably-stolen-ko-localization.fishing-display";
-        private const BindingFlags Static = BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic;
         private static MethodInfo _powderSetter;
-        private static FieldInfo _departureDots;
+        private static Type _departureOwner;
         private Harmony _harmony;
 
         internal void Apply(LoadedMod loaded)
@@ -20,21 +19,17 @@ namespace ProbablyStolenKo
             if (_harmony != null) return;
             if (loaded == null || loaded.Assembly == null) throw new ArgumentNullException(nameof(loaded));
             if (loaded.Manifest == null || loaded.Manifest.ID != TargetModId) return;
-            var assembly = loaded.Assembly;
-            var reagent = assembly.GetType("TackleShop.ReagentSynthesisRuntime", true);
-            var powder = assembly.GetType("TackleShop.FishPowderChemistryRuntime", true);
-            var tidal = assembly.GetType("TackleShop.TidalExpeditionRuntime", true);
-            var error = reagent.GetMethod("Error", Static, null, new[] { typeof(Exception) }, null);
-            var draw = tidal.GetMethod("DrawDepartureLoading", Static, null, new[] { typeof(UnityEngine.Rect) }, null);
-            // Validate the actual label consumer's text slot, even though projection occurs at its array read.
-            var label = tidal.GetMethod("DrawReadableLabel", Static, null,
-                new[] { typeof(UnityEngine.Rect), typeof(string), typeof(UnityEngine.GUIStyle), typeof(int) }, null);
-            _powderSetter = powder.GetMethod("SetRemainingMilligrams", Static, null,
-                new[] { typeof(GameItem), typeof(long), typeof(long) }, null);
-            _departureDots = tidal.GetField("DepartureDots", Static);
-            if (error == null || error.ReturnType != typeof(void) || draw == null || draw.ReturnType != typeof(void) ||
-                label == null || label.ReturnType != typeof(void) || _powderSetter == null ||
-                _departureDots == null || _departureDots.FieldType != typeof(string[]))
+            var reagent = ModReflect.FindType("TackleShop.ReagentSynthesisRuntime");
+            var powder = ModReflect.FindType("TackleShop.FishPowderChemistryRuntime");
+            var tidal = ModReflect.FindType("TackleShop.TidalExpeditionRuntime");
+            var error = (MethodInfo)ModReflect.Target(reagent, "Error", new[] { typeof(Exception) });
+            var draw = (MethodInfo)ModReflect.Target(tidal, "DrawDepartureLoading", new[] { typeof(UnityEngine.Rect) });
+            var label = (MethodInfo)ModReflect.Target(tidal, "DrawReadableLabel",
+                new[] { typeof(UnityEngine.Rect), typeof(string), typeof(UnityEngine.GUIStyle), typeof(int) });
+            _powderSetter = (MethodInfo)ModReflect.Target(powder, "SetRemainingMilligrams",
+                new[] { typeof(GameItem), typeof(long), typeof(long) });
+            _departureOwner = tidal;
+            if (error.ReturnType != typeof(void) || draw.ReturnType != typeof(void) || label.ReturnType != typeof(void))
             {
                 ClearReferences();
                 throw new MissingMethodException("Fishing display consumer contract changed");
@@ -63,17 +58,17 @@ namespace ProbablyStolenKo
         private static void ClearReferences()
         {
             _powderSetter = null;
-            _departureDots = null;
+            _departureOwner = null;
         }
 
         private static IEnumerable<CodeInstruction> ProjectErrorRead(IEnumerable<CodeInstruction> instructions)
         {
-            var getter = typeof(Exception).GetProperty(nameof(Exception.Message)).GetGetMethod();
-            var formatter = typeof(FishingDisplayOverlay).GetMethod(nameof(DisplayMessage), Static);
+            var formatter = new HarmonyMethod(typeof(FishingDisplayOverlay), nameof(DisplayMessage)).method;
             int count = 0;
             foreach (var instruction in instructions)
             {
-                if (instruction.Calls(getter))
+                if (instruction.operand is MethodInfo getter && getter.DeclaringType == typeof(Exception) &&
+                    getter.Name == "get_Message" && (instruction.opcode == OpCodes.Call || instruction.opcode == OpCodes.Callvirt))
                 {
                     // Same stack contract as get_Message; only this owned Error method is patched.
                     instruction.opcode = OpCodes.Call;
@@ -87,12 +82,13 @@ namespace ProbablyStolenKo
 
         private static IEnumerable<CodeInstruction> ProjectDepartureRead(IEnumerable<CodeInstruction> instructions)
         {
-            var formatter = typeof(FishingDisplayOverlay).GetMethod(nameof(DisplayDeparture), Static);
+            var formatter = new HarmonyMethod(typeof(FishingDisplayOverlay), nameof(DisplayDeparture)).method;
             bool pending = false;
             int count = 0;
             foreach (var instruction in instructions)
             {
-                if (instruction.opcode == OpCodes.Ldsfld && Equals(instruction.operand, _departureDots)) pending = true;
+                if (instruction.opcode == OpCodes.Ldsfld && instruction.operand is FieldInfo field &&
+                    field.DeclaringType == _departureOwner && field.Name == "DepartureDots" && field.FieldType == typeof(string[])) pending = true;
                 yield return instruction;
                 if (pending && instruction.opcode == OpCodes.Ldelem_Ref)
                 {

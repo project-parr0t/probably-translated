@@ -2,8 +2,8 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Globalization;
-using System.Linq.Expressions;
 using System.Reflection;
+using System.Runtime.CompilerServices;
 using System.Reflection.Emit;
 using System.Text;
 using System.Text.RegularExpressions;
@@ -19,17 +19,11 @@ namespace ProbablyStolenKo
     internal sealed class GunsmithLanguageOverlay
     {
         internal const string TargetModId = "gunsmith_expansion";
-        private const BindingFlags All = BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Static | BindingFlags.Instance;
         private Harmony _harmony;
         private static LoadedMod _loaded;
         private static readonly List<Template> Templates = new List<Template>();
         private static readonly Dictionary<string, WindowBinding> Windows = new Dictionary<string, WindowBinding>(StringComparer.Ordinal);
         private static readonly List<OrderBinding> Orders = new List<OrderBinding>();
-        private static FieldInfo _columnName, _columnButtons, _buttonName, _buttonTip;
-        private static FieldInfo _typewriter;
-        private static Func<TextBubble, bool> _isShowing;
-        private static Action<TextBubble, string> _setCompletedText;
-        private static FieldInfo _showedEvent, _startedEvent, _disappearedEvent;
         private static Func<object> _devColumns, _neonColumns;
         private static WeakReference<CompletionRestore> _completionRestore;
         private static CompletionRestore OwnedCompletion => _completionRestore != null &&
@@ -46,46 +40,26 @@ namespace ProbablyStolenKo
             if (_harmony != null) return;
             if (loaded == null || loaded.Manifest == null || loaded.Manifest.ID != TargetModId)
                 throw new ArgumentException("Gunsmith overlay requires its owning mod.", nameof(loaded));
-            var assembly = loaded.Assembly ?? throw new ArgumentException("Gunsmith assembly is not loaded.", nameof(loaded));
-            var dev = assembly.GetType("GunsmithExpansion.DevWindow", true);
-            var menu = assembly.GetType("GunsmithExpansion.DevMenu", true);
-            var neon = assembly.GetType("GunsmithExpansion.NeonDevMenu", true);
-            var commission = assembly.GetType("GunsmithExpansion.Commission", true);
-            var button = dev.GetNestedType("Button", BindingFlags.Public | BindingFlags.NonPublic);
-            var columns = menu.GetMethod("Columns", All);
-            var tuple = columns.ReturnType.GetGenericArguments()[0];
+            if (loaded.Assembly == null) throw new ArgumentException("Gunsmith assembly is not loaded.", nameof(loaded));
+            var dev = ModReflect.FindType("GunsmithExpansion.DevWindow");
+            var menu = ModReflect.FindType("GunsmithExpansion.DevMenu");
+            var neon = ModReflect.FindType("GunsmithExpansion.NeonDevMenu");
+            var commission = ModReflect.FindType("GunsmithExpansion.Commission");
+            if (dev == null || menu == null || neon == null || commission == null ||
+                dev.Assembly != loaded.Assembly || menu.Assembly != loaded.Assembly ||
+                neon.Assembly != loaded.Assembly || commission.Assembly != loaded.Assembly)
+                throw new TypeLoadException("Unsupported Gunsmith display contract in the owning assembly.");
             var harmony = new Harmony("probably-stolen-ko-localization.gunsmith-language");
             try
             {
                 _loaded = loaded;
-                _columnName = tuple.GetField("Item1");
-                _columnButtons = tuple.GetField("Item2");
-                _buttonName = button.GetField("name", All);
-                _buttonTip = button.GetField("tip", All);
-                if (_columnName == null || _columnButtons == null || _buttonName == null || _buttonTip == null)
-                    throw new MissingFieldException("Unsupported Gunsmith developer column contract.");
                 AddOwnedTemplates();
-                _typewriter = typeof(TextBubble).GetField("typewriter");
-                var showing = _typewriter.FieldType.GetProperty("isShowingText");
-                if (showing == null) throw new MissingMemberException("TextBubble typewriter isShowingText");
-                var bubble = Expression.Parameter(typeof(TextBubble), "bubble");
-                _isShowing = Expression.Lambda<Func<TextBubble, bool>>(
-                    Expression.Property(Expression.Field(bubble, _typewriter), showing), bubble).Compile();
-                var animator = Expression.Property(Expression.Field(bubble, _typewriter), _typewriter.FieldType.GetProperty("TextAnimator", All));
-                var rendered = Expression.Parameter(typeof(string), "rendered");
-                _setCompletedText = Expression.Lambda<Action<TextBubble, string>>(
-                    Expression.Call(animator, animator.Type.GetMethod("SetText", new[] { typeof(string) }), rendered), bubble, rendered).Compile();
-                _showedEvent = _typewriter.FieldType.GetField("onTextShowed");
-                _startedEvent = _typewriter.FieldType.GetField("onTypewriterStart");
-                _disappearedEvent = _typewriter.FieldType.GetField("onTextDisappeared");
-                if (_showedEvent == null || _startedEvent == null || _disappearedEvent == null)
-                    throw new MissingMemberException("TextBubble typewriter completion/start/disappearance events");
-                _devColumns = (Func<object>)Delegate.CreateDelegate(typeof(Func<object>), columns);
-                _neonColumns = (Func<object>)Delegate.CreateDelegate(typeof(Func<object>), neon.GetMethod("Columns", All));
+                _devColumns = ModReflect.StaticMethod<Func<object>>(menu, "Columns");
+                _neonColumns = ModReflect.StaticMethod<Func<object>>(neon, "Columns");
                 AddNativeTemplates();
-                Patch(harmony, menu.GetMethod("Report", All, null, new[] { typeof(string), typeof(int), typeof(int), typeof(List<string>) }, null), "ReportTranspiler", true);
-                Patch(harmony, dev.GetMethod("Open", All), "AfterDevOpen");
-                Patch(harmony, commission.GetMethod("StoredOrder", All, null, Type.EmptyTypes, null), "AfterStoredOrder");
+                Patch(harmony, ModReflect.Target(menu, "Report", new[] { typeof(string), typeof(int), typeof(int), typeof(List<string>) }), "ReportTranspiler", true);
+                Patch(harmony, ModReflect.Target(dev, "Open", null), "AfterDevOpen");
+                Patch(harmony, ModReflect.Target(commission, "StoredOrder", Type.EmptyTypes), "AfterStoredOrder");
                 Patch(harmony, ModReflect.Target(typeof(PaperUIManager), "OpenGeneralSlipUI", new[] { typeof(GameItem) }), "AfterPaperOpen");
                 Patch(harmony, ModReflect.Target(typeof(PaperUIManager), "CloseGeneralSlipUI", Type.EmptyTypes), "AfterPaperClose");
                 Patch(harmony, ModReflect.Target(typeof(DialogUIManager), "DisplayClientText", new[] { typeof(Dialogue) }), "DialogueTranspiler", true);
@@ -125,9 +99,7 @@ namespace ProbablyStolenKo
         {
             _loaded = null;
             Templates.Clear(); Windows.Clear(); Orders.Clear();
-            _columnName = _columnButtons = _buttonName = _buttonTip = null;
-            _typewriter = _showedEvent = _startedEvent = _disappearedEvent = null;
-            _isShowing = null; _setCompletedText = null; _devColumns = _neonColumns = null;
+            _devColumns = _neonColumns = null;
             _dialogueLast = null; _pendingDialogue = false;
             _paperItem = null; _paper = null; _paperTitle = _paperBody = _locale = null;
             _refreshing = false;
@@ -145,8 +117,8 @@ namespace ProbablyStolenKo
 
         private static IEnumerable<CodeInstruction> ReportTranspiler(IEnumerable<CodeInstruction> instructions)
         {
-            var concat = typeof(string).GetMethod("Concat", new[] { typeof(string[]) });
-            var format = typeof(GunsmithLanguageOverlay).GetMethod(nameof(ReportSentence), All);
+            var concat = ((Func<string[], string>)string.Concat).Method;
+            var format = ModReflect.Target(typeof(GunsmithLanguageOverlay), nameof(ReportSentence), new[] { typeof(string[]) });
             foreach (var instruction in instructions)
             {
                 if (instruction.Calls(concat)) { instruction.opcode = OpCodes.Call; instruction.operand = format; }
@@ -251,9 +223,12 @@ namespace ProbablyStolenKo
                 var values = new List<DisplayValue>();
                 foreach (var column in (IEnumerable)_columns())
                 {
-                    values.Add(new DisplayValue("<b>" + (string)_columnName.GetValue(column) + "</b>", null, true));
-                    foreach (var button in (Array)_columnButtons.GetValue(column))
-                        values.Add(new DisplayValue((string)_buttonName.GetValue(button), (string)_buttonTip.GetValue(button), false));
+                    // The producer returns ValueTuple<string, Button[]>; use its public tuple
+                    // interface rather than reflecting into the restricted System assembly.
+                    var tuple = (ITuple)column;
+                    values.Add(new DisplayValue("<b>" + (string)tuple[0] + "</b>", null, true));
+                    foreach (var button in (Array)tuple[1])
+                        values.Add(new DisplayValue(ModReflect.Get<string>(button, "name"), ModReflect.Get<string>(button, "tip"), false));
                 }
                 // A different mod may have changed the layout. Never reassign text to a wrong
                 // control when structural correspondence is no longer proved.
@@ -317,11 +292,11 @@ namespace ProbablyStolenKo
         }
         private static IEnumerable<CodeInstruction> DialogueTranspiler(IEnumerable<CodeInstruction> instructions)
         {
-            var text = typeof(Dialogue).GetField("plainText");
-            var project = typeof(GunsmithLanguageOverlay).GetMethod(nameof(DialogueText), All);
+            var project = ModReflect.Target(typeof(GunsmithLanguageOverlay), nameof(DialogueText), new[] { typeof(Dialogue) });
             foreach (var instruction in instructions)
             {
-                if (instruction.opcode == OpCodes.Ldfld && Equals(instruction.operand, text))
+                if (instruction.opcode == OpCodes.Ldfld && instruction.operand is FieldInfo field &&
+                    field.DeclaringType == typeof(Dialogue) && field.Name == nameof(Dialogue.plainText))
                 { instruction.opcode = OpCodes.Call; instruction.operand = project; }
                 yield return instruction;
             }
@@ -334,13 +309,13 @@ namespace ProbablyStolenKo
                 ui.clientBubble.textfield == null || !ui.clientBubble.gameObject.activeInHierarchy) return;
             // Do not cancel/replay typing actions or onTextShowed. After native typing finishes,
             // the shared ready-update callback replaces the completed owned bubble exactly once.
-            if (_isShowing(ui.clientBubble)) { _pendingDialogue = true; return; }
+            if (ui.clientBubble.typewriter.isShowingText) { _pendingDialogue = true; return; }
             var raw = ui.currentDialog.plainText;
             var projected = ProjectDialogue(raw);
             if (raw == projected && _dialogueLast == null) return;
             var shown = ui.clientBubble.textfield.text;
             if (shown != raw && shown != _dialogueLast) return;
-            _setCompletedText(ui.clientBubble, projected);
+            SetCompletedText(ui.clientBubble, projected);
             _dialogueLast = projected;
         }
 
@@ -350,16 +325,17 @@ namespace ProbablyStolenKo
             var ui = DialogUIManager.Instance;
             if (ui == null || !CommissionClient() || ui.currentDialog == null || ui.clientBubble == null ||
                 ui.clientBubble.textfield == null || !ui.clientBubble.gameObject.activeInHierarchy) return;
-            if (!_isShowing(ui.clientBubble)) { RefreshDialogue(); return; }
+            if (!ui.clientBubble.typewriter.isShowingText) { RefreshDialogue(); return; }
             var raw = ui.currentDialog.plainText;
             var canonical = ProjectDialogue(raw);
             var expected = _dialogueLast ?? raw;
             if (canonical == expected) return;
-            var writer = _typewriter.GetValue(ui.clientBubble);
+            var writer = ui.clientBubble.typewriter;
             _completionRestore = new WeakReference<CompletionRestore>(new CompletionRestore(ui, ui.currentDialog, ui.clientBubble, raw, expected, canonical,
-                (UnityEvent)_showedEvent.GetValue(writer), (UnityEvent)_startedEvent.GetValue(writer),
-                (UnityEvent)_disappearedEvent.GetValue(writer), _setCompletedText));
+                writer.onTextShowed, writer.onTypewriterStart, writer.onTextDisappeared, SetCompletedText));
         }
+
+        private static void SetCompletedText(TextBubble bubble, string text) => bubble.typewriter.TextAnimator.SetText(text);
 
         // The ONLY state allowed to outlive Restore: a narrow one-shot listener with weak native
         // references, rendered strings and a native-only completed-text setter. No LoadedMod,

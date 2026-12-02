@@ -24,8 +24,7 @@ namespace ProbablyStolenKo
         private const string HarmonyId = "probably-stolen-ko-localization.managed-display";
         private static ManagedDisplayOverlay _active;
         private static bool _installing;
-        private static FieldInfo _debugNameField;
-        private static Func<object, string> _debugSource;
+        private static Type _debugEntryType;
 
         private readonly HashSet<string> _appliedTargets = new HashSet<string>(StringComparer.Ordinal);
         private readonly HashSet<string> _conflicts = new HashSet<string>(StringComparer.Ordinal);
@@ -106,8 +105,7 @@ namespace ProbablyStolenKo
             {
                 if (ReferenceEquals(_active, this)) _active = null;
                 harmony.UnpatchAll(harmony.Id);
-                _debugNameField = null;
-                _debugSource = null;
+                _debugEntryType = null;
                 _rebuildDebugPanels = null;
                 throw;
             }
@@ -154,24 +152,12 @@ namespace ProbablyStolenKo
 
         private void InstallDebugProjection(Harmony harmony)
         {
-            var panel = typeof(ModHelper).Assembly.GetType("CustomUIDebugPanel", true);
-            var entry = panel.GetNestedType("Entry", BindingFlags.Public | BindingFlags.NonPublic);
-            var definition = panel.GetNestedType("PanelDef", BindingFlags.Public | BindingFlags.NonPublic);
-            _debugNameField = entry?.GetField("name", BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
-            var owner = entry?.GetField("source", BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
-            if (_debugNameField == null || _debugNameField.FieldType != typeof(string) ||
-                owner == null || owner.FieldType != typeof(string) || definition == null)
+            var panel = ModReflect.FindType("CustomUIDebugPanel");
+            _debugEntryType = ModReflect.FindType("CustomUIDebugPanel+Entry");
+            var definition = ModReflect.FindType("CustomUIDebugPanel+PanelDef");
+            if (panel == null || _debugEntryType == null || definition == null)
                 throw new MissingMemberException("Unsupported native debug display contract.");
-            var getter = new DynamicMethod("KoreanDebugEntryOwner", typeof(string), new[] { typeof(object) },
-                typeof(ManagedDisplayOverlay).Module, true);
-            var il = getter.GetILGenerator();
-            il.Emit(OpCodes.Ldarg_0);
-            il.Emit(OpCodes.Castclass, entry);
-            il.Emit(OpCodes.Ldfld, owner);
-            il.Emit(OpCodes.Ret);
-            _debugSource = (Func<object, string>)getter.CreateDelegate(typeof(Func<object, string>));
-            _rebuildDebugPanels = (Action)Delegate.CreateDelegate(typeof(Action),
-                (MethodInfo)ModReflect.Target(panel, "RebuildIfOpen", Type.EmptyTypes));
+            _rebuildDebugPanels = ModReflect.StaticMethod<Action>(panel, "RebuildIfOpen");
             var patch = new HarmonyMethod(typeof(ManagedDisplayOverlay), nameof(ProjectDebugNames));
             harmony.Patch(ModReflect.Target(panel, "BuildCategoryColumn",
                 new[] { typeof(CustomUIBuilder), definition, typeof(string) }), transpiler: patch);
@@ -184,7 +170,8 @@ namespace ProbablyStolenKo
             var matches = 0;
             foreach (var instruction in instructions)
             {
-                if (instruction.opcode == OpCodes.Ldfld && Equals(instruction.operand, _debugNameField))
+                if (instruction.opcode == OpCodes.Ldfld && instruction.operand is FieldInfo field &&
+                    field.DeclaringType == _debugEntryType && field.Name == "name" && field.FieldType == typeof(string))
                 {
                     var duplicate = new CodeInstruction(OpCodes.Dup);
                     duplicate.MoveLabelsFrom(instruction);
@@ -204,7 +191,7 @@ namespace ProbablyStolenKo
         {
             var active = _active;
             if (active == null || original == null) return original;
-            var owner = _debugSource(entry);
+            var owner = ModReflect.Get<string>(entry, "source");
             if (owner != null && active._debugNames.TryGetValue(owner, out var names) &&
                 names.TryGetValue(original, out var translated) && LocHelper.GetCurrentLocaleCode() == "ko")
                 return translated;
@@ -310,8 +297,7 @@ namespace ProbablyStolenKo
             _conflicts.Clear();
             _appliedTargets.Clear();
             _debugNames.Clear();
-            _debugNameField = null;
-            _debugSource = null;
+            _debugEntryType = null;
             _rebuildDebugPanels = null;
             _debugLocale = null;
             _debugRebuildNeeded = false;

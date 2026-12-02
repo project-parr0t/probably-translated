@@ -8,6 +8,9 @@ using TMPro;
 using System.Security.Cryptography;
 using HarmonyLib;
 using UnityEngine;
+using UnityEngine.Localization;
+using UnityEngine.Localization.Tables;
+using UnityEngine.Localization.Settings;
 
 namespace ProbablyStolenKo
 {
@@ -16,8 +19,6 @@ namespace ProbablyStolenKo
     internal sealed class UpperLanguageOverlay
     {
         internal const string TargetModId = "upper_levels";
-        private const BindingFlags AnyStatic = BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic;
-        private const BindingFlags AnyInstance = BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic;
         private Harmony _harmony;
         private static UpperLanguageOverlay _current;
         private LoadedMod _owner;
@@ -36,15 +37,8 @@ namespace ProbablyStolenKo
         private readonly List<Visual> _visuals = new List<Visual>();
         private readonly List<UnityEngine.Object> _assets = new List<UnityEngine.Object>();
         private readonly Dictionary<string, object> _tables = new Dictionary<string, object>(StringComparer.Ordinal);
-        private PropertyInfo _tableName, _tableLocale, _tableShared, _entryKey, _entryId, _entryValue, _entrySmart, _localeIdentifier, _localeCode;
-        private MethodInfo _addKey, _addEntry, _setTitle, _renamePage;
-        private Type _tableType, _sharedType, _entryType;
-        private FieldInfo _editor;
+        private MethodBase _setTitle, _renamePage;
         private Action _requestRebuild;
-        private Func<PaperEditor> _getEditor;
-        private Func<object, string> _getTableName, _getTableCode, _getKey, _getValue, _getLocaleCode;
-        private Func<object, long> _getId;
-        private Func<object, bool> _getSmart;
         private Dictionary<TMP_Text, string> _wantedOriginals;
         private readonly Dictionary<TMP_Text, WantedVisual> _wanted = new Dictionary<TMP_Text, WantedVisual>();
         private readonly List<TMP_Text> _obsoleteWanted = new List<TMP_Text>();
@@ -62,9 +56,8 @@ namespace ProbablyStolenKo
             var harmony = new Harmony("probably-stolen-ko-localization.upper-display");
             try
             {
-                _active = (Func<bool>)Delegate.CreateDelegate(typeof(Func<bool>), Required(loaded.Assembly.GetType("UpperLevels.Upper", true), "get_IsActive", Type.EmptyTypes));
-                _allGirls = (Func<bool>)Delegate.CreateDelegate(typeof(Func<bool>), Required(loaded.Assembly.GetType("UpperLevels.KanePortrait", true), "IsAllGirlsEnabled", Type.EmptyTypes));
-                BindNative();
+                _active = ModReflect.StaticMethod<Func<bool>>("UpperLevels.Upper", "get_IsActive");
+                _allGirls = ModReflect.StaticMethod<Func<bool>>("UpperLevels.KanePortrait", "IsAllGirlsEnabled");
                 foreach (var rule in NativeRules())
                 {
                     if (!_native.TryGetValue(rule.Table, out var table))
@@ -72,22 +65,16 @@ namespace ProbablyStolenKo
                     table.Add(rule.Key, rule);
                 }
                 foreach (var rule in BookRules()) _bookRules.Add(rule.Id, rule);
-                _editor = typeof(PaperEditorWindow).GetField("editor", AnyStatic) ?? throw new MissingFieldException("PaperEditorWindow.editor");
-                var editorGetter = new DynamicMethod("UpperEditor", typeof(PaperEditor), Type.EmptyTypes, typeof(UpperLanguageOverlay), true);
-                editorGetter.GetILGenerator().Emit(OpCodes.Ldsfld, _editor);
-                editorGetter.GetILGenerator().Emit(OpCodes.Ret);
-                _getEditor = (Func<PaperEditor>)editorGetter.CreateDelegate(typeof(Func<PaperEditor>));
-                _requestRebuild = (Action)Delegate.CreateDelegate(typeof(Action), Required(typeof(PaperEditorWindow), "RequestRebuild", Type.EmptyTypes));
+                _requestRebuild = ModReflect.StaticMethod<Action>(typeof(PaperEditorWindow), "RequestRebuild");
                 _korean = LocHelper.GetCurrentLocaleCode() == "ko";
                 _current = this;
-                InstallReplacementEdges(harmony, loaded.Assembly);
-                var database = Type.GetType("UnityEngine.Localization.Settings.LocalizedStringDatabase, Unity.Localization", true);
-                var generate = database.GetMethod("GenerateLocalizedString", AnyInstance);
-                if (generate == null || generate.ReturnType != typeof(string) || generate.GetParameters().Length != 6 || generate.GetParameters()[1].ParameterType != _entryType)
-                    throw new MissingMethodException("LocalizedStringDatabase.GenerateLocalizedString current contract");
-                Patch(harmony, generate, transpiler: nameof(NativeTemplateTranspiler));
-                Patch(harmony, Required(loaded.Assembly.GetType("UpperLevels.Social.PoliceRecordSkin", true), "KeyOf", new[] { typeof(string) }), postfix: nameof(PoliceKey));
-                Patch(harmony, Required(loaded.Assembly.GetType("UpperLevels.AllGirlsPhoneCompatPatch", true), "Postfix", new[] { typeof(string), typeof(string).MakeByRefType(), typeof(bool) }), transpiler: nameof(PhoneTranspiler));
+                InstallReplacementEdges(harmony);
+                Patch(harmony, Required(typeof(LocHelper), "Get", new[] { typeof(string), typeof(string), typeof(object[]) }), transpiler: nameof(NativeTemplateTranspiler));
+                Patch(harmony, Required(typeof(DropdownLocalizer), "UpdateOptions", Type.EmptyTypes), transpiler: nameof(NativeTemplateTranspiler));
+                Patch(harmony, Required(typeof(ResolutionLocalizer), "UpdateOptions", Type.EmptyTypes), transpiler: nameof(NativeTemplateTranspiler));
+                Patch(harmony, Required(typeof(LocSmartStringDebug), "PluralTest", new[] { typeof(string), typeof(string) }), transpiler: nameof(NativeTemplateTranspiler));
+                Patch(harmony, Required(ModReflect.FindType("UpperLevels.Social.PoliceRecordSkin"), "KeyOf", new[] { typeof(string) }), postfix: nameof(PoliceKey));
+                Patch(harmony, Required(ModReflect.FindType("UpperLevels.AllGirlsPhoneCompatPatch"), "Postfix", new[] { typeof(string), typeof(string).MakeByRefType(), typeof(bool) }), transpiler: nameof(PhoneTranspiler));
                 Patch(harmony, Required(typeof(PaperEditorWindow), "BuildBookTab", new[] { typeof(CustomUIBuilder) }), transpiler: nameof(BookTabTranspiler), finalizer: nameof(ClearRenderContext));
                 Patch(harmony, Required(typeof(PaperEditorWindow), "BuildPagesTab", new[] { typeof(CustomUIBuilder) }), transpiler: nameof(PagesTabTranspiler), finalizer: nameof(ClearRenderContext));
                 Patch(harmony, Required(typeof(PaperEditorWindow), "TextField", new[] { typeof(CustomUIBuilder), typeof(string), typeof(string), typeof(Action<string>), typeof(Action<string>), typeof(string) }), postfix: nameof(FieldAdornment));
@@ -98,8 +85,8 @@ namespace ProbablyStolenKo
                 Patch(harmony, Required(typeof(PaperBookRegistry), "LoadFile", new[] { typeof(string), typeof(string) }), postfix: nameof(FileLoaded));
                 Patch(harmony, Required(typeof(PaperBookRegistry), "ReloadFromDisk", new[] { typeof(PaperBookRegistry.Entry), typeof(bool) }), postfix: nameof(FileReloaded));
                 Patch(harmony, Required(typeof(PaperBookRegistry), "Register", new[] { typeof(string), typeof(PaperBookData), typeof(string) }), postfix: nameof(Registered));
-                Patch(harmony, Required(loaded.Assembly.GetType("UpperLevels.PrivateExchange", true), "OpenPaper", Type.EmptyTypes), prefix: nameof(ExchangeStart), finalizer: nameof(ProducerEnd));
-                Patch(harmony, Required(loaded.Assembly.GetType("UpperLevels.Professions.NavyAmmoPressGuide", true), "OpenPaper", Type.EmptyTypes), prefix: nameof(AmmoStart), finalizer: nameof(ProducerEnd));
+                Patch(harmony, Required(ModReflect.FindType("UpperLevels.PrivateExchange"), "OpenPaper", Type.EmptyTypes), prefix: nameof(ExchangeStart), finalizer: nameof(ProducerEnd));
+                Patch(harmony, Required(ModReflect.FindType("UpperLevels.Professions.NavyAmmoPressGuide"), "OpenPaper", Type.EmptyTypes), prefix: nameof(AmmoStart), finalizer: nameof(ProducerEnd));
                 _harmony = harmony;
             }
             catch
@@ -155,70 +142,28 @@ namespace ProbablyStolenKo
             _editedPages = new ConditionalWeakTable<PaperPageData, Edited>();
             _seeded = new ConditionalWeakTable<PaperBookRegistry.Entry, Edited>();
             _visuals.Clear(); _wantedOriginals = null;
-            _owner = null; _active = null; _allGirls = null; _requestRebuild = null; _editor = null; _getEditor = null;
-            _getTableName = _getTableCode = _getKey = _getValue = _getLocaleCode = null; _getId = null; _getSmart = null;
-            _tableName = _tableLocale = _tableShared = _entryKey = _entryId = _entryValue = _entrySmart = _localeIdentifier = _localeCode = null;
-            _addKey = _addEntry = _setTitle = _renamePage = null; _tableType = _sharedType = _entryType = null;
+            _owner = null; _active = null; _allGirls = null; _requestRebuild = null;
+            _setTitle = _renamePage = null;
             _producer = null; _pendingBook = null; _pendingPage = null; _korean = false; _refreshRequested = false;
         }
 
         private bool Enabled => _owner != null && _owner.IsEnabled && _owner.Manifest != null && _owner.Manifest.ID == TargetModId;
         private bool Korean => Enabled && _korean && LocHelper.GetCurrentLocaleCode() == "ko";
         private bool ActiveKorean => Korean && _active();
-        private PaperEditor Editor => _getEditor == null ? null : _getEditor();
+        private PaperEditor Editor => ModReflect.GetStatic<PaperEditor>(typeof(PaperEditorWindow), "editor");
 
         private static MethodInfo Required(Type type, string name, Type[] args) =>
-            type.GetMethod(name, AnyStatic | AnyInstance, null, args, null) ?? throw new MissingMethodException(type.FullName, name);
-        private static PropertyInfo Property(Type type, string name) =>
-            type.GetProperty(name, AnyInstance) ?? throw new MissingMemberException(type.FullName, name);
-        private static void Patch(Harmony harmony, MethodInfo method, string prefix = null, string postfix = null, string transpiler = null, string finalizer = null) =>
+            ModReflect.Target(type, name, args) as MethodInfo ?? throw new MissingMethodException(type.FullName, name);
+        private static void Patch(Harmony harmony, MethodBase method, string prefix = null, string postfix = null, string transpiler = null, string finalizer = null) =>
             harmony.Patch(method, prefix == null ? null : new HarmonyMethod(typeof(UpperLanguageOverlay), prefix),
                 postfix == null ? null : new HarmonyMethod(typeof(UpperLanguageOverlay), postfix),
                 transpiler == null ? null : new HarmonyMethod(typeof(UpperLanguageOverlay), transpiler),
                 finalizer == null ? null : new HarmonyMethod(typeof(UpperLanguageOverlay), finalizer));
 
-        private void BindNative()
-        {
-            _tableType = Type.GetType("UnityEngine.Localization.Tables.StringTable, Unity.Localization", true);
-            _sharedType = Type.GetType("UnityEngine.Localization.Tables.SharedTableData, Unity.Localization", true);
-            _entryType = Type.GetType("UnityEngine.Localization.Tables.StringTableEntry, Unity.Localization", true);
-            var locale = Type.GetType("UnityEngine.Localization.Locale, Unity.Localization", true);
-            _tableName = Property(_tableType, "TableCollectionName");
-            _tableLocale = Property(_tableType, "LocaleIdentifier");
-            _tableShared = Property(_tableType, "SharedData");
-            _entryKey = Property(_entryType, "Key"); _entryId = Property(_entryType, "KeyId");
-            _entryValue = Property(_entryType, "Value"); _entrySmart = Property(_entryType, "IsSmart");
-            _localeIdentifier = Property(locale, "Identifier");
-            _localeCode = Property(_localeIdentifier.PropertyType, "Code");
-            _addKey = Required(_sharedType, "AddKey", new[] { typeof(string), typeof(long) });
-            _addEntry = Required(_tableType, "AddEntry", new[] { typeof(long), typeof(string) });
-            _getTableName = Getter<string>(_tableName); _getKey = Getter<string>(_entryKey);
-            _getValue = Getter<string>(_entryValue); _getId = Getter<long>(_entryId); _getSmart = Getter<bool>(_entrySmart);
-            _getTableCode = CodeGetter(_tableLocale); _getLocaleCode = CodeGetter(_localeIdentifier);
-        }
-
-        private static Func<object, T> Getter<T>(PropertyInfo property)
-        {
-            var method = new DynamicMethod("UpperGet" + property.Name, typeof(T), new[] { typeof(object) }, typeof(UpperLanguageOverlay), true);
-            var il = method.GetILGenerator();
-            il.Emit(OpCodes.Ldarg_0); il.Emit(OpCodes.Castclass, property.DeclaringType);
-            il.Emit(OpCodes.Callvirt, property.GetGetMethod(true)); il.Emit(OpCodes.Ret);
-            return (Func<object, T>)method.CreateDelegate(typeof(Func<object, T>));
-        }
-        private static Func<object, string> CodeGetter(PropertyInfo identifier)
-        {
-            var method = new DynamicMethod("UpperCode" + identifier.Name, typeof(string), new[] { typeof(object) }, typeof(UpperLanguageOverlay), true);
-            var il = method.GetILGenerator();
-            var local = il.DeclareLocal(identifier.PropertyType);
-            il.Emit(OpCodes.Ldarg_0); il.Emit(OpCodes.Castclass, identifier.DeclaringType);
-            il.Emit(OpCodes.Callvirt, identifier.GetGetMethod(true)); il.Emit(OpCodes.Stloc, local);
-            il.Emit(OpCodes.Ldloca, local); il.Emit(OpCodes.Call, Property(identifier.PropertyType, "Code").GetGetMethod(true)); il.Emit(OpCodes.Ret);
-            return (Func<object, string>)method.CreateDelegate(typeof(Func<object, string>));
-        }
 
         // Static source caches may already have run before bridge readiness. Intercept only the
         // existing authored replacement VALUE at each bound consumer call, never its arrays/needles.
-        private void InstallReplacementEdges(Harmony harmony, Assembly assembly)
+        private void InstallReplacementEdges(Harmony harmony)
         {
             string[] consumers = {
                 "UpperLevels.DrMiller+RenamePatch", "UpperLevels.PrivateExchange+RenamePatch",
@@ -229,12 +174,9 @@ namespace ProbablyStolenKo
             {
                 var args = i == 4 ? new[] { typeof(string), typeof(string), typeof(string).MakeByRefType() } :
                     i == 5 ? new[] { typeof(PaperUIManager) } : new[] { typeof(string).MakeByRefType() };
-                Patch(harmony, Required(assembly.GetType(consumers[i], true), "Postfix", args), transpiler: nameof(ReplacementTranspiler));
+                Patch(harmony, Required(ModReflect.FindType(consumers[i]), "Postfix", args), transpiler: nameof(ReplacementTranspiler));
             }
-            var wanted = assembly.GetType(consumers[5], true).GetField("originals", AnyStatic);
-            if (wanted == null || wanted.FieldType != typeof(Dictionary<TMP_Text, string>))
-                throw new MissingFieldException("WantedPosterText.originals current visual-source contract");
-            _wantedOriginals = (Dictionary<TMP_Text, string>)wanted.GetValue(null);
+            _wantedOriginals = ModReflect.GetStatic<Dictionary<TMP_Text, string>>(consumers[5], "originals");
         }
         private static int ReplacementScope(string type)
         {
@@ -252,10 +194,10 @@ namespace ProbablyStolenKo
         private static IEnumerable<CodeInstruction> ReplacementTranspiler(IEnumerable<CodeInstruction> instructions, MethodBase __originalMethod)
         {
             int scope = ReplacementScope(__originalMethod.DeclaringType.FullName), count = 0;
-            var replace = typeof(string).GetMethod("Replace", new[] { typeof(string), typeof(string) });
             foreach (var instruction in instructions)
             {
-                if (instruction.Calls(replace))
+                if (instruction.operand is MethodInfo method && method.DeclaringType == typeof(string) && method.Name == "Replace" &&
+                    method.ToString() == "System.String Replace(System.String, System.String)")
                 {
                     var argument = new CodeInstruction(OpCodes.Ldc_I4, scope);
                     argument.MoveLabelsFrom(instruction);
@@ -394,46 +336,87 @@ namespace ProbablyStolenKo
 
         // This substitutes a detached, cached entry BEFORE Unity's own formatter executes.
         // It does not skip LocHelper.Get, rerun any Upper postfix, or touch a live native table.
-        private static object ProjectEntry(object table, object entry, object locale)
+        private static StringTableEntry ProjectEntry(StringTable table, StringTableEntry entry, Locale locale)
         {
             var self = _current;
             if (self == null || table == null || entry == null || !self.ActiveKorean) return entry;
-            if (locale != null && self._getLocaleCode(locale) != "ko") return entry;
-            if (self._getTableCode(table) != "ko") return entry;
-            var tableName = self._getTableName(table);
-            var key = self._getKey(entry);
+            if (locale != null && locale.Identifier.Code != "ko") return entry;
+            if (table.LocaleIdentifier.Code != "ko") return entry;
+            var tableName = table.TableCollectionName;
+            var key = entry.Key;
             if (tableName == null || key == null || !self._native.TryGetValue(tableName, out var rules) || !rules.TryGetValue(key, out var rule) ||
-                self._getId(entry) != rule.Id || self._getValue(entry) != rule.Source) return entry;
-            bool smart = self._getSmart(entry);
+                entry.KeyId != rule.Id || entry.Value != rule.Source) return entry;
+            bool smart = entry.IsSmart;
             if (ReferenceEquals(rule.Native, entry) && rule.Projected != null && rule.Smart == smart) return rule.Projected;
             if (!self._tables.TryGetValue(tableName, out var detached))
             {
-                var ownTable = ScriptableObject.CreateInstance(self._tableType);
-                var ownShared = ScriptableObject.CreateInstance(self._sharedType);
+                var ownTable = ScriptableObject.CreateInstance<StringTable>();
+                var ownShared = UnityEngine.Object.Instantiate(table.SharedData);
                 self._assets.Add(ownTable); self._assets.Add(ownShared);
-                self._tableShared.SetValue(ownTable, ownShared);
-                Property(self._sharedType, "TableCollectionName").SetValue(ownShared, rule.Table);
-                self._tableLocale.SetValue(ownTable, self._tableLocale.GetValue(table));
+                ownTable.SharedData = ownShared;
+                ownTable.LocaleIdentifier = table.LocaleIdentifier;
                 self._tables.Add(tableName, detached = ownTable);
             }
-            var shared = self._tableShared.GetValue(detached);
-            if (rule.Projected == null || !ReferenceEquals(rule.CachedTable, detached))
-                self._addKey.Invoke(shared, new object[] { rule.Key, rule.Id });
-            var projected = self._addEntry.Invoke(detached, new object[] { rule.Id, rule.Ko });
-            self._entrySmart.SetValue(projected, smart);
+            var detachedTable = (StringTable)detached;
+            var projected = detachedTable.AddEntry(rule.Id, rule.Ko);
+            projected.IsSmart = smart;
             rule.Native = entry; rule.Projected = projected; rule.CachedTable = detached; rule.Smart = smart;
             return projected;
         }
 
-        private static IEnumerable<CodeInstruction> NativeTemplateTranspiler(IEnumerable<CodeInstruction> instructions)
+        private static string LocalizedArray(LocalizedStringDatabase database, TableReference table, TableEntryReference entry,
+            Locale locale, FallbackBehavior fallback, object[] arguments) =>
+            LocalizedList(database, table, entry, arguments, locale, fallback);
+
+        private static string LocalizedList(LocalizedStringDatabase database, TableReference table, TableEntryReference entry,
+            IList<object> arguments, Locale locale, FallbackBehavior fallback)
         {
-            yield return new CodeInstruction(OpCodes.Ldarg_1);
-            yield return new CodeInstruction(OpCodes.Ldarg_2);
-            yield return new CodeInstruction(OpCodes.Ldarg_S, (byte)5);
-            yield return new CodeInstruction(OpCodes.Call, AccessTools.Method(typeof(UpperLanguageOverlay), nameof(ProjectEntry)));
-            yield return new CodeInstruction(OpCodes.Castclass, _current._entryType);
-            yield return new CodeInstruction(OpCodes.Starg_S, (byte)2);
-            foreach (var instruction in instructions) yield return instruction;
+            var self = _current;
+            if (self != null && self.ActiveKorean && table.ReferenceType == TableReference.Type.Name &&
+                self._native.TryGetValue(table.TableCollectionName, out var rules) &&
+                entry.ReferenceType == TableEntryReference.Type.Name && rules.ContainsKey(entry.Key))
+            {
+                var selected = locale == null ? LocalizationSettings.SelectedLocale : locale;
+                var result = database.GetTableEntry(table, entry, selected, fallback);
+                var projected = ProjectEntry(result.Table, result.Entry, selected);
+                if (projected != null && !ReferenceEquals(projected, result.Entry))
+                {
+                    // This is Unity's own GenerateLocalizedString formatting operation, through
+                    // its public entry API. Keep the database's normal missing-text path intact.
+                    string value = projected.GetLocalizedString(selected == null ? null : selected.Formatter,
+                        arguments, selected as UnityEngine.Localization.Pseudo.PseudoLocale);
+                    if (!string.IsNullOrEmpty(value)) return value;
+                }
+            }
+            return database.GetLocalizedString(table, entry, arguments, locale, fallback);
+        }
+
+        private static IEnumerable<CodeInstruction> NativeTemplateTranspiler(IEnumerable<CodeInstruction> instructions, MethodBase __originalMethod)
+        {
+            int arrays = 0, lists = 0;
+            foreach (var instruction in instructions)
+            {
+                if (instruction.opcode == OpCodes.Callvirt && instruction.operand is MethodInfo method &&
+                    method.DeclaringType == typeof(LocalizedStringDatabase) && method.Name == "GetLocalizedString")
+                {
+                    // These are the two existing, reviewed LocHelper.Get call operands, not
+                    // a reflected external target or a patch of Unity's formatter itself.
+                    string signature = method.ToString();
+                    string wrapper;
+                    if (signature.EndsWith("UnityEngine.Localization.Locale, UnityEngine.Localization.Settings.FallbackBehavior, System.Object[])", StringComparison.Ordinal))
+                    { wrapper = nameof(LocalizedArray); arrays++; }
+                    else if (signature.Contains("System.Collections.Generic.IList`1[System.Object]"))
+                    { wrapper = nameof(LocalizedList); lists++; }
+                    else throw new InvalidOperationException("LocHelper localization call contract changed.");
+                    instruction.opcode = OpCodes.Call;
+                    instruction.operand = AccessTools.Method(typeof(UpperLanguageOverlay), wrapper);
+                }
+                yield return instruction;
+            }
+            bool helper = __originalMethod.DeclaringType == typeof(LocHelper);
+            bool debug = __originalMethod.DeclaringType == typeof(LocSmartStringDebug);
+            if (arrays != (debug ? 0 : 1) || lists != (helper || debug ? 1 : 0))
+                throw new InvalidOperationException("Game native-template display edges changed.");
         }
 
         private static void PoliceKey(string __0, ref string __result)
@@ -501,10 +484,12 @@ namespace ProbablyStolenKo
             if (string.IsNullOrEmpty(entry.path) || !string.Equals(Path.GetFullPath(entry.path), expected, StringComparison.OrdinalIgnoreCase)) return;
             try
             {
-                byte[] bytes = File.ReadAllBytes(expected);
+                byte[] bytes = ModHelper.ReadModFileBytes(TargetModId, "Books/" + rule.Id + ".json");
+                if (bytes == null) return;
                 using (var hash = SHA256.Create())
                     if (BitConverter.ToString(hash.ComputeHash(bytes)).Replace("-", "").ToLowerInvariant() != rule.Hash) return;
-                string json = File.ReadAllText(expected);
+                string json = ModHelper.ReadModFileText(TargetModId, "Books/" + rule.Id + ".json");
+                if (json == null) return;
                 var canonical = PaperJson.ParseBook(json, rule.Id);
                 if (canonical == null || PaperJson.Serialize(canonical) != PaperJson.Serialize(entry.data)) return;
                 var state = new BookState(entry, rule.Title);
@@ -623,11 +608,10 @@ namespace ProbablyStolenKo
         private static IEnumerable<CodeInstruction> PagesTabTranspiler(IEnumerable<CodeInstruction> instructions)
         {
             int names = 0;
-            var name = typeof(PaperPageData).GetField("name");
             var button = Required(typeof(CustomUIBuilder), "AddButton", new[] { typeof(string), typeof(Action), typeof(string) });
             foreach (var instruction in instructions)
             {
-                if (instruction.opcode == OpCodes.Ldfld && Equals(instruction.operand, name))
+                if (instruction.opcode == OpCodes.Ldfld && instruction.operand is FieldInfo field && field.DeclaringType == typeof(PaperPageData) && field.Name == "name")
                 {
                     // Native IL has the list-label read first, and the writable field read second.
                     if (++names == 1) { instruction.opcode = OpCodes.Call; instruction.operand = AccessTools.Method(typeof(UpperLanguageOverlay), nameof(PageName)); }
@@ -738,7 +722,8 @@ namespace ProbablyStolenKo
         {
             internal readonly string Table, Key, Source, Ko;
             internal readonly long Id;
-            internal object Native, Projected, CachedTable;
+            internal object Native, CachedTable;
+            internal StringTableEntry Projected;
             internal bool Smart;
             internal NativeRule(string table, string key, long id, string source, string ko)
             { Table = table; Key = key; Id = id; Source = source; Ko = ko; }

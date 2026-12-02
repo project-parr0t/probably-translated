@@ -6,6 +6,12 @@
 
 `parr0t-release-checkpoint.json` retains release ID `local-r30` for SDK compatibility, but its source inventory now includes the directly reviewed 2026-11-18 target identities. The tracked runtime JSON and CSV files remain authoritative for runtime composition; the checkpoint supplies deterministic source/target fingerprints and must be updated together with those payloads rather than used to reconstruct them.
 
+## 1.0.52 default-permission repair
+
+The 1.0.52 release retains the user-tested default-permission DLL. It removes direct external member reflection, runtime-generated getters and compiled expression adapters from the added display overlays. It uses statically typed public APIs and the game's restricted `ModReflect` APIs instead. Upper Levels paper assets are read through folder-scoped `ModHelper` methods; no raw filesystem capability is requested. Native localization formatting is projected at game-owned call sites rather than by patching the restricted Unity localization formatter.
+
+The manifest remains `<Capabilities />`. The DLL passed the current game's official offline scanner across 3,964 methods with no detected capabilities, hard flags, or pending/deprecated findings. The isolated scan supplies actual first-party Managed assembly identities because the standalone host does not initialize the live loader's game-assembly cache. No scanner rules or trust state are changed. The build reported no warnings or errors. The user subsequently confirmed that the installed test build works and authorized release 1.0.52; the verified DLL is unchanged. The assistant did not launch the game, and the user's report is not represented as an independently observed full runtime-flow proof.
+
 ## 2026-12-02 current-DLL review
 
 The current pass reviews eleven installed managed targets against bound local inventories. Read-time aliases cover CS weapon, visitor, case and derived-model names without rewriting catalog identities. The managed display overlays preserve raw diagnostics, stored names, player-entered text and selection keys. The current chemistry guide has 36 link targets and seven new cultured-meat note keys.
@@ -95,9 +101,9 @@ The next installed-source review covers Smart Inventory Arrange 3.17.77, Probabl
 
 Claims adds 748 indexed translations, revises 22 and removes one retired key; its 2,877 Korean XML keys match the current indexed English set. Keep its previous full-source fingerprint until the remaining diagnostic paths and shared rows lacking prior English evidence can be reviewed. The existing GoFishing and Upper Levels CSVs cover the same source builds reviewed for 1.0.50; the exact assemblies for their older managed pins and the Korean Translation pin were not available for comparison.
 
-## 2026-12-02 local maintenance (not published)
+## 2026-12-02 translation maintenance inventory
 
-The local worktree retains release version 1.0.51. This update is not a new published release. The current Workshop CSV pass adds 1,760 keys, revises existing translations, replaces the 14 obsolete Containers+ prefixed keys, and removes three overrides now owned by native Korean. It covers the new Gunsmith range and auction text, Upper Levels perfume and Act 2 branches, GoFishing duel medicine and return notes, Vanilla Chemistry cultured meat, and adjacent Disaster Day dialogue in Eleanor’s established polite register. Kristin’s newly added supplier and collector dialogue uses one consistent polite register, including the shared customer responses.
+This inventory records the translation maintenance prepared against 1.0.51; its translation payloads are retained in 1.0.52. The Workshop CSV pass adds 1,760 keys, revises existing translations, replaces the 14 obsolete Containers+ prefixed keys, and removes three overrides now owned by native Korean. It covers the new Gunsmith range and auction text, Upper Levels perfume and Act 2 branches, GoFishing duel medicine and return notes, Vanilla Chemistry cultured meat, and adjacent Disaster Day dialogue in Eleanor’s established polite register. Kristin’s newly added supplier and collector dialogue uses one consistent polite register, including the shared customer responses.
 
 Claims & Uprisings 1.8.12 adds 116 indexed keys, updates one changed-source row and 43 current-source corrections, and retires the night-only action restriction. The Korean language index resolves all 2,992 current keys through the source mod’s actual XML loader, including the factory delivery terminal. The manufacturing manual follows the implemented repeated nightly work budget and conditional stock supply where the English catalog is stale.
 

@@ -54,6 +54,18 @@
       <HintPath>$(GameManagedDir)/Unity.TextMeshPro.dll</HintPath>
       <Private>false</Private>
     </Reference>
+    <Reference Include="Unity.Localization">
+      <HintPath>$(GameManagedDir)/Unity.Localization.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Febucci.TextAnimator.Runtime">
+      <HintPath>$(GameManagedDir)/Febucci.TextAnimator.Runtime.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Febucci.TextAnimator.TMP.Runtime">
+      <HintPath>$(GameManagedDir)/Febucci.TextAnimator.TMP.Runtime.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
     <Content Include="../../va11-recipes/*.png">
       <Link>va11-recipes/%(Filename)%(Extension)</Link>
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>

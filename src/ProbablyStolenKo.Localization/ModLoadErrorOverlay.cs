@@ -11,20 +11,16 @@ namespace ProbablyStolenKo
     {
         private const string Owner = "probably-stolen-ko-localization.mod-load-error";
         private const string DescriptionPrefix = "InvalidOperationException: ";
-        private static FieldInfo _loadErrorField;
         private static MethodInfo _projectLoadError;
         private Harmony _harmony;
 
         internal void Apply()
         {
             if (_harmony != null) return;
-            const BindingFlags flags = BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Static;
-            var renderer = typeof(ModUIManager).GetMethod("LoadErrorLine", flags, null,
-                new[] { typeof(LoadedMod) }, null);
-            if (renderer == null || renderer.ReturnType != typeof(string))
+            var renderer = (MethodInfo)ModReflect.Target(typeof(ModUIManager), "LoadErrorLine", new[] { typeof(LoadedMod) });
+            if (renderer.ReturnType != typeof(string))
                 throw new MissingMethodException(typeof(ModUIManager).FullName, "LoadErrorLine(LoadedMod)");
-            _loadErrorField = typeof(LoadedMod).GetField(nameof(LoadedMod.LoadError));
-            _projectLoadError = typeof(ModLoadErrorOverlay).GetMethod(nameof(ProjectLoadError), flags);
+            _projectLoadError = new HarmonyMethod(typeof(ModLoadErrorOverlay), nameof(ProjectLoadError)).method;
             var harmony = new Harmony(Owner);
             try
             {
@@ -52,7 +48,6 @@ namespace ProbablyStolenKo
 
         private static void ClearReferences()
         {
-            _loadErrorField = null;
             _projectLoadError = null;
         }
 
@@ -66,13 +61,14 @@ namespace ProbablyStolenKo
             var read = -1;
             for (var i = 0; i < code.Count; i++)
             {
-                if (code[i].opcode != OpCodes.Ldfld || !Equals(code[i].operand, _loadErrorField)) continue;
+                if (code[i].opcode != OpCodes.Ldfld || !(code[i].operand is FieldInfo field) ||
+                    field.DeclaringType != typeof(LoadedMod) || field.Name != nameof(LoadedMod.LoadError) || field.FieldType != typeof(string)) continue;
                 if (read != -1 || i == 0 || i + 1 >= code.Count ||
                     code[i - 1].opcode != OpCodes.Ldarg_0 || code[i + 1].opcode != OpCodes.Stelem_Ref)
                     throw new InvalidOperationException("Native human load-error read changed.");
                 read = i;
             }
-            if (read == -1 || _loadErrorField == null || _projectLoadError == null)
+            if (read == -1 || _projectLoadError == null)
                 throw new InvalidOperationException("Native human load-error read missing.");
             // Keep the instruction's labels and exception blocks, and the original LoadedMod stack value.
             code[read].opcode = OpCodes.Call;

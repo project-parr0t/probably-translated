@@ -25,7 +25,6 @@ namespace ProbablyStolenKo
             @"\ANative right-click option gate changed: expected one exact call, found (?<count>[0-9]+)\. Native menu preference unchanged\.\z", PatternOptions);
         private static readonly Regex SplitFactory = new Regex(
             @"\ANative split factory call changed; expected exactly one, found (?<count>[0-9]+)\. No split observation installed; room-making disabled\.\z", PatternOptions);
-        private static readonly MethodInfo AppendLine = typeof(StringBuilder).GetMethod(nameof(StringBuilder.AppendLine), new[] { typeof(string) });
         private static readonly MethodInfo TranslateDetail = new HarmonyMethod(typeof(SmartCompatibilityOverlay), nameof(TranslateCompatibilityDetailForDisplay)).method;
         private static MethodInfo _copyText;
         private static MethodInfo _detailGetter;
@@ -39,8 +38,8 @@ namespace ProbablyStolenKo
             if (_copyText != null || _detailGetter != null)
                 throw new InvalidOperationException("Smart compatibility overlay is already owned by another instance.");
 
-            var messages = loaded.Assembly.GetType("SmartInventoryArrange.CompatibilityMessages", true);
-            var diagnostic = loaded.Assembly.GetType("SmartInventoryArrange.CompatDiagnostic", true);
+            var messages = ModReflect.FindType("SmartInventoryArrange.CompatibilityMessages");
+            var diagnostic = ModReflect.FindType("SmartInventoryArrange.CompatDiagnostic");
             var copyText = (MethodInfo)ModReflect.Target(messages, "CopyText", new[] { typeof(IEnumerable<>).MakeGenericType(diagnostic) });
             var detailGetter = (MethodInfo)ModReflect.Target(diagnostic, "get_Detail", Type.EmptyTypes);
             if (copyText.DeclaringType != messages || !copyText.IsStatic || copyText.ReturnType != typeof(string) ||
@@ -95,7 +94,10 @@ namespace ProbablyStolenKo
                 detailIndex = i;
             }
             // Bound CopyText IL_01e9 -> IL_01ee. Keep the original cause/exception gate and every other consumer intact.
-            if (detailIndex < 0 || detailIndex + 1 >= code.Count || !code[detailIndex + 1].Calls(AppendLine))
+            if (detailIndex < 0 || detailIndex + 1 >= code.Count ||
+                code[detailIndex + 1].opcode != OpCodes.Callvirt ||
+                !(code[detailIndex + 1].operand is MethodInfo append) ||
+                append.DeclaringType != typeof(StringBuilder) || append.Name != nameof(StringBuilder.AppendLine))
                 throw new InvalidOperationException("Smart compatibility Detail append layout changed.");
             code.Insert(detailIndex + 1, new CodeInstruction(OpCodes.Call, TranslateDetail));
             return code;

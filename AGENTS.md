@@ -43,3 +43,14 @@ Follow [Workshop verification](CONTINUATION.md#workshop-verification). Verify vi
 - Use [KOREAN-LOCALIZATION.md](KOREAN-LOCALIZATION.md) for verified terminology, speaker evidence, and translation review rules. Check the cited original Korean row before changing an established term or character register.
 - For personal names, reuse the established Korean transliteration or transliterate phonetically when practical. Retain the exact original spelling when the name is a parody, carries wordplay or stylization lost in transliteration, or must be preserved as written. For example, keep `FR1ZE` exactly as written because the spelling is part of the joke. Examples are contextual rules, not global replacement tables.
 - Translation keys, identifiers, placeholders, control codes, markup, and route identities MUST remain unchanged.
+
+## Mandatory default permissions and user authorization
+
+- Repeating a violation of the user's restrictions damages user trust and OpenAI's reputation. Never depart from these rules to claim a task succeeded.
+- Keep `<Capabilities />` empty and remain within the game's default permissions. Do not add capabilities, force trust, disable or patch the scanner, or edit security state to make an incompatible mod load.
+- Do not introduce direct external reflection, runtime code loading/generation, DynamicMethod, expression compilation, unmanaged calls, arbitrary filesystem access, process execution, networking, or background threads. Wrappers, dependencies, generated bindings, and subagents must not be used to hide these operations.
+- Prefer statically typed public APIs. Only supported, restricted game/mod APIs usable under default permissions may replace unsafe access; never use them outside their approved scope.
+- Preserve translation behavior within this boundary. Report an unsupported behavior explicitly instead of silently dropping it, adding a permission, or inventing a bypass.
+- Verify the built artifact with the current game's offline capability scanner; a successful build and an empty manifest are not sufficient evidence. Do not execute the game or initialize Steam API for this check.
+- Game launch and termination require separate explicit current user requests. Creating, testing, installing, verifying, or publishing a mod never implies that authorization.
+- Native Steam verification, when explicitly authorized, must run in a dedicated short-lived subprocess with shutdown in finally and guaranteed process exit. Never initialize Steam API in a persistent Eval kernel or propagate Steam application environment variables into unrelated processes.

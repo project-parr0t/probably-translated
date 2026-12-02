@@ -2,7 +2,6 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Globalization;
-using System.Linq.Expressions;
 using System.Reflection;
 using System.Reflection.Emit;
 using System.Runtime.CompilerServices;
@@ -21,13 +20,12 @@ namespace ProbablyStolenKo
     internal sealed class ClaimsDisplayOverlay
     {
         internal const string TargetModId = "yexiaoyang.InteriorExpansion";
-        private const BindingFlags All = BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Static | BindingFlags.Instance;
         private Harmony _harmony;
         private static LoadedMod _loaded;
         private static Func<object, string> _name;
         private static Func<string, string> _text;
-        private static FieldInfo _document, _soldiers;
-        private static FieldInfo _soldierId, _identity, _chinese, _english, _custom, _fighterName, _fighterId, _fighterPlayer;
+        private static Type _service, _traitText;
+        private static readonly HashSet<MethodBase> TraitConstructors = new HashSet<MethodBase>();
         private static MethodInfo _nameGetter;
         private static ConditionalWeakTable<object, NameProof> Names = new ConditionalWeakTable<object, NameProof>();
         private static ConditionalWeakTable<string, Projection> Sources = new ConditionalWeakTable<string, Projection>();
@@ -37,13 +35,11 @@ namespace ProbablyStolenKo
         private static string _locale;
         private static bool _writing, _restoring;
         private static int _nextPruneFrame;
-        private static FieldInfo _writerField, _showedEvent, _startedEvent, _disappearedEvent;
         private static Func<TextBubble, bool> _isShowing;
         private static Action<TextBubble, string> _setCompletedText;
         private static Func<object, string> _traitName, _traitDescription, _traitEffect;
         private static Func<object, string, string> _traitFor;
         private static bool _renderingTrait;
-        private static FieldInfo _hoverMessage;
         private static readonly List<HoverCache> Hovers = new List<HoverCache>();
         private static Projection _writerProjection;
         private static Dialogue _writerDialogue;
@@ -56,59 +52,41 @@ namespace ProbablyStolenKo
         {
             if (_harmony != null) return;
             if (loaded?.Manifest?.ID != TargetModId) throw new ArgumentException("Claims display overlay requires its owning mod.", nameof(loaded));
-            var assembly = loaded.Assembly ?? throw new ArgumentException("Claims assembly is not loaded.", nameof(loaded));
-            var soldier = assembly.GetType("Yexiaoyang.InteriorExpansion.SoldierRecord", true);
-            var fighter = assembly.GetType("Yexiaoyang.InteriorExpansion.DistrictFighter", true);
-            var service = assembly.GetType("Yexiaoyang.InteriorExpansion.SoldierService", true);
+            if (loaded.Assembly == null) throw new ArgumentException("Claims assembly is not loaded.", nameof(loaded));
             OwnedCompletion?.Cancel();
             var harmony = new Harmony("probably-stolen-ko-localization.claims-display");
             try
             {
                 _loaded = loaded;
-                _soldierId = Field(soldier, "Id");
-                _identity = Field(soldier, "IdentityId"); _chinese = Field(soldier, "ChineseName");
-                _english = Field(soldier, "EnglishName"); _custom = Field(soldier, "CustomName");
-                _fighterName = Field(fighter, "Name"); _fighterId = Field(fighter, "Id"); _fighterPlayer = Field(fighter, "Player");
-                _nameGetter = soldier.GetProperty("Name", All)?.GetGetMethod(true) ?? throw new MissingMemberException("SoldierRecord.Name");
-                var getter = new DynamicMethod("ClaimsRawSoldierName", typeof(string), new[] { typeof(object) }, typeof(ClaimsDisplayOverlay), true);
-                var il = getter.GetILGenerator(); il.Emit(OpCodes.Ldarg_0); il.Emit(OpCodes.Castclass, soldier); il.Emit(OpCodes.Call, _nameGetter); il.Emit(OpCodes.Ret);
-                _name = (Func<object, string>)getter.CreateDelegate(typeof(Func<object, string>));
-                _text = (Func<string, string>)Delegate.CreateDelegate(typeof(Func<string, string>),
-                    assembly.GetType("Yexiaoyang.InteriorExpansion.RoomUiText", true).GetMethod("Get", All));
-                _document = Field(service, "document"); _soldiers = Field(_document.FieldType, "Soldiers");
+                _service = ModReflect.FindType("Yexiaoyang.InteriorExpansion.SoldierService");
+                _nameGetter = (MethodInfo)ModReflect.Target("Yexiaoyang.InteriorExpansion.SoldierRecord", "get_Name", Type.EmptyTypes);
+                _name = soldier => ModReflect.Get<string>(soldier, "Name");
+                _text = ModReflect.StaticMethod<Func<string, string>>("Yexiaoyang.InteriorExpansion.RoomUiText", "Get");
                 AddCalls();
-                SetupTraits(assembly);
+                SetupTraits();
                 var methods = new HashSet<MethodBase>();
                 AddRoutes(SourceReaders, NameReaders); foreach (var method in NameReaders) methods.Add(method);
                 AddRoutes(CompositionReaders, methods);
                 foreach (var method in methods) harmony.Patch(method, transpiler: Hook(nameof(Rewrite)));
-                foreach (var constructor in assembly.GetType("Yexiaoyang.InteriorExpansion.SoldierTraitStrip", true).GetConstructors(All))
+                harmony.Patch(ModReflect.Target("Yexiaoyang.InteriorExpansion.SoldierWindows+RosterPanel", "Build", null), transpiler: Hook(nameof(Rewrite)));
+                foreach (var constructor in TraitConstructors)
                     harmony.Patch(constructor, transpiler: Hook(nameof(Rewrite)));
-                harmony.Patch(assembly.GetType("Yexiaoyang.InteriorExpansion.RoomUiText", true).GetMethod("Format", All), postfix: Hook(nameof(AfterNamedFormat)));
-                harmony.Patch(assembly.GetType("Yexiaoyang.InteriorExpansion.DistrictService", true).GetMethod("Format", All), postfix: Hook(nameof(AfterDistrictFormat)));
-                harmony.Patch(assembly.GetType("Yexiaoyang.InteriorExpansion.FactoryFirstVisit", true).GetMethod("Text", All), postfix: Hook(nameof(AfterFactoryText)));
-                harmony.Patch(assembly.GetType("Yexiaoyang.InteriorExpansion.SoldierTraitText", true).GetMethod("For", All),
+                harmony.Patch(ModReflect.Target("Yexiaoyang.InteriorExpansion.RoomUiText", "Format", null), postfix: Hook(nameof(AfterNamedFormat)));
+                harmony.Patch(ModReflect.Target("Yexiaoyang.InteriorExpansion.DistrictService", "Format", null), postfix: Hook(nameof(AfterDistrictFormat)));
+                harmony.Patch(ModReflect.Target("Yexiaoyang.InteriorExpansion.FactoryFirstVisit", "Text", null), postfix: Hook(nameof(AfterFactoryText)));
+                harmony.Patch(ModReflect.Target("Yexiaoyang.InteriorExpansion.SoldierTraitText", "For", null),
                     prefix: Hook(nameof(BeforeTraitFor)), postfix: Hook(nameof(AfterTraitFor)), transpiler: Hook(nameof(TraitMarkers)));
                 // Native methods compose raw Claims strings with punctuation/tags before TMP.
                 // Keep their original contents and their exact color/identifier operands.
-                harmony.Patch(typeof(StartOfDayUIManager).GetMethod("InitPanel", All), transpiler: Hook(nameof(Rewrite)));
-                harmony.Patch(typeof(RecorderUIManager).GetMethod("RefreshUI", All), transpiler: Hook(nameof(Rewrite)));
-                harmony.Patch(typeof(DialogUIManager).GetMethod("RemoveTag", All), transpiler: Hook(nameof(Rewrite)));
-                harmony.Patch(typeof(DialogUIManager).GetMethod("DisplayClientText", All), transpiler: Hook(nameof(NativeDialogue)));
-                _writerField = Field(typeof(TextBubble), "typewriter");
-                var showing = _writerField.FieldType.GetProperty("isShowingText") ?? throw new MissingMemberException("TypewriterCore.isShowingText");
-                var bubble = Expression.Parameter(typeof(TextBubble), "bubble");
-                _isShowing = Expression.Lambda<Func<TextBubble, bool>>(Expression.Property(Expression.Field(bubble, _writerField), showing), bubble).Compile();
-                var animator = Expression.Property(Expression.Field(bubble, _writerField), _writerField.FieldType.GetProperty("TextAnimator", All));
-                var rendered = Expression.Parameter(typeof(string), "rendered");
-                _setCompletedText = Expression.Lambda<Action<TextBubble, string>>(
-                    Expression.Call(animator, animator.Type.GetMethod("SetText", new[] { typeof(string) }), rendered), bubble, rendered).Compile();
-                _showedEvent = Field(_writerField.FieldType, "onTextShowed");
-                _startedEvent = Field(_writerField.FieldType, "onTypewriterStart");
-                _disappearedEvent = Field(_writerField.FieldType, "onTextDisappeared");
+                harmony.Patch(ModReflect.Target(typeof(StartOfDayUIManager), "InitPanel", null), transpiler: Hook(nameof(Rewrite)));
+                harmony.Patch(ModReflect.Target(typeof(RecorderUIManager), "RefreshUI", null), transpiler: Hook(nameof(Rewrite)));
+                harmony.Patch(ModReflect.Target(typeof(DialogUIManager), "RemoveTag", null), transpiler: Hook(nameof(Rewrite)));
+                harmony.Patch(ModReflect.Target(typeof(DialogUIManager), "DisplayClientText", null), transpiler: Hook(nameof(NativeDialogue)));
+                _isShowing = bubble => ModReflect.Get<bool>(ModReflect.Get(bubble, "typewriter"), "isShowingText");
+                _setCompletedText = SetCompletedText;
                 var textPrefix = Hook(nameof(BeforeText)); textPrefix.priority = Priority.Last;
-                harmony.Patch(typeof(TMP_Text).GetProperty("text").SetMethod, prefix: textPrefix, finalizer: Hook(nameof(AfterText)));
-                harmony.Patch(typeof(TMP_Text).GetMethod("SetText", new[] { typeof(string), typeof(bool) }), prefix: textPrefix, finalizer: Hook(nameof(AfterText)));
+                harmony.Patch(ModReflect.Target(typeof(TMP_Text), "set_text", new[] { typeof(string) }), prefix: textPrefix, finalizer: Hook(nameof(AfterText)));
+                harmony.Patch(ModReflect.Target(typeof(TMP_Text), "SetText", new[] { typeof(string), typeof(bool) }), prefix: textPrefix, finalizer: Hook(nameof(AfterText)));
                 _harmony = harmony;
             }
             catch
@@ -117,18 +95,24 @@ namespace ProbablyStolenKo
             }
         }
 
-        private static FieldInfo Field(Type type, string name) => type.GetField(name, All) ?? throw new MissingFieldException(type.FullName, name);
+        private static void SetCompletedText(TextBubble bubble, string text)
+        {
+            var animator = ModReflect.Get(ModReflect.Get(bubble, "typewriter"), "TextAnimator");
+            ModReflect.Method<Action<string>>(animator, "SetText")(text);
+        }
         private static HarmonyMethod Hook(string name) => new HarmonyMethod(typeof(ClaimsDisplayOverlay), name);
         private static void AddRoutes(string[] routes, HashSet<MethodBase> result)
         {
             foreach (var route in routes)
             {
                 int split = route.IndexOf('|');
-                var type = _loaded.Assembly.GetType(route.Substring(0, split), true);
-                string name = route.Substring(split + 1); bool found = false;
-                foreach (var method in type.GetMethods(All))
-                    if (method.Name == name) { result.Add(method); found = true; }
-                if (!found) throw new MissingMethodException(type.FullName, name);
+                string type = route.Substring(0, split), name = route.Substring(split + 1);
+                if (type == "Yexiaoyang.InteriorExpansion.TacticalBattleView" && name == "ProfessionText")
+                {
+                    result.Add(ModReflect.Target(type, name, new[] { typeof(string) }));
+                    result.Add(ModReflect.Target(type, name, new[] { typeof(string), typeof(ValueTuple<string, object>[]) }));
+                }
+                else result.Add(ModReflect.Target(type, name, null));
             }
         }
 
@@ -138,11 +122,14 @@ namespace ProbablyStolenKo
             bool names = NameReaders.Contains(__originalMethod);
             foreach (var instruction in instructions)
             {
+                // Constructor handles come only from approved Harmony IL operands, not external reflection.
+                if (instruction.opcode == OpCodes.Newobj && instruction.operand is ConstructorInfo constructor &&
+                    constructor.DeclaringType.FullName == "Yexiaoyang.InteriorExpansion.SoldierTraitStrip") TraitConstructors.Add(constructor);
                 if (names && instruction.Calls(_nameGetter))
                 { instruction.opcode = OpCodes.Call; instruction.operand = AccessTools.Method(typeof(ClaimsDisplayOverlay), nameof(SourceName)); }
-                else if (names && instruction.opcode == OpCodes.Ldfld && Equals(instruction.operand, _fighterName))
+                else if (names && instruction.opcode == OpCodes.Ldfld && IsField(instruction, "Yexiaoyang.InteriorExpansion.DistrictFighter", "Name"))
                 { instruction.opcode = OpCodes.Call; instruction.operand = AccessTools.Method(typeof(ClaimsDisplayOverlay), nameof(SourceFighter)); }
-                else if (instruction.opcode == OpCodes.Stfld && Equals(instruction.operand, _hoverMessage))
+                else if (instruction.opcode == OpCodes.Stfld && IsField(instruction, "Yexiaoyang.InteriorExpansion.SoldierTraitHover", "Message"))
                 { instruction.opcode = OpCodes.Call; instruction.operand = AccessTools.Method(typeof(ClaimsDisplayOverlay), nameof(StoreHover)); }
                 else if (instruction.Calls(_text.Method) &&
                     ((__originalMethod.DeclaringType.FullName == "Yexiaoyang.InteriorExpansion.CommandNightReports" && __originalMethod.Name == "Add") ||
@@ -155,6 +142,8 @@ namespace ProbablyStolenKo
                 yield return instruction;
             }
         }
+        private static bool IsField(CodeInstruction instruction, string type, string name)
+            => instruction.operand is FieldInfo field && field.Name == name && field.DeclaringType.FullName == type;
         private static string TemplateSource(string key)
         {
             string raw = _text(key);
@@ -200,10 +189,10 @@ namespace ProbablyStolenKo
             if (showing)
             {
                 if (canonical == _writerLast) return;
-                var writer = _writerField.GetValue(ui.clientBubble);
+                var writer = ModReflect.Get(ui.clientBubble, "typewriter");
                 OwnedCompletion?.Cancel();
                 _completion = new WeakReference<CompletionRestore>(new CompletionRestore(ui, _writerDialogue, ui.clientBubble, _writerRaw, _writerLast, canonical,
-                    (UnityEvent)_showedEvent.GetValue(writer), (UnityEvent)_startedEvent.GetValue(writer), (UnityEvent)_disappearedEvent.GetValue(writer), _setCompletedText));
+                    ModReflect.Get<UnityEvent>(writer, "onTextShowed"), ModReflect.Get<UnityEvent>(writer, "onTypewriterStart"), ModReflect.Get<UnityEvent>(writer, "onTextDisappeared"), _setCompletedText));
                 return;
             }
             var label = ui.clientBubble.textfield;
@@ -261,10 +250,10 @@ namespace ProbablyStolenKo
         {
             if (soldier == null) return null;
             string raw = _name(soldier);
-            if (!string.IsNullOrWhiteSpace((string)_custom.GetValue(soldier))) return raw;
+            if (!string.IsNullOrWhiteSpace(ModReflect.Get<string>(soldier, "CustomName"))) return raw;
             if (!Names.TryGetValue(soldier, out var proof))
             {
-                string identity = (string)_identity.GetValue(soldier), chinese = (string)_chinese.GetValue(soldier), english = (string)_english.GetValue(soldier);
+                string identity = ModReflect.Get<string>(soldier, "IdentityId"), chinese = ModReflect.Get<string>(soldier, "ChineseName"), english = ModReflect.Get<string>(soldier, "EnglishName");
                 string korean = identity == "yexiaoyang_vip" ? "예샤오양" : FactoryName(identity, chinese, english);
                 if (korean == null) return raw;
                 proof = new NameProof(soldier, identity, chinese, english, korean); Names.Add(soldier, proof);
@@ -274,14 +263,14 @@ namespace ProbablyStolenKo
 
         private static string SourceFighter(object fighter)
         {
-            string raw = (string)_fighterName.GetValue(fighter);
-            if (Find(raw) != null || !(bool)_fighterPlayer.GetValue(fighter)) return raw;
+            string raw = ModReflect.Get<string>(fighter, "Name");
+            if (Find(raw) != null || !ModReflect.Get<bool>(fighter, "Player")) return raw;
             // Hydrated roster fighters are linked by immutable soldier ID, never by name matching.
-            string id = (string)_fighterId.GetValue(fighter);
-            var document = _document.GetValue(null);
-            if (document == null || !(_soldiers.GetValue(document) is IEnumerable roster)) return raw;
+            string id = ModReflect.Get<string>(fighter, "Id");
+            var document = ModReflect.GetStatic(_service, "document");
+            if (document == null || !(ModReflect.Get(document, "Soldiers") is IEnumerable roster)) return raw;
             foreach (var soldier in roster)
-                if ((string)_soldierId.GetValue(soldier) == id && _name(soldier) == raw)
+                if (ModReflect.Get<string>(soldier, "Id") == id && _name(soldier) == raw)
                     return SourceName(soldier);
             return raw;
         }
@@ -309,8 +298,8 @@ namespace ProbablyStolenKo
             private string Render()
             {
                 string raw = _name(_soldier);
-                if (!Korean || !string.IsNullOrWhiteSpace((string)_custom.GetValue(_soldier)) ||
-                    (string)_identity.GetValue(_soldier) != _id || (string)_chinese.GetValue(_soldier) != _cn || (string)_english.GetValue(_soldier) != _en) return raw;
+                if (!Korean || !string.IsNullOrWhiteSpace(ModReflect.Get<string>(_soldier, "CustomName")) ||
+                    ModReflect.Get<string>(_soldier, "IdentityId") != _id || ModReflect.Get<string>(_soldier, "ChineseName") != _cn || ModReflect.Get<string>(_soldier, "EnglishName") != _en) return raw;
                 return _id == "yexiaoyang_vip" ? _text("yexiaoyang.character.name") : _ko;
             }
         }
@@ -503,45 +492,36 @@ namespace ProbablyStolenKo
 
         private static void AddCalls()
         {
-            Map("Concat", new[] { typeof(string), typeof(string) }, nameof(Concat2));
-            Map("Concat", new[] { typeof(string), typeof(string), typeof(string) }, nameof(Concat3));
-            Map("Concat", new[] { typeof(string), typeof(string), typeof(string), typeof(string) }, nameof(Concat4));
-            Map("Concat", new[] { typeof(string[]) }, nameof(ConcatArray));
-            Map("Concat", new[] { typeof(IEnumerable<string>) }, nameof(ConcatEnumerable));
-            Map("Join", new[] { typeof(string), typeof(string[]) }, nameof(JoinArray));
-            Map("Join", new[] { typeof(string), typeof(IEnumerable<string>) }, nameof(JoinEnumerable));
-            Map("Format", new[] { typeof(string), typeof(object) }, nameof(Format1));
-            Map("Format", new[] { typeof(string), typeof(object), typeof(object) }, nameof(Format2));
-            Map("Format", new[] { typeof(string), typeof(object), typeof(object), typeof(object) }, nameof(Format3));
-            Map("Format", new[] { typeof(string), typeof(object[]) }, nameof(FormatArray));
-            Map("Replace", new[] { typeof(string), typeof(string) }, nameof(Replace));
-            Map("Trim", Type.EmptyTypes, nameof(Trim));
-            Map("TrimEnd", new[] { typeof(char[]) }, nameof(TrimEnd));
-            Calls.Add(typeof(Regex).GetMethod("Replace", new[] { typeof(string), typeof(string), typeof(string) }), AccessTools.Method(typeof(ClaimsDisplayOverlay), nameof(RegexReplace)));
+            Map((Func<string, string, string>)string.Concat, nameof(Concat2));
+            Map((Func<string, string, string, string>)string.Concat, nameof(Concat3));
+            Map((Func<string, string, string, string, string>)string.Concat, nameof(Concat4));
+            Map((Func<string[], string>)string.Concat, nameof(ConcatArray));
+            Map((Func<IEnumerable<string>, string>)string.Concat, nameof(ConcatEnumerable));
+            Map((Func<string, string[], string>)string.Join, nameof(JoinArray));
+            Map((Func<string, IEnumerable<string>, string>)string.Join, nameof(JoinEnumerable));
+            Map((Func<string, object, string>)string.Format, nameof(Format1));
+            Map((Func<string, object, object, string>)string.Format, nameof(Format2));
+            Map((Func<string, object, object, object, string>)string.Format, nameof(Format3));
+            Map((Func<string, object[], string>)string.Format, nameof(FormatArray));
+            Map((Func<string, string, string>)string.Empty.Replace, nameof(Replace));
+            Map((Func<string>)string.Empty.Trim, nameof(Trim));
+            Map((Func<char[], string>)string.Empty.TrimEnd, nameof(TrimEnd));
+            Map((Func<string, string, string, string>)Regex.Replace, nameof(RegexReplace));
         }
-        private static void Map(string name, Type[] arguments, string replacement)
-        { Calls.Add(typeof(string).GetMethod(name, arguments) ?? throw new MissingMethodException("String." + name), AccessTools.Method(typeof(ClaimsDisplayOverlay), replacement)); }
+        private static void Map(Delegate original, string replacement)
+        { Calls.Add(original.Method, AccessTools.Method(typeof(ClaimsDisplayOverlay), replacement)); }
 
-        private static void SetupTraits(Assembly assembly)
+        private static void SetupTraits()
         {
-            var definition = assembly.GetType("Yexiaoyang.InteriorExpansion.SoldierTraitDef", true);
-            _hoverMessage = Field(assembly.GetType("Yexiaoyang.InteriorExpansion.SoldierTraitHover", true), "Message");
-            var name = definition.GetProperty("Name").GetGetMethod();
-            var description = definition.GetProperty("Description").GetGetMethod();
-            var effect = definition.GetProperty("Effect").GetGetMethod();
-            _traitName = InstanceGetter(name); _traitDescription = InstanceGetter(description); _traitEffect = InstanceGetter(effect);
-            Calls.Add(name, AccessTools.Method(typeof(ClaimsDisplayOverlay), nameof(TraitNameSource)));
-            Calls.Add(description, AccessTools.Method(typeof(ClaimsDisplayOverlay), nameof(TraitDescriptionSource)));
-            Calls.Add(effect, AccessTools.Method(typeof(ClaimsDisplayOverlay), nameof(TraitEffectSource)));
-            var method = assembly.GetType("Yexiaoyang.InteriorExpansion.SoldierTraitText", true).GetMethod("For", All);
-            var soldier = Expression.Parameter(typeof(object), "soldier"); var text = Expression.Parameter(typeof(string), "text");
-            _traitFor = Expression.Lambda<Func<object, string, string>>(
-                Expression.Call(method, Expression.Convert(soldier, method.GetParameters()[0].ParameterType), text), soldier, text).Compile();
-        }
-        private static Func<object, string> InstanceGetter(MethodInfo method)
-        {
-            var value = Expression.Parameter(typeof(object), "value");
-            return Expression.Lambda<Func<object, string>>(Expression.Call(Expression.Convert(value, method.DeclaringType), method), value).Compile();
+            const string definition = "Yexiaoyang.InteriorExpansion.SoldierTraitDef";
+            _traitName = value => ModReflect.Get<string>(value, "Name");
+            _traitDescription = value => ModReflect.Get<string>(value, "Description");
+            _traitEffect = value => ModReflect.Get<string>(value, "Effect");
+            Calls.Add((MethodInfo)ModReflect.Target(definition, "get_Name", Type.EmptyTypes), AccessTools.Method(typeof(ClaimsDisplayOverlay), nameof(TraitNameSource)));
+            Calls.Add((MethodInfo)ModReflect.Target(definition, "get_Description", Type.EmptyTypes), AccessTools.Method(typeof(ClaimsDisplayOverlay), nameof(TraitDescriptionSource)));
+            Calls.Add((MethodInfo)ModReflect.Target(definition, "get_Effect", Type.EmptyTypes), AccessTools.Method(typeof(ClaimsDisplayOverlay), nameof(TraitEffectSource)));
+            _traitText = ModReflect.FindType("Yexiaoyang.InteriorExpansion.SoldierTraitText");
+            _traitFor = (soldier, text) => (string)ModReflect.CallStatic(_traitText, "For", soldier, text);
         }
         private static string TraitNameSource(object definition) => TraitSource(definition, _traitName);
         private static string TraitDescriptionSource(object definition) => TraitSource(definition, _traitDescription);
@@ -573,22 +553,22 @@ namespace ProbablyStolenKo
         }
         private static void StoreHover(object hover, string source)
         {
-            _hoverMessage.SetValue(hover, source);
+            ModReflect.Set(hover, "Message", source);
             var projection = Find(source);
             if (projection != null) Hovers.Add(new HoverCache { Hover = new WeakReference<object>(hover), Source = source, Projection = projection });
         }
         private static void RestoreHoverCaches()
         {
             foreach (var cache in Hovers)
-                if (cache.Hover.TryGetTarget(out var hover) && ReferenceEquals(_hoverMessage.GetValue(hover), cache.Source))
-                    _hoverMessage.SetValue(hover, cache.Projection.Read());
+                if (cache.Hover.TryGetTarget(out var hover) && ReferenceEquals(ModReflect.Get(hover, "Message"), cache.Source))
+                    ModReflect.Set(hover, "Message", cache.Projection.Read());
         }
 
         // Only the FINAL four String.Replace calls in For consume pronoun markers. The two
         // preceding regex paths and their matching/control operands remain byte-for-byte original.
         private static IEnumerable<CodeInstruction> TraitMarkers(IEnumerable<CodeInstruction> instructions)
         {
-            var replace = typeof(string).GetMethod("Replace", new[] { typeof(string), typeof(string) }); int count = 0;
+            var replace = ((Func<string, string, string>)string.Empty.Replace).Method; int count = 0;
             foreach (var instruction in instructions)
             {
                 if (instruction.Calls(replace)) { count++; instruction.opcode = OpCodes.Call; instruction.operand = AccessTools.Method(typeof(ClaimsDisplayOverlay), nameof(ReplaceMarker)); }
@@ -676,12 +656,11 @@ namespace ProbablyStolenKo
         }
         private static void Clear()
         {
-            _loaded = null; _name = null; _text = null; _document = _soldiers = null; _nameGetter = null;
-            _soldierId = _identity = _chinese = _english = _custom = _fighterName = _fighterId = _fighterPlayer = null;
-            _writerField = _showedEvent = _startedEvent = _disappearedEvent = null; _isShowing = null;
+            _loaded = null; _name = null; _text = null; _service = _traitText = null; TraitConstructors.Clear(); _nameGetter = null;
+            _isShowing = null;
             _setCompletedText = null;
             _traitName = _traitDescription = _traitEffect = null; _traitFor = null; _renderingTrait = false;
-            _hoverMessage = null; Hovers.Clear();
+            Hovers.Clear();
             _writerProjection = null; _writerDialogue = null; _writerRaw = _writerLast = null; _pendingWriter = false;
             Names = new ConditionalWeakTable<object, NameProof>(); Sources = new ConditionalWeakTable<string, Projection>();
             Visuals.Clear(); Calls.Clear(); NameReaders.Clear(); _locale = null; _writing = _restoring = false; _nextPruneFrame = 0;

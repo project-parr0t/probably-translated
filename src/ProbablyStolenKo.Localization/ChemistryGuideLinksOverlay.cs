@@ -1,5 +1,4 @@
 using System;
-using System.Reflection;
 using System.Text.RegularExpressions;
 using HarmonyLib;
 
@@ -14,7 +13,7 @@ namespace ProbablyStolenKo
         private Func<bool> _registered;
         private bool _attemptedRefresh, _refreshSucceeded;
         private string _attemptedLocale;
-        private static FieldInfo _chapter, _lineKey, _section, _patterns;
+        private static Type _linkTarget;
         private static Rule[] _rules;
         private static bool _reportedMismatch;
 
@@ -23,31 +22,20 @@ namespace ProbablyStolenKo
             if (_harmony != null) return;
             if (loaded == null || loaded.Manifest == null || loaded.Manifest.ID != TargetModId || loaded.Assembly == null)
                 throw new ArgumentException("Chemistry guide overlay requires its owning mod.", nameof(loaded));
-            var guide = loaded.Assembly.GetType("GuideBook", true);
-            var target = guide.GetNestedType("LinkTarget", BindingFlags.Public | BindingFlags.NonPublic);
-            // Current IL calls Object::.ctor and stores with stelem.ref: LinkTarget is a class.
-            if (target == null || !target.IsClass || guide.Assembly.GetName().Name != "VanillaChemExt")
+            var guide = ModReflect.FindType("GuideBook");
+            var target = ModReflect.FindType("GuideBook+LinkTarget");
+            if (target == null || !target.IsClass || guide == null || guide.Assembly != loaded.Assembly)
                 throw new InvalidOperationException("Unsupported chemistry guide target type.");
-            var method = guide.GetMethod("LinkTable", BindingFlags.Static | BindingFlags.NonPublic | BindingFlags.Public,
-                null, Type.EmptyTypes, null);
-            if (method == null || method.ReturnType != target.MakeArrayType())
+            var method = (System.Reflection.MethodInfo)ModReflect.Target(guide, "LinkTable", Type.EmptyTypes);
+            if (method.ReturnType != target.MakeArrayType())
                 throw new MissingMethodException("Expected static GuideBook.LinkTable(): LinkTarget[].");
             var harmony = new Harmony("probably-stolen-ko-localization.chemistry-guide-links");
             try
             {
-                _chapter = Field(target, "Chapter", typeof(string));
-                _lineKey = Field(target, "LineKey", typeof(string));
-                _section = Field(target, "Section", typeof(int));
-                _patterns = Field(target, "Patterns", typeof(string[]));
+                _linkTarget = target;
                 _rules = CreateRules();
-                var register = guide.GetMethod("Register", BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic,
-                    null, Type.EmptyTypes, null);
-                var content = loaded.Assembly.GetType("Content", true);
-                var registered = content.GetProperty("Registered", BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic)?.GetGetMethod(true);
-                if (register == null || register.ReturnType != typeof(void) || registered == null || registered.ReturnType != typeof(bool))
-                    throw new InvalidOperationException("Unsupported chemistry registration contract.");
-                _register = (Action)Delegate.CreateDelegate(typeof(Action), register);
-                _registered = (Func<bool>)Delegate.CreateDelegate(typeof(Func<bool>), registered);
+                _register = ModReflect.StaticMethod<Action>(guide, "Register");
+                _registered = ModReflect.StaticMethod<Func<bool>>(ModReflect.FindType("Content"), "get_Registered");
                 _owner = loaded;
                 harmony.Patch(method, postfix: new HarmonyMethod(typeof(ChemistryGuideLinksOverlay), nameof(AfterLinkTable)));
                 _harmony = harmony;
@@ -122,20 +110,11 @@ namespace ProbablyStolenKo
 
         private static void Clear()
         {
-            _chapter = _lineKey = _section = _patterns = null;
+            _linkTarget = null;
             _rules = null;
             _reportedMismatch = false;
         }
 
-        private static FieldInfo Field(Type type, string name, Type valueType)
-        {
-            var field = type.GetField(name, BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
-            // Current native constructor initializes all four readonly instance fields.
-            // Mono permits replacing Patterns via reflection; identity fields remain read-only here.
-            if (field == null || field.FieldType != valueType || !field.IsAssembly || !field.IsInitOnly)
-                throw new MissingFieldException(type.FullName, name);
-            return field;
-        }
 
         // Runs before AddLinks compiles Patterns. Never touch pages, Regexes, IDs or existing markup.
         private static void AfterLinkTable(object __result)
@@ -151,16 +130,16 @@ namespace ProbablyStolenKo
             {
                 var rule = _rules[i];
                 var entry = table.GetValue(i);
-                var patterns = entry == null ? null : _patterns.GetValue(entry) as string[];
-                if (entry == null || (string)_chapter.GetValue(entry) != rule.Chapter ||
-                    (string)_lineKey.GetValue(entry) != rule.Line || (int)_section.GetValue(entry) != rule.Section ||
+                var patterns = entry == null ? null : ModReflect.Get<string[]>(entry, "Patterns");
+                if (entry == null || ModReflect.Get<string>(entry, "Chapter") != rule.Chapter ||
+                    ModReflect.Get<string>(entry, "LineKey") != rule.Line || ModReflect.Get<int>(entry, "Section") != rule.Section ||
                     !rule.Accepts(patterns))
                 {
                     ReportMismatch();
                     continue;
                 }
                 if (patterns.Length == rule.Original.Length + 1) continue;
-                _patterns.SetValue(entry, rule.Augmented);
+                table.SetValue(ModReflect.New(_linkTarget, rule.Chapter, rule.Line, rule.Section, rule.Augmented), i);
             }
         }
 
