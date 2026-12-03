@@ -1,11 +1,11 @@
 {
   "artifacts": {
-    "CONTINUATION.md": "07e7571da1e182b7b9f2b2c3309f2b1fdc7796be025618b23503a9d59dce1730",
+    "CONTINUATION.md": "d0b4eb2a4f3e024c04cc653fed911bc4603c752b90c18c245ccf376e0dae50e1",
     "KOREAN-LOCALIZATION.md": "c5e22ce2d41773f22ff1d6d610c2be2b09c25d01abe8dca651bb752625e341ce",
     "ProbablyStolenKo.Localization.dll": "5e2c7e13786ce3c8451312f3f27a7cb546fe2e9a01ec69c42683c4557c5aef7d",
     "README.md": "bbd3ed3916f978d7434e663120b63320c21b9098a3da6445e7e0832d716b720a",
-    "managed-ko-runtime.json": "89fe4792347233a2e3964014bcc10991fcd012aa97493c0d4da1175bac380b9e",
-    "manifest.xml": "498f5ca5300fcf59c5fc83dbea68154af7512ea1bb9176d8a62f1fe8c67b0e77",
+    "managed-ko-runtime.json": "f368e5b2ea9149bebfb6e68846dc536e33c276a67606d1db852d040c8ec1a135",
+    "manifest.xml": "97e34f9376c1e75f3eb87c7c3b49688977b44aa0dce4fa79f513d547326b9f18",
     "parr0t-release-checkpoint.json": "d5a923685968c38aa823cb2c577038a31308d59b9b5ff1857b0d8f45a84fe012",
     "preview.png": "1f08108ba5776a36ad8a65998dad638bf21679f12ab766d796f4c8ccff995d39",
     "src/ProbablyStolenKo.Localization/AquaSenseCompositionOverlay.cs": "f6ea3166c205f599eb357f6ad763e00b866b61a8b6645ae7d2a3d611d2913a35",
@@ -67,8 +67,8 @@
   },
   "local_maintenance": {
     "artifact_sha256": "5e2c7e13786ce3c8451312f3f27a7cb546fe2e9a01ec69c42683c4557c5aef7d",
-    "base_release_commit": "6ff09da8a9f505db8b7e4e9ad53d85190e1dffeb",
-    "base_release_version": "1.0.53",
+    "base_release_commit": "f272b8d7c1ecb49a3fdcc6caa8b48f05d226ae28",
+    "base_release_version": "1.0.54",
     "date": "2026-12-03",
     "game_initialized": false,
     "installed": true,
@@ -174,6 +174,7 @@
       "smokers_images": 0
     },
     "previous_workshop_publication": {
+      "app_id": 4348910,
       "automatic_retry_performed": false,
       "local_test_package_retained": true,
       "locale_readback": "skipped-content-only",
@@ -184,12 +185,14 @@
       "native_processes_shutdown_confirmed": true,
       "native_public_identity_verified": true,
       "published_file_id": 3838981739,
+      "release_commit": "f272b8d7c1ecb49a3fdcc6caa8b48f05d226ae28",
       "steamcmd_upload_committed": true,
-      "verification_limit": "The client-managed copy still differs from the staged package after one successful native download callback. No further request or unverified fallback was attempted.",
+      "verification_limit": "Resumed after user-confirmed login. Public identity verified; one successful content callback still returned the old public snapshot. Native version query reported six public/public snapshots. No repeated download or web verification fallback.",
+      "version": "1.0.54",
       "web_verification_fallback_used": false
     },
-    "published": true,
-    "released_root_dll_unchanged": false,
+    "published": false,
+    "released_root_dll_unchanged": true,
     "review_contract": "localization_review.chemistry_1111_20261203",
     "smokers_localization_policy": {
       "build_and_release_image_entries_removed": true,
@@ -238,12 +241,10 @@
       "tooltip_consumer": "GameItemElement.GetTooltipBasic -> GameItem.GetDisplayName(false)"
     },
     "source_guard_absent_optional": 2,
-    "source_guard_note": "Release-source snapshot: 42 reviewed installed identities and two optional absences. Live-root guard later rejected a newer Perks 0.9.804 binary; its code-only delta and unchanged locale hashes are recorded separately without rebinding the published package.",
-    "source_guard_pending": [
-      "traits_probably_fun"
-    ],
+    "source_guard_note": "42 current installed source identities reviewed. Perks 0.9.804 has a preserved-binary code-only delta with byte-identical EN/ZH/KO catalogs and unchanged translation consumers. It is explicitly rebound only in release 1.0.55.",
+    "source_guard_pending": [],
     "source_guard_verified": 42,
-    "status": "published_native_verification_pending_offline",
+    "status": "release_verified_ready_for_publication",
     "steam_initialized": true,
     "test_install": {
       "dll_sha256": "5e2c7e13786ce3c8451312f3f27a7cb546fe2e9a01ec69c42683c4557c5aef7d",
@@ -254,25 +255,22 @@
       "official_scanner_deprecated_capabilities": 0,
       "official_scanner_hard_flags": 0,
       "official_scanner_pending": 0,
-      "package_digest": "c3a5c4992461e897de1e5e12a3504198184fb8d5a4a199bc3c4a136001871df1",
+      "package_digest": "d50d8664c178cdac4681db76b03a0dcf0fc3823ceb5c8d10b3d9a4c41395de83",
       "smokers_images": 0,
       "staged_files": 169,
-      "version": "1.0.54"
+      "version": "1.0.55"
     },
     "workshop_publication": {
-      "app_id": 4348910,
       "automatic_retry_performed": false,
+      "game_branch_max": "public",
+      "game_branch_min": "public",
       "local_test_package_retained": true,
       "locale_readback": "skipped-content-only",
-      "native_download_requests": 0,
       "native_install_exact_verified": false,
-      "native_processes_shutdown_confirmed": true,
       "native_public_identity_verified": false,
       "published_file_id": 3838981739,
-      "release_commit": "f272b8d7c1ecb49a3fdcc6caa8b48f05d226ae28",
-      "steamcmd_upload_committed": true,
-      "verification_limit": "Steam client is offline or unauthenticated. Native verifier stopped during initialization, before an item query or download; reconnect the expected desktop account before resuming only the outstanding checks.",
-      "version": "1.0.54",
+      "steamcmd_upload_committed": false,
+      "version": "1.0.55",
       "web_verification_fallback_used": false
     }
   },
@@ -669,7 +667,7 @@
   "release": {
     "commit": "f272b8d7c1ecb49a3fdcc6caa8b48f05d226ae28",
     "game_version": "0.46D",
-    "version": "1.0.54"
+    "version": "1.0.55"
   },
   "schema": "probably-translated.continuation/v1",
   "trees": {

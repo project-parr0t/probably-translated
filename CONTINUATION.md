@@ -6,6 +6,12 @@
 
 `parr0t-release-checkpoint.json` retains release ID `local-r30` for SDK compatibility, but its source inventory now includes the directly reviewed 2026-11-18 target identities. The tracked runtime JSON and CSV files remain authoritative for runtime composition; the checkpoint supplies deterministic source/target fingerprints and must be updated together with those payloads rather than used to reconstruct them.
 
+## 1.0.55 public-branch publication repair
+
+The resumed native 1.0.54 query verified the public item, but one successful native download still returned the old 167-path-different installation. The fresh native version query returned only six `public`/`public` snapshots. SteamCMD supports the VDF fields `game_branch_min` and `game_branch_max`; both must be `public` for the supported public game release. The 1.0.55 package changes the release manifest so the branch requirement accompanies an actual content update. Translation values and the compiled default-permission DLL are unchanged. No game branch is switched and no Workshop cache is rewritten manually.
+
+The independently inspected Perks 0.9.804 code-only delta is now eligible for its own new-release source pin; its EN/ZH/KO files and translation consumers are unchanged. Do not rewrite the already published 1.0.54 package or its preserved source snapshot.
+
 ## 1.0.54 chemistry update
 
 Vanilla Chemistry Expansion 1.11.1 changed again after the 1.0.53 package was published. The current DLL is compared with the preserved 1.0.53 source binary, not merely rebound to a new digest. The user explicitly selected `opencodex/gpt-6.1-sol:high` for this additional wave after the previously assigned Astra model was unavailable; no external translation or network content is used.
@@ -353,6 +359,8 @@ python path/to/parr0t/scripts/sync_steam_workshop_metadata.py `
   --approve-item 3838981739 `
   --approve-steam-api-sha256 <reviewed-lowercase-sha256>
 ```
+
+For the current public game release, include `"game_branch_min" "public"` and `"game_branch_max" "public"` in the SteamCMD VDF. Omitting them can leave subscribers on an older branch-specific snapshot despite a successful upload. Use the native supported-version query and exact installed-file comparison as proof; never switch the user's game branch or edit Workshop cache files to force a match. Valve documents the upload-time version requirement in [Steam Workshop Item Versioning](https://partner.steamgames.com/doc/features/workshop/itemversioning).
 
 ### Workshop verification
 
