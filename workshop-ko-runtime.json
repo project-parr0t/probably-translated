@@ -108,7 +108,7 @@
     "vanilla_chem_ext": {
       "workshop_item_id": "3832077837",
       "csv_path": "workshop-overlays/3832077837/Localization/ko.csv",
-      "entry_count": 637
+      "entry_count": 640
     },
     "local.hologram_trade": {
       "workshop_item_id": "3837476079",
@@ -126,5 +126,5 @@
       "entry_count": 1311
     }
   },
-  "entry_count": 21385
+  "entry_count": 21388
 }

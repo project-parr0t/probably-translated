@@ -6,6 +6,16 @@
 
 `parr0t-release-checkpoint.json` retains release ID `local-r30` for SDK compatibility, but its source inventory now includes the directly reviewed 2026-11-18 target identities. The tracked runtime JSON and CSV files remain authoritative for runtime composition; the checkpoint supplies deterministic source/target fingerprints and must be updated together with those payloads rather than used to reconstruct them.
 
+## 1.0.54 chemistry update
+
+Vanilla Chemistry Expansion 1.11.1 changed again after the 1.0.53 package was published. The current DLL is compared with the preserved 1.0.53 source binary, not merely rebound to a new digest. The user explicitly selected `opencodex/gpt-6.1-sol:high` for this additional wave after the previously assigned Astra model was unavailable; no external translation or network content is used.
+
+The Korean CSV adds the seed-stock feature label and HPLC methanol-consumption setting/help, and updates the seed-stock sale restriction and the single-use cryovial appendix. The adjacent cultivation instruction is corrected against the actual empty-vial cleanup path because both native catalogs still claim the empty vial remains. The HPLC settings category uses the existing display-only replacement mechanism, preserving cached registration, configuration keys and category-derived element IDs. Existing chemistry routes remain unchanged.
+
+Both actual Harmony libraries pass 1,941 assertions each, including 1,920 calls through the unchanged `IaText.Get -> ModHelper.GetLocalized` lookup/formatting path across Korean/English/Korean, the actual relocated settings label/help callbacks, fallback and external-edit-preserving restoration. Only locale selection/identity and mod registration are fixtures; the HPLC heading is checked at the display projection boundary, not through a rendered UI. The exact 169-file 1.0.54 package passes the current game's official offline scanner with zero capabilities, hard flags, pending or deprecated findings under both Harmony libraries. The current read-only source guard verifies 42 installed identities and two optional absences; Workshop coverage reports zero missing keys. Generated bindings remain 1,850 routes, 1,072 static bindings and zero unsupported routes. No game launch, full Unity activation or visual/page-width proof is claimed.
+
+The preceding 1.0.53 upload committed successfully and its public item identity was verified through the native Steam client. Its client-managed installation still differed at 167 paths after one successful native download callback. That result is not an exact-install proof; the exact local test package was retained and no automatic retry or web fallback was used.
+
 ## 1.0.52 default-permission repair
 
 The 1.0.52 release retains the user-tested default-permission DLL. It removes direct external member reflection, runtime-generated getters and compiled expression adapters from the added display overlays. It uses statically typed public APIs and the game's restricted `ModReflect` APIs instead. Upper Levels paper assets are read through folder-scoped `ModHelper` methods; no raw filesystem capability is requested. Native localization formatting is projected at game-owned call sites rather than by patching the restricted Unity localization formatter.

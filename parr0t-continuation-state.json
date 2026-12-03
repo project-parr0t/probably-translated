@@ -1,12 +1,12 @@
 {
   "artifacts": {
-    "CONTINUATION.md": "cd547448bdc143e60c02508838272d5a1f64f0b98e7cd3ad5a8eb469028da493",
-    "KOREAN-LOCALIZATION.md": "8e1ddfb09f4b32449668ab0f6f7e9bb67612e841c2a82238219201f72dfe6020",
-    "ProbablyStolenKo.Localization.dll": "d97afd5e2f2efd92575b5fcad9262db201b55e5a01e19969184fef310351ed66",
+    "CONTINUATION.md": "fb3eaa14fb48b60c7d269c8ee2cbc54559bfd2af416334f63219c33e8193238b",
+    "KOREAN-LOCALIZATION.md": "c5e22ce2d41773f22ff1d6d610c2be2b09c25d01abe8dca651bb752625e341ce",
+    "ProbablyStolenKo.Localization.dll": "5e2c7e13786ce3c8451312f3f27a7cb546fe2e9a01ec69c42683c4557c5aef7d",
     "README.md": "bbd3ed3916f978d7434e663120b63320c21b9098a3da6445e7e0832d716b720a",
-    "managed-ko-runtime.json": "e00ca703c60b2c6c1f539f11f645877d748fd5812a261923fb6c5afd8ce1a316",
-    "manifest.xml": "f4dd373100128a3120b2fd1dc7ad90fd1b51177ec4d2f0f469068369333413ef",
-    "parr0t-release-checkpoint.json": "0ad32826948229a4a9abc70c11ca2254da5faa8b8da33d32a055fc1a058ee866",
+    "managed-ko-runtime.json": "89fe4792347233a2e3964014bcc10991fcd012aa97493c0d4da1175bac380b9e",
+    "manifest.xml": "498f5ca5300fcf59c5fc83dbea68154af7512ea1bb9176d8a62f1fe8c67b0e77",
+    "parr0t-release-checkpoint.json": "d5a923685968c38aa823cb2c577038a31308d59b9b5ff1857b0d8f45a84fe012",
     "preview.png": "1f08108ba5776a36ad8a65998dad638bf21679f12ab766d796f4c8ccff995d39",
     "src/ProbablyStolenKo.Localization/AquaSenseCompositionOverlay.cs": "f6ea3166c205f599eb357f6ad763e00b866b61a8b6645ae7d2a3d611d2913a35",
     "src/ProbablyStolenKo.Localization/ChemistryGuideLinksOverlay.cs": "1d43494d17650b99a96cfb7fa604839a09bb17cc5aa4ecb7faa38f0ded4d5310",
@@ -22,7 +22,7 @@
     "src/ProbablyStolenKo.Localization/LabelerTextOverlay.cs": "62de6a03cb34e8f7971c97b2afbed02489fc916dbedebfecca2202c40b04f411",
     "src/ProbablyStolenKo.Localization/LiquidScannerOverlay.cs": "4c591cb84ed221d09cc0e5d22139ae116db6c38dc5cc83668b3281cbc75238b6",
     "src/ProbablyStolenKo.Localization/ManagedDisplayOverlay.cs": "16026168bb309d2564fb775b5e25066bc20157aabba88a8a1c2d47c510e15798",
-    "src/ProbablyStolenKo.Localization/ManagedLiteralOverlay.cs": "71a6c40531b53459d79b2883b0e820ce13d9062fb19a3ec4dfea13332ae5d88f",
+    "src/ProbablyStolenKo.Localization/ManagedLiteralOverlay.cs": "69d323490eb01a1f3ab4413607f891e21f706832938ab0bd20117e549deb42ea",
     "src/ProbablyStolenKo.Localization/ManagedPatchLoadingOverlay.cs": "21c614d1a0e7a86195fe3c1caf07d3f268200c4c3d91ca01a3c823d84775b532",
     "src/ProbablyStolenKo.Localization/ManifestOverlay.cs": "0372677197c9e005621fed98903c20edb231d8a14de8e8553b334774a64d1b82",
     "src/ProbablyStolenKo.Localization/ModConfigDisplayOverlay.cs": "64489df53212c4ba132485459e43acd007440bc599a0d8212afd666931b98b00",
@@ -39,14 +39,14 @@
     "src/ProbablyStolenKo.Localization/SpaceCoffeeSceneOverlay.cs": "fa4f8538a6b6aa17c9010c2b7ed3dad9b3ded3caad4bc73937459e42d5394bc6",
     "src/ProbablyStolenKo.Localization/UpperLanguageOverlay.cs": "2c658b93c2fd62b9a1ab69c708647989910b87046e1d697e9450ecb60b554c3c",
     "src/ProbablyStolenKo.Localization/Va11RecipeOverlay.cs": "ee2a076aa8e028e2a39be8028e45288cac96f0c480fdbbee637133d097a62dbf",
-    "src/ProbablyStolenKo.Localization/WorkshopOverlay.cs": "46bb60f71c34f30533a6f153374b1694f6097c763efbaaa996d7c1a4ee508d4a",
+    "src/ProbablyStolenKo.Localization/WorkshopOverlay.cs": "e3aae7202f20ec33debadbd1af3e7fd40c72ddf4028ae70353f2fa2ca2642516",
     "tests/HarmonyCompatibility/HarmonyCompatibility.csproj": "9e4a7148489e03fde3bbf7d5469711c59474997325a4ebd95f1ec216418efc51",
     "tests/HarmonyCompatibility/Program.cs": "49088634a8a47f7873bbba1616dea42397393a0a6ed158015c5b3ea35565fd62",
     "tests/HarmonyCompatibility/run.py": "45d005983ccdb78d2824bf131b39fc684c434cfac45b17335ff12893220fce72",
     "tests/SmokersStartup/Program.cs": "ce0ce97f7a77b741174dbaba16854838978c98248d8d3edca9bf28327a16238f",
     "tests/SmokersStartup/SmokersStartup.csproj": "76f3e1c135f23669e7eb8af9ad894a194cd0461b409dbfd21d30750dd25e8ec5",
     "tools/Release-TestGate.ps1": "18408720a95323b4ef95d992e9d318f4ea09d4801f303d25d881e6307cb53af2",
-    "workshop-ko-runtime.json": "9ce691fcdf80290b85aadacbadedc30b7e321f981745da10d6f4364eb8ce5b2b",
+    "workshop-ko-runtime.json": "b17483a6eae6274b8a791ac7a60a1db45ebaf7187ce5b779b2b02555b947d81d",
     "workshop/description.bbcode.txt": "366810c4c2635a2ec8644f484be3aa3fea323eeb09466027d145127b012e009e"
   },
   "contracts": {
@@ -55,9 +55,9 @@
     "generated_routes": 1850,
     "generated_static_patches": 1072,
     "generated_unsupported": 0,
-    "managed_entries": 32996,
+    "managed_entries": 32997,
     "managed_targets": 44,
-    "workshop_entries": 21385,
+    "workshop_entries": 21388,
     "workshop_mods": 22
   },
   "dependencies": {
@@ -66,9 +66,9 @@
     "mono_cecil_version": "0.11.6"
   },
   "local_maintenance": {
-    "artifact_sha256": "d97afd5e2f2efd92575b5fcad9262db201b55e5a01e19969184fef310351ed66",
-    "base_release_commit": "239366e2ab4f367fe6fd027dadf1f33e9b8db775",
-    "base_release_version": "1.0.52",
+    "artifact_sha256": "5e2c7e13786ce3c8451312f3f27a7cb546fe2e9a01ec69c42683c4557c5aef7d",
+    "base_release_commit": "6ff09da8a9f505db8b7e4e9ad53d85190e1dffeb",
+    "base_release_version": "1.0.53",
     "date": "2026-12-03",
     "game_initialized": false,
     "installed": true,
@@ -157,9 +157,24 @@
       "package_digest": "4756fbb6c21ef85e9bd52b36236b9edb91df47ae9385090ad3373fcac648475f",
       "smokers_images": 0
     },
+    "previous_workshop_publication": {
+      "automatic_retry_performed": false,
+      "local_test_package_retained": true,
+      "locale_readback": "skipped-content-only",
+      "native_download_callback_success": true,
+      "native_download_requests": 1,
+      "native_install_differing_paths": 167,
+      "native_install_exact_verified": false,
+      "native_processes_shutdown_confirmed": true,
+      "native_public_identity_verified": true,
+      "published_file_id": 3838981739,
+      "steamcmd_upload_committed": true,
+      "verification_limit": "The client-managed copy still differs from the staged package after one successful native download callback. No further request or unverified fallback was attempted.",
+      "web_verification_fallback_used": false
+    },
     "published": false,
     "released_root_dll_unchanged": false,
-    "review_contract": "localization_review.current_dll_pass_20261203",
+    "review_contract": "localization_review.chemistry_1111_20261203",
     "smokers_localization_policy": {
       "build_and_release_image_entries_removed": true,
       "deleted_image_names": [
@@ -207,13 +222,13 @@
       "tooltip_consumer": "GameItemElement.GetTooltipBasic -> GameItem.GetDisplayName(false)"
     },
     "source_guard_absent_optional": 2,
-    "source_guard_note": "Upper Levels 0.9.34.2 has an explicit preserved-binary delta and complete current native-key/route review. Other bound identities retain their existing evidence; the 303 unapproved decisions belong to the earlier corpus pass, not this complete Upper Levels pass.",
+    "source_guard_note": "Current chemistry 1.11.1 and Upper Levels 0.9.34.2 have preserved-binary source/location deltas. Prior corpus context-required decisions remain unapproved; this chemistry delta has no unresolved decision.",
     "source_guard_pending": [],
     "source_guard_verified": 42,
     "status": "release_verified_ready_for_publication",
-    "steam_initialized": false,
+    "steam_initialized": true,
     "test_install": {
-      "dll_sha256": "d97afd5e2f2efd92575b5fcad9262db201b55e5a01e19969184fef310351ed66",
+      "dll_sha256": "5e2c7e13786ce3c8451312f3f27a7cb546fe2e9a01ec69c42683c4557c5aef7d",
       "exact_package_verified": true,
       "game_relative_path": "Mods/ProbablyTranslated-Test",
       "game_started_by_assistant": false,
@@ -221,10 +236,10 @@
       "official_scanner_deprecated_capabilities": 0,
       "official_scanner_hard_flags": 0,
       "official_scanner_pending": 0,
-      "package_digest": "2603dbb658956c8d8b0f990efdabd3816ef1fa630d58b8b8ffa38f9061af7661",
+      "package_digest": "c3a5c4992461e897de1e5e12a3504198184fb8d5a4a199bc3c4a136001871df1",
       "smokers_images": 0,
       "staged_files": 169,
-      "version": "1.0.53"
+      "version": "1.0.54"
     }
   },
   "localization_review": {
@@ -241,6 +256,34 @@
         "reviewed_metadata_and_non_runtime_artwork_identities": 5,
         "runtime_routes": 0
       }
+    },
+    "chemistry_1111_20261203": {
+      "baseline_sha256": "7a980d41d6481c93c207a4b15c44ce38b664a5f3cc7fa82e818b0dcdd665c670",
+      "binary_location_deltas": 36,
+      "binary_review_sha256": "97af929281f0cb3bd0984cc7f14edf0c6b7d61fc50e1299b646222f3d80d933d",
+      "binary_source_count_deltas": 10,
+      "consumer_assertions_per_harmony": 1941,
+      "csv_added": 3,
+      "csv_changed": 3,
+      "display_added": 1,
+      "external_translation_tools_used": false,
+      "harmony_environments": [
+        "2.4.2.0",
+        "2.9.0.0"
+      ],
+      "header_projection_boundary_only": true,
+      "in_game_visual_verified": false,
+      "local_bound_sources_only": true,
+      "locale_selection_and_identity_fixture": true,
+      "model": "opencodex/gpt-6.1-sol:high",
+      "native_lookup_calls_per_harmony": 1920,
+      "native_lookup_unmodified": true,
+      "semantic_review_sha256": "0c8c5961242fe3f15e2caa0bbc0180a0f09d933cbd15cd61abc2746f7612acb5",
+      "semantic_supplement_sha256": "a8e351cdeb6da5d1a4aacee1f25ffd2f54bce9ccdaf03e15f8786a1ab7c6321c",
+      "source_conflict": "meat_notes_5 EN/ZH retain an empty cryovial; current HarvestMeat -> RemoveIfEmpty and the updated appendix establish single-use cleanup.",
+      "source_sha256": "656af3bf6ee02709f57efe9ae8b57fd466f75a0c56b1a8b6baf7c86add6ae089",
+      "source_version": "1.11.1",
+      "unresolved": 0
     },
     "current_dll_pass_20261202": {
       "external_translation_tools_used": false,
@@ -586,13 +629,13 @@
     "branch": "sdk-unity-2021.3",
     "checkpoint_release_id": "local-r30",
     "checkpoint_scope": "Release 1.0.53 integrates the preceding full-text review and the complete current Upper Levels 0.9.34.2 native-key, binary-delta, route and book-source review. Runtime payloads and regenerated bindings define active coverage. The earlier corpus pass's 303 context-required decisions are not blanket-approved; the current Upper Levels pass has no unresolved decision.",
-    "checkpoint_target_count": 42501,
+    "checkpoint_target_count": 42505,
     "commit": "5cc62680c02156b8487de6b306714b0064a260b4"
   },
   "release": {
-    "commit": "239366e2ab4f367fe6fd027dadf1f33e9b8db775",
+    "commit": "6ff09da8a9f505db8b7e4e9ad53d85190e1dffeb",
     "game_version": "0.46D",
-    "version": "1.0.53"
+    "version": "1.0.54"
   },
   "schema": "probably-translated.continuation/v1",
   "trees": {
@@ -614,7 +657,7 @@
     },
     "workshop-overlays": {
       "files": 22,
-      "sha256": "d040aef260cefb54b26222e946455cf117f345971123df6eb87da34053c8dbf1"
+      "sha256": "f4d5173d61e350cd175dd3cda13d523cab12bf94c12334255c0d06a135a06274"
     }
   }
 }

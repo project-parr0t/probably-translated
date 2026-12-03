@@ -88,7 +88,7 @@ namespace ProbablyStolenKo
     internal sealed class ManagedLiteralCatalog
     {
         private const string ExpectedFingerprint = "f0e2d9122014e1e523329411c863c182753b9e9e5c588189699f8bda7e921ea7";
-        private const int ExpectedEntries = 32996;
+        private const int ExpectedEntries = 32997;
         private static readonly IReadOnlyDictionary<string, string> ExpectedWorkshopItems =
             new Dictionary<string, string>(StringComparer.Ordinal)
             {

@@ -1,9 +1,53 @@
 {
   "context": {
-    "fingerprint": "301e569594400bff292c788839f0cecfe2aa161407016f70c0e4a1310f514811",
+    "fingerprint": "03a13e1a17046c2ae33ff5c91067afea1e3501900141654ebed34a154e0b114e",
     "review_policy_fingerprint": "56496e2f3963bdf9e0cbc315495f51dc2bf900a1391ac32d64bc7ba267e68271"
   },
   "entries": [
+    {
+      "dependencies": [],
+      "dependency_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "id": "managed:3832077837:display:8279376c223334bcb85ebbe1fcd4873cee119e319ff3cbbcccccb76e3bf97079",
+      "location_fingerprint": "7c6d4212300379dc5cc7ef6c2f57382a5ad1ba828f26a851c773b34820afa708",
+      "review_fingerprint": "97af929281f0cb3bd0984cc7f14edf0c6b7d61fc50e1299b646222f3d80d933d",
+      "source_sha256": "8279376c223334bcb85ebbe1fcd4873cee119e319ff3cbbcccccb76e3bf97079",
+      "status": "reviewed",
+      "target": "고성능 액체 크로마토그래프(HPLC)",
+      "target_sha256": "1b1d1af5bd217873797082288046af15fa50b7a657145fb47932a3c7143fad9d"
+    },
+    {
+      "dependencies": [],
+      "dependency_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "id": "workshop:3832077837:strain_seed_feature",
+      "location_fingerprint": "f7aad460f92d1d950d97da75d3b9d2f3237ea01bf9dd21366c0624a2189e8193",
+      "review_fingerprint": "0c8c5961242fe3f15e2caa0bbc0180a0f09d933cbd15cd61abc2746f7612acb5",
+      "source_sha256": "a23fedd686a7ff513284141571083566fc145f13b08b49b67ba9e601571fdc5b",
+      "status": "reviewed",
+      "target": "종균",
+      "target_sha256": "b6d311a9eed7102e8d9181b273ef0e492d93d42d165bac29f2b293cd197f4bc1"
+    },
+    {
+      "dependencies": [],
+      "dependency_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "id": "workshop:3832077837:setting_hplc_methanol",
+      "location_fingerprint": "032fcaca305793ef2275690955504ffd210ccdd0e593eac7679f18614ddd8dee",
+      "review_fingerprint": "0c8c5961242fe3f15e2caa0bbc0180a0f09d933cbd15cd61abc2746f7612acb5",
+      "source_sha256": "f4a41954a67378c7aac03f8c4a740b8c80779d4cae19d24cf78a8617a3bcca30",
+      "status": "reviewed",
+      "target": "HPLC 메탄올 소모량 (%)",
+      "target_sha256": "b35ff7f1178b8cf60559cf5480735cc28d242ca3abee7b3ed70db6eb3ad25020"
+    },
+    {
+      "dependencies": [],
+      "dependency_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "id": "workshop:3832077837:setting_hplc_methanol_tooltip",
+      "location_fingerprint": "013a05487cfa5f40b8fa1071e982342bd52edaf77504d2f0b7ef595eb4adfd45",
+      "review_fingerprint": "0c8c5961242fe3f15e2caa0bbc0180a0f09d933cbd15cd61abc2746f7612acb5",
+      "source_sha256": "ea0d0a2351d36b34eb295b0774254a4e6bfdae0ddd857d08a32cc508a2a7c4e6",
+      "status": "reviewed",
+      "target": "HPLC가 용질을 분리할 때 소모하는 메탄올의 양입니다. 기본값은 100이며, 이때 용질 1 mL마다 메탄올을 0.02 x (50 + 시료 내 최고 극성) mL만큼, 즉 약 1~3 mL 소모합니다. 200은 기본 소모량의 두 배, 50은 절반이며, 0은 소모하지 않습니다(이동상에는 여전히 순도 99% 이상의 메탄올이 필요합니다).",
+      "target_sha256": "9406eb0b089e7f940e211b583fe498dd75e5d70adabfaed1f46c2ef76f629a20"
+    },
     {
       "dependencies": [],
       "dependency_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
@@ -323552,22 +323596,22 @@
       "dependency_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "id": "workshop:3832077837:meat_notes_5",
       "location_fingerprint": "ce0b26707e41799cdbc98375db6cb96c771a7a6ec1559f45d5e974a79e9b66e6",
-      "review_fingerprint": "56496e2f3963bdf9e0cbc315495f51dc2bf900a1391ac32d64bc7ba267e68271",
+      "review_fingerprint": "a8e351cdeb6da5d1a4aacee1f25ffd2f54bce9ccdaf03e15f8786a1ab7c6321c",
       "source_sha256": "11d82ce0643880e2ac9f2a32e135b52097a972c351363211e0906e1dee88d284",
       "status": "reviewed",
-      "target": "[[section:5단계: 배양]]\\n[[image:vanilla_chem_ext:icon_fermenter_meat|w=24|h=24|gap=6|float=left]]\\n- 발효기의 균주 슬롯에 동결 보존 바이알을 넣습니다\\n- 발효기에 에너지 셀이 있고 급여기에 충분한 열량의 먹이가 있는지 확인합니다\\n- 한 번 배양하는 데 이틀 밤이 걸리며 세포 현탁액 5 mL마다 배양육 한 조각이 자랍니다\\n- 한 조각당 먹이 1500 kcal가 필요합니다\\n- 세포 현탁액은 소모되고 빈 동결 보존 바이알은 균주 슬롯에 남습니다\\n[[gap:4]]\\n[[text:팁: 여러 동결 보존 바이알의 내용물을 하나에 모아 가득 채우면(25 mL) 한 번에 5조각을 기를 수 있습니다|color=#3D823F|align=center]]",
-      "target_sha256": "24da1bc4be46ceaef1cea3b2c588721c05d9b69355c464999991a0fc282cbcfa"
+      "target": "[[section:5단계: 배양]]\\n[[image:vanilla_chem_ext:icon_fermenter_meat|w=24|h=24|gap=6|float=left]]\\n- 발효기의 균주 슬롯에 동결 보존 바이알을 넣습니다\\n- 발효기에 에너지 셀이 있고 급여기에 충분한 열량의 먹이가 있는지 확인합니다\\n- 한 번 배양하는 데 이틀 밤이 걸리며 세포 현탁액 5 mL마다 배양육 한 조각이 자랍니다\\n- 한 조각당 먹이 1500 kcal가 필요합니다\\n- 세포 현탁액은 소모되며, 동결 보존 바이알은 내용물을 다 쓰면 사라집니다\\n[[gap:4]]\\n[[text:팁: 여러 동결 보존 바이알의 내용물을 하나에 모아 가득 채우면(25 mL) 한 번에 5조각을 기를 수 있습니다|color=#3D823F|align=center]]",
+      "target_sha256": "0556108c5e7fbe20d98690f89d5b40130215b9eb1b456c4a4c12d683282a52ac"
     },
     {
       "dependencies": [],
       "dependency_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "id": "workshop:3832077837:meat_notes_6",
       "location_fingerprint": "252e18e3170565cf0ec88e1aa37fa65dc88a89510a1e82a6a372cf35f48388ea",
-      "review_fingerprint": "60a0431c4eea613005cd7b3c91a46aa1bcacc8537ea13cdf65cfcfcd60c4e275",
-      "source_sha256": "9f7eaee968da4dca3a42e8c3900fa0a8512bf6784d01ecb1886b6a270fa4dd80",
+      "review_fingerprint": "0c8c5961242fe3f15e2caa0bbc0180a0f09d933cbd15cd61abc2746f7612acb5",
+      "source_sha256": "9e9ca1d68ec3d595ed7c09c7d98398366b2836dd24b628513a5a8e507d6e2ed1",
       "status": "reviewed",
-      "target": "[[section:부록: 동결 보존 바이알]]\\n[[image:vanilla_chem_ext:icon_meat_cells|w=24|h=24|gap=6|float=left]]\\n- 동결 보존 바이알의 용량은 25 mL이며 세포 현탁액만 담을 수 있습니다\\n- 동결 보존 바이알을 다른 바이알에 끌어다 놓으면 내용물을 한데 모을 수 있습니다\\n- 빈 동결 보존 바이알은 보관했다가 다시 사용하세요\\n[[section:부록: 완제품]]\\n[[image:vanilla_chem_ext:icon_artificial_meat|w=24|h=24|gap=6|float=left]]\\n- 배양육은 기본 게임의 생고기와 가치 및 태그가 같으므로 생고기처럼 팔거나 먹을 수 있습니다",
-      "target_sha256": "801699276c1665040263d57fdaee364236a0e0a31ffaf3750e4cbfe34e304a4d"
+      "target": "[[section:부록: 동결 보존 바이알]]\\n[[image:vanilla_chem_ext:icon_meat_cells|w=24|h=24|gap=6|float=left]]\\n- 동결 보존 바이알의 용량은 25 mL이며 세포 현탁액만 담을 수 있습니다\\n- 동결 보존 바이알을 다른 바이알에 끌어다 놓으면 내용물을 한데 모을 수 있습니다\\n- 동결 보존 바이알은 일회용이며, 내용물을 모두 따르거나 발효기에서 다 쓰면 사라집니다\\n[[section:부록: 완제품]]\\n[[image:vanilla_chem_ext:icon_artificial_meat|w=24|h=24|gap=6|float=left]]\\n- 배양육은 기본 게임의 생고기와 가치 및 태그가 같으므로 생고기처럼 팔거나 먹을 수 있습니다",
+      "target_sha256": "05e3ee20c7a2bfcd8bcd5b063591bbe4a50922da7459cbed3f5a75b277265a53"
     },
     {
       "dependencies": [],
@@ -325851,11 +325895,11 @@
       "dependency_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "id": "workshop:3832077837:strain_tooltip_seed",
       "location_fingerprint": "75ca5eac77bc3d66652c7efe8ba93c2e9ed6839884b00afc61e4708ecaf772c8",
-      "review_fingerprint": "331e1af8fd54f99dcc7db28a1d055b1cb5af5e2b4591db49d3a17d4b1391810b",
-      "source_sha256": "343e4cd5aa06cc38a52964d8b8dcd76030681853a633e5ab908f79a08b72afa5",
+      "review_fingerprint": "0c8c5961242fe3f15e2caa0bbc0180a0f09d933cbd15cd61abc2746f7612acb5",
+      "source_sha256": "0c30345fe572e596d21c32ce886e54722b4a65dd005626220799e3b6c12c6a07",
       "status": "reviewed",
-      "target": "종균: 블렌더로 갈면 단백질만 나옴",
-      "target_sha256": "79660ae7d88f24cb6c890c5324e9b01a1e5ef59d8ca7c570a5fdb09fe33854aa"
+      "target": "종균: 블렌더로 갈면 단백질만 나옴, 판매 불가",
+      "target_sha256": "0de481808014b3eaa60e067e1ce70381015ff8a6898c590404460e44af2ce871"
     },
     {
       "dependencies": [],
@@ -467947,8 +467991,8 @@
     "commit": "5cc62680c02156b8487de6b306714b0064a260b4"
   },
   "source_inventory": {
-    "fingerprint": "23323caa03acfb2578472dbe3069f09f253166bca468f710bb90143b040f94ce",
+    "fingerprint": "4ff676e4188a5d7fac5b3c3c8d436669f0ad335aa1223a4b4ca418bb09fe1e77",
     "method": "direct-reviewed-workshop-and-managed-runtime-inventory",
-    "target_count": 42501
+    "target_count": 42505
   }
 }
