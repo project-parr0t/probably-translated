@@ -1,5 +1,5 @@
 radius,전방 조사 범위(칸)
-radius_tip,전방은 기존 아이콘의 아래쪽 방향을 기준으로 합니다. 기본 범위는 3칸입니다. 진입하거나 액체가 추가되면 조사를 시작합니다.
+radius_tip,전방은 원래 아이콘의 아래쪽 방향이며 램프와 함께 회전합니다. 기본 범위는 3칸입니다. 물 용기가 범위에 들어오거나 용기 안의 액체량이 늘어나면 조사를 시작합니다.
 range,자외선 조사 범위 표시
 effects,조사 애니메이션 표시
 manual_effects,수동 자외선 조사 애니메이션 표시
@@ -20,16 +20,16 @@ side_softness_tip,양쪽 측면의 페더 너비를 0부터 1까지 입력하세
 foreground,용기 위에 조명 표시
 foreground_tip,끄면 물건 아래에 표시합니다. 어느 모드에서도 마우스 입력을 막지 않습니다.
 scan_duration,조사 지속 시간(초)
-scan_duration_tip,자동/수동 조사를 포함한 전체 스캔의 지속 시간입니다. 기본값: 0.9초.
+scan_duration_tip,한 번의 전체 조사에 걸리는 시간입니다. 자동 조사와 수동 조사에 공통으로 적용됩니다. 기본값: 0.9초.
 scan_line_width,스캔 선 너비(픽셀)
 scan_line_width_tip,게임 UI 픽셀을 사용하며 UI 배율에 따라 크기가 달라집니다. 기본값: 2픽셀.
 scan_line_opacity,스캔 선 불투명도(%)
 scan_wash_opacity,스캔 광막 불투명도(%)
-dev_title,더 나은 자외선 램프 · 개발자 설정
-dev_hint,변경 사항은 자동 저장됩니다 · Ctrl+Shift+U로 전환 · 제목 표시줄을 끌어 이동
+dev_title,더 나은 UV 램프 · 개발자 설정
+dev_hint,변경 사항은 즉시 적용되고 자동 저장됩니다 · Ctrl+Shift+U로 전환 · 제목 표시줄을 끌어 이동
 dev_reset,기본값으로 초기화
 dev_close,닫기
-settings_title,더 나은 자외선 램프 · 설정
+settings_title,더 나은 UV 램프 · 설정
 settings_reset,기본값으로 초기화
 settings_apply,적용
 player_depth,조사 범위(1–4칸)

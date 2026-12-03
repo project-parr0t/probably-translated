@@ -8,7 +8,7 @@
   <yexiaoyang.soldier.special_notice>모집 목록에 정체불명의 지원자가 있습니다. 지휘소를 확인하세요.</yexiaoyang.soldier.special_notice>
   <yexiaoyang.ui.console.recruit_help>모집 목록에 예샤오양을 즉시 추가합니다.</yexiaoyang.ui.console.recruit_help>
   <yexiaoyang.soldier.theft_safe>{site}: 발각되어 절도에 실패했습니다. 복슬복슬한 침입자를 차마 공격한 사람은 없었습니다.</yexiaoyang.soldier.theft_safe>
-  <yexiaoyang.soldier.winged_return>‘날개 달고 복귀’ 발동: {name} 대기 상태로 복귀.</yexiaoyang.soldier.winged_return>
+  <yexiaoyang.soldier.winged_return>‘날갯짓’ 발동: {name} 대기 상태로 복귀.</yexiaoyang.soldier.winged_return>
   <yexiaoyang.report.category.action>임무</yexiaoyang.report.category.action>
   <yexiaoyang.report.category.experience>경험치</yexiaoyang.report.category.experience>
   <yexiaoyang.report.category.territory>영토</yexiaoyang.report.category.territory>

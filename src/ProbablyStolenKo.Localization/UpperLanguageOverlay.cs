@@ -41,6 +41,8 @@ namespace ProbablyStolenKo
         private Action _requestRebuild;
         private Dictionary<TMP_Text, string> _wantedOriginals;
         private readonly Dictionary<TMP_Text, WantedVisual> _wanted = new Dictionary<TMP_Text, WantedVisual>();
+        private readonly Dictionary<TMP_Text, WantedVisual> _cards = new Dictionary<TMP_Text, WantedVisual>();
+        private readonly List<TMP_Text> _cardTexts = new List<TMP_Text>();
         private readonly List<TMP_Text> _obsoleteWanted = new List<TMP_Text>();
         [ThreadStatic] private static string _producer;
         [ThreadStatic] private static PaperBookRegistry.Entry _pendingBook;
@@ -50,7 +52,7 @@ namespace ProbablyStolenKo
         {
             if (_harmony != null) return;
             if (loaded == null || loaded.Manifest == null || loaded.Manifest.ID != TargetModId || loaded.Assembly == null ||
-                loaded.Assembly.ManifestModule.ModuleVersionId != new Guid("83165b1c-d996-4b0c-b9ed-418481edd4cb"))
+                !MatchesSource())
                 throw new InvalidOperationException("Unsupported Upper Levels display binding.");
             _owner = loaded;
             var harmony = new Harmony("probably-stolen-ko-localization.upper-display");
@@ -97,6 +99,21 @@ namespace ProbablyStolenKo
             }
         }
 
+        private static bool MatchesSource()
+        {
+            var bytes = ModHelper.ReadModFileBytes(TargetModId, "UpperLevels.dll");
+            if (bytes == null) return false;
+            const string expected = "61f12224f5ba134ecadc6bde41b9524c71c48079b63485407ef0ed6e11e206d9";
+            const string hex = "0123456789abcdef";
+            using (var hash = SHA256.Create())
+            {
+                var digest = hash.ComputeHash(bytes);
+                for (int i = 0; i < digest.Length; i++)
+                    if (hex[digest[i] >> 4] != expected[i * 2] || hex[digest[i] & 15] != expected[i * 2 + 1]) return false;
+            }
+            return true;
+        }
+
         // Called by the existing ready-update owner, after its CSV and binding work has settled.
         internal bool Refresh(string locale)
         {
@@ -116,6 +133,7 @@ namespace ProbablyStolenKo
             }
             PruneInvalidStates();
             RefreshWanted();
+            RefreshCards();
             RefreshVisuals(); // Existing labels change immediately, even while a field has focus.
             return true;
         }
@@ -128,6 +146,7 @@ namespace ProbablyStolenKo
                 if (_harmony != null) _harmony.UnpatchAll(_harmony.Id);
                 foreach (var visual in _visuals) visual.Restore();
                 foreach (var visual in _wanted.Values) visual.Restore();
+                foreach (var visual in _cards.Values) visual.Restore();
             }
             finally { _harmony = null; Clear(); }
         }
@@ -138,6 +157,7 @@ namespace ProbablyStolenKo
             foreach (var asset in _assets) if (asset != null) UnityEngine.Object.Destroy(asset);
             _assets.Clear(); _tables.Clear(); _native.Clear(); _books.Clear(); _bookRules.Clear();
             _entryStates.Clear(); _obsolete.Clear(); _wanted.Clear(); _obsoleteWanted.Clear();
+            _cards.Clear(); _cardTexts.Clear();
             _editedTitles = new ConditionalWeakTable<PaperBookData, Edited>();
             _editedPages = new ConditionalWeakTable<PaperPageData, Edited>();
             _seeded = new ConditionalWeakTable<PaperBookRegistry.Entry, Edited>();
@@ -168,13 +188,16 @@ namespace ProbablyStolenKo
             string[] consumers = {
                 "UpperLevels.DrMiller+RenamePatch", "UpperLevels.PrivateExchange+RenamePatch",
                 "UpperLevels.Recycling+RenamePatch", "UpperLevels.UpperRules+PoliceRenamePatch",
-                "UpperLevels.Social.ReputationPanel+PerkTextPatch", "UpperLevels.Social.WantedPosterText"
+                "UpperLevels.Social.ReputationPanel+PerkTextPatch", "UpperLevels.Social.WantedPosterText",
+                "UpperLevels.JoeCardNamePatch"
             };
             for (int i = 0; i < consumers.Length; i++)
             {
                 var args = i == 4 ? new[] { typeof(string), typeof(string), typeof(string).MakeByRefType() } :
-                    i == 5 ? new[] { typeof(PaperUIManager) } : new[] { typeof(string).MakeByRefType() };
-                Patch(harmony, Required(ModReflect.FindType(consumers[i]), "Postfix", args), transpiler: nameof(ReplacementTranspiler));
+                    i >= 5 ? new[] { typeof(PaperUIManager) } : new[] { typeof(string).MakeByRefType() };
+                Patch(harmony, Required(ModReflect.FindType(consumers[i]), "Postfix", args),
+                    prefix: i == 6 ? nameof(CardStart) : null, postfix: i == 6 ? nameof(CardEnd) : null,
+                    transpiler: nameof(ReplacementTranspiler));
             }
             _wantedOriginals = ModReflect.GetStatic<Dictionary<TMP_Text, string>>(consumers[5], "originals");
         }
@@ -188,6 +211,7 @@ namespace ProbablyStolenKo
                 case "UpperLevels.UpperRules+PoliceRenamePatch": return 3;
                 case "UpperLevels.Social.ReputationPanel+PerkTextPatch": return 4;
                 case "UpperLevels.Social.WantedPosterText": return 5;
+                case "UpperLevels.JoeCardNamePatch": return 6;
                 default: throw new InvalidOperationException("Unknown Upper replacement consumer.");
             }
         }
@@ -209,7 +233,7 @@ namespace ProbablyStolenKo
                 }
                 yield return instruction;
             }
-            int expected = scope == 3 ? 4 : scope == 5 ? 1 : 2;
+            int expected = scope == 3 || scope == 6 ? 4 : scope == 5 ? 1 : 2;
             if (count != expected) throw new InvalidOperationException("Upper replacement consumer edge changed.");
         }
         private static string ReplacementValue(int scope, string oldValue, string authoredValue, bool korean)
@@ -222,7 +246,10 @@ namespace ProbablyStolenKo
         private static string ReplaceAuthored(string input, string oldValue, string authoredValue, int scope)
         {
             var self = _current;
-            return input.Replace(oldValue, ReplacementValue(scope, oldValue, authoredValue, self != null && self.ActiveKorean));
+            bool korean = self != null && self.ActiveKorean;
+            if (korean && scope == 6 && input == "조 와일드" && oldValue == "Joe Wild" && authoredValue == "Kai Wild")
+                return "카이 와일드";
+            return input.Replace(oldValue, ReplacementValue(scope, oldValue, authoredValue, korean));
         }
         private static string WantedValue(string source, bool korean)
         {
@@ -253,6 +280,47 @@ namespace ProbablyStolenKo
                 visual.Last = value;
             }
         }
+        private static void CardStart(PaperUIManager __0)
+        {
+            var self = _current;
+            if (self == null || !self.Enabled || !self._active() || __0 == null ||
+                __0.JoeWildBusinessCard == null || !__0.JoeWildBusinessCard.activeSelf) return;
+            __0.JoeWildBusinessCard.GetComponentsInChildren(true, self._cardTexts);
+            foreach (var text in self._cardTexts)
+            {
+                if (text == null) continue;
+                string source = text.text;
+                if (self._cards.TryGetValue(text, out var current) && (source == current.Raw || source == current.Ko)) continue;
+                if (source == "조 와일드")
+                    self._cards[text] = new WantedVisual(text, source, source, "카이 와일드");
+                else
+                    foreach (var rule in ReplacementRules[6])
+                        if (source == rule.Old || source == rule.Authored)
+                        {
+                            self._cards[text] = new WantedVisual(text, source, rule.Authored, rule.Ko);
+                            break;
+                        }
+            }
+            self._cardTexts.Clear();
+        }
+        private static void CardEnd() { _current?.RefreshCards(); }
+        private void RefreshCards()
+        {
+            bool korean = ActiveKorean;
+            foreach (var pair in _cards)
+            {
+                if (pair.Key == null) { _obsoleteWanted.Add(pair.Key); continue; }
+                var visual = pair.Value;
+                string current = pair.Key.text;
+                visual.Owned = current == visual.Raw || current == visual.Ko;
+                if (!visual.Owned) { visual.Last = current; continue; }
+                string value = korean ? visual.Ko : visual.Raw;
+                if (current != value) pair.Key.text = value;
+                visual.Last = value;
+            }
+            foreach (var target in _obsoleteWanted) _cards.Remove(target);
+            _obsoleteWanted.Clear();
+        }
         private sealed class WantedVisual
         {
             internal readonly TMP_Text Target;
@@ -260,7 +328,9 @@ namespace ProbablyStolenKo
             internal string Last;
             internal bool Owned;
             internal WantedVisual(TMP_Text target, string source)
-            { Target = target; Source = source; Raw = WantedValue(source, false); Ko = WantedValue(source, true); }
+                : this(target, source, WantedValue(source, false), WantedValue(source, true)) { }
+            internal WantedVisual(TMP_Text target, string source, string raw, string ko)
+            { Target = target; Source = source; Raw = raw; Ko = ko; }
             internal void Restore() { if (Owned && Target != null && Target.text == Last) Target.text = Raw; }
         }
         private sealed class ReplacementRule
@@ -331,6 +401,13 @@ namespace ProbablyStolenKo
                 new ReplacementRule("Station Security", "Upper Levels Police", "상층 구역 경찰"),
                 new ReplacementRule("SECURITY", "POLICE", "경찰"),
                 new ReplacementRule("Security", "Police", "경찰"),
+            },
+            new[]
+            {
+                new ReplacementRule("乔·王尔德", "凯·王尔德", "카이 와일드"),
+                new ReplacementRule("乔・王尔德", "凯・王尔德", "카이 와일드"),
+                new ReplacementRule("Joe Wild", "Kai Wild", "카이 와일드"),
+                new ReplacementRule("JOE WILD", "KAI WILD", "카이 와일드"),
             },
         };
 
@@ -743,7 +820,7 @@ namespace ProbablyStolenKo
             new NativeRule("Mechanic", "request_jackson_energy_requester", 1281055945179212L, "잭슨 박사", "밀러 박사"),
             new NativeRule("Mechanic", "mech_afterhour_event_georgio_desc", 82272727956504583L, "조르지오가 폐기장에 와서 당신을 도와줍니다.", "조르지오가 재활용장에 와서 당신을 도와줍니다."),
             new NativeRule("Mechanic", "mech_afterhour_event_jackson_closed_desc", 82891237086773249L, "잭슨 박사는 월요일마다 문을 닫는 것 같습니다.", "밀러 박사는 월요일마다 문을 닫는 것 같습니다."),
-            new NativeRule("Mechanic", "mech_end_reactor_desc", 84419578428178447L, "범죄에 가까운 방치 끝에 급조한 원자로가 결국 버티지 못했다. 폭발은 가게와 그 주변 블록을 통째로 날려 버렸다. 보안대는 잭슨 박사의 연루 여부에 대해 수사에 착수했다.", "범죄에 가까운 방치 끝에 급조한 원자로가 결국 버티지 못했다. 폭발은 가게와 그 주변 블록을 통째로 날려 버렸다. 보안대는 밀러 박사의 연루 여부에 대해 수사에 착수했다."),
+            new NativeRule("Mechanic", "mech_end_reactor_desc", 84419578428178447L, "범죄에 가까운 방치 끝에 급조한 원자로가 결국 버티지 못했다. 폭발은 가게와 그 주변 블록을 통째로 날려 버렸다. 보안대는 잭슨 박사의 연루 여부에 대해 수사에 착수했다.", "범죄에 가까운 방치 끝에 급조한 원자로가 결국 버티지 못했다. 폭발은 가게와 그 주변 블록을 통째로 날려 버렸다. 경찰은 밀러 박사의 연루 여부에 대해 수사에 착수했다."),
             new NativeRule("Mechanic", "mech_nightlog_serpico_food", 88074413698498560L, "폐기장에 서피코를 위한 음식 {0} kcal를 두고 왔습니다 ({1} / {2} kcal).", "재활용장에 서피코를 위한 음식 {0} kcal를 두고 왔습니다 ({1} / {2} kcal)."),
             new NativeRule("Mechanic", "note_serpico_letter_body_1", 88074413698498561L, "서피코예요. 탈출하다가 총에 맞았어요. 지금은 폐기장에 있어요. 친절한 폐품 수집꾼이 상처를 치료해 주고, 이 편지도 전해 주기로 했어요.", "서피코예요. 탈출하다가 총에 맞았어요. 지금은 재활용장에 있어요. 친절한 폐품 수집꾼이 상처를 치료해 주고, 이 편지도 전해 주기로 했어요."),
             new NativeRule("Mechanic", "note_serpico_letter_body_3", 88074413698498563L, "큰 부탁을 하나 드려야겠어요. 폐기장에 {0} kcal어치 음식을 갖다 주실 수 있을까요? 그냥 바닥에 놓고 가시면 돼요. 아무도 없을 때 제가 가져갈게요.", "큰 부탁을 하나 드려야겠어요. 재활용장에 {0} kcal어치 음식을 갖다 주실 수 있을까요? 그냥 바닥에 놓고 가시면 돼요. 아무도 없을 때 제가 가져갈게요."),
@@ -794,8 +871,8 @@ namespace ProbablyStolenKo
             new NativeRule("Item", "item_portable_water_purifier_flavor", 43892318390763524L, "상층 구역에서 흔히 쓰는 일회용 고급 정수기. 버려진 것들이 폐기장으로 흘러들어 오는데, 아직 몇 번은 더 쓸 만하다.", "상층 구역에서 흔히 쓰는 일회용 고급 정수기. 버려진 것들이 재활용장으로 흘러들어 오는데, 아직 몇 번은 더 쓸 만하다."),
             new NativeRule("Item", "item_lou_toy_box_flavor", 87855056523411464L, "보안부의 증거물 보관함을 개조한 것 같다. 안에 든 건 아무것도 건드리지 않는 게 좋겠다.", "경찰서의 증거물 보관함을 개조한 것 같다. 안에 든 건 아무것도 건드리지 않는 게 좋겠다."),
             new NativeRule("NetworkUpgrade", "network_SEC_GRACE_desc", 5617922916369L, "와일드가 정치적 영향력을 행사해, 보안 검사관이 원래라면 수감될 만한 밀수품을 발견하더라도 경고만 받고 풀려나게 해 줍니다. 단 한 번만 쓸 수 있는 청탁입니다.", "와일드가 정치적 영향력을 행사해, 경찰 검사관이 원래라면 수감될 만한 밀수품을 발견하더라도 경고만 받고 풀려나게 해 줍니다. 단 한 번만 쓸 수 있는 청탁입니다."),
-            new NativeRule("NetworkUpgrade", "network_INSPECTION_INFORMANT_desc", 5617922916372L, "와일드가 보안부 내부의 정보원을 소개해 줍니다. 매일 밤 수수료를 내는 동안, 정보원이 보안대의 정기 검문을 미리 알려 줍니다. 불시 검문에는 도움을 줄 수 없습니다.", "와일드가 경찰서 내부의 정보원을 소개해 줍니다. 매일 밤 수수료를 내는 동안, 정보원이 보안대의 정기 검문을 미리 알려 줍니다. 불시 검문에는 도움을 줄 수 없습니다."),
-            new NativeRule("NetworkUpgrade", "network_GUN_PERMIT_III_desc", 5617927110675L, "와일드가 당신을 대신해 협상하여, 보통 정거장 보안대 병참장교에게만 발급되는 무기 허가증을 받아 줍니다. 상급 밀수품 총기와 탄약을 합법적으로 거래할 수 있습니다. 허가증은 보안대 평판이 {0} 이상이 되어야 발급됩니다.", "와일드가 당신을 대신해 협상하여, 보통 상층 구역 경찰 병참장교에게만 발급되는 무기 허가증을 받아 줍니다. 상급 밀수품 총기와 탄약을 합법적으로 거래할 수 있습니다. 허가증은 보안대 평판이 {0} 이상이 되어야 발급됩니다."),
+            new NativeRule("NetworkUpgrade", "network_INSPECTION_INFORMANT_desc", 5617922916372L, "와일드가 보안부 내부의 정보원을 소개해 줍니다. 매일 밤 수수료를 내는 동안, 정보원이 보안대의 정기 검문을 미리 알려 줍니다. 불시 검문에는 도움을 줄 수 없습니다.", "와일드가 경찰서 내부의 정보원을 소개해 줍니다. 매일 밤 수수료를 내는 동안, 정보원이 경찰의 정기 검문을 미리 알려 줍니다. 불시 검문에는 도움을 줄 수 없습니다."),
+            new NativeRule("NetworkUpgrade", "network_GUN_PERMIT_III_desc", 5617927110675L, "와일드가 당신을 대신해 협상하여, 보통 정거장 보안대 병참장교에게만 발급되는 무기 허가증을 받아 줍니다. 상급 밀수품 총기와 탄약을 합법적으로 거래할 수 있습니다. 허가증은 보안대 평판이 {0} 이상이 되어야 발급됩니다.", "와일드가 당신을 대신해 협상하여, 보통 상층 구역 경찰 병참장교에게만 발급되는 무기 허가증을 받아 줍니다. 상급 밀수품 총기와 탄약을 합법적으로 거래할 수 있습니다. 허가증은 경찰 평판이 {0} 이상이 되어야 발급됩니다."),
             new NativeRule("NetworkUpgrade", "network_JACKSON1_title", 5617927110682L, "잭슨 투자 I", "밀러 투자 I"),
             new NativeRule("NetworkUpgrade", "network_JACKSON1_desc", 5617927110683L, "와일드가 잭슨 박사를 설득해 당신의 소액 투자를 받게 합니다. 박사의 예산과 방문 시 구매 가능한 재고가 영구적으로 늘어납니다. 잭슨 박사가 항상 모듈을 재고로 보유합니다.", "와일드가 밀러 박사를 설득해 당신의 소액 투자를 받게 합니다. 박사의 예산과 방문 시 구매 가능한 재고가 영구적으로 늘어납니다. 밀러 박사가 항상 모듈을 재고로 보유합니다."),
             new NativeRule("NetworkUpgrade", "network_JACKSON2_title", 5617927110684L, "잭슨 투자 II", "밀러 투자 II"),
@@ -825,7 +902,7 @@ namespace ProbablyStolenKo
             new NativeRule("RepPerkTable", "rep_perk_SEC_ALARM_IGNORED_desc", 10773372649502L, "보안대가 더 이상 경보에 출동하지 않습니다.", "경찰이 더 이상 경보에 출동하지 않습니다."),
             new NativeRule("RepPerkTable", "rep_perk_SEC_WATCHLIST_desc", 10773372649505L, "보안대가 당신을 감시 명단에 올렸습니다. 당신에 대한 모든 수사가 {0}배 빠르게 진행됩니다.", "경찰이 당신을 감시 명단에 올렸습니다. 당신에 대한 모든 수사가 {0}배 빠르게 진행됩니다."),
             new NativeRule("RepPerkTable", "rep_perk_SEC_WATCHLIST_flavor", 10773372649506L, "당신의 악명이 정거장 보안대의 눈에 띄었다. 고개를 숙이고 살아라. 아니면 그 고개가 날아간다.", "당신의 악명이 상층 구역 경찰의 눈에 띄었다. 고개를 숙이고 살아라. 아니면 그 고개가 날아간다."),
-            new NativeRule("RepPerkTable", "rep_perk_SEC_PRIORITY_flavor", 10773372649509L, "오늘도 어김없이, 당신 이름이 적힌 사건 파일이 정거장 보안대장의 책상에 올라간다...", "오늘도 어김없이, 당신 이름이 적힌 사건 파일이 상층 구역 경찰장의 책상에 올라간다..."),
+            new NativeRule("RepPerkTable", "rep_perk_SEC_PRIORITY_flavor", 10773372649509L, "오늘도 어김없이, 당신 이름이 적힌 사건 파일이 정거장 보안대장의 책상에 올라간다...", "오늘도 어김없이, 당신 이름이 적힌 사건 파일이 상층 구역 경찰서장의 책상에 올라간다..."),
             new NativeRule("RepPerkTable", "rep_perk_SEC_THOROUGH_INSPECTION_desc", 10773372649511L, "보안대가 더 이상 게으르거나 수상한 검사관을 보내지 않습니다. 또한 검문이 더 잦아집니다.", "경찰이 더 이상 게으르거나 수상한 검사관을 보내지 않습니다. 또한 검문이 더 잦아집니다."),
             new NativeRule("RepPerkTable", "rep_perk_SEC_CONTRABAND_TOLERANCE_desc", 10773372649514L, "검문 중 발견된 밀수품에 대해 보안대가 법이 허용하는 최고 수위로 처벌합니다.", "검문 중 발견된 밀수품에 대해 경찰이 법이 허용하는 최고 수위로 처벌합니다."),
             new NativeRule("RepPerkTable", "rep_perk_SEC_IMMEDIATE_ARREST_desc", 10773372649517L, "증거가 있든 없든, 보안대가 당신을 즉시 체포해 수감합니다.", "증거가 있든 없든, 경찰이 당신을 즉시 체포해 수감합니다."),
@@ -865,7 +942,7 @@ namespace ProbablyStolenKo
             new NativeRule("UI", "inte_sec_record", 93579052590088192L, "보안 기록", "경찰 기록"),
             new NativeRule("UI", "intel_mentor_note_afterhours_body", 97530854897401860L, " 하루 장사를 마치고 가게 문을 닫으면, 섹터 곳곳에 있는 장소 중 한 곳에 들를 시간이 날 거야.\n 폐기장에는 언제든 다시 가서 쓸 만한 걸 뒤져 볼 수 있어. 다만 배낭이 없으면 가게로 많이 챙겨 오진 못해.\n 뒤지다가 다칠 때를 대비해서 상처에 감을 붕대도 하나 챙겨 가. 크게 다치면 며칠은 밖에 못 나가니까.", " 하루 장사를 마치고 가게 문을 닫으면, 섹터 곳곳에 있는 장소 중 한 곳에 들를 시간이 날 거야.\n 재활용장에는 언제든 다시 가서 쓸 만한 걸 뒤져 볼 수 있어. 다만 배낭이 없으면 가게로 많이 챙겨 오진 못해.\n 뒤지다가 다칠 때를 대비해서 상처에 감을 붕대도 하나 챙겨 가. 크게 다치면 며칠은 밖에 못 나가니까."),
             new NativeRule("UI", "intel_mentor_note_inspection_title", 97530854897401867L, "멘토의 메모: 보안대 검문", "멘토의 메모: 경찰 검문"),
-            new NativeRule("UI", "intel_mentor_note_inspection_body", 97530854897401868L, " 정거장 보안대는 밀수품을 찾으려고 불시에 검문을 나와. 밀수품이 발각됐을 때 처벌 수위는 보안대 평판에 따라 달라져. 이벤트에 따라 가게가 검문받는 빈도도 바뀔 수 있어.\n\n 게다가 요원마다 검문하는 방식이 달라. 뇌물이 통하는 요원도 있고, 보관함을 전부 뒤지지는 않는 요원도 있지.", " 상층 구역 경찰은 밀수품을 찾으려고 불시에 검문을 나와. 밀수품이 발각됐을 때 처벌 수위는 보안대 평판에 따라 달라져. 이벤트에 따라 가게가 검문받는 빈도도 바뀔 수 있어.\n\n 게다가 요원마다 검문하는 방식이 달라. 뇌물이 통하는 요원도 있고, 보관함을 전부 뒤지지는 않는 요원도 있지."),
+            new NativeRule("UI", "intel_mentor_note_inspection_body", 97530854897401868L, " 정거장 보안대는 밀수품을 찾으려고 불시에 검문을 나와. 밀수품이 발각됐을 때 처벌 수위는 보안대 평판에 따라 달라져. 이벤트에 따라 가게가 검문받는 빈도도 바뀔 수 있어.\n\n 게다가 요원마다 검문하는 방식이 달라. 뇌물이 통하는 요원도 있고, 보관함을 전부 뒤지지는 않는 요원도 있지.", " 상층 구역 경찰은 밀수품을 찾으려고 불시에 검문을 나와. 밀수품이 발각됐을 때 처벌 수위는 경찰 평판에 따라 달라져. 이벤트에 따라 가게가 검문받는 빈도도 바뀔 수 있어.\n\n 게다가 요원마다 검문하는 방식이 달라. 뇌물이 통하는 요원도 있고, 보관함을 전부 뒤지지는 않는 요원도 있지."),
             new NativeRule("UI", "intel_mentor_note_labels_body", 97530854897401887L, " 어떤 물건은 라벨을 바꿔 붙일 수 있어. 예를 들어 위조 담배 한 상자에 정품 라벨을 붙여서 값을 올릴 수 있지.\n\n 조심해 — 노동자, 보안 요원, 하층 시민 대부분은 흔한 물건 사기 수법을 잘 알아. 사기를 치려다 실패하면 평판이 깎여.\n 폐품 수집꾼도 사기 수법은 잘 알지만, 진품 확인에 장비가 필요한 경우 그걸 들고 다니는 일은 드물어.\n 반면 관광객과 상층 시민은 대체로 이런 데 어두워.\n 하지만 언젠가는 결국 들통나기 마련이야.", " 어떤 물건은 라벨을 바꿔 붙일 수 있어. 예를 들어 위조 담배 한 상자에 정품 라벨을 붙여서 값을 올릴 수 있지.\n\n 조심해 — 노동자, 경찰관, 하층 시민 대부분은 흔한 물건 사기 수법을 잘 알아. 사기를 치려다 실패하면 평판이 깎여.\n 폐품 수집꾼도 사기 수법은 잘 알지만, 진품 확인에 장비가 필요한 경우 그걸 들고 다니는 일은 드물어.\n 반면 관광객과 상층 시민은 대체로 이런 데 어두워.\n 하지만 언젠가는 결국 들통나기 마련이야."),
             new NativeRule("UI", "ui_info_security_team", 126616720672342018L, "이 손님은 정거장 보안대 소속입니다. 장물이나 밀수품을 보여 주면 대가를 치를 수 있습니다.", "이 손님은 상층 구역 경찰 소속입니다. 장물이나 밀수품을 보여 주면 대가를 치를 수 있습니다."),
             new NativeRule("UI", "bargain_ui_blackmail_info", 133010627912056843L, "거래 조건을 더 좋게 해 주지 않으면 보안대에 신고하겠다고 이 손님을 협박합니다. 범죄자가 아닌 손님에게는 항상 실패합니다.", "거래 조건을 더 좋게 해 주지 않으면 경찰에 신고하겠다고 이 손님을 협박합니다. 범죄자가 아닌 손님에게는 항상 실패합니다."),
@@ -885,6 +962,13 @@ namespace ProbablyStolenKo
                 new LabelRule("Page 4", "페이지 4"),
                 new LabelRule("Page 5", "페이지 5"),
                 new LabelRule("Page 6", "페이지 6"),
+            }),
+            new BookRule("ul_auctioneer_guide", "03e102d4ae4cc4fecc2cff3688ee7aabc115d9f8da3ee1c2c51264543e939916", new LabelRule("典藏私拍手册", "개인 경매 안내서"), new[]
+            {
+                new LabelRule("Page 1", "페이지 1"),
+                new LabelRule("Page 2", "페이지 2"),
+                new LabelRule("Page 3", "페이지 3"),
+                new LabelRule("Page 4", "페이지 4"),
             }),
             new BookRule("ul_newcomer_guide", "a135831f2f3a9c4199d3fcdeab38fefd67acdb922c90016defd3f444badbd490", new LabelRule("开店守则", "상점 운영 안내서"), new[]
             {
@@ -906,7 +990,7 @@ namespace ProbablyStolenKo
                 new LabelRule("Page 6", "페이지 6"),
                 new LabelRule("Page 7", "페이지 7"),
             }),
-            new BookRule("ul_perfume_guide", "4e5a3294cda1556e8955b2db8ac56d0ee8d384256594470c342cab9036a4e3fe", new LabelRule("调香师手册", "조향사 안내서"), new[]
+            new BookRule("ul_perfume_guide", "f09fcb2d1ecd1f34225973be7b3f81bd6fce64db2e3ee7460575f75f7f6484b4", new LabelRule("调香师手册", "조향사 안내서"), new[]
             {
                 new LabelRule("Page 1", "페이지 1"),
                 new LabelRule("Page 2", "페이지 2"),
@@ -915,6 +999,8 @@ namespace ProbablyStolenKo
                 new LabelRule("Page 5", "페이지 5"),
                 new LabelRule("Page 6", "페이지 6"),
                 new LabelRule("Page 7", "페이지 7"),
+                new LabelRule("Page 8", "페이지 8"),
+                new LabelRule("Page 9", "페이지 9"),
             }),
             new BookRule("ul_readme", "1ce2df54e7d0e00118dd45df9c1e810f82de3662e14f27cef3a8973b592b5f97", null, new[]
             {

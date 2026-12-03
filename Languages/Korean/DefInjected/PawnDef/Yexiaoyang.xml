@@ -13,7 +13,7 @@
   <yexiaoyang.YexiaoyangPawn.dialogueLines.branch.a.05.text>개조만 좀 하면 되지.</yexiaoyang.YexiaoyangPawn.dialogueLines.branch.a.05.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.branch.b.01.text>……아, 제법 부지런한 사람이네?</yexiaoyang.YexiaoyangPawn.dialogueLines.branch.b.01.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.branch.b.02.text>벌써 {roomName} 시설을 지었잖아.</yexiaoyang.YexiaoyangPawn.dialogueLines.branch.b.02.text>
-  <yexiaoyang.YexiaoyangPawn.dialogueLines.branch.b.03.text>{activity} 해서 돈 벌 생각이지? 괜찮은데.</yexiaoyang.YexiaoyangPawn.dialogueLines.branch.b.03.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.branch.b.03.text>{activity}해서 돈 벌 생각이지? 괜찮은데.</yexiaoyang.YexiaoyangPawn.dialogueLines.branch.b.03.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.branch.warehouse.01.text>그런데 첫 선택이 보관실이라고?</yexiaoyang.YexiaoyangPawn.dialogueLines.branch.warehouse.01.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.branch.warehouse.02.text>그렇게 자리가 부족해? 난 잘 모르겠지만,</yexiaoyang.YexiaoyangPawn.dialogueLines.branch.warehouse.02.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.branch.warehouse.03.text>뭐, 네 선택을 존중할게~</yexiaoyang.YexiaoyangPawn.dialogueLines.branch.warehouse.03.text>
@@ -115,12 +115,12 @@
   <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.04.text>거기만 지키면 하층 구역은 안전해.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.04.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.05.text>반대로 거길 뺏기면 하층 구역의 네 거점은 어디든 습격당할 수 있어.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.05.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.06.text>중층 구역 수비대엔 메크가 있어. 정예 병력이지. 제일 낮은 등급도 12레벨이야.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.06.text>
-  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.07.text>회전 선로 화물장을 지나면 바로 메크 제조 공장이야. 어서 점령해. 손에 넣으면 메크 만드는 법을 알려 줄게.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.07.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.07.text>회전대 화물역을 지나면 바로 메크 제조 공장이야. 어서 점령해. 손에 넣으면 메크 만드는 법을 알려 줄게.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.07.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.08.text>한 대 더 만들고 싶어? 본체만 만드는 데 이틀이 걸려. 낡은 팔이랑 다리도 하나당 작업대에서 하루씩 걸리고. 다리 하나라도 빠지면 걸으려 들지도 않아.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.08.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.09.text>낡은 공장엔 작업대가 하나뿐이야. 남의 장갑 구경하느라 정신 팔려도 네 공장에 작업대 하나 더 들이는 건 잊지 마.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.09.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.10.text>장비는 팔에 있는 칸만큼 실을 수 있어. 총이랑 구경에 맞는 탄약을 넣어 줘. 빈손이면 어쩌냐고? 주먹이 있잖아.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.10.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.11.text>‘불사조 급강하’ 보이지? 8칸 안에 있는 빈칸을 골라. 메크가 내려앉으면 바로 옆에 있던 적들이 괜히 가까이 섰다고 후회할걸.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.11.text>
-  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.12.text>자, 꼬마 {fruitName}. 화물장에 가 봐. 나 돌아갈 때 탈 승강기는 남겨 두고.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.12.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.12.text>자, 꼬마 {fruitName}. 화물장에 가 봐. 나 집에 갈 때 탈 건 남겨 두고.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.12.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.01.text>쉽지 않은 싸움이었지?</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.01.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.02.text>원래 계층을 한 단계 올라간다는 게 그래.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.02.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.03.text>하층 구역에선 네가 뭘 하든,</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.03.text>

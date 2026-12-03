@@ -11,11 +11,14 @@ namespace ProbablyStolenKo
             new HashSet<string>(StringComparer.Ordinal)
             {
                 "ps-fishing-gameplay",
+                "Pen_mod_pipette",
                 "brewing_expansion",
                 "fishing-cuisine-expansion",
+                "vanilla_chem_ext",
                 "tobacco_expansion",
                 "ai.emporium",
                 "gunsmith_expansion",
+                "sfi.storageappearance",
                 "upper_levels"
             };
 
@@ -30,8 +33,12 @@ namespace ProbablyStolenKo
         private ClaimsLanguageOverlay _claimsLanguageOverlay;
         private LabelerTextOverlay _labelerTextOverlay;
         private ModuleEffectTextOverlay _moduleEffectTextOverlay;
+        private SmokersDisplayOverlay _smokersDisplayOverlay;
         private readonly HologramPreferenceLayout _hologramPreferenceLayout = new HologramPreferenceLayout();
         private readonly PerksFriendlyTalkOverlay _perksFriendlyTalkOverlay = new PerksFriendlyTalkOverlay();
+        private readonly PerksDialogueContextOverlay _perksDialogueContextOverlay = new PerksDialogueContextOverlay();
+        private readonly DisasterDialogueContextOverlay _disasterDialogueContextOverlay = new DisasterDialogueContextOverlay();
+        private readonly ClockDisplayOverlay _clockDisplayOverlay = new ClockDisplayOverlay();
         private readonly ModConfigDisplayOverlay _configDisplayOverlay = new ModConfigDisplayOverlay();
         private readonly KitchenLanguageOverlay _kitchenLanguageOverlay = new KitchenLanguageOverlay();
         private readonly LiquidScannerOverlay _liquidScannerOverlay = new LiquidScannerOverlay();
@@ -62,6 +69,7 @@ namespace ProbablyStolenKo
             _spaceCoffeeSceneOverlay = new SpaceCoffeeSceneOverlay(_manifest);
             _claimsLanguageOverlay = new ClaimsLanguageOverlay(_log);
             _moduleEffectTextOverlay = new ModuleEffectTextOverlay(_log);
+            _smokersDisplayOverlay = new SmokersDisplayOverlay();
         }
 
         public void OnEnable()
@@ -258,6 +266,27 @@ namespace ProbablyStolenKo
                 {
                     _log.Error("Perks friendly talk overlay failed: " + error.Message);
                 }
+                try { _perksDialogueContextOverlay.Apply(); }
+                catch (Exception error) { _log.Error("Perks dialogue context overlay failed: " + error.Message); }
+            }
+            if (loaded.Manifest.ID == DisasterDialogueContextOverlay.TargetModId)
+            {
+                try { _disasterDialogueContextOverlay.Apply(); }
+                catch (Exception error) { _log.Error("Disaster dialogue context overlay failed: " + error.Message); }
+            }
+            if (loaded.Manifest.ID == ClockDisplayOverlay.TargetModId)
+            {
+                try { _clockDisplayOverlay.Apply(loaded); }
+                catch (Exception error) { _log.Error("Clock display overlay failed: " + error.Message); }
+            }
+            if (loaded.Manifest.ID == "ProbablySmokers")
+            {
+                try
+                {
+                    _smokersDisplayOverlay.Apply(loaded);
+                    _hasLocalizedViewTargets = true;
+                }
+                catch (Exception error) { _log.Error("Smokers display overlay failed: " + error.Message); }
             }
             if (ModConfigDisplayOverlay.Supports(loaded.Manifest.ID))
             {
@@ -379,6 +408,8 @@ namespace ProbablyStolenKo
             catch (Exception error) { _log.Error("Upper Levels display refresh failed: " + error.Message); }
             try { _claimsDisplayOverlay.Refresh(locale); }
             catch (Exception error) { _log.Error("Claims display refresh failed: " + error.Message); }
+            try { _smokersDisplayOverlay.Refresh(locale); }
+            catch (Exception error) { _log.Error("Smokers display refresh failed: " + error.Message); }
         }
 
         public void OnDisable()
@@ -404,6 +435,10 @@ namespace ProbablyStolenKo
             _claimsLanguageOverlay?.Restore();
             _hologramPreferenceLayout.Restore();
             _perksFriendlyTalkOverlay.Restore();
+            _perksDialogueContextOverlay.Restore();
+            _disasterDialogueContextOverlay.Restore();
+            _clockDisplayOverlay.Restore();
+            _smokersDisplayOverlay?.Restore();
             _configDisplayOverlay.Restore();
             _smartCompatibilityOverlay.Restore();
             try { _kitchenLanguageOverlay.Restore(); }

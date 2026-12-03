@@ -34,10 +34,10 @@
   <yexiaoyang.district.middle.response_force>대테러 기동대 메크: {0}대.</yexiaoyang.district.middle.response_force>
   <yexiaoyang.district.middle.retaken>승강기 요새를 탈환했습니다. 중층 구역으로 가는 보급로가 다시 열렸습니다.</yexiaoyang.district.middle.retaken>
   <yexiaoyang.district.middle.retaliation>상층 구역 보안대의 보복 작전 · {0} 지원</yexiaoyang.district.middle.retaliation>
-  <yexiaoyang.district.middle.reward.mid_depot>조립을 마친 노새 메크 2대</yexiaoyang.district.middle.reward.mid_depot>
+  <yexiaoyang.district.middle.reward.mid_depot>조립을 마친 뮬 메크 2대</yexiaoyang.district.middle.reward.mid_depot>
   <yexiaoyang.district.middle.reward.mid_freight>자재 10,000포인트</yexiaoyang.district.middle.reward.mid_freight>
   <yexiaoyang.district.middle.reward.mid_habitat>병력 수용 한도 영구 +10</yexiaoyang.district.middle.reward.mid_habitat>
-  <yexiaoyang.district.middle.reward.mid_port>대테러 기동대 메크 동체와 전용 사지 부품 4종 제작 해금</yexiaoyang.district.middle.reward.mid_port>
+  <yexiaoyang.district.middle.reward.mid_port>전술 대응형 메크 동체와 전용 사지 부품 4종 제작 해금</yexiaoyang.district.middle.reward.mid_port>
   <yexiaoyang.district.middle.reward.mid_power>모든 아군 전투 유닛의 매 턴 AP 영구 +30</yexiaoyang.district.middle.reward.mid_power>
   <yexiaoyang.district.middle.reward.mid_relay>메크용 단분자검 제작 해금</yexiaoyang.district.middle.reward.mid_relay>
   <yexiaoyang.district.middle.reward.mid_water>10,000크레딧</yexiaoyang.district.middle.reward.mid_water>
@@ -45,11 +45,11 @@
   <yexiaoyang.district.middle.secured>{0} 확보 완료. {1}</yexiaoyang.district.middle.secured>
   <yexiaoyang.district.middle.siege_test>다음 야간 정산에 중층 구역 습격이 예정돼 있습니다.</yexiaoyang.district.middle.siege_test>
   <yexiaoyang.district.middle.story.mid_control>3분마다 봉쇄 명령이 되풀이된다. 방송실 밖 연동 장치에는 아직 빈 열쇠 구멍이 있다. 모든 지선에서 열쇠를 가져와야 이 방송을 끝낼 수 있다.</yexiaoyang.district.middle.story.mid_control>
-  <yexiaoyang.district.middle.story.mid_depot>노새 두 대가 평판 화차에 사슬로 묶여 있다. 조종석 바깥에는 아직 점검표가 걸려 있다. 두 대 모두 동력 시험을 통과했다. 고정 핀만 뽑으면 제 발로 걸어 나올 수 있다.</yexiaoyang.district.middle.story.mid_depot>
+  <yexiaoyang.district.middle.story.mid_depot>뮬 두 대가 평판 화차에 사슬로 묶여 있다. 조종석 바깥에는 아직 점검표가 걸려 있다. 두 대 모두 동력 시험을 통과했다. 고정 핀만 뽑으면 제 발로 걸어 나올 수 있다.</yexiaoyang.district.middle.story.mid_depot>
   <yexiaoyang.district.middle.story.mid_freight>화물 열차 한 편이 회전대를 가로막고 있다. 뒤쪽 화차에 실린 합금판에는 먼지가 쌓였다. 갱단은 분기기가 움직이지 못하도록 용접해 뒀다. 감독은 통행료를 내야 사람을 불러 용접 부위를 떼어 주겠다고 한다.</yexiaoyang.district.middle.story.mid_freight>
   <yexiaoyang.district.middle.story.mid_habitat>교대 종이 세 번 울렸지만 철문은 여전히 잠겨 있다. 한 노동자가 철창 사이로 교대표를 내민다. 뒷면에는 자원해서 합류하겠다는 열 명의 이름이 적혀 있다.</yexiaoyang.district.middle.story.mid_habitat>
   <yexiaoyang.district.middle.story.mid_lift>화물 승강기가 중층에 닿으려면 방폭문 두 겹을 지나야 한다. 권양기실은 요새 안에 있다. 이곳을 장악한 자가 어느 쪽 병력을 하층으로 보낼지 정한다.</yexiaoyang.district.middle.story.mid_lift>
-  <yexiaoyang.district.middle.story.mid_mech_factory>리벳을 반쯤 박은 어깨 장갑판이 크레인에 매달려 있다. 작업자들은 전원을 내리기 전에 아직 걸을 수 있는 유일한 노새를 조립대 옆에 세워 뒀다.</yexiaoyang.district.middle.story.mid_mech_factory>
+  <yexiaoyang.district.middle.story.mid_mech_factory>리벳을 반쯤 박은 어깨 장갑판이 크레인에 매달려 있다. 작업자들은 전원을 내리기 전에 아직 걸을 수 있는 유일한 뮬을 조립대 옆에 세워 뒀다.</yexiaoyang.district.middle.story.mid_mech_factory>
   <yexiaoyang.district.middle.story.mid_port>선석을 따라 붉은 경찰 휘장이 늘어서 있다. 대테러 기동대는 여기서 순찰 메크를 재정비한다. 조선소가 공격받으면 그 즉시 기동대 지휘부에 보고가 올라간다.</yexiaoyang.district.middle.story.mid_port>
   <yexiaoyang.district.middle.story.mid_power>벽에 늘어선 계기는 두 전력선의 상태를 보여 준다. 하나는 난방망에 전력을 보내고, 다른 하나는 선로를 따라 배치된 군용 장비를 충전한다. 당직 전기공은 예비 접속부를 마련하고 수비대가 열쇠를 넘기기만 기다린다.</yexiaoyang.district.middle.story.mid_power>
   <yexiaoyang.district.middle.story.mid_relay>탑 위의 안테나는 병력 배치 명령을 중계한다. 아래쪽 금고에는 군용 장비 설계도가 보관돼 있다. 기록 담당자가 단분자검 제작 도면을 이제 쓰지 않는 주파수 대역에 숨겨 뒀다.</yexiaoyang.district.middle.story.mid_relay>

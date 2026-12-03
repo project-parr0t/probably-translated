@@ -2,7 +2,7 @@
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.district.ui.owner>지배 세력: {name}</yexiaoyang.district.ui.owner>
   <yexiaoyang.district.ui.power>추정 화력: {power}</yexiaoyang.district.ui.power>
-  <yexiaoyang.district.ui.power_hold>화력: {power} ({days}일 유지)</yexiaoyang.district.ui.power_hold>
+  <yexiaoyang.district.ui.power_hold>화력: {power} ({days}일 버틸 수 있음)</yexiaoyang.district.ui.power_hold>
   <yexiaoyang.district.ui.reputation>세력 관계: {value} ({status})</yexiaoyang.district.ui.reputation>
   <yexiaoyang.district.ui.income>일일 수입: {credits} 크레딧 / 식량 {food} / 자재 {materials} · 번영도: {prosperity} · 모집 한도: +{capacity}</yexiaoyang.district.ui.income>
   <yexiaoyang.district.ui.choose_action>행동 선택</yexiaoyang.district.ui.choose_action>
@@ -28,7 +28,7 @@
   <yexiaoyang.district.ui.shoot>{weapon} 발사</yexiaoyang.district.ui.shoot>
   <yexiaoyang.district.ui.rep.enemy>적대적</yexiaoyang.district.ui.rep.enemy>
   <yexiaoyang.district.ui.rep.unfriendly>비우호적</yexiaoyang.district.ui.rep.unfriendly>
-  <yexiaoyang.district.ui.rep.unknown>알 수 없음</yexiaoyang.district.ui.rep.unknown>
+  <yexiaoyang.district.ui.rep.unknown>무명</yexiaoyang.district.ui.rep.unknown>
   <yexiaoyang.district.ui.rep.friendly>우호적</yexiaoyang.district.ui.rep.friendly>
   <yexiaoyang.district.ui.rep.admired>존경</yexiaoyang.district.ui.rep.admired>
   <yexiaoyang.district.ui.rep.revered>숭배</yexiaoyang.district.ui.rep.revered>

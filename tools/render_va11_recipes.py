@@ -81,7 +81,7 @@ def render_card(page, entry, price, amounts, aged, iced, blended, optional_k, te
     y += gap + 8
     pieces = [f"{INGREDIENTS[i]} {amounts[i]}" for i in range(5) if amounts[i]]
     if optional_k:
-        pieces.append("카모트린 선택")
+        pieces.append("카모트린(선택 사항)")
     line = "재료: " + ", ".join(pieces)
     for wrapped_line in wrapped(draw,line,regular,WIDTH-2*x):
         draw.text((x,y),wrapped_line,font=regular,fill="#66dfff")
@@ -220,7 +220,7 @@ def main():
         "레시피를 따라 음료를 만들고 손님에게 서빙하세요."
     ])
     render_text_page("recipe_hint.png","용어 설명",[
-        "혼합: 혼합 버튼을 누르면 셰이커가 작동합니다.",
+        "혼합: 혼합 버튼을 누른 뒤 바로 멈추기 버튼을 누릅니다.",
         "블렌딩: 혼합 버튼을 누르고 5초간 작동한 뒤, 흔들림이 빨라지면 멈추기 버튼을 누릅니다.",
         "얼음: 레시피에 얼음이 필요하면 얼음 버튼을 켭니다.",
         "숙성: 레시피에 숙성이 필요하면 숙성 버튼을 켭니다.",

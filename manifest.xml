@@ -3,7 +3,7 @@
   <ID>probably-stolen-ko-localization</ID>
   <Name>Probably Translated</Name>
   <Author>Project Parr0t</Author>
-  <ModVersion>1.0.52</ModVersion>
+  <ModVersion>1.0.53</ModVersion>
   <Description>Korean localization overlays for supported Probably Stolen Workshop mods. Base-game localization is untouched.</Description>
   <GameVersions>
     <Version>0.46D</Version>
@@ -21,6 +21,12 @@
     <Mod>user.realtimeclock</Mod>
     <Mod>cs_weapon_case</Mod>
     <Mod>traits_probably_fun</Mod>
+    <Mod>disaster_day</Mod>
+    <Mod>purchase_stay_counter</Mod>
+    <Mod>vanilla_based_brewing_expansion</Mod>
+    <Mod>hxl.merchant.stockpager</Mod>
+    <Mod>upper.blackglove</Mod>
+    <Mod>ProbablySmokers</Mod>
     <Mod>asteroid_in_game_mod_settings</Mod>
     <Mod>gunsmith_expansion</Mod>
     <Mod>eleanor_rescue</Mod>

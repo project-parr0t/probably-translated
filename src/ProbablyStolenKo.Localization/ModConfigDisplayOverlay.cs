@@ -9,6 +9,9 @@ namespace ProbablyStolenKo
         private const string PerksWindowId = "mod_config:" + PerksFriendlyTalkOverlay.TargetModId;
         private const string SmartWindowId = "mod_config:smart_inventory_arrange";
         private const string KoreanWindowId = "mod_config:korean_translation_rnin";
+        private const string PurchaseWindowId = "mod_config:purchase_stay_counter";
+        private const string BrewingWindowId = "mod_config:vanilla_based_brewing_expansion";
+        private const string FenceWindowId = "mod_config:upper.blackglove";
         private static readonly IList<string> NumeralOptions = Array.AsReadOnly(new[] { "로마 숫자", "아라비아 숫자" });
         private static readonly IList<string> ArrangeModeOptions = Array.AsReadOnly(new[] { "스마트 정리", "배치 유지" });
         private static readonly IList<string> ArrangeScopeOptions = Array.AsReadOnly(new[] { "열린 컨테이너 전체", "마우스 아래 컨테이너" });
@@ -17,7 +20,8 @@ namespace ProbablyStolenKo
         internal static bool Supports(string modId)
         {
             return modId == PerksFriendlyTalkOverlay.TargetModId || modId == "smart_inventory_arrange" ||
-                modId == "korean_translation_rnin";
+                modId == "korean_translation_rnin" || modId == "purchase_stay_counter" ||
+                modId == "vanilla_based_brewing_expansion" || modId == "upper.blackglove";
         }
 
         internal void Apply()
@@ -51,7 +55,8 @@ namespace ProbablyStolenKo
         private static void BeforeHeader(CustomUIBuilder __instance, ref string __0, string __1)
         {
             var windowId = __instance.Handle.id;
-            if (windowId != PerksWindowId && windowId != SmartWindowId && windowId != KoreanWindowId) return;
+            if (windowId != PerksWindowId && windowId != SmartWindowId && windowId != KoreanWindowId &&
+                windowId != PurchaseWindowId && windowId != BrewingWindowId && windowId != FenceWindowId) return;
             if (LocHelper.GetCurrentLocaleCode() != "ko") return;
             if (windowId == PerksWindowId)
             {
@@ -63,6 +68,20 @@ namespace ProbablyStolenKo
                 if (__1 == "section_Arrangement" && __0 == "Arrangement") __0 = "정리";
                 else if (__1 == "section_Shortcuts" && __0 == "Shortcuts") __0 = "단축키";
                 else if (__1 == "section_Diagnostics" && __0 == "Diagnostics") __0 = "진단";
+            }
+            else if (windowId == PurchaseWindowId)
+            {
+                if (__1 == "section_General" && __0 == "General") __0 = "일반";
+            }
+            else if (windowId == BrewingWindowId)
+            {
+                if (__1 == "section_Brewing Recipes" && __0 == "Brewing Recipes") __0 = "양조 레시피";
+                else if (__1 == "section_Brewing Options" && __0 == "Brewing Options") __0 = "양조 설정";
+            }
+            else if (windowId == FenceWindowId)
+            {
+                if (__1 == "section_上层区黑手套" && __0 == "上层区黑手套") __0 = "상층 구역의 검은 장갑";
+                else if (__1 == "section_开发者（测试用）" && __0 == "开发者（测试用）") __0 = "개발자 (테스트용)";
             }
             else if (__1 == "section_Font" && __0 == "Font") __0 = "글꼴";
         }

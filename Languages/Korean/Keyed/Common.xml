@@ -32,7 +32,7 @@
   <yexiaoyang.ui.cluster.machine_output>배출구</yexiaoyang.ui.cluster.machine_output>
   <yexiaoyang.ui.cluster.power_title>{facilityName} · 전력</yexiaoyang.ui.cluster.power_title>
   <yexiaoyang.ui.cluster.previous_modules_title>기존 모듈 · {facilityName}</yexiaoyang.ui.cluster.previous_modules_title>
-  <yexiaoyang.ui.cluster.progress_remaining>진행도 {current}/{target} · {days}일 밤 남음</yexiaoyang.ui.cluster.progress_remaining>
+  <yexiaoyang.ui.cluster.progress_remaining>진행도 {current}/{target} · 남은 밤: {days}</yexiaoyang.ui.cluster.progress_remaining>
   <yexiaoyang.ui.cluster.progress_stopped>진행도 {current}/{target} · 중단됨</yexiaoyang.ui.cluster.progress_stopped>
   <yexiaoyang.ui.cluster.progress_title>{facilityName}  {current}/{target}</yexiaoyang.ui.cluster.progress_title>
   <yexiaoyang.ui.cluster.renovation>개조</yexiaoyang.ui.cluster.renovation>
@@ -45,7 +45,7 @@
   <yexiaoyang.ui.facility.open>열기</yexiaoyang.ui.facility.open>
   <yexiaoyang.ui.manual.facility.body>적합한 물품을 투입구나 슬롯에 넣고 배출구에서 생산품을 꺼내세요. 조작법은 시설별 안내를 따르세요.</yexiaoyang.ui.manual.facility.body>
   <yexiaoyang.ui.manual.facility.title>확장 시설 안내서</yexiaoyang.ui.manual.facility.title>
-  <yexiaoyang.ui.manual.quick_transfer>조작 화면을 여러 개 열 수 있습니다. Shift, Alt 또는 Ctrl을 누른 채 보관함의 물품을 클릭하면 마지막으로 클릭한 화면으로 옮깁니다. 장면의 설비로 물품을 끌면 알맞은 슬롯에 자동으로 넣습니다.</yexiaoyang.ui.manual.quick_transfer>
+  <yexiaoyang.ui.manual.quick_transfer>조작 화면을 여러 개 열 수 있습니다. Shift, Alt 또는 Ctrl을 누른 채 소지품을 클릭하면 마지막으로 클릭한 화면으로 옮깁니다. 장면의 설비로 물품을 끌면 알맞은 슬롯에 자동으로 넣습니다.</yexiaoyang.ui.manual.quick_transfer>
   <yexiaoyang.ui.night.construction_completed>{roomName} 개조가 끝났습니다. 오늘 밤은 방 요금이 없으며, 고정 설비는 내일 밤부터 가동합니다.</yexiaoyang.ui.night.construction_completed>
   <yexiaoyang.ui.night.construction_remaining>{roomName} 개조가 {days}일 남았습니다. 오늘 밤은 방 요금이 없습니다.</yexiaoyang.ui.night.construction_remaining>
   <yexiaoyang.ui.night.dependencies_missing>{roomName}: 필요한 물품 데이터를 불러올 수 없어 설비를 멈췄습니다.</yexiaoyang.ui.night.dependencies_missing>

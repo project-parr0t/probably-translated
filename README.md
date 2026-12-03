@@ -58,6 +58,12 @@ Probably Translated는 parr0t AI 번역 프레임워크를 통해 [Probably Stol
 - [Probably Helpful](https://steamcommunity.com/sharedfiles/filedetails/?id=3838230589) — v1.0
 - [Deep Space Clinic 2077](https://steamcommunity.com/sharedfiles/filedetails/?id=3832819040) — v0.1.0-ui.227
 - [Probably Stolen: Claims & Uprisings](https://steamcommunity.com/sharedfiles/filedetails/?id=3841509159) — v1.8.12
+- [Purchase Stay Counter](https://steamcommunity.com/sharedfiles/filedetails/?id=3829360413) — v1.0.1
+- [Brewing Expansion (Vanilla-Based)](https://steamcommunity.com/sharedfiles/filedetails/?id=3834547693) — v1.0.5
+- [Merchant Stock Pager](https://steamcommunity.com/sharedfiles/filedetails/?id=3835147893) — v0.2.1
+- [Probably Molly Guard](https://steamcommunity.com/sharedfiles/filedetails/?id=3849716547) — v1.1.0
+- [Probably Stolen: Fence Career Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3833407098) — v1.0.660
+- [Probably Smokers](https://steamcommunity.com/sharedfiles/filedetails/?id=3847469289) — v0.5.15
 
 ## 다른 번역 모드들과 겹쳐도 작동하나요?
 확실하지 않습니다. 다만, 이 모드는 제가 개인적으로 즐기기 위해서 일괄로 번역을 수행하고 사용하고 있습니다.

@@ -87,7 +87,7 @@
   <yexiaoyang.command.tutorial.equipped.01>잘했어! {possessivePronoun} 화력과 생존력이 올라갔지?</yexiaoyang.command.tutorial.equipped.01>
   <yexiaoyang.command.tutorial.equipped.02>{subjectPronoun} 아직 약해 보여도 걱정 마.</yexiaoyang.command.tutorial.equipped.02>
   <yexiaoyang.command.tutorial.equipped.03>{possessivePronoun} 상대도 그리 대단하진 않거든!</yexiaoyang.command.tutorial.equipped.03>
-  <yexiaoyang.command.tutorial.equipped.04>이 화면을 닫고 가운데 있는 ‘하층 구역 지도’를 눌러 봐.</yexiaoyang.command.tutorial.equipped.04>
+  <yexiaoyang.command.tutorial.equipped.04>이 화면을 닫고 가운데 있는 ‘우주 정거장 지도’를 눌러 봐.</yexiaoyang.command.tutorial.equipped.04>
   <yexiaoyang.command.tutorial.settings>설정</yexiaoyang.command.tutorial.settings>
   <yexiaoyang.command.tutorial.recorder>녹음기</yexiaoyang.command.tutorial.recorder>
   <yexiaoyang.command.tutorial.pronoun.subject.male>그 병사는</yexiaoyang.command.tutorial.pronoun.subject.male>
@@ -156,7 +156,7 @@
   <yexiaoyang.command.tutorial.district_farewell.07>보안대를 점령하면 다시 찾아와서 또 재밌는 얘기를 해 줄게.</yexiaoyang.command.tutorial.district_farewell.07>
   <yexiaoyang.command.tutorial.district_farewell.08>중층 구역 이야기야.</yexiaoyang.command.tutorial.district_farewell.08>
   <yexiaoyang.command.shortcut.enter>지휘소 들어가기</yexiaoyang.command.shortcut.enter>
-  <yexiaoyang.command.tutorial.factory_intro.01>운 좋네. 여기서 방금 노새 메크 한 대를 완성했거든. 이제 네 거야.</yexiaoyang.command.tutorial.factory_intro.01>
+  <yexiaoyang.command.tutorial.factory_intro.01>운 좋네. 여기서 방금 뮬 메크 한 대를 완성했거든. 이제 네 거야.</yexiaoyang.command.tutorial.factory_intro.01>
   <yexiaoyang.command.tutorial.factory_intro.02>한 대 더 만들고 싶으면 오른쪽 제조 목록을 눌러 봐.</yexiaoyang.command.tutorial.factory_intro.02>
   <yexiaoyang.command.tutorial.factory_intro.03>메크 한 대를 만들려면 본체에 팔다리 네 개가 필요해.</yexiaoyang.command.tutorial.factory_intro.03>
   <yexiaoyang.command.tutorial.factory_intro.04>왼팔, 오른팔, 왼 다리, 오른 다리 말이야.</yexiaoyang.command.tutorial.factory_intro.04>

@@ -12,9 +12,9 @@
   <yexiaoyang.progression.xp.label>경험치: {current}/{required}</yexiaoyang.progression.xp.label>
   <yexiaoyang.progression.xp.maximum>최대 레벨 {level}에 도달했습니다.</yexiaoyang.progression.xp.maximum>
   <yexiaoyang.progression.xp.hint>임무를 완수하면 경험치를 얻습니다. 전투의 경험치가 가장 많고, 충분히 모으면 자동으로 레벨이 오릅니다.
-패배하면 경험치와 레벨 1을 잃습니다. 1레벨 아래로는 떨어지지 않습니다.</yexiaoyang.progression.xp.hint>
+패배하면 경험치를 잃고 레벨이 1 내려갑니다. 1레벨 아래로는 떨어지지 않습니다.</yexiaoyang.progression.xp.hint>
   <yexiaoyang.progression.xp.estimate>이 작전의 1인당 예상 경험치: {experience}.</yexiaoyang.progression.xp.estimate>
-  <yexiaoyang.progression.xp.combat>승리하면 많은 경험치를 얻습니다. 패배하면 경험치와 레벨 1을 잃습니다.</yexiaoyang.progression.xp.combat>
+  <yexiaoyang.progression.xp.combat>승리하면 많은 경험치를 얻습니다. 패배하면 경험치를 잃고 레벨이 1 내려갑니다.</yexiaoyang.progression.xp.combat>
   <yexiaoyang.progression.pack.overflow>강등돼도 기존 장비는 유지됩니다. 새 장비를 추가하려면 줄어든 용량을 초과한 장비를 먼저 빼세요.</yexiaoyang.progression.pack.overflow>
   <yexiaoyang.progression.report.experience>{soldier}: 경험치 {experience} 획득. 현재 {level}레벨 {rank}.</yexiaoyang.progression.report.experience>
   <yexiaoyang.progression.result.gain>{soldier}: 경험치 +{experience}.</yexiaoyang.progression.result.gain>

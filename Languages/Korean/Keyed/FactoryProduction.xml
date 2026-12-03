@@ -29,7 +29,7 @@
 그냥 두세요.</yexiaoyang.factory.visit.report.5>
   <yexiaoyang.factory.visit.report.6>실수였다고 하니 다음엔 조심하세요. 이번엔 넘어가겠습니다.</yexiaoyang.factory.visit.report.6>
   <yexiaoyang.factory.visit.shot.1>경보를 받고 왔습니다...
-AI가 아니잖아!
+오그가 아니잖아!
 잠깐... 당신 밑에서 일하는 사람 아닌가요?</yexiaoyang.factory.visit.shot.1>
   <yexiaoyang.factory.visit.shot.2>(작게) 이 갱단 정말 무자비하네. 한 번 실수하면 바로 쏴 버리는군.
 그만두자. 괜히 문제 만들 필요 없어. 자기들 사람인데.</yexiaoyang.factory.visit.shot.2>
@@ -44,20 +44,20 @@ AI가 아니잖아!
   <yexiaoyang.factory.visit.shot.security.1>장관님, 총성을 듣고 바로 왔습니다. 잠깐... 방금 단말기를 배달한 사람 아닙니까?</yexiaoyang.factory.visit.shot.security.1>
   <yexiaoyang.factory.visit.shot.security.2>누가 침입한 줄 알았습니다. 장관님 사람이라면... 그럴 만한 이유가 있으셨겠지요.</yexiaoyang.factory.visit.shot.security.2>
   <yexiaoyang.factory.visit.shot.security.3>카운터 쪽은 저희가 처리하겠습니다, 장관님. 여기 계십시오.</yexiaoyang.factory.visit.shot.security.3>
-  <yexiaoyang.factory.visit.report.middle.1>장관님이 경보 버튼을 누른 것을 감지했습니다. 확인 중입니다.</yexiaoyang.factory.visit.report.middle.1>
+  <yexiaoyang.factory.visit.report.middle.1>대통령님이 경보 버튼을 누른 것을 감지했습니다. 확인 중입니다.</yexiaoyang.factory.visit.report.middle.1>
   <yexiaoyang.factory.visit.report.middle.2>신원 확인 완료. 대상은 가게 직원으로 등록되어 있습니다. 수배 기록은 없습니다.</yexiaoyang.factory.visit.report.middle.2>
-  <yexiaoyang.factory.visit.report.middle.3>접니다. 단말기를 배달하러 왔어요. 사장님이 손을 헛디뎌 다른 버튼을 누르셨어요.</yexiaoyang.factory.visit.report.middle.3>
-  <yexiaoyang.factory.visit.report.middle.4>기록했습니다. “손을 헛디딤.” 카운터 앞 인물을 격리해야 합니까?</yexiaoyang.factory.visit.report.middle.4>
+  <yexiaoyang.factory.visit.report.middle.3>접니다. 단말기를 배달하러 왔어요. 사장님 손이 미끄러져 엉뚱한 버튼이 눌렸어요.</yexiaoyang.factory.visit.report.middle.3>
+  <yexiaoyang.factory.visit.report.middle.4>기록했습니다. “손이 미끄러짐.” 카운터 앞 인물을 격리해야 합니까?</yexiaoyang.factory.visit.report.middle.4>
   <yexiaoyang.factory.visit.report.middle.5>격리 불필요. 경보 버튼이 잘못 눌렸습니다. 직원은 고장 난 부품이 아닙니다.</yexiaoyang.factory.visit.report.middle.5>
-  <yexiaoyang.factory.visit.report.middle.6>오경보 기록 완료. 처벌은 불필요합니다. 대통령님, 대응팀은 철수합니다.</yexiaoyang.factory.visit.report.middle.6>
+  <yexiaoyang.factory.visit.report.middle.6>오경보 기록 완료. 처벌은 불필요합니다. 대통령님, 대테러 기동대는 철수합니다.</yexiaoyang.factory.visit.report.middle.6>
   <yexiaoyang.factory.visit.shot.middle.1>대통령님의 경보를 감지했습니다. 검색 중...</yexiaoyang.factory.visit.shot.middle.1>
   <yexiaoyang.factory.visit.shot.middle.2>신원 확인 완료. 대상은 가게 직원이었습니다. 응답이 없습니다.</yexiaoyang.factory.visit.shot.middle.2>
   <yexiaoyang.factory.visit.shot.middle.3>양측은 같은 조직에 소속되어 있습니다. 인간 사회학 기록을 검색 중...</yexiaoyang.factory.visit.shot.middle.3>
-  <yexiaoyang.factory.visit.shot.middle.4>가장 유사한 분류: “내부 징계 조치”. 현장은 대응팀이 처리합니다.</yexiaoyang.factory.visit.shot.middle.4>
+  <yexiaoyang.factory.visit.shot.middle.4>가장 유사한 분류: “내부 징계 조치”. 현장은 대테러 기동대가 처리합니다.</yexiaoyang.factory.visit.shot.middle.4>
   <yexiaoyang.factory.visit.shot.middle.5>대통령님, 사격을 멈추십시오. 현장에 남은 표적이 없습니다.</yexiaoyang.factory.visit.shot.middle.5>
   <yexiaoyang.factory.visit.sheep.line.1>야, {0} 지역을 장악했다며!</yexiaoyang.factory.visit.sheep.line.1>
-  <yexiaoyang.factory.visit.sheep.line.2>거긴 다시 가동 중이야. 매일 {0} 물량을 따로 챙겨 줄게.</yexiaoyang.factory.visit.sheep.line.2>
-  <yexiaoyang.factory.visit.sheep.line.2.wine>거긴 다시 가동 중이야. 매일 {0} 물량을 따로 챙겨 줄게. {1}병이나 되니까 하룻밤에 다 마시진 마.</yexiaoyang.factory.visit.sheep.line.2.wine>
+  <yexiaoyang.factory.visit.sheep.line.2>거긴 다시 가동 중이야. 매일 {0} 물량을 따로 챙겨 줄 거야.</yexiaoyang.factory.visit.sheep.line.2>
+  <yexiaoyang.factory.visit.sheep.line.2.wine>거긴 다시 가동 중이야. 매일 {0} 물량을 따로 챙겨 줄 거야. {1}병이나 되니까 하룻밤에 다 마시진 마.</yexiaoyang.factory.visit.sheep.line.2.wine>
   <yexiaoyang.factory.visit.sheep.line.3>자, 배송 단말기야. 오는 길에 가져왔어. 각 공급처의 일일 생산량과 남은 재고가 보여.</yexiaoyang.factory.visit.sheep.line.3>
   <yexiaoyang.factory.visit.sheep.line.4>뭐가 필요할 때 두 번 눌러서 열고 수령을 눌러. 저쪽 사람들이 가게까지 바로 가져다줄 거야. 오늘 안 쓰는 건 보관해 둬.</yexiaoyang.factory.visit.sheep.line.4>
   <yexiaoyang.factory.visit.sheep.line.5>새 공급처를 차지하면 저절로 목록에 뜰 거야. 난 오늘만 도와주는 거니까 근무표에 넣지 마.</yexiaoyang.factory.visit.sheep.line.5>
@@ -68,7 +68,7 @@ AI가 아니잖아!
   <yexiaoyang.factory.visit.sheep.report.5>(작게) 실수로 누른 건지 확인해 봐. 단말기까지 든 그녀를 연행할 순 없잖아?</yexiaoyang.factory.visit.sheep.report.5>
   <yexiaoyang.factory.visit.sheep.report.6>그렇다면 오경보로 처리하겠습니다. 계속하세요. 저희는 이만 가보겠습니다.</yexiaoyang.factory.visit.sheep.report.6>
   <yexiaoyang.factory.visit.sheep.report.after>야, 배송은 이 단말기 버튼을 눌러. 방금 누른 건 보안대 호출 버튼이야.</yexiaoyang.factory.visit.sheep.report.after>
-  <yexiaoyang.factory.visit.sheep.weapon.threat>잠깐만요. 단말기를 가져왔는데 그건 왜 꺼내요?</yexiaoyang.factory.visit.sheep.weapon.threat>
+  <yexiaoyang.factory.visit.sheep.weapon.threat>잠깐만. 단말기를 가져왔는데 그건 왜 꺼내?</yexiaoyang.factory.visit.sheep.weapon.threat>
   <yexiaoyang.factory.visit.sheep.weapon.dodge>헤헤, 빗나갔네! 배송받는 방식도 참 독특하다.</yexiaoyang.factory.visit.sheep.weapon.dodge>
   <yexiaoyang.factory.visit.sheep.weapon.after>아무튼, 하던 얘기 마저 하자. 다음에 배송이 필요하면 수령을 눌러. 들를 때마다 총알을 피하고 싶진 않거든.</yexiaoyang.factory.visit.sheep.weapon.after>
 </LanguageData>

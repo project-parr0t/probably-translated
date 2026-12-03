@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "inventory_fingerprint": "ccf7f2774c6c185027b965536ccb7fdfe08620671f9bff3b12304d4f8ca74f24",
+  "inventory_fingerprint": "e5419faf647c63a775501759d96e3bee0070369e7b6e76cf7f6f7cf1cca3eb32",
   "scope": "installed_workshop_mod_korean_overlay_20261118_direct_review",
   "locale": "ko",
   "base_game_entries": 0,
@@ -64,17 +64,17 @@
       "csv_path": "workshop-overlays/3837983447/Localization/ko.csv",
       "entry_count": 71,
       "manifest_name": "Storage Bay Appearance",
-      "manifest_description": "지원하는 수납함 위에 마우스를 올리고 F7을 누르면 외관 창이 열립니다. 톱니바퀴 설정에서 단축키를 끄거나 바꿀 수 있습니다. 보관 구역, 기계 구역, 초과학 보관 구역, 밀수업자 은닉칸과 호환 변형을 지원합니다. Brewing Expansion을 활성화하면 xuxu 미니 보관 구역도 지원합니다. 게임의 인터페이스 언어 8종을 지원합니다."
+      "manifest_description": "지원하는 보관함 위에 마우스를 올리고 F7을 누르면 외관 창이 열립니다. 톱니바퀴 설정에서 단축키를 끄거나 바꿀 수 있습니다. 보관함, 기계 보관함, 하이퍼테크 보관함, 밀수꾼 보관함과 호환 변형을 지원합니다. Brewing Expansion을 활성화하면 xuxu 미니 저장고도 지원합니다. 게임의 인터페이스 언어 8종을 지원합니다."
     },
     "upper_levels": {
       "workshop_item_id": "3838944803",
       "csv_path": "workshop-overlays/3838944803/Localization/ko.csv",
-      "entry_count": 5594
+      "entry_count": 6141
     },
     "traits_probably_fun": {
       "workshop_item_id": "3834226532",
       "csv_path": "workshop-overlays/3834226532/Localization/ko.csv",
-      "entry_count": 83
+      "entry_count": 207
     },
     "combat_contracts": {
       "workshop_item_id": "3834364038",
@@ -98,7 +98,7 @@
       "csv_path": "workshop-overlays/3835898349/Localization/ko.csv",
       "entry_count": 41,
       "manifest_name": "Better UV Lamp",
-      "manifest_description": "자외선 램프의 스캔 효과를 개선하고 앞쪽 영역을 자동으로 처리합니다. 물통이 범위 안으로 들어오거나 물이 추가되면 자동으로 조사합니다. 우클릭으로 램프를 켜거나 끌 수 있으며, 범위는 1~4칸, 조명 색과 투명도는 설정에서 바꿀 수 있습니다."
+      "manifest_description": "UV 램프의 스캔 효과를 개선하고 전방 영역을 자동으로 조사합니다. 물 용기가 범위 안으로 들어오거나 액체량이 늘어나면 자동으로 조사합니다. 우클릭으로 램프별 범위 조사를 켜거나 끌 수 있으며, 범위는 1~4칸, 조명 색과 투명도는 설정에서 바꿀 수 있습니다."
     },
     "probably_flyers": {
       "workshop_item_id": "3833522385",
@@ -119,7 +119,12 @@
       "workshop_item_id": "3838151650",
       "csv_path": "workshop-overlays/3838151650/Localization/ko.csv",
       "entry_count": 71
+    },
+    "upper.blackglove": {
+      "workshop_item_id": "3833407098",
+      "csv_path": "workshop-overlays/3833407098/Localization/ko.csv",
+      "entry_count": 1311
     }
   },
-  "entry_count": 19403
+  "entry_count": 21385
 }

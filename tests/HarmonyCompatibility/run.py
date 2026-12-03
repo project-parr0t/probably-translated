@@ -5,8 +5,8 @@ from pathlib import Path
 
 
 def main() -> int:
-    if len(sys.argv) not in (5, 6):
-        raise SystemExit("usage: run.py GAME_ROOT TEST_DLL MOD_DLL RUNTIME_HARMONY_DLL [BETTER_LIQUID_SCANNER_DLL]")
+    if len(sys.argv) not in (5, 6, 7):
+        raise SystemExit("usage: run.py GAME_ROOT TEST_DLL MOD_DLL RUNTIME_HARMONY_DLL [BETTER_LIQUID_SCANNER_DLL [UPPER_LEVELS_DLL]]")
     game, test, mod, harmony, *optional = (Path(arg).resolve(strict=True) for arg in sys.argv[1:])
     managed = game / "Probably Stolen_Data" / "Managed"
     mono = game / "MonoBleedingEdge"

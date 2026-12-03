@@ -3,7 +3,7 @@ gsx_pocket_pistol_desc,".22 SR 탄을 사용하는 상하 쌍대식 2연발 데�
 gsx_pocket_pistol_flavor,"손바닥에 숨길 만큼 작습니다. 총열 둘, 기회도 둘. 그다음엔 도망치세요."
 gsx_slug_gun_name,블런더파이프
 gsx_slug_gun_desc,짙은 붉은색 손잡이와 앞손잡이가 달린 12게이지 단축형 쌍열 산탄총입니다.
-gsx_slug_gun_flavor,치안국이 용납할 수준보다 훨씬 짧게 잘라냈습니다. 하층에서는 지근거리에서 논쟁을 끝내 줍니다.
+gsx_slug_gun_flavor,보안대가 용납할 수준보다 훨씬 짧게 잘라냈습니다. 하층 구역에서는 지근거리에서 논쟁을 끝내 줍니다.
 gsx_service_10_name,센티널 10
 gsx_service_10_desc,10mm 탄을 사용하는 폴리머 및 강철제 기관권총입니다.
 gsx_service_10_flavor,정거장보다도 오래된 설계를 하층의 총기 제작자들이 현대식으로 개량했습니다.
@@ -38,9 +38,9 @@ gsx_angled_grip_desc,긴 총기의 조작성을 높이도록 설계된 경사형
 gsx_tactical_light_name,전술 조명
 gsx_tactical_light_desc,표적을 밝혀 어둠 속 조준을 돕는 총열 하부 조명입니다.
 gsx_mag_10_ext_name,10mm 확장 탄창
-gsx_mag_10_ext_desc,탄창 급탄식 10mm 총기에 사용하는 폴리머제 확장 탄창입니다.
+gsx_mag_10_ext_desc,탈착식 탄창을 사용하는 10mm 총기용 폴리머제 확장 탄창입니다.
 gsx_folding_stock_name,접이식 개머리판
-gsx_folding_stock_desc,긴 총기에 호환되며 반동 제어를 개선하도록 설계된 접이식 강철 개머리판입니다.
+gsx_folding_stock_desc,피스메이커 기관단총과 램파트 산탄총의 반동 제어를 개선하도록 설계된 접이식 강철 개머리판입니다.
 gsx_polished_slide_name,광택 슬라이드
 gsx_polished_slide_desc,슬라이드를 거울처럼 마감합니다. 외관만 바뀝니다. 권총과 호넷에만 사용할 수 있으며 금 상감과 함께 장착할 수 없습니다.
 gsx_match_trigger_name,경기용 방아쇠
@@ -54,9 +54,9 @@ gsx_overpressure_kit_desc,고압 장약에 맞게 스프링과 약실을 개조�
 gsx_bayonet_name,총검
 gsx_bayonet_desc,장총에 장착하는 강철 칼날입니다. 멋을 더하지만 총구가 무거워집니다.\n근접 무기로도 판매할 수 있습니다.
 gsx_ammo_22_reload_name,.22 재생 탄환
-gsx_ammo_22_reload_flavor,회수한 탄피에 손으로 다시 장전한 .22 SR 탄환 한 줌이다. 더 저렴하면서 성능도 거의 같다.
+gsx_ammo_22_reload_flavor,회수한 탄피로 손수 재생한 .22 SR 탄환 한 줌이다. 더 저렴하면서 성능도 거의 같다.
 gsx_ammo_10_reload_name,10mm 재생 탄환
-gsx_ammo_10_reload_flavor,벡스의 뒷방에서 다시 장전한 10mm 탄환 한 줌입니다. 탄환마다 조금씩 버릇이 있습니다.
+gsx_ammo_10_reload_flavor,벡스의 뒷방에서 재생한 10mm 탄환 한 줌입니다. 탄환마다 조금씩 버릇이 있습니다.
 gsx_ammo_10_steel_name,10mm 강철심 탄약
 gsx_ammo_10_steel_flavor,경화 강철 탄두를 씌운 10mm 탄약 몇 발. 철갑탄이라 불법성이 상당하다.
 gsx_crate_ammo_name,탄약 상자
@@ -82,19 +82,19 @@ gsx_ammo_case_desc,최대 {0}발을 담을 수 있는 강철 탄약 케이스. �
 gsx_ammo_case_flavor,이제 카운터 위에서 탄약을 일일이 셀 필요가 없다.
 shop_title,벡스의 무기고
 shop_vex_name,벡스
-shop_vex_status_contract_missing,더 원하나? 내 계약 {0}이 와일드의 네트워크에 올라와 있어.
-shop_vex_status_max,계약 3까지 맺으면 충분해. 뒷방 전체를 네게 맡기지.
+shop_vex_status_contract_missing,더 원하나? 와일드의 네트워크에 내 계약 {0} 항목이 있어.
+shop_vex_status_max,"계약 III도 맺었고, 자격도 충분하군. 뒷방 물건은 전부 골라도 돼."
 shop_vex_status_cover_missing,계약 {0}에 서명했지만 아직 자격이 없어. <u>허가증 {0} 또는 암시장 평판 {1}</u>이 필요해(현재 {2}).
-shop_vex_status_shady,내 고양이를 진열장에 두면 내 손님들이 찾아올 거야. <u>허가증이 없으면 경비가 총 한 정 한 정을 기록하지.</u>
-shop_vex_book,"거래 장부: {0}점, 최대 {1}% 할인. 5% 더 할인받으려면 {2}점이 더 필요해."
-shop_vex_book_max,거래 장부: {0}점. 내가 해줄 수 있는 최대 할인은 {1}%야.
-shop_vex_book_none,거래 장부: {0}점. {1}점을 더 모으면 5% 할인이지.
+shop_vex_status_shady,내 고양이를 진열장에 두면 내 손님들이 찾아올 거야. <u>허가증이 없으면 보안대가 총 한 정 한 정을 기록하지.</u>
+shop_vex_book,"주문 장부: {0}점, 총기와 칩 최대 {1}% 할인. 5% 더 할인받으려면 {2}점이 더 필요해."
+shop_vex_book_max,주문 장부: {0}점. 총기와 칩은 최대 {1}% 할인해 줄게. 이게 내가 해줄 수 있는 최고 할인이야.
+shop_vex_book_none,주문 장부: {0}점. {1}점을 더 모으면 총기와 칩을 5% 할인해 줘.
 shop_vex_event_special,오늘 새로 들어온 물건은 오로라야. 오래 남아 있진 않을걸.
 shop_vex_event_discount,"오늘 밤, 전 품목 {0}% 할인이다. 기회 놓치지 마."
 event_vex_raid_title,급습
-event_vex_raid_desc,경비가 벡스의 무기고를 급습했다. 오늘 밤은 문을 닫는다.
-event_vex_special_desc,벡스가 수집가용 물건을 구했어. 오로라야.
-vex_intro_1,저녁이군. 벡스라고 해.
+event_vex_raid_desc,보안대가 벡스의 무기고를 급습했다. 오늘 밤은 문을 닫는다.
+event_vex_special_desc,벡스가 수집가용 물건을 구했다. 오로라다.
+vex_intro_1,좋은 저녁이야. 벡스라고 해.
 vex_intro_2,이 갑판에서 장비를 되파는 사람이 너라는 소문을 들었어.
 vex_intro_3,두 층 아래에서 총포상을 운영해.
 vex_intro_4,"<u>네가 가게 문을 닫은 뒤, 밤에만 문을 열어.</u>"
@@ -105,7 +105,7 @@ vex_intro_8,<u>무기 허가증이나 충분한 암시장 평판이 있어야 �
 vex_intro_9,<u>내 계약은 와일드의 네트워크에 있어. 계약을 맺을 때마다 뒷방이 더 열리지.</u>
 vex_intro_10,총기 주문을 배달할 때마다 장부에 기록해 둬. 일을 많이 할수록 가격은 내려가.
 vex_intro_11,허가증이 없어? 내 행운의 고양이 하나를 빌려줄게. 진열장에 둬. 내 구매자들은 알아볼 거야.
-vex_intro_12,<u>하지만 허가증 없이 배달한 총은 경비가 하나도 빠짐없이 기록해.</u>
+vex_intro_12,<u>하지만 허가증 없이 배달한 총은 보안대가 하나도 빠짐없이 기록해.</u>
 vex_intro_13,3D 프린터 칩도 팔아. 경찰은 사절이야. 오늘 밤 보자.
 vex_intro_14,"아, 그리고 내 명함이야."
 vex_intro_15,<u>8390</u>. 필요한 게 있으면 전화해.
@@ -117,17 +117,17 @@ gsx_vex_card_flavor,밤에만. 질문은 사절.
 vex_phone_hello,벡스야. 말해.
 vex_phone_what,뭐가 필요하지?
 vex_phone_choice_buyer,"[총기 구매자를 요청한다(수수료 {0}크레딧, 다음 날 방문)]"
-vex_phone_choice_buyer_locked,[총기 구매자를 요청한다(벡스의 계약 및 보호 조건 필요)]
+vex_phone_choice_buyer_locked,[총기 구매자를 요청한다(벡스의 계약 및 거래 자격 필요)]
 vex_phone_choice_courier,"[재료를 주문한다(다음 날 배송, 가격 +20%)]"
 vex_phone_buyer_ok,좋아. 내일 구매자 한 명을 보낼게.
 vex_phone_courier_ok,알았어. 내일 배달원이 가져다줄 거야.
 vex_phone_bye,나중에 봐.
-vex_phone_raid,지금은 안 돼. 보안 요원들이 무기고에 쫙 깔렸어.
+vex_phone_raid,지금은 안 돼. 보안대가 무기고에 쫙 깔렸어.
 vex_courier_name,벡스의 배달원
 vex_courier_hello,벡스가 보냈어. 주문한 물건은 카운터에 있어.
 vex_courier_done,벡스가 안부 전하래.
 contract_1_title,벡스 계약 1
-contract_1_desc,"벡스가 널 자기 총포상 목록에 올려줄 거야: 바이퍼 .22, 전용 칩, 정밀 부착물을 취급하지. 무기 허가증 1 또는 암시장 평판 20을 보유하면 상품이 표시돼. 평판이 20이면 행운의 고양이도 빌려줘."
+contract_1_desc,"벡스가 당신을 자기 총포상 목록에 올려 줍니다. 바이퍼 .22, 전용 칩, 정밀 부착물을 취급합니다. 무기 허가증 1 또는 암시장 평판 20을 보유하면 상품이 표시됩니다. 평판이 20이면 행운의 고양이도 빌려줍니다."
 contract_1_bought,벡스와 이미 체결한 계약
 contract_2_title,벡스 계약 2
 contract_2_desc,"벡스가 작업장을 열어 줍니다. 센티널 10, 블런더파이프와 각 총의 칩, 강철심 탄약, 무기 상자, 금속 프린터 및 CNC 모듈을 취급합니다. 무기 허가증 II 또는 암시장 평판 40을 보유하면 이 상품들이 표시됩니다. 평판이 40이면 행운의 고양이도 빌려줍니다."
@@ -137,14 +137,14 @@ contract_3_desc,"벡스가 뒷방을 마음껏 이용하게 해 줍니다. 호�
 contract_3_bought,벡스와 이미 체결한 계약
 scenario_title,비밀 총포상
 scenario_tag,고급 시작
-scenario_desc,"서류도 질문도 필요 없습니다. 벡스가 구매자에게 넘길 총기를 제작하고 손질합니다. 일반 손님보다 더 많은 대금을 받지만, 허가증 없이 총기를 배달할 때마다 경비의 주의를 끕니다. 합법적으로 거래하며 허가증을 구매할 수도 있습니다."
+scenario_desc,"서류도 질문도 필요 없습니다. 벡스가 구매자에게 넘길 총기를 제작하고 손질합니다. 일반 손님보다 더 많은 대금을 받지만, 허가증 없이 총기를 배달할 때마다 보안대의 주의를 끕니다. 합법적으로 거래하며 허가증을 구매할 수도 있습니다."
 scenario_with_1,"낡은 프린터, 워든-10 칩, 플라스틱 스풀 4개, 바이퍼 한 정, 살상 전환 키트 2개, 총기 부품이 딸린 네스트파이어 프레임"
-scenario_with_2,"부착물 4개: 홀로 조준경, 머즐 브레이크, 경사 손잡이, 광택 슬라이드"
+scenario_with_2,"부착물 4개: 홀로그램 조준기, 총구 제동기, 경사형 손잡이, 광택 슬라이드"
 scenario_with_3,"진열장 속 워든-10 한 정, 재장전 탄약 8발, 부품 상자 하나"
-scenario_with_4,"총기 허가증 없음: 총기 제작자 간판, 낡은 밀수업자 보관함, 매주 찾아오는 은퇴한 총기 제작자, 총기 제작자 설명서"
-scenario_with_5,"벡스 계약 1 체결, 암시장 +20, 치안부 -15. 크레딧 450 감소, 임대료 +50"
+scenario_with_4,"총기 허가증 없음: 총기 제작자 간판, 낡은 밀수꾼 보관함, 매주 찾아오는 은퇴한 총기 제작자, 총기 제작 안내서"
+scenario_with_5,"벡스 계약 1 체결, 암시장 +20, 보안대 -15. 크레딧 450 감소, 임대료 +50"
 perk_black_market_contacts_name,암시장 인맥
-perk_black_market_contacts_desc,"벡스의 무기고에서 모든 상품을 최대 20% 할인받습니다 (총 할인은 25%가 상한이며, 가격은 상품 가치의 1.2배 미만으로 내려가지 않습니다)."
+perk_black_market_contacts_desc,벡스의 총기와 칩을 최대 20% 할인받습니다(총 할인은 25%가 상한).
 perk_ammo_hoarder_name,탄약 수집가
 perk_ammo_hoarder_desc,탄약 상자 2개를 가지고 게임을 시작합니다.
 perk_loyal_customer_name,단골 고객
@@ -172,8 +172,8 @@ tinkerer_right_item,그건 쓸모가 있겠군.
 tinkerer_wrong_item,"아니, 난 총기 부착물만 받아."
 tinkerer_premium,개조공 추가금
 order_pocket,"주머니에 들어가는 게 필요해요. 작고, 들고 다녀도 조용하고, 그래도 쏠 수 있어야 해요."
-order_compact,소형 10mm가 필요해. 재킷 속에 숨길 수 있으면서 제 몫은 해야 해.
-order_marksman,길고 정확한 총을 찾고 있어. 멀리서 쏘는데 빗나가는 법이 없어.
+order_compact,소형 10mm가 필요해요. 재킷 속에 숨길 수 있으면서 제 몫은 해야 해요.
+order_marksman,길고 정확한 총을 찾고 있어요. 멀리서 쏘는데 빗나가는 법이 없어요.
 gsx_press_22_name,.22 재생 탄환 프레스 3D 프린터 칩
 gsx_press_22_desc,프린터로 .22 탄피를 다시 장전합니다: 고철 1개로 .22 재생 탄환 3발을 만듭니다. 모듈은 필요하지 않습니다.
 gsx_press_10_name,10mm 재생 탄환 프레스 3D 프린터 칩
@@ -190,16 +190,16 @@ printer_frame_waiting,"프린터: 출력 트레이와 상점이 가득 찼습니
 printer_stalled_nightlog,프린터: 모듈 때문에 속도가 0이 되어 아무것도 출력되지 않았습니다. 모듈을 하나 빼세요.
 guide_name,총기 제작 안내서
 guide_desc,"벡스의 계약, 무기 허가증, 총기 출력에 관한 모든 정보가 담긴 편리한 안내서입니다."
-guide_title,총포상 안내서
+guide_title,총기 제작 안내서
 guide_h1,벡스와 계약
 guide_1_intro,"총기 작업을 시작하면 벡스가 상점을 방문하고, 이후 밤에 무기고를 엽니다. 벡스의 계약은 와일드의 네트워크에서 판매합니다."
-guide_1_c1,계약 1 (250): 바이퍼와 정밀 부착물.
-guide_1_c2,"계약 2 (500): 센티널, 블런더파이프, 금속 및 CNC 모듈."
-guide_1_c3,"계약 3 (800): 호넷, 파일드라이버, 롱사이트."
+guide_1_c1,"계약 1 (250): 바이퍼, 정밀 부착물, 3D 프린터, 정밀 노즐, 재정비 작업대."
+guide_1_c2,"계약 2 (500): 센티널, 블런더파이프, 총검, .45 탄약, 금속 및 CNC 모듈, 무기 상자."
+guide_1_c3,"계약 3 (800): 호넷, 파일 드라이버, 롱사이트, 12게이지 탄약, 연속 CNC 모듈, 금 상감, 수집가의 상자."
 guide_1_note,계약은 해당 등급의 자격을 갖춘 동안에만 유효합니다.
 guide_h2,자격 갖추기
 guide_2_permit,무기 허가증
-guide_2_permit_v,경비 평판 20 / 50 / 80: 합법 총기
+guide_2_permit_v,보안대 평판 20 / 50 / 80: 합법 총기
 guide_2_bm,암시장
 guide_2_bm_v,"평판 20 / 40 / 60: 밀수품, 벡스의 고양이"
 guide_2_showcase,진열장에 허가증이나 벡스의 고양이를 두면 총기 구매자가 찾아옵니다.
@@ -211,13 +211,13 @@ guide_3_plastic,바이퍼와 호넷은 플라스틱으로 통째 출력됩니다
 guide_3_frame,프레임 + 총기 부품 = 총. 프레임에는 금속 및 CNC 모듈이 필요합니다.
 guide_3_ingot,"금속 주괴의 순도가 높을수록, 총이 좋아집니다: 능력치가 최대 +100%까지 오릅니다."
 guide_3_note,정밀 노즐: +20%. 연속 CNC: 한 번 출력할 때 프레임 2개.
-guide_h4,등급과 거래 장부
+guide_h4,등급과 주문 장부
 guide_4_r1,1등급
 guide_4_r1_v,바이퍼
 guide_4_r2,2등급
-guide_4_r2_v,"센티널, 블런더파이프"
+guide_4_r2_v,"센티널, 블런더파이프, 파이브-세븐, 프라이즈, 오로라"
 guide_4_r3,3등급
-guide_4_r3_v,"호넷, 파일드라이버, 롱사이트"
+guide_4_r3_v,"호넷, 파일 드라이버, 롱사이트, 불독, 말로리안"
 guide_4_rule,총의 등급은 밀수품 단계이자 필요한 허가증 및 계약 등급이기도 합니다.
 guide_4_note_book,"주문을 납품할 때마다 해당 등급(1, 2, 3)만큼 점수를 얻고, 모든 추가 조건을 충족하면 1점을 더 얻습니다. 10점마다 벡스의 총기와 칩이 5% 할인되며, 최대 20%까지 할인됩니다. 벡스의 가격표에 마우스를 올리면 점수를 볼 수 있습니다."
 guide_4_parts,드라이버로 총을 분해해 부품을 얻을 수 있습니다.
@@ -230,20 +230,20 @@ gsx_refurb_bench_desc,"매일 밤 반드시 총 한 정을 한 단계씩 복구�
 gsx_refurb_bench_desc2,"매일 밤 총 한 정의 상태를 반드시 한 단계 개선합니다.\n금속 주괴(주괴 하나는 총기 부품 {0}개, 초고순도는 {1}개, 완벽한 순도는 {2}개로 계산) 또는 총기 부품을 소모합니다.\n비싼 총일수록 비용이 높습니다."
 bench_label_gun,총
 bench_label_parts,부품과 주괴
-bench_nightlog,수리 작업대: {0}의 상태가 {1}(으)로 개선되었습니다.
+bench_nightlog,재정비 작업대: {0}의 상태가 {1}(으)로 개선되었습니다.
 bench_cond_fair,보통
 bench_cond_good,양호
-bench_cond_excellent,매우 좋음
+bench_cond_excellent,최상
 bench_cond_new,새것
 nightlog_shady_buyer,오늘 벡스가 밀수 총기 구매자를 상점에 연결해 주었습니다.
 shady_buyer_hello_1,벡스가 보냈어. 총기 주문이 있어.
 shady_buyer_hello_2,벡스가 주소를 알려 줬어. 총이 필요해.
-shady_buyer_hello_3,벡스가 맞춤 작업을 한다고 하더군요.
+shady_buyer_hello_3,벡스가 맞춤 작업을 한다고 하더군.
 shady_buyer_name,{0} (벡스)
 shady_buyer_order_row,벡스의 고객
 gsx_ll_pistol_name,워든-10
 gsx_ll_pistol_desc,고무탄을 사용하는 주황색 프레임의 비살상 10mm 권총입니다.
-gsx_ll_pistol_flavor,"죽이지 않고 제압하며, 경비는 누구나 이 총을 판매하도록 허용합니다. 그래도 총포상은 이 총에 다시 이빨을 달아줄 수 있죠."
+gsx_ll_pistol_flavor,"죽이지 않고 제압하며, 보안대는 누구나 이 총을 판매하도록 허용합니다. 그래도 총포상은 이 총에 다시 이빨을 달아줄 수 있죠."
 gsx_riot_gun_name,라이엇브레이커
 gsx_riot_gun_desc,"주황색 손잡이와 앞손잡이가 달린, 짧은 총열의 비살상 12게이지 이중 총열 진압총입니다."
 gsx_riot_gun_flavor,하층 순찰대가 군중을 해산할 때 사용합니다. 총열에는 훨씬 더 위험한 탄약도 넣을 수 있습니다.
@@ -256,23 +256,23 @@ gsx_gun_rack_slot,총 {0}
 order_conversion,내 {0}이 실탄을 발사하도록 개조해 줄 수 있어? 장착하는 부품 값은 내가 낼게.
 order_row_lethal,살상 무기 (고무탄 제외)
 order_row_conversion,살상 개조 키트 장착
-mod_description,"Probably Stolen의 지하 총기 제작.\n- 새 총기 11종, 살상 전환 키트가 있는 비살상 총기 2종, 총에 직접 표시되는 부착물 14종.\n- 새 총기용 3D 프린팅, 정비 작업대, 총기 보관함, 탄약 케이스와 상자 4종.\n- 벡스의 야간 무기고: 총기 허가증 또는 암시장 평판에 따라 달라지는 재고. 계약, 주문 장부, 이벤트와 전화 서비스.\n- 비밀 총기 제작자 시작 시나리오와 특전 6종.\n영어, 프랑스어, 독일어, 중국어 간체, 러시아어, 스페인어, 일본어 지원."
+mod_description,"Probably Stolen의 지하 총기 제작.\n- 새 총기 11종, 살상 전환 키트가 있는 비살상 총기 2종, 총에 직접 표시되는 부착물 14종.\n- 새 총기용 3D 프린팅, 재정비 작업대, 총기 보관함, 탄약 케이스와 상자 4종.\n- 벡스의 야간 무기고: 무기 허가증 또는 암시장 평판에 따라 달라지는 재고. 계약, 주문 장부, 이벤트와 전화 서비스.\n- 비밀 총포상 시작 시나리오와 특전 6종.\n영어, 프랑스어, 독일어, 중국어 간체, 러시아어, 스페인어, 일본어 지원."
 gsx_module_ammo_batch_name,재생 탄환 연속 생산 모듈
-gsx_module_ammo_batch_desc,재장전 프레스로 출력할 때 같은 재료로 탄약 상자를 하나 더 만드는 프린터 모듈입니다.\n느리고 전력 소모가 큽니다. 중첩됩니다.
-module_effect_ammo_batch,인쇄된 재생 탄환 상자 +{0}
-event_vex_lockdown_desc,치안국의 단속이 강화되자 벡스는 몸을 사린다. 오늘 밤 무기고는 문을 닫는다.
-event_vex_shipment_desc,불법 무기 밀수품이 암시장에 들어왔다. 벡스가 재고를 싸게 팔고 있다.
+gsx_module_ammo_batch_desc,재생 탄환 프레스로 출력할 때 같은 재료로 탄약 상자를 하나 더 만드는 프린터 모듈입니다.\n느리고 전력 소모가 큽니다. 중첩됩니다.
+module_effect_ammo_batch,출력된 재생 탄환 상자 +{0}
+event_vex_lockdown_desc,보안대의 단속이 강화되자 벡스는 몸을 사린다. 오늘 밤 무기고는 문을 닫는다.
+event_vex_shipment_desc,불법 무기 밀수품이 암시장에 들어왔다. 벡스의 무기고를 포함해 모든 곳의 무기와 탄약 가격이 내려갔다.
 shop_vex_event_price_note,오늘 밤: 벡스 가격에서 {0}% 할인
 gsx_snub_revolver_name,불독
 gsx_snub_revolver_desc,짧은 검붉은 나무 손잡이가 달린 10mm 단총신 리볼버.
 gsx_snub_revolver_flavor,재킷 주머니에 쏙 들어가서 얼핏 봐선 찾을 수 없다. 조준해서 쓰는 총이 아니야. 가까이서 쏘는 거지.
 gsx_five_seven_name,파이브-세븐
 gsx_five_seven_desc,폴리머 재질의 고속 .22 권총입니다. 20발들이 탄창을 사용합니다.
-gsx_five_seven_flavor,반타 아머리는 상층부 경호원용으로 이 총을 만들었다. 작은 탄환이 방탄조끼를 뚫어서 아래층에서도 잘 팔린다.
+gsx_five_seven_flavor,반타 아머리는 상층 구역 경호원용으로 이 총을 만들었다. 작은 탄환이 방탄조끼를 뚫어서 아래층에서도 잘 팔린다.
 corpo_name_vanta,반타 아머리
 order_concealed,"몸에 숨길 수 있는 총이 필요해요. 작아야 하지만, 상대를 완전히 끝장낼 수 있어야 해요."
-order_boarding,"브라인웨이크 함대에 승선전용 총이 필요해. 짧고 강력하고, 바다에서도 절대 걸리지 않는 걸로."
-shop_vex_brinewake,"브라인웨이크의 승선대원들이 계속 총을 요구한다. 함대에는 총을 팔지 않지만, 상점에서는 판매할 수 있다."
+order_boarding,"브라인웨이크 함대에 승선전용 총이 필요해요. 짧고 강력하고, 바다에서도 절대 걸리지 않는 걸로요."
+shop_vex_brinewake,브라인웨이크의 승선전 대원들이 계속 나한테 총을 찾더라. 난 함대에는 안 팔아. 네 상점에서는 팔 수 있어.
 salvage_screwdriver_desc,"소유한 채로 따로 놓여 있는 총기 부착물도 분해할 수 있다. 총기 부품, 전자 부품 또는 고철을 얻는다."
 gsx_fries_name,FR1-ES “프라이즈”
 gsx_fries_desc,10mm 스마트 권총. 옆면의 작은 청록색 화면에서 인공지능이 인상을 찌푸리고 있다.
@@ -335,7 +335,7 @@ fries_idle_5,오늘의 보고: 모욕당한 손님 수: {0}명. 개인 최고 �
 fries_idle_6,"내가 틀린 건 한 번뿐이야, 멍청아. 딱 한 번. 네가 괜찮은 사람인 줄 알았을 때."
 fries_idle_7,"알아? 가게 열 곳 중 아홉 곳은 첫해에 망해.|네 가게는 예외라니, 정말 끔찍하군."
 fries_idle_8,알아? 피는 찬물로 잘 지워져! 별뜻은 없어.
-fries_idle_9,알아? 치안국은 밀고자에게 후하게 돈을 줘. 엄청 후하게.
+fries_idle_9,알아? 보안대는 밀고자에게 후하게 돈을 줘. 엄청 후하게.
 fries_idle_10,여보세요? 멍청아? 거기 있어? 멍해졌어?
 fries_idle_11,"방금 그 소리 들었어?.. 못 들었어? 나도야, 그냥 말하고 싶었어."
 fries_idle_12,누가 널 해치면 내가… 됐어. 멍청아.
@@ -378,14 +378,14 @@ gsx_poster_nutrifruit_name,뉴트리프루트 포스터
 gsx_poster_nutrifruit_desc,가게에 원래 걸려 있던 뉴트리프루트를 찬양하는 포스터.
 gsx_poster_nutrifruit_flavor,가게에서 두 번 클릭하면 벽에 다시 걸 수 있다.
 vex_cat_1_name,벡스 행운의 고양이 1급
-vex_cat_1_desc,"진열장에 놓으면, 벡스의 총 구매자가 더 많이 찾아오며, 25% 더 지불합니다. 무기 허가증 1 보유 중에는 효과가 없습니다. 암시장 평판이 {0} 미만이면 벡스가 가져갑니다."
-vex_cat_1_flavor,"하얀 행운의 고양이. 치안국에는 가게 장식품일 뿐, 벡스의 구매자에게는 신호다."
+vex_cat_1_desc,"진열장에 놓으면, 벡스의 총 구매자가 더 많이 찾아오며, 25% 더 지불합니다. 무기 허가증 I 보유 중에는 효과가 없습니다. 암시장 평판이 {0} 미만이면 벡스가 가져갑니다."
+vex_cat_1_flavor,"하얀 행운의 고양이. 보안대에는 가게 장식품일 뿐, 벡스의 구매자에게는 신호다."
 vex_cat_2_name,벡스 행운의 고양이 2급
-vex_cat_2_desc,진열장에 놓으면 벡스의 총기 구매자가 더 많이 찾아오고 25%를 더 지불합니다. 무기 허가증 2 보유 중에는 효과가 없습니다. 암시장 평판이 {0} 미만이면 벡스가 가져갑니다.
-vex_cat_2_flavor,"검은 행운의 고양이. 치안국에는 가게 장식품일 뿐, 벡스의 구매자에게는 신호다."
+vex_cat_2_desc,진열장에 놓으면 벡스의 총기 구매자가 더 많이 찾아오고 25%를 더 지불합니다. 무기 허가증 II 보유 중에는 효과가 없습니다. 암시장 평판이 {0} 미만이면 벡스가 가져갑니다.
+vex_cat_2_flavor,"검은 행운의 고양이. 보안대에는 가게 장식품일 뿐, 벡스의 구매자에게는 신호다."
 vex_cat_3_name,벡스 행운의 고양이 3급
-vex_cat_3_desc,진열장에 놓으면 벡스의 총 구매자가 더 많이 찾아오고 25%를 더 지불합니다. 무기 허가증 3을 보유한 동안에는 효과가 없습니다. 암시장 평판이 {0} 미만이면 벡스가 가져갑니다.
-vex_cat_3_flavor,"금빛 행운의 고양이. 치안국에는 가게 장식품일 뿐, 벡스의 구매자에게는 신호다."
+vex_cat_3_desc,진열장에 놓으면 벡스의 총 구매자가 더 많이 찾아오고 25%를 더 지불합니다. 무기 허가증 III을 보유한 동안에는 효과가 없습니다. 암시장 평판이 {0} 미만이면 벡스가 가져갑니다.
+vex_cat_3_flavor,"금빛 행운의 고양이. 보안대에는 가게 장식품일 뿐, 벡스의 구매자에게는 신호다."
 vex_cat_revoke_1,벡스가 보냈어. 요즘 암시장에서 네 평판이 안 좋아.
 vex_cat_revoke_2,고양이를 돌려받고 싶어 해. 개인적인 감정은 없어.
 vex_cat_revoke_3,<i>*그는 행운의 고양이를 가방에 넣는다.*</i>
@@ -399,22 +399,22 @@ gsx_press_45_desc,프린터로 .45 AFP 탄피를 재장전할 수 있게 합니�
 gsx_press_12_name,12게이지 산탄 프레스 3D 프린터 칩
 gsx_press_12_desc,프린터로 12게이지 산탄을 만들 수 있습니다. 3D 프린팅 필라멘트 1개와 고철 2개로 12게이지 산탄 2발을 만듭니다. 금속 프린터 모듈이 필요합니다.
 gsx_caliber_kit_10_name,10mm 구경 개조 키트
-gsx_caliber_kit_10_desc,"정비 작업대에서 하룻밤 동안 .22 총기를 10mm로 바꿉니다.\n화력 +{0}, 반동 제어 -{1}(최대 {3}), 플라스틱 출력 총기는 신뢰성 -{2}."
+gsx_caliber_kit_10_desc,"재정비 작업대에서 하룻밤 동안 .22 총기를 10mm로 바꿉니다.\n화력 +{0}, 반동 제어 -{1}(최대 {3}), 플라스틱 출력 총기는 신뢰성 -{2}."
 gsx_caliber_kit_10_flavor,.22탄을 쏘는 총이라면 뭐든 맞는다고 벡스는 장담합니다. 대부분은요.
 caliber_converted_name,{0} (10mm)
 bench_desc_caliber,오늘 밤: 이 총을 10mm로 변환합니다.
 bench_cost,"다음 단계: 금속 주괴 x{0}, 또는 완벽한 순도 주괴 x{1}"
 bench_cost_done,이미 새것인 총
-bench_nightlog_caliber,정비 작업대: {0}이(가) 이제 10mm 탄을 발사합니다.
+bench_nightlog_caliber,재정비 작업대: {0}이(가) 이제 10mm 탄을 발사합니다.
 commission_offer_1,진열대에 맞는 총이 하나도 없네요. 하나 만들어 주실래요?
 commission_offer_2,제게 맞춘 총이 필요해요. 원하는 사양은 이렇습니다.
 commission_offer_3,아주 특별한 총을 생각해 뒀어요. 천천히 만들어 주세요.
 commission_offer_terms,선금으로 {0}크레딧을 드리죠. {1}일 후에 돌아오겠습니다.
 commission_choice_accept,[주문 수락]
 commission_choice_refuse,[거절한다]
-commission_accepted,좋아. 조건은 전부 거래 명세서에 적혀 있어.
+commission_accepted,좋아요. 조건은 전부 주문서에 적혀 있어요.
 commission_refused,아쉽군요. 다른 곳을 알아보죠.
-commission_back,주문한 총 수령
+commission_back,주문한 총을 받으러 왔어요.
 commission_failed,주문품 미납: 고객이 선금({0}크레딧)을 회수했습니다.
 commission_nightlog,맞춤 제작 총기를 주문한 고객이 오늘 찾으러 옵니다.
 commission_order_row,선금 지불 완료
@@ -433,11 +433,11 @@ config_order_share,모드 주문 비율 (%)
 config_order_share_tip,각 등급의 총기 주문 중 모드 자체 주문으로 대체되는 비율입니다. 0 = 게임 기본 주문만 사용. 기본값: 20.
 config_order_day,모드 주문 시작일
 config_order_day_tip,이 날짜부터 모드의 총기 주문이 들어옵니다. 기본값: 1.
-gsx_printed_part_name,출력된 총기 부품
+gsx_printed_part_name,플라스틱 총기 부품
 gsx_printed_part_desc,플라스틱 총기 부품. 플라스틱 출력 총기를 ‘양호’ 상태까지 수리한다.
 gsx_printed_part_flavor,어차피 프린터에서 나온 총에 쓸 거라면 이 정도면 충분하다.
 gsx_chip_pouch_name,칩 주머니
-gsx_chip_pouch_desc,3D 프린터 칩을 최대 {0}개 담습니다. 프린터 칩 슬롯에 넣고 레시피를 선택하거나 보급 키트로 주머니 안의 칩을 찾을 수 있습니다.
+gsx_chip_pouch_desc,"3D 프린터 칩을 최대 {0}개 담습니다. 프린터 칩 슬롯에 넣고 레시피를 선택하거나, 가게에 보관해 두면 보급 키트가 안에 든 칩을 찾습니다."
 gsx_chip_pouch_flavor,모든 설계도를 한 주머니에.
 gsx_chip_pouch_chosen,선택한 칩: {0}
 gsx_chip_pouch_none,안에 칩이 없습니다.
@@ -448,23 +448,23 @@ gsx_chip_pouch_have,({0}개 사용 가능)
 gsx_material_bin_name,재료 보관함
 gsx_material_bin_desc,"3D 프린터 재료만 보관한다: 고철, 필라멘트, 금속 주괴, 총기 부품."
 gsx_material_bin_flavor,프린터가 먹는 재료를 한곳에.
-gsx_autoloader_kit_name,자동 장전 키트
-gsx_autoloader_kit_desc,3D 프린터에 사용한다. 출력 전마다 프린터가 필요한 칩 재료를 가게에서 가져온다. 진열 중이거나 기계 안에 있는 물품은 제외한다.
+gsx_autoloader_kit_name,보급 키트
+gsx_autoloader_kit_desc,"3D 프린터에 사용한다. 프린터가 칩에 필요한 재료를 가게에서 가져오고, 레시피 패널에 가게의 칩을 표시한다."
 gsx_autoloader_kit_flavor,누군가 마침내 지루한 일을 자동화했다.
-gsx_autoloader_label,장전기
+gsx_autoloader_label,보급
 gsx_autoloader_pull,재료 가져오기
 gsx_autoloader_pull_tip,지금 가게에서 칩에 필요한 재료를 가져온다.
 gsx_autoloader_auto_on,자동: 켜짐
 gsx_autoloader_auto_off,자동: 꺼짐
 gsx_autoloader_auto_tip,켜짐: 출력 전마다 프린터가 가게에서 재료를 가져온다.
-gsx_autoloader_installed,자동 장전 장치 설치됨
+gsx_autoloader_installed,보급 키트 설치됨
 guide_h5,첫 며칠
 guide_5_viper,필라멘트 3롤을 사용하면 120크레딧 상당의 바이퍼를 출력할 수 있습니다. 판매한 뒤 다시 출력하십시오.
 guide_5_buyers,"벡스의 구매자는 25%를 더 지불합니다. 비밀 거래로 시작하면 3일째와 5일째에 두 명이 찾아오며, 벡스의 연락처(8390)를 이용하면 더 부를 수 있습니다."
-guide_5_tinkerer,총기 개조가는 따로 있는 부착물을 구매합니다. 진열장에 부착물이 있을 때만 찾아옵니다.
+guide_5_tinkerer,총기 개조공는 따로 있는 부착물을 구매합니다. 진열장에 부착물이 있을 때만 찾아옵니다.
 guide_5_hopper,"호퍼(벡스, 계약 II)를 사용하면 컨테이너에서 프린터로 재료를 공급할 수 있습니다. 이제 직접 손으로 보충하지 않아도 됩니다."
 guide_5_orders,4일째부터 구매자가 총기 제작을 주문할 수 있습니다. 선금 25%와 총기 주문서를 맡기면 3일 후에 돌아옵니다.
-guide_5_note,첫 수익은 칩에 재투자하세요. 몇 밤이면 투자금을 회수할 수 있습니다.
+guide_5_note,"부착물 칩은 1~2주, 총기 칩은 3~5주면 본전을 뽑습니다(프린터 모듈 포함). 허가증이 있으면 출력한 총은 증거를 남기지 않습니다."
 gsx_ammo_case_large_name,대형 탄약 상자
 gsx_ammo_case_large_desc,최대 {0}발을 보관하는 강철 탄약 상자입니다. 탄약을 전부 원하는 탄약 구매자에게 내용물째 판매됩니다.
 gsx_ammo_case_large_flavor,밤새 프레스 작업을 해도 넉넉한 공간.
@@ -499,14 +499,14 @@ range_result_0,점수: {0}. 내 도장을 받기엔 부족해.
 range_result_1,점수: {0}. 동급이야. 시작은 괜찮네.
 range_result_2,점수: {0}. 은급이야. 깔끔하게 쐈어.
 range_result_3,점수: {0}. 금급이야. 나라도 그 총을 사겠어.
-range_result_keep,점수: {0}. 기존 {1} 인증을 유지합니다.
+range_result_keep,점수: {0}. 기존 {1} 인증은 그대로야.
 proof_mark,사격 인증 ({0})
 range_vex_hover,벡스: 사격장
 range_game_title,벡스의 사격장
 range_game_info,{0}: 동 {1} · 은 {2} · 금 {3} (총 {4}점)
 range_game_hint,실루엣을 조준하세요. 자동화기: 버튼을 길게 누르세요. 우클릭 또는 R: 재장전. 탄 걸림? 클릭해서 장전 손잡이를 당기세요.
 range_game_score,점수: {0}
-range_game_jam,탄 걸림! 눌러서 장전하세요.
+range_game_jam,탄 걸림! 눌러서 장전 손잡이를 당기세요.
 range_banner_0,인증 없음
 range_banner_1,동
 range_banner_2,은
@@ -520,7 +520,7 @@ gsx_attach_any_except,{0}을(를) 제외하고 이 슬롯이 있는 모든 총�
 gsx_attach_sep,", "
 shop_vex_syndicate,신디케이트 장비가 돌고 있어. C20-R에는 내 조준경과 소음기가 잘 맞아.
 guide_h6,신디케이트 장비
-guide_6_c20r,"C20-R에는 벡스의 조준기, 소음기, 총구 제퇴기와 조명을 장착할 수 있습니다(10mm 키트 제외). 정비 작업대에서 신디케이트 총기를 수리할 수 있습니다."
+guide_6_c20r,"C20-R에는 벡스의 조준기, 소음기, 총구 제동기와 조명을 장착할 수 있습니다(10mm 키트 제외). 재정비 작업대에서 신디케이트 총기를 수리할 수 있습니다."
 guide_6_pen,"사이버선 펜은 드라이버처럼 작동하며, 따로 있는 부착물을 분해해 회수할 수 있습니다."
 guide_6_bench,재정비 작업대는 다른 총과 마찬가지로 신디케이트 총기도 수리합니다.
 guide_6_note,14일 차부터(암시장 평판 40) 전직 신디케이트 요원들이 업링크와 텔레크리스털을 판매합니다.
@@ -533,15 +533,15 @@ guide_7_discount,"주문 장부와 암시장 인맥은 벡스의 총과 칩 가�
 guide_h8,상점 장비
 guide_8_bench,"재정비 작업대 (벡스, 1등급): 매일 밤 총 한 정을 상태 한 단계씩 새것까지 수리합니다. 총기 부품(또는 주괴)과 전력이 필요합니다."
 guide_8_locker,"총기 보관함 (벡스): 슬롯마다 한 정씩, 총 4정을 보관합니다. 안에 든 총도 함께 판매됩니다."
-guide_8_ammo,탄약 상자 (벡스): 한 구경의 탄약을 최대 10발 보관합니다. 탄약을 원하는 구매자에게 내용물째 판매됩니다.
+guide_8_ammo,탄약 케이스 (벡스): 한 구경의 탄약을 최대 10발 보관합니다. 탄약을 원하는 구매자에게 내용물째 판매됩니다.
 guide_8_lethal,워든-10과 라이엇브레이커는 비살상 무기이므로 허가증이 필요 없습니다. 살상 개조 키트를 장착하면 실제 총기가 됩니다 (1등급).
 guide_8_crates,"상자 (벡스): 부품 상자에는 부착물 2개, 밀봉 무기 상자에는 무작위 총기 1정, 수집가 상자에는 새 고급 총기 1정과 희귀 부착물 2개가 들어 있습니다."
 guide_h9,프린터 추가 장비
 guide_9_press,프레스 칩은 고철로 탄약을 만듭니다 (12게이지는 필라멘트도 필요). 금속 프린터 모듈 없이 작동하는 프레스는 .22 프레스뿐입니다.
-guide_9_batch,연속 재장전 모듈: 프레스로 출력할 때 같은 재료로 탄약 상자 +1개. 느리고 전력 소모가 크며 중첩할 수 있습니다.
+guide_9_batch,재생 탄환 연속 생산 모듈: 프레스로 출력할 때 같은 재료로 탄약 상자 +1개. 느리고 전력 소모가 크며 중첩할 수 있습니다.
 guide_9_pouch,칩 주머니 (벡스): 칩 16개를 담습니다. 프린터의 칩 슬롯에 넣고 주머니에서 제조법을 선택하세요.
 guide_9_kit,"보급 키트 (벡스, 2등급): 프린터에 사용하세요. 이후 프린터가 상점에서 칩 재료를 가져오고 상점의 칩을 목록에 표시합니다."
-order_syndicate,"탄피 없는 총이 필요해. 황동 탄피도, 흔적도 남지 않는 걸로."
+order_syndicate,"탄피 없는 총이 필요해요. 황동 탄피도, 흔적도 남지 않는 걸로요."
 event_vex_syndicate_desc,"벡스가 신디케이트 장비를 구했습니다. 코브라, 무탄피 탄약, 계약 III의 C20-R입니다."
 shop_vex_event_syndicate,신디케이트 상자가 들어왔어. 코브라와 무탄피 탄약이야. 있을 때 가져가.
 gsx_masterkey_name,총열 하부 장착식 12게이지 산탄총
@@ -565,7 +565,7 @@ attachment_chip_count_name,3D 프린터 칩 (x{1} {0})
 guide_2_note_buyers_papers,"벡스의 행운의 고양이(흰색, 검은색, 금색: I~III등급)는 벡스의 구매자들을 끌어들입니다(가격 +25%). 허가증이 없으면 허가증이 있을 때와 같은 빈도, 있으면 그 절반 빈도로 찾아옵니다. 서류가 없는 사람들이므로 총을 팔 때마다 증거가 쌓입니다."
 order_worth_row,총기의 가치만큼 지급
 shady_buyer_papers_row,벡스의 구매자(허가증 없음): {0}
-order_training,경비 업체에서 훈련을 맡고 있어. 고무탄을 쏘는 총이 필요해. 사람 죽이는 건 안 돼.
+order_training,경비 업체에서 훈련을 맡고 있어요. 고무탄을 쏘는 총이 필요해요. 사람 죽이는 건 안 돼요.
 order_row_training,저살상 총기(고무탄만 사용)
 corpo_name_redbriar,레드브라이어 암즈
 vex_cat_1_desc_papers,"진열장에 두면 25% 더 지불하는 벡스의 총기 구매자들이 찾아옵니다. 무기 허가증 I이 있으면 방문 인원이 절반으로 줄지만, 여전히 서류가 없어 총을 팔 때마다 밀매로 집계됩니다. 암시장 평판이 {0} 미만이면 벡스가 회수합니다."
@@ -577,8 +577,8 @@ gsx_press_caseless_name,.22 무탄피 탄약 프레스 3D 프린터 칩
 gsx_press_caseless_desc,프린터로 코브라용 .22 무탄피 탄약을 만들 수 있게 합니다.\n3D 프린팅 필라멘트 1개와 고철 2개로 .22 무탄피 탄약 4발을 만듭니다.\n금속 프린터 모듈이 필요합니다.
 caliber_converted_desc,구경 변환 키트로 10mm 탄을 사용하도록 개조했습니다.
 config_section_clients,고객층
-config_tinkerer_rate,총기 개조가 방문 빈도(%)
-config_tinkerer_rate_tip,"총기 개조가의 방문 빈도를 기본값에 대한 %로 정합니다. 진열장에 부착물이 있으면 하루 50% 확률로 방문하며, 없으면 오지 않습니다. 0 = 방문 안 함. 기본값: 100."
+config_tinkerer_rate,총기 개조공 방문 빈도(%)
+config_tinkerer_rate_tip,"총기 개조공의 방문 빈도를 기본값에 대한 %로 정합니다. 진열장에 부착물이 있으면 하루 50% 확률로 방문하며, 없으면 오지 않습니다. 0 = 방문 안 함. 기본값: 100."
 guide_h5b,첫 몇 주
 range_explain_fee,한 번에 <u>{0}크레딧</u>이랑 탄약 한 발이야.
 range_explain_sign,쏘고 싶어지면 나한테 손짓해.
@@ -621,10 +621,10 @@ guide_rare_parcel,"벡스의 추적 표식 소포는 보안대 자체 재고인 
 rare_tag_perfect,투입 재료에 완벽한 순도의 금속 주괴만 사용
 gsx_fries_display_line,진열장에 두면 오그와 수배범을 큰 소리로 지목합니다(수배도 {0}%로 복귀).
 fries_aug_1,"오그 경보! 오그 경보! 저놈은 나보다 크롬이 많잖아, 멍청아!"
-fries_aug_2,"고객 스캔 중… 임플란트: 잔뜩. 인간성: 간신히.|오그잖아, 이 바보야! 오그라고!"
+fries_aug_2,"고객 스캔 중… 임플란트: 잔뜩. 인간: 거의 아님.|오그잖아, 이 바보야! 오그라고!"
 fries_aug_3,저 머릿속에서 칩 윙윙대는 소리가 나. 나랑 같은 주파수야.|소름 끼쳐! 오그다!
 fries_wanted_1,"잠깐, 저 얼굴 알아! 보안대 수배범이야! 현상금! 신고해, 멍청아, 신고하라고!"
-fries_wanted_2,얼굴 일치: 보안대 수배 명단. 99%...|알고 있었어? 신고하면 돈이 돼. 눈치 좀 채워.
+fries_wanted_2,얼굴 일치: 보안대 수배 명단. 99%...|알고 있었어? 신고하면 돈이 돼. 눈치 좀 채라.
 fries_wanted_3,"야! 범죄자다! 진짜 범죄자! …끼리끼리는 알아본다더니, 그렇지, 멍청아?"
 fries_order_1,또 총 한 정이 팔려 나갔네. 나는? 아직 여기야. 참 좋기도 하다.
 fries_order_2,말 못 하는 총을 팔았다고? 재미없네. 나 사러 돌아올걸.
@@ -648,11 +648,11 @@ fries_claim_bye,"잠깐, 날 돌려준다고!? 저 양복쟁이들한테!?|…�
 fries_claim_kept,너… 날 지켰어? 바보. 진짜 바보네.|…고마워.
 fries_claim_blurt,나 여기 있어!|…잠깐. 아니야. 난 라이터야.
 fries_claim_lied,날 위해 거짓말했어? 저 양복쟁이들한테?|…네가 한 짓 중에 제일 멍청하고 제일 착한 짓이네.
-fries_story_marco_1,야! 그 똑똑한 총 아직 있어? 아직도 욕하냐?
-fries_story_marco_2,실은 거짓말했어. 상자에서 나온 게 아니야. 내가 직접 기업 연구소에서 훔쳤어.
-fries_story_marco_3,시제품이야. 일급 기밀이고 아직 시험 중이지. 제대로 작동도 안 해. AI가 아무한테나 욕하거든.
-fries_story_marco_4,지금 양복쟁이 하나가 시장에서 그걸 캐묻고 있어. 찾아오면 날 본 적 없는 거다.
-fries_story_marco_gone,"아, 처분했어? 잘했네. 그게 낫지. 잘 있어!"
+fries_story_marco_1,안녕하세요! 그 스마트건 아직 갖고 계세요? 아직도 욕해요?
+fries_story_marco_2,실은 거짓말했어요. 상자에서 나온 게 아니에요. 제가 직접 기업 연구소에서 훔쳤어요.
+fries_story_marco_3,시제품이에요. 일급 기밀이고 아직 시험 중이죠. 제대로 작동도 안 해요. AI가 아무한테나 욕하거든요.
+fries_story_marco_4,지금 양복쟁이 하나가 시장에서 그걸 캐묻고 있어요. 찾아오면 저를 본 적 없다고 해 주세요.
+fries_story_marco_gone,"아, 처분하셨어요? 잘됐네요. 그게 낫죠. 안녕히 계세요!"
 fries_story_claimant_name,기업 담당자
 fries_story_claimant_1,안녕하십니까. 이름을 밝힐 수 없는 회사를 대신해 왔습니다. 기밀 사안입니다.
 fries_story_claimant_2,"저희 시제품 하나가 이곳에 있다는 제보를 받았습니다. 청록색 화면에, 입이 험하지요. 짐작 가는 게 있으십니까?"
@@ -664,7 +664,7 @@ fries_story_choice_lie,[거짓말한다: “본 적 없습니다.”]
 fries_story_claimant_given,잘됐군요. 협조에 감사드린다는 회사의 인사를 전합니다.
 fries_story_claimant_kept,뜻대로 하십시오. 보안대에 알리겠습니다. 안녕히 계십시오.
 fries_story_claimant_fooled,그렇다면 제가 잘못 알았군요. 번거롭게 해 드려 죄송합니다.
-fries_story_claimant_caught,손님의 총은 생각이 다른 것 같군요. 보안대에 알리겠습니다. 안녕히 계십시오.
+fries_story_claimant_caught,당신의 총은 생각이 다른 것 같군요. 보안대에 알리겠습니다. 안녕히 계십시오.
 fries_story_claimant_none,여기에 스마트 피스톨이 없습니까? 그렇다면 시간 낭비였군요. 안녕히 계십시오.
 fries_story_marco_angry_1,돌려줬다고? 양복쟁이들한테?
 fries_story_marco_angry_2,놈들이 날 찾아냈어. 두 놈이 우리 집을 뒤집어 놨어. 일주일 동안 숨어 지내야 했다고.
@@ -810,12 +810,12 @@ chem_trait_corrosive,부식
 chem_round_room,특성 하나를 더 넣을 수 있습니다(충전 캡슐).
 chem_round_full,다른 특성을 넣을 공간이 없습니다.
 chem_container_line,충전 캡슐: {0}
-chem_capsule_empty,비어 있습니다. 혼합물 25 mL가 든 용기에 사용하세요(총기 제작자 설명서).
+chem_capsule_empty,비어 있습니다. 혼합물 25 mL가 든 용기에 사용하세요(총기 제작 안내서).
 chem_capsule_charged,{0}: {1}회분 남음.
 chem_capsule_clash,함께 섞을 수 없음: {0}.
 chem_buyer_greeting_incendiary,불을 붙이는 탄약이 필요해. 있나?
 chem_buyer_greeting_toxic,조용히 일하려면 독성 탄약이 필요하지. 그런 것도 만드나?
-chem_buyer_greeting_tranquilizer,산 채로 데려오면 계약금이 두 배야. 진정탄 있나?
+chem_buyer_greeting_tranquilizer,산 채로 데려오면 보수가 두 배야. 진정탄 있나?
 chem_buyer_greeting_corrosive,"부식탄을 판다던데. 자물쇠, 문, 사람. 나한텐 다 똑같아."
 chem_buyer_budget,{1} 탄약을 살 돈으로 {0}크레딧이 있어.
 chem_buyer_right,바로 그거야.
@@ -1045,5 +1045,5 @@ gsx_finish_every_gold,모든 금색 무기
 guide_credits_h,제작진
 guide_credits_intro,"플레이하고, 의견을 나누고, 새 장비를 제안하고, 모드를 응원해 주시는 모든 분께 감사드립니다."
 guide_credits_supporters,후원자
-guide_credits_supporters_v,Bangles
+guide_credits_supporters_v,"Bangles, Mike g"
 guide_credits_note,언제나 100% 무료입니다. 모드를 후원하고 여기에 이름을 남기세요: ko-fi.com/probablymazz

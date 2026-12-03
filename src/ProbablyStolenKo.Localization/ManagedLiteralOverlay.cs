@@ -87,8 +87,8 @@ namespace ProbablyStolenKo
 
     internal sealed class ManagedLiteralCatalog
     {
-        private const string ExpectedFingerprint = "c78e00112654cab211fddcfd994f26b3d05c449ecfddfc85c3568d054cc66e34";
-        private const int ExpectedEntries = 32892;
+        private const string ExpectedFingerprint = "f0e2d9122014e1e523329411c863c182753b9e9e5c588189699f8bda7e921ea7";
+        private const int ExpectedEntries = 32996;
         private static readonly IReadOnlyDictionary<string, string> ExpectedWorkshopItems =
             new Dictionary<string, string>(StringComparer.Ordinal)
             {
@@ -130,8 +130,14 @@ namespace ProbablyStolenKo
                 ["vanilla_chem_ext"] = "3832077837",
                 ["local.hologram_trade"] = "3837476079",
                 [KitchenLanguageOverlay.TargetModId] = "3830523891",
+                ["purchase_stay_counter"] = "3829360413",
+                ["vanilla_based_brewing_expansion"] = "3834547693",
+                ["hxl.merchant.stockpager"] = "3835147893",
+                ["probably-doubleclicked"] = "3849716547",
+                ["upper.blackglove"] = "3833407098",
+                ["ProbablySmokers"] = "3847469289",
             };
-        private const int ExpectedTargets = 38;
+        private const int ExpectedTargets = 44;
 
         private ManagedLiteralCatalog(IReadOnlyDictionary<string, ManagedTarget> targets, IReadOnlyDictionary<string, string> kitchenKorean)
         {

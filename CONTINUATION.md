@@ -12,6 +12,67 @@ The 1.0.52 release retains the user-tested default-permission DLL. It removes di
 
 The manifest remains `<Capabilities />`. The DLL passed the current game's official offline scanner across 3,964 methods with no detected capabilities, hard flags, or pending/deprecated findings. The isolated scan supplies actual first-party Managed assembly identities because the standalone host does not initialize the live loader's game-assembly cache. No scanner rules or trust state are changed. The build reported no warnings or errors. The user subsequently confirmed that the installed test build works and authorized release 1.0.52; the verified DLL is unchanged. The assistant did not launch the game, and the user's report is not represented as an independently observed full runtime-flow proof.
 
+## 1.0.53 mod updates and full-text review
+
+This release integrates the reviewed mod updates on top of 1.0.52. The user confirmed that the preceding installed Smokers repair works; that report is user evidence, not an independently observed game run. The root DLL and manifest now contain the distributable 1.0.53 package. Installation, exact-package staging, SteamCMD upload and native Steam verification follow the required gates below; none authorizes launching or terminating the game.
+
+The preceding full-corpus pass covered 40,246 unique rows and 48,783 payload occurrences. Sixty-six direct `opencodex/gpt-6-astra:high` packets reviewed 40,121 rows; the current-Perks review separately covered the remaining 125 parent rows and 723 native Korean records, totaling 852 reviewed occurrences. The original Korean patch remains the terminology and voice authority; no external translation or network content is used.
+
+The primary packets approve 3,294 corrections. Seven paired-context follow-ups contribute 154 corrections, yielding 3,410 distinct corrected rows verified at all 4,073 JSON/CSV/XML locations with no placeholder drift in that pass. The VA-11 route alias follows the translated canonical CSV description; the old alias is removed. That historical pass retained 341 nonlinguistic rows and left 303 context-required decisions unapproved rather than guessing. The subsequent complete current Upper Levels review is recorded separately below. Current Perks additionally receives 124 CSV additions, ten CSV updates and three scoped dialogue-consumer fixes.
+
+The read-only Workshop source guard binds 42 installed assembly identities and two optional absences. Upper Levels 0.9.34.2 is compared against the preserved prior binary rather than merely rebound to a new digest; the other existing source pins are not historical binary-delta claims. The checkpoint contains 42,501 target identities; runtime payloads and regenerated bindings remain authoritative.
+
+Both actual libraries are tested separately in the game's embedded Mono: game Harmony 2.4.2 and the separate HPS compatibility distribution's HarmonyX 2.9. Legacy constructor resolution, Better Liquid Scanner formatting, the actual Joe-card string replacement consumers and the official offline scanner are exercised under both. The manifest remains `<Capabilities />`; the runtime adds no unrestricted external reflection or execution mechanism. Neither Harmony library, scanner policy nor trust state is replaced or patched to make the package load.
+
+The scoped Perks proof passes 542 assertions, the six Disaster Day captain factories pass 7,452 assertions, the native clock-formatting proof passes 28,008 assertions, and catalog/settings-header checks pass 203 assertions. These are source/managed-consumer proofs with explicit locale or registration fixtures, not whole-game activation claims.
+
+Smokers preserves raw dialogue and customer/phone names. Customer names are projected at six reads in five actual UI methods and at the two exact prediction-registry IDs, without poisoning the native name cache. The actual vendor `GetSellerSpot` branch remains reachable after localization. The exhaustive 178-key/328-occurrence/32-method shared-key scan also covers event titles, copied negotiation reasons, lighter item names and the lighter tag display; identifiers, dictionary keys and gameplay tags stay unchanged. The final identity and shared-display matrices have zero failed executable scenarios under both actual Harmony libraries, including cached-object locale changes, native event composition and restoration.
+
+The standalone host cannot execute `Dialogue.SetText` through `RichTextBuilder.Add` past Unity's canvas service, or the full lighter factories past Unity sprite/shape services. Those two boundaries remain explicitly unverified; no fake GUI, substituted dialogue setter, live redraw, page-width, save-flow, all-target activation or in-game visual proof is claimed. Private source-bound review/proof evidence remains outside this repository. Offline verification does not launch the game or initialize Steam; the separately authorized native publication verifier runs only in a short-lived process with guaranteed shutdown. Smokers follows the text-only policy below; no translated image assets are shipped.
+
+### Smokers text-only localization policy
+
+At the user's request, Probably Smokers does not receive image translation. The five localized PNGs, image lookup/setter hooks, sprite caches, image restoration state, and build/release packaging entries are removed. Native card artwork, cigarette packaging, device artwork and vending-machine backgrounds remain unchanged. Item names, descriptions, dialogue, choices and UI text remain translated; existing book data retains its original image references.
+
+The earlier `Lighter` report exposed an eager image dependency which rolled back text patches before `lucky_card_big` was loaded. Removing image localization removes that dependency entirely. `tests/SmokersStartup` exercises actual production `Apply` with empty sprite dictionaries, real `ModReflect` prerequisite checks and real Harmony installation. It now warms the actual `GameItem.GetDisplayName(bool)` consumer before applying the overlay, then checks Korean/English/Korean, both custom-name modes, player-assigned names, unrelated identifiers, raw stored names, original image resolver identity, and restoration. Registration and locale are explicit fixtures; a constructor-free native Sprite is only an opaque identity token, not a rendering substitute. No image decoding or in-game visual proof is claimed.
+
+```powershell
+dotnet build tests/SmokersStartup/SmokersStartup.csproj -c Release -p:GameManagedDir="$managed"
+Copy-Item managed-ko-runtime.json src/ProbablyStolenKo.Localization/bin/Release/netstandard2.1/managed-ko-runtime.json -Force
+python tests/HarmonyCompatibility/run.py "$game" `
+  tests/SmokersStartup/bin/Release/netstandard2.1/SmokersStartup.dll `
+  src/ProbablyStolenKo.Localization/bin/Release/netstandard2.1/ProbablyStolenKo.Localization.dll `
+  "$harmonyDll" "$workshop/3847469289/ProbablySmokers.dll"
+```
+
+### Smokers tooltip title consumer repair
+
+The follow-up screenshot showed a Korean type label and description with an English `Lighter` title. The actual `GameItemElement.GetTooltipBasic` title branches call `GameItem.GetDisplayName(false)`; testing the tiny `get_name` getter directly did not cover that consumer, whose getter reads may already have been inlined. The overlay now projects the three native-name reads inside `GetDisplayName` rather than detouring the tiny getter. The native custom-name branch, fallback identifiers, title formatting and stored item name are unchanged.
+
+The permanent regression warms the native consumer before real overlay activation and checks its translated output afterward under both actual Harmony libraries. It also preserves a player-assigned name literally equal to `Lighter`, a different custom name, unrelated IDs and the original image references. The direct-getter test is replaced, not retained as a proxy for tooltip coverage. The full rendered tooltip still requires Unity and has not been claimed as visually verified.
+
+### Smokers native lighter lookup coverage
+
+The ordinary lighter's actual `Loc.T("打火机", "Lighter")` lookup is now present in the normal managed `result_by_argument` table as `打火机` → `라이터`, matching the existing Gippo and lighter-case entries. The approved wording is reused, not retranslated. The target contains 294 entries and the managed catalog contains 32,997; the strict compiled catalog count and canonical checkpoint are updated together. Raw gameplay tag literals remain `打火机`.
+
+The native string-based `ItemDirectory.CreateEmptyItem` factory sets `GameItem.identifier`, not `identifierName`. The saved-item display scope now uses that actual stable ID; the regression no longer assigns a fabricated `identifierName` to represent a native-created lighter. This corrects the earlier fixture and covers previously stored English names as well as new translated names.
+
+Before applying the display overlay, the regression loads the real runtime catalog, binds the actual generated postprocessors to both native `Loc.T` overloads and passes their result through native `SetName` and `GetDisplayName`. Both return `라이터` without any item-name display patch; unknown lookup keys retain their native behavior. The existing locale/custom-name/original-image checks still run under both actual Harmony libraries. Full Unity item sprite/shape factories and visual tooltip rendering are not claimed as executed.
+
+### Upper Levels 0.9.34.2 cutover
+
+The exact new DLL is `61f12224f5ba134ecadc6bde41b9524c71c48079b63485407ef0ed6e11e206d9`; its prior source is preserved separately. The native CSV format splits on the first comma, skips comments, dequotes values and expands escaped line breaks. Its EN/ZH dictionaries each contain 6,141 actual keys. Four comment pseudo-keys are excluded from live coverage. Four direct `opencodex/gpt-6-astra:high` reviews cover every native key; two independent Astra reviews cover all 922 proposed changes. The finalized payload adds 684 keys, corrects 236 existing values and removes 137 proven obsolete keys. No new context-required decision is silently approved.
+
+The default-permission display overlay retains native Joe-card replacement needles and projects only the authored result, including the exact original Korean card name. Runtime data now contains nine current Upper routes with 16 literal entries plus two manifest entries. The complete supported-mod snapshot generates 1,850 routes, 1,072 static bindings, no unsupported bindings and seven refresh bindings.
+
+Under each actual Harmony library, the unmodified `Upper.L -> ModHelper.GetLocalized` consumer passes 25,529 assertions across 25,521 native lookups, including 954 formatted templates, Korean/English/Korean, English/key fallback, restoration and external custom text. Only a constructor-free locale object's selection, identity and identifier are fixtures; the lookup, formatting and fallback method bodies are not replaced.
+
+Seven current book files are independently hash-bound. The new auction guide title reuses the approved item-name translation, and the expanded perfume guide covers pages eight and nine. Actual restricted `CaptureFile` reads and `Visual.Value` projection pass 236 assertions per Harmony library for 50 title/page labels, changed-source rejection, custom names and unchanged serialized authoring data. Original book artwork and IDs are untouched. These managed-consumer proofs do not claim TMP rendering, focus, save/reload or whole-game activation.
+
+
+
+
+
 ## 2026-12-02 current-DLL review
 
 The current pass reviews eleven installed managed targets against bound local inventories. Read-time aliases cover CS weapon, visitor, case and derived-model names without rewriting catalog identities. The managed display overlays preserve raw diagnostics, stored names, player-entered text and selection keys. The current chemistry guide has 36 link targets and seven new cultured-meat note keys.
@@ -115,7 +176,7 @@ Offline game-Mono proof loaded both runtime catalogs, resolved 597 generated tar
 
 ## Cro pack coexistence
 
-The [Cro pack's maintained support list](https://gall.dcinside.com/mgallery/board/view/?id=probablystolen&no=1248) supersedes its Steam description for coverage. Match source mods by Workshop item ID, not the display name. Enable both packs and all seven overlaps when running a coexistence check; GoFishing and Fishing Cuisine Expansion list each other as prerequisites. Include Perks: Probably Fun as a non-overlapping control.
+The [Cro pack's maintained support list](https://gall.dcinside.com/mgallery/board/view/?id=probablystolen&no=1248), checked at its 2026-12-03 10:50 update, supersedes its Steam description for coverage. Match source mods by Workshop item ID, not the display name. Enable both packs and all ten overlaps when running a coexistence check; GoFishing and Fishing Cuisine Expansion list each other as prerequisites. Include Perks: Probably Fun as a non-overlapping control.
 
 | Expected owner when both packs are enabled | Manifest ID | Workshop item |
 | --- | --- | --- |
@@ -126,8 +187,11 @@ The [Cro pack's maintained support list](https://gall.dcinside.com/mgallery/boar
 | Cro | `gunsmith_expansion` | `3834619049` |
 | Cro | `fishing-cuisine-expansion` | `3830031787` |
 | Cro | `upper_levels` | `3838944803` |
+| Cro | `Pen_mod_pipette` | `3829409725` |
+| Cro | `vanilla_chem_ext` | `3832077837` |
+| Cro | `sfi.storageappearance` | `3837983447` |
 
-Run with Korean selected and restart after each enable-state change. All seven overlapping mods must be skipped only while Cro is enabled; Perks: Probably Fun must retain its overlay in every state. Check both registration orders and an enabled local copy with Cro's shadowed Workshop ID. The bridge checks the live loaded mod list once per successful activation. The public listing establishes mod-level ownership, not key-by-key coverage of Cro's package.
+Run with Korean selected and restart after each enable-state change. All ten overlapping mods must be skipped only while Cro is enabled; Perks: Probably Fun must retain its overlay in every state. Check both registration orders and an enabled local copy with Cro's shadowed Workshop ID. The bridge checks the live loaded mod list once per successful activation. The public listing establishes mod-level ownership, not key-by-key coverage of Cro's package.
 
 ## Required inputs
 

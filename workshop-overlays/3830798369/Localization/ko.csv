@@ -1,4 +1,4 @@
-﻿psfood.buck_a_slice.name,“벅어슬라이스(즉석 피자 파우치)”
+﻿psfood.buck_a_slice.name,벅어슬라이스(즉석 피자 파우치)
 psfood.buck_a_slice.description,두꺼운 도우에 치즈 소스와 합성 고기 조각을 얹은 봉지 포장 즉석 피자. 가장 저렴한 패스트푸드입니다.
 psfood.kang_tao_mapo_tofu.name,캉타오 마파두부
 psfood.kang_tao_mapo_tofu.description,부드러운 두부를 얼얼하고 매운 고추기름에 담그고 합성 다진 고기를 얹었습니다. 캉타오 중국식 구내식당의 익숙한 레시피를 이제 쟁반 단위로 판매합니다.
@@ -12,7 +12,7 @@ psfood.04_soy_paste.name,즉석 콩 영양 페이스트
 psfood.04_soy_paste.description,콩가루로 만든 부드럽고 든든한 영양 페이스트를 부담 없는 가격에 제공합니다. 포장을 뜯으면 점심 준비 끝입니다.
 psfood.06_curry_tofu_bar.name,카레 두부 스트립
 psfood.06_curry_tofu_bar.description,압착 두부에 진한 카레 양념을 입혀 한입 크기로 자른 제품입니다. 저렴한 단백질에도 개성을 더할 수 있습니다.
-psfood.08_rammmmen.name,람멘
+psfood.08_rammmmen.name,Rammmmen
 psfood.08_rammmmen.description,"진한 감칠맛 국물이 배어 있는 꼬불꼬불한 면으로, 뜨거운 물만 부으면 완성됩니다. 면은 길게, 점심시간은 짧게."
 psfood.09_militech_mre_expired.name,유통기한 지난 밀리테크 즉석 전투식량
 psfood.09_militech_mre_expired.description,포장지에 인쇄된 날짜가 지난 밀리테크 표준 지급 전투식량입니다. 군용 잉여품을 길거리 시장가로 할인 판매합니다.
@@ -27,15 +27,15 @@ psfood.13_locust_pepperoni_pizza.description,매콤한 메뚜기 단백질 소�
 psfood.14_artichoke_avocado_pizza.name,아티초크와 아보카도 피자
 psfood.14_artichoke_avocado_pizza.description,"아티초크와 아보카도 풍미, 크리미한 식감과 은은한 향을 살린 채소 피자입니다. V라는 기업 임원이 개발했습니다."
 psfood.15_kangtao_synth_sausage.name,캉타오 합성 소시지
-psfood.15_kangtao_synth_sausage.description,"캉 타오 고유의 합성 소시지 레시피로, 탄탄하고 감칠맛이 나며 튀기거나 구워 먹기 좋습니다. 표준화된 생산품으로 구내식당부터 노점까지 어디서나 판매됩니다."
+psfood.15_kangtao_synth_sausage.description,"캉타오 고유의 합성 소시지 레시피로, 탄탄하고 감칠맛이 나며 튀기거나 구워 먹기 좋습니다. 표준화된 생산품으로 구내식당부터 노점까지 어디서나 판매됩니다."
 psfood.01_allfoods_meatworld.name,올 푸즈 미트 월드 통조림 합성 고기 페이스트
 psfood.01_allfoods_meatworld.description,잘게 간 합성 고기를 진한 감칠맛으로 통조림에 담아 바로 먹을 수 있게 했습니다. 올 푸즈는 모든 예산에 맞는 고기 간식을 제공합니다.
 psfood.02_eezybeef_classic.name,이지비프 클래식 통조림 합성 다짐육
 psfood.02_eezybeef_classic.description,밥이나 샌드위치에 곁들이거나 통조림에서 바로 먹기 좋은 클래식 양념 합성 다짐육입니다. 이지비프는 월말에도 식탁에서 고기를 빼지 않습니다.
 psfood.03_eezybeef_real.name,이지비프 ‘진짜 소고기 맛’ 통조림 단백질 덩어리
 psfood.03_eezybeef_real.description,섬유질이 살아 있는 고기 같은 단백질 덩어리를 진한 소고기 맛 소스에 담았습니다. 통조림에는 ‘진짜 소고기 맛’ 문구가 가장 눈에 띄게 적혀 있습니다.
-psfood.04_kangtao_curry.name,캉 타오 활력 배급 카레 단백질 식사 통조림
-psfood.04_kangtao_curry.description,카레 소스에 단백질 덩어리와 곡물을 담았습니다. 캔을 열면 한 끼 식사가 됩니다. 캉 타오 활력 배급식은 다음 근무에 필요한 열량을 제공합니다.
+psfood.04_kangtao_curry.name,캉타오 활력 배급 카레 단백질 식사 통조림
+psfood.04_kangtao_curry.description,카레 소스에 단백질 덩어리와 곡물을 담았습니다. 캔을 열면 한 끼 식사가 됩니다. 캉타오 활력 배급식은 다음 근무에 필요한 열량을 제공합니다.
 psfood.05_allfoods_corn.name,올 푸즈 컨트리 프레시 옥수수 맛 영양 수프 통조림
 psfood.05_allfoods_corn.description,부드러운 옥수수 맛 영양 수프에 은은한 단맛을 더했습니다. 시골의 정취를 표준 캔 하나에 담았습니다.
 psfood.06_holobites_peach.name,홀로바이츠 복숭아 파이 디저트 페이스트
@@ -54,14 +54,14 @@ psfood.13_allfoods_strawberry.name,올 푸즈 합성 딸기 크림 컵
 psfood.13_allfoods_strawberry.description,가벼운 합성 크림에 딸기 맛 달콤한 소스를 얹은 개별 컵 디저트입니다. 선명하고 달콤하며 어느 생산분이나 색이 똑같습니다.
 psfood.14_allfoods_peach.name,올 푸즈 복숭아 맛 크림 푸딩
 psfood.14_allfoods_peach.description,달콤하고 부드러운 복숭아 맛 크림 푸딩입니다. 실제 복숭아보다 부담 없는 가격으로 올 푸즈 냉장 진열대의 작은 간식을 즐기세요.
-psfood.15_organic_strawberry.name,오르지애틱 딸기 치즈케이크 디저트 페이스트
+psfood.15_organic_strawberry.name,오르지아틱 딸기 치즈케이크 디저트 페이스트
 psfood.15_organic_strawberry.description,"딸기와 치즈, 비스킷 베이스의 맛을 디저트 페이스트에 담았습니다. 파우치 하나에 케이크 한 판의 맛을 담았으니 자를 필요도 없습니다."
-psfood.16_organic_caramel.name,오르지애틱 바닐라 카라멜 디저트 페이스트
+psfood.16_organic_caramel.name,오르지아틱 바닐라 카라멜 디저트 페이스트
 psfood.16_organic_caramel.description,달콤한 바닐라 향과 카라멜 맛이 어우러진 부드러운 디저트 페이스트입니다. 휴대용 연질 포장 덕분에 작업대에 매이지 않고 디저트를 즐길 수 있습니다.
 psfood.17_kangtao_lychee.name,캉타오 리치 맛 합성 우유 젤리
-psfood.17_kangtao_lychee.description,달콤하고 은은한 리치 맛 합성 우유 젤리입니다. 캉 타오의 개별 디저트 컵으로 배급식에 약간의 품격을 더하세요.
-psfood.18_kangtao_matcha.name,캉 타오 말차 두유 푸딩
-psfood.18_kangtao_matcha.description,부드러운 두유 푸딩에 은은한 쌉쌀함의 말차 맛을 더했습니다. 우아한 녹색 빛깔도 캉 타오 디저트의 일부입니다.
+psfood.17_kangtao_lychee.description,달콤하고 은은한 리치 맛 합성 우유 젤리입니다. 캉타오의 개별 디저트 컵으로 배급식에 약간의 품격을 더하세요.
+psfood.18_kangtao_matcha.name,캉타오 말차 두유 푸딩
+psfood.18_kangtao_matcha.description,부드러운 두유 푸딩에 은은한 쌉쌀함의 말차 맛을 더했습니다. 우아한 녹색 빛깔도 캉타오 디저트의 일부입니다.
 psfood.spunky_monkey.name,스펑키 몽키 오리지널
 psfood.spunky_monkey.description,"저렴하고 무척 단 음료로, 따는 순간 익숙한 공업 제품 향이 납니다. 어디서나 살 수 있는 캔 하나에 파티의 흥을 담았습니다."
 psfood.spunky_monkey_mint.name,스펑키 몽키 민트
@@ -100,15 +100,15 @@ psfood.new_09.name,곤충 단백질 소시지
 psfood.new_09.description,"곤충 단백질과 식물성 지방, 향신료로 만든 양념 맛이 강한 소시지입니다. 흔하고 저렴한 고기 대용품입니다."
 psfood.new_13.name,귀뚜라미 단백질 미트볼
 psfood.new_13.description,귀뚜라미 단백질과 곡물로 만든 탱글한 미트볼로 은은한 견과류 맛이 납니다. 수프에 넣거나 꼬치에 꿰어 구워도 좋습니다.
-psfood.new_27.name,합성 소고기 장조림 라면
-psfood.new_27.description,진한 장조림풍 국물과 합성 소고기 덩어리를 곱슬면에 담았습니다. 뜨거운 물을 부으면 향긋하고 든든한 간편식이 됩니다.
+psfood.new_27.name,푹 조린 합성 소고기 라면
+psfood.new_27.description,진하게 조린 소고기 맛 국물과 합성 소고기 덩어리를 꼬불꼬불한 면에 담았습니다. 뜨거운 물을 부으면 향긋하고 든든한 간편식이 됩니다.
 psfood.new_37.name,버섯 찐빵
 psfood.new_37.description,진한 소스에 다진 재배 버섯을 넣고 부드러운 반죽으로 감쌌습니다. 식민지 아침 노점에서 흔히 볼 수 있습니다.
 psfood.new_41.name,표준 영양 페이스트
 psfood.new_41.description,곡물과 단백질 원료를 균일한 페이스트로 가공해 기본 영양을 제공합니다. 맛은 밋밋하고 식감은 언제나 같습니다.
 psfood.new_42.name,구운 고기 맛 영양 페이스트
 psfood.new_42.description,표준 영양 페이스트에 훈연 향신료와 구운 맛 지방을 더했습니다. 구운 고기 냄새가 나지만 먹는 느낌은 여전히 페이스트입니다.
-psfood.new_43.name,양송이 크림 영양 페이스트
+psfood.new_43.name,버섯 크림 영양 페이스트
 psfood.new_43.description,식용 균류와 곡물로 만든 감칠맛 나는 영양 페이스트입니다. 데우면 크림 버섯 수프 향이 납니다.
 psfood.new_45.name,매콤 카레 영양 페이스트
 psfood.new_45.description,카레 향신료를 섞은 걸쭉한 영양 페이스트입니다. 진하고 매운맛이 원재료 고유의 냄새를 잘 가려 줍니다.
@@ -150,14 +150,14 @@ psfood.drink_02.name,펄스 부스트 각성 차
 psfood.drink_02.description,카페인을 더한 농축 차로 깔끔하면서 혀끝에 쓴맛이 납니다. 캔에는 표준화된 각성제 용량이 표시되어 있습니다.
 psfood.drink_04.name,오버클럭 시트러스 스트롱 아이스티
 psfood.drink_04.description,진한 차에 새콤한 시트러스를 섞었습니다. 차갑고 톡 쏘며 상쾌합니다.
-psfood.drink_07.name,퍼머먼트 셀렉트 통잎 홍차
+psfood.drink_07.name,천공 엄선 통잎 홍차
 psfood.drink_07.description,궤도 온실에서 재배한 통잎을 냉침해 섬세한 향을 끌어냈습니다. 병마다 재배 모듈 번호와 추적 라벨이 붙어 있습니다. 천연 재료는 병 단위로 가격이 매겨집니다.
 psfood.drink_10.name,베이스라인 합성 차 음료
 psfood.drink_10.description,"차 추출물과 모조 차 향료, 정제수를 섞었습니다. 약간 쌉쌀하고 끝맛은 달콤합니다."
 psfood.drink_12.name,퍼페추얼 데이 서방형 각성 차
 psfood.drink_12.description,미세 캡슐화 카페인을 넣은 차로 부드럽고 은은하게 달콤합니다. 제조사는 각성 효과가 더 오래간다고 약속합니다. 연속 근무자에게 인기 있는 비품입니다.
-psfood.drink_13.name,서호 용정 산지 한정품
-psfood.drink_13.description,"지구 서호 지역의 신선한 찻잎을 우려 은은한 향과 부드러운 단맛을 살린 뒤, 궤도 배송용 신선도 유지 병에 밀봉했습니다. 병마다 산지 증명서와 수확분 번호가 있습니다. 상층 갑판 주민들은 손님 접대용으로 아껴 둡니다."
+psfood.drink_13.name,서호 용정 산지 특선차
+psfood.drink_13.description,"지구 서호 지역의 신선한 찻잎을 우려 은은한 향과 부드러운 단맛을 살린 뒤, 궤도 배송용 신선도 유지 병에 밀봉했습니다. 병마다 산지 증명서와 수확분 번호가 있습니다. 상층 구역 주민들은 손님 접대용으로 아껴 둡니다."
 psfood.drink_14.name,마이코 브루 로스팅 즉석 차
 psfood.drink_14.description,배양 균사체를 볶아 우려 은은하게 쌉쌀한 곡물 향을 낸 뒤 모조 차 향료로 마무리했습니다. 차밭도 계절도 없습니다. 연중 저가 보급 팩을 구할 수 있습니다.
 psfood.drink_17.name,레드 퍼니스 레드 스타 얼궈터우
@@ -165,9 +165,9 @@ psfood.drink_17.description,작은 병에 담긴 독한 바이주입니다. 목�
 psfood.drink_18.name,하이랜드 오빗 싱글 몰트 위스키
 psfood.drink_18.description,실제 오크통에서 숙성한 호박빛 몰트 위스키로 피트의 훈연 향이 납니다. 라벨 속 지구 고지대는 개인 소유 보호구역입니다. 입장료는 가격에 포함되지 않습니다.
 psfood.drink_23.name,연방산 옥수수 배럴 숙성 버번
-psfood.drink_23.description,"달콤한 옥수수와 캐러멜, 그을린 나무 향이 식민지 항구 바의 대표 술입니다. 광고 속 개척자들은 자기 땅을 소유합니다. 마시는 사람 대부분은 아직도 이주 비용을 갚고 있습니다."
+psfood.drink_23.description,"달콤한 옥수수와 캐러멜, 그을린 나무 향이 나는 술로, 식민지 항구 바에서 늘 갖춰 두는 술입니다. 광고 속 개척자들은 자기 땅을 소유합니다. 마시는 사람 대부분은 아직도 이주 비용을 갚고 있습니다."
 psfood.drink_24.name,적도 당밀 다크 럼
-psfood.drink_24.description,"당밀로 만든 짙은 술로 풍부한 단맛과 약간의 향신료 풍미가 납니다. 저가형은 화물선 보급 드럼통에, 한정판은 선물 상자에 들어갑니다. 병입 라인 사이엔 벽 하나뿐입니다."
+psfood.drink_24.description,"당밀로 만든 짙은 술로 풍부한 단맛과 약간의 향신료 풍미가 납니다. 저가형은 화물선 보급 드럼통에, 고급형은 선물 상자에 들어갑니다. 병입 라인 사이엔 벽 하나뿐입니다."
 psfood.drink_25.name,재키 웰스 추모 병입 칵테일
 psfood.drink_25.description,"보드카와 라임, 진저 비어에 매콤달콤한 탄산과 마지막 사랑 한 방울을 더했습니다. 병목의 작은 글씨에는 “진짜 거물들에게”라고 적혀 있습니다."
 psfood.drink_26.name,조니 실버핸드 시그니처 병입 칵테일
@@ -178,8 +178,8 @@ psfood.drink_28.name,조니 핸즈실버 병입 칵테일
 psfood.drink_28.description,식품용 저가 알코올에 데킬라 향료와 칠리 향을 더했습니다. 독하고 맵습니다. 포장은 베스트셀러를 거의 베꼈지만 이름과 가격은 조금씩 다릅니다.
 psfood.drink_29.name,기비의 프라이빗 블렌드 병입 칵테일
 psfood.drink_29.description,"콜드브루 용정차와 허브 진, 백포도 주스에 라임을 조금 넣었습니다. 전설적인 바텐더 기비의 비밀 레시피였지만 이제 병에 담겨 지구에서 판매·배송됩니다."
-psfood.ingredient_nutrifruit_flour.name,뉴트리프루트 밀가루
-psfood.ingredient_nutrifruit_flour.description,말린 뉴트리프루트를 갈아 만든 옅은 색 밀가루로 은은한 과일 향이 납니다. 납작빵과 구운 음식에 쓰이며 재배자가 남는 수확물을 활용하는 흔한 방법입니다.
+psfood.ingredient_nutrifruit_flour.name,뉴트리프루트 가루
+psfood.ingredient_nutrifruit_flour.description,말린 뉴트리프루트를 갈아 만든 옅은 색 가루로 은은한 과일 향이 납니다. 납작빵과 구운 음식에 쓰이며 재배자가 남는 수확물을 활용하는 흔한 방법입니다.
 psfood.ingredient_beta_wheat_flour.name,β-밀가루
 psfood.ingredient_beta_wheat_flour.description,개량된 β-밀 품종을 곱게 빻아 보관하기 쉬운 작은 봉지에 담았습니다. 우주 정거장 주방의 기본 재료입니다.
 psfood.ingredient_allfoods_margarine.name,올 푸즈 마가린 블록
@@ -187,7 +187,7 @@ psfood.ingredient_allfoods_margarine.description,"버터 향료와 소금을 넣
 psfood.ingredient_orbital_seasoning.name,궤도 주방 시즈닝 블렌드
 psfood.ingredient_orbital_seasoning.description,말린 허브와 향신료를 갈아 섞은 것으로 은은한 허브 향이 납니다.
 psfood.ingredient_mala_seasoning.name,마라 시즈닝 블렌드
-psfood.ingredient_mala_seasoning.description,"고춧가루와 쓰촨 후추 맛 시즈닝, 소금을 섞었습니다. 정거장 주민의 일상적인 가정 필수품입니다."
+psfood.ingredient_mala_seasoning.description,"고춧가루와 화자오 맛 시즈닝, 소금을 섞었습니다. 정거장 주민의 일상적인 가정 필수품입니다."
 psfood.drink_ext_01.name,진링 계화주
 psfood.drink_ext_01.description,지구산 유기농 계화를 우려낸 옅은 황금빛 달콤한 술입니다.
 psfood.drink_ext_02.name,궤도 유자 사케

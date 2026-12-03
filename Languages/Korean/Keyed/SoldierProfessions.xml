@@ -30,5 +30,7 @@
   <yexiaoyang.soldier.profession.melee.summary>배낭 칸 수 +20%&#10;생존력 +50%&#10;체력 흡수 +50%</yexiaoyang.soldier.profession.melee.summary>
   <yexiaoyang.soldier.profession.melee.description>적에게 바짝 다가가 싸우는 데 특화된 병과입니다. 난전에서 근접 무기를 씁니다.</yexiaoyang.soldier.profession.melee.description>
   <yexiaoyang.soldier.profession.melee.effects>배낭 칸 수 +20%&#10;생존력 +50%&#10;체력 흡수: 적에게 준 피해의 50%만큼 체력을 회복합니다.</yexiaoyang.soldier.profession.melee.effects>
-  <yexiaoyang.soldier.profession.melee.master_effects>생존력 +20%&#10;피해 감소 +10%&#10;행동 점수 +20</yexiaoyang.soldier.profession.melee.master_effects>
+  <yexiaoyang.soldier.profession.melee.master_effects>생존력 +20%
+피해 감소 +10%
+행동력(AP) +20</yexiaoyang.soldier.profession.melee.master_effects>
 </LanguageData>

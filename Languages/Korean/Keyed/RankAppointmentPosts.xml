@@ -3,8 +3,8 @@
   <yexiaoyang.rank_appointment.benefit.daily_experience>모든 병사가 매일 경험치 100 획득</yexiaoyang.rank_appointment.benefit.daily_experience>
   <yexiaoyang.rank_appointment.benefit.human_stats>병사 화력 및 생존력 ×1.2</yexiaoyang.rank_appointment.benefit.human_stats>
   <yexiaoyang.rank_appointment.benefit.mech_stats>메크 화력 및 기체 내구도 ×1.5</yexiaoyang.rank_appointment.benefit.mech_stats>
-  <yexiaoyang.rank_appointment.benefit.produce_lower>크레딧, 식량, 재료 생산량 ×1.5</yexiaoyang.rank_appointment.benefit.produce_lower>
-  <yexiaoyang.rank_appointment.benefit.produce_middle>크레딧, 식량, 재료 생산량 ×1.5</yexiaoyang.rank_appointment.benefit.produce_middle>
+  <yexiaoyang.rank_appointment.benefit.produce_lower>크레딧, 식량, 자재 생산량 ×1.5</yexiaoyang.rank_appointment.benefit.produce_lower>
+  <yexiaoyang.rank_appointment.benefit.produce_middle>크레딧, 식량, 자재 생산량 ×1.5</yexiaoyang.rank_appointment.benefit.produce_middle>
   <yexiaoyang.rank_appointment.benefit.recruit_lower>1–5레벨 병사 모집 비용 −30%</yexiaoyang.rank_appointment.benefit.recruit_lower>
   <yexiaoyang.rank_appointment.benefit.recruit_middle>6–10레벨 병사 모집 비용 −30%</yexiaoyang.rank_appointment.benefit.recruit_middle>
   <yexiaoyang.rank_appointment.benefit.recruit_upper>11–15레벨 병사 모집 비용 −30%</yexiaoyang.rank_appointment.benefit.recruit_upper>

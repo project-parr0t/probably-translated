@@ -22,5 +22,5 @@
   <yexiaoyang.traits.battle.permanent_death>{soldier}: 사망했습니다. 다시 돌아오지 않습니다.</yexiaoyang.traits.battle.permanent_death>
   <yexiaoyang.traits.choice.no_refresh>다시 뽑을 수 있는 특성이 없습니다.</yexiaoyang.traits.choice.no_refresh>
   <yexiaoyang.traits.choice.refresh>다시 뽑기 ({count}/1)</yexiaoyang.traits.choice.refresh>
-  <yexiaoyang.traits.scrap_license_reward>{site} · 폐품 회수 허가증으로 재료 점수 {materials} 추가 회수</yexiaoyang.traits.scrap_license_reward>
+  <yexiaoyang.traits.scrap_license_reward>{site} · 폐품 회수 허가증으로 자재 포인트 {materials} 추가 회수</yexiaoyang.traits.scrap_license_reward>
 </LanguageData>

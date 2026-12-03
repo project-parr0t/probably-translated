@@ -13,7 +13,7 @@
   <yexiaoyang.character.branch.a.05>개조만 좀 하면 되지.</yexiaoyang.character.branch.a.05>
   <yexiaoyang.character.branch.b.01>……아, 제법 부지런한 사람이네?</yexiaoyang.character.branch.b.01>
   <yexiaoyang.character.branch.b.02>벌써 {roomName} 시설을 지었잖아.</yexiaoyang.character.branch.b.02>
-  <yexiaoyang.character.branch.b.03>{activity} 해서 돈 벌 생각이지? 괜찮은데.</yexiaoyang.character.branch.b.03>
+  <yexiaoyang.character.branch.b.03>{activity}해서 돈 벌 생각이지? 괜찮은데.</yexiaoyang.character.branch.b.03>
   <yexiaoyang.character.branch.warehouse.01>그런데 첫 선택이 보관실이라고?</yexiaoyang.character.branch.warehouse.01>
   <yexiaoyang.character.branch.warehouse.02>그렇게 자리가 부족해? 난 잘 모르겠지만,</yexiaoyang.character.branch.warehouse.02>
   <yexiaoyang.character.branch.warehouse.03>뭐, 네 선택을 존중할게~</yexiaoyang.character.branch.warehouse.03>
@@ -48,7 +48,7 @@
   <yexiaoyang.character.security.07>혹시 사인 한 장 받을 수 있겠습니까? 제가 정말, 정말 팬입니다.</yexiaoyang.character.security.07>
   <yexiaoyang.character.security.08>어, 고맙습니다만 잠시……</yexiaoyang.character.security.08>
   <yexiaoyang.character.security.09>아, 아! 물론입니다. 하시던 일 하십시오. 어서요.</yexiaoyang.character.security.09>
-  <yexiaoyang.character.security.after>자, 보안대는 그만 빼고 제대로 이야기하자.</yexiaoyang.character.security.after>
+  <yexiaoyang.character.security.after>자, 보안대는 끌어들이지 말고 제대로 이야기하자.</yexiaoyang.character.security.after>
   <yexiaoyang.character.weapon.threat>너 정말 이것저것 다 해 보고 싶은 거구나?</yexiaoyang.character.weapon.threat>
   <yexiaoyang.character.weapon.dodge>히히~ 빗나갔지~ (〃'▽'〃)</yexiaoyang.character.weapon.dodge>
   <yexiaoyang.character.weapon.after>자, 본론으로 돌아가자. 놀 만큼 놀았잖아.</yexiaoyang.character.weapon.after>
@@ -115,7 +115,7 @@
   <yexiaoyang.character.middle.briefing.04>거기만 지키면 하층 구역은 안전해.</yexiaoyang.character.middle.briefing.04>
   <yexiaoyang.character.middle.briefing.05>반대로 거길 뺏기면 하층 구역의 네 거점은 어디든 습격당할 수 있어.</yexiaoyang.character.middle.briefing.05>
   <yexiaoyang.character.middle.briefing.06>중층 구역 수비대엔 메크가 있어. 정예 병력이지. 제일 낮은 등급도 12레벨이야.</yexiaoyang.character.middle.briefing.06>
-  <yexiaoyang.character.middle.briefing.07>회전 선로 화물장을 지나면 바로 메크 제조 공장이야. 어서 점령해. 손에 넣으면 메크 만드는 법을 알려 줄게.</yexiaoyang.character.middle.briefing.07>
+  <yexiaoyang.character.middle.briefing.07>회전대 화물역을 지나면 바로 메크 제조 공장이야. 어서 점령해. 손에 넣으면 메크 만드는 법을 알려 줄게.</yexiaoyang.character.middle.briefing.07>
   <yexiaoyang.character.middle.loss.01>장관님, 나 승강기 타고 올라가려 했거든. 문이 열리자마자 안에 있던 사람이 통행증을 보여 달래. 우리 요새 어떻게 된 거야?</yexiaoyang.character.middle.loss.01>
   <yexiaoyang.character.middle.loss.02>이젠 그쪽도 승강기 통로로 내려올 수 있어. 하층 구역에 있는 네 거점들이 다시 위험해진 거야.</yexiaoyang.character.middle.loss.02>
   <yexiaoyang.character.middle.loss.03>정거장 지도를 열고 중층 구역을 골라. 왼쪽 아래에 있는 승강기 요새부터 되찾아야 다른 거점도 공격할 수 있어.</yexiaoyang.character.middle.loss.03>

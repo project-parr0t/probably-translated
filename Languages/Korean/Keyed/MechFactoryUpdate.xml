@@ -6,7 +6,7 @@
   <yexiaoyang.mechshop.grade.4>전술 대응형</yexiaoyang.mechshop.grade.4>
   <yexiaoyang.mechshop.lore.1.arm>광산에서 쓰다 퇴역한 권양기입니다. 도장은 벗겨졌지만 하중 표지판은 아직 붙어 있습니다.</yexiaoyang.mechshop.lore.1.arm>
   <yexiaoyang.mechshop.lore.1.leg>발바닥에 아직 자갈이 박혀 있습니다. 새 밀봉재 덕에 아직도 걸을 수 있습니다.</yexiaoyang.mechshop.lore.1.leg>
-  <yexiaoyang.mechshop.lore.2.arm>육군용 어깨 조립체입니다. 야전 정비공은 눈을 감고도 정비창을 찾을 수 있습니다.</yexiaoyang.mechshop.lore.2.arm>
+  <yexiaoyang.mechshop.lore.2.arm>육군용 어깨 조립체입니다. 야전 정비공은 눈을 감고도 점검구를 찾을 수 있습니다.</yexiaoyang.mechshop.lore.2.arm>
   <yexiaoyang.mechshop.lore.2.leg>밀폐형 피스톤이 화물 야적장에서 날리는 쇳가루를 막아 줍니다.</yexiaoyang.mechshop.lore.2.leg>
   <yexiaoyang.mechshop.lore.3.arm>팔뚝 장갑판에는 오래된 용접 자국이 가득합니다. 돌입조는 장비에 광을 내는 일이 드뭅니다.</yexiaoyang.mechshop.lore.3.arm>
   <yexiaoyang.mechshop.lore.3.leg>하중을 받치는 실린더 한 쌍이 골반 장갑을 지탱합니다. 조종사가 발걸음을 느끼기도 전에 바닥이 먼저 울립니다.</yexiaoyang.mechshop.lore.3.leg>
@@ -16,7 +16,7 @@
   <yexiaoyang.mechshop.part.locker>{part}: 메크 공장 왼쪽 부품 보관함에 넣었습니다.</yexiaoyang.mechshop.part.locker>
   <yexiaoyang.mechshop.part.waiting>{part}: 부품 보관함이나 계산대에 자리가 날 때까지 배송을 보류합니다.</yexiaoyang.mechshop.part.waiting>
   <yexiaoyang.mechshop.sword.counter>공장 보관함이 가득 차 포장한 칼날을 계산대로 배송했습니다.</yexiaoyang.mechshop.sword.counter>
-  <yexiaoyang.mechshop.sword.description>메크용으로 제작된 가볍고 거대한 칼날입니다. 사람은 휘두를 수 없습니다… 팔 힘이 아주 세지 않다면요. 주머니가 아주 크거나요.</yexiaoyang.mechshop.sword.description>
+  <yexiaoyang.mechshop.sword.description>메크용으로 제작된 거대한 광검입니다. 사람은 휘두를 수 없습니다… 팔 힘이 아주 세지 않다면요. 주머니가 아주 크거나요.</yexiaoyang.mechshop.sword.description>
   <yexiaoyang.mechshop.sword.locker>포장한 칼날을 메크 공장 보관함으로 배송했습니다.</yexiaoyang.mechshop.sword.locker>
   <yexiaoyang.mechshop.sword.name>메크용 단분자 검</yexiaoyang.mechshop.sword.name>
   <yexiaoyang.mechshop.sword.pending>배송 대기 중</yexiaoyang.mechshop.sword.pending>

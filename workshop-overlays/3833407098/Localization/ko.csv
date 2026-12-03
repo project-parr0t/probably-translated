@@ -1,0 +1,1311 @@
+bg_name,상층 구역의 검은 장갑
+bg_servant_name,베일
+bg_ui_title,관련 서비스
+bg_ui_entry_hint,상층 구역 사람이 답을 기다리고 있습니다.
+bg_ui_entry_hint_retry,지난번에 보낸 사람이 실패했습니다. 다른 사람을 보내야 합니다.
+bg_ui_entry_button,관련 서비스
+bg_ui_ignore,오늘 밤은 무시한다
+bg_ui_target,표적: {0}
+bg_ui_high_value,(고가치 표적: 상층 구역에서 추가 보상을 지급합니다)
+bg_ui_bounty,현상금: {0}크레딧 ({1}주 차 기준으로 확정)
+bg_ui_deadline,정산: {0}일 차 ({1}일 남음)
+bg_ui_rep,평판: {0} · 단계 {1}
+bg_ui_waiting,오늘 밤에는 답을 줘야 합니다. 일을 맡길 사람을 고르세요.
+bg_ui_last_failed,지난번에는 실패했습니다. 아직 시간이 있으니 다른 사람을 보내세요.
+bg_ui_executor,{0} · 성공률 {1}% · {2}크레딧
+bg_ui_confirm,"「{0}」에게 맡기겠습니까? 비용은 {1}크레딧, 성공률은 {2}%입니다. 지불한 돈은 환불되지 않습니다."
+bg_ui_cash,보유 크레딧: {0}
+bg_ui_confirm_yes,확인
+bg_ui_confirm_no,좀 더 생각한다
+bg_ui_no_cash,크레딧이 부족합니다. 이 비용을 감당할 수 없습니다.
+bg_ui_done,준비가 끝났습니다. 내일 아침 카운터 밖에 소식이 남겨집니다.
+bg_ui_hired,파견: {0} | 비용: {1} | 결과: {2}
+bg_ui_verdict_success,성공
+bg_ui_verdict_fail,실패
+bg_ui_verdict_pending,미정
+bg_ui_reroll,"다시 파견 (새로 판정, 고용비 환불 불가)"
+bg_ui_close,닫기
+bg_exec_merc,용병
+bg_exec_wilde,와일드의 부하
+bg_exec_sawyer,소여의 부하
+bg_exec_butcher,도살자에게 맡긴다
+bg_servant_dispatch_1,이제 넌 하층 구역에 심어 둔 우리의 눈이야.\n시키는 대로 해.\n네 몫은 챙겨 줄 테니.
+bg_servant_opener_again,또 만났군. 이번 주 의뢰다.
+bg_servant_dispatch_2,「{0}」 말이야. 요즘 분수를 모르더군. 윗분들이 조용히 시키길 원하셔. 현상금은 {1}크레딧. 다음 주 이 시간에 결과를 받으러 오지.
+bg_servant_dispatch_3,가게 문을 닫고 나서 직접 사람을 골라.\n{0}일 차 전까지 결과를 가져와.
+bg_servant_dispatch_threat,상층 구역에서 보면 이 가게는 아무것도 아니야.\n실패하면 누군가 거두러 올 거다.\n너까지 함께.
+bg_servant_dispatch_again,규칙은 알겠지. 헛걸음하게 만들지 마.
+bg_servant_ok_1,…제법 깔끔하군. 윗분들께 보고했다.
+bg_servant_ok_2,돈이다. {0}크레딧. 잘 넣어 둬. 세어 보진 말고. 상층 구역은 그 정도 돈에 연연하지 않아.
+bg_servant_newjob,"다음은 「{0}」. 현상금 {1}, 기한은 {2}일 차다. 세 번 걸음하게 만들지 마."
+bg_servant_nojob,다음 의뢰는 연락을 기다려. 입조심하고.
+bg_servant_fail_1,처음에 내가 뭐라고 했지?
+bg_servant_fail_2,일주일을 줬잖아. 일주일! 그런데 사람 하나 제대로 처리 못 해?
+bg_note_title,쪽지
+bg_note_butcher_body,이번 도살은 정말 즐거웠어
+bg_end_reason,상층 구역의 검은 장갑
+bg_end_desc,결과를 내놓지 못했습니다. 하인이 사람들을 데리고 와 카운터를 비우고 당신을 가게 밖으로 내던졌습니다.
+bg_butcher_offer,소문은 들었어. 거래 좀 할까.
+bg_butcher_choice,네가 직접 처리하기 곤란한… 사람들을 대신 처리해 줄 수 있어. 그리고 좀 남겨 줄게.......... 신선한 먹거리를.
+bg_butcher_later,(아무 말도 하지 않는다)
+bg_butcher_confirm,난 이 일이 즐거워. 하지만 너도 책임은 져야지.
+bg_butcher_accept,도살자의 거래에 동의한다
+bg_butcher_refuse,거절한다
+bg_butcher_accept_reply,그럼 그렇게 정하지. 다음에 손쓸 일이 생기면 날 잊지 마.
+bg_butcher_refuse_reply,마음대로 해. 못 들은 걸로 하지.
+bg_cfg_first_visit,첫 방문일
+bg_cfg_settle,정산 기한 (일)
+bg_cfg_settle_tip,"의뢰를 받은 뒤 정산까지 걸리는 일수입니다. 기본값은 7일, 즉 다음 주입니다."
+bg_cfg_base,기본 현상금
+bg_cfg_base_tip,최소 현상금입니다. 기본값은 1000입니다.
+bg_cfg_step,주간 증가량
+bg_cfg_step_tip,매주 추가되는 현상금입니다. 기본값은 500입니다.
+bg_cfg_butcher,도살자 거래 활성화
+bg_cfg_butcher_tip,끄면 장물아비로 시작한 플레이어에게 도살자 거래 분기가 제공되지 않습니다.
+bg_faction_name,상층 구역의 검은 장갑
+bg_ui_gate_hint,오늘 관련 인물이 아직 가게에 남아 있습니다. 이야기를 끝까지 듣고 문을 닫으세요.
+bg_exec_beggar,당신이 구해 준 거지 (무료 · 60%)
+bg_exec_liu,흉터 류
+bg_beggar_name,하층 구역의 거지
+bg_beggar_give_1,먹을 것을 준다
+bg_beggar_give_2,약을 준다
+bg_beggar_give_3,생활용품을 준다
+bg_beggar_give_4,무기를 준다
+bg_beggar_refuse,아무것도 주지 않는다
+bg_beggar_refused,…알겠습니다. 안 왔던 걸로 해 주세요.
+bg_target_1,보호비를 내지 않는 가게 주인
+bg_target_2,하층 구역을 위해 가격을 낮추는 곡물 상인
+bg_target_3,상층 구역과 계약하기를 거부한 운송업자
+bg_target_4,상층 구역 장부를 조사하는 감사관
+bg_target_5,상층 구역의 장사를 가로챈 밀주상
+bg_target_6,경쟁 상대에게 몰래 물건을 파는 창고 관리인
+bg_target_7,노동자들을 대변하는 노조 간부
+bg_target_8,상층 구역에 빚을 지고도 여기저기 돈을 빌리는 중개인
+bg_note_success_body_1,"일은 끝났어.\n「{0}」, 이제 나타나야 할 곳에 나타나지 않을 거야.\n나머지는 상층 구역이 알아서 처리하겠지."
+bg_note_success_body_2,깔끔해.\n본 사람도 없고 신고도 없어.\n돈은 약속대로 카운터에 도착할 거야.
+bg_note_success_body_3,"「{0}」, 다시는 입을 함부로 놀리지 못할 거야.\n남의 돈줄을 막았으니 자업자득이지.\n더 묻지 마."
+bg_note_fail_body_1,"일을 망쳤어.\n「{0}」, 아직 살아 있어. 이제 누가 자기를 죽이려 한다는 것도 알아.\n네가 알아서 해."
+bg_note_fail_body_2,놓쳤어.\n거처도 바꾸고 야간 경비도 바꿨더군.\n환불은 없어.
+bg_note_fail_body_3,"문제가 생겼어.\n보낸 사람은 돌아오지 않았고 「{0}」, 그자는 아직 살아 있어.\n상층 구역이 좋아하진 않겠군."
+bg_note_keycard_line,그가 떠나면서 위조 통행증을 건넸습니다. 다음번에 쓸모가 있을지도 모른다면서요.
+bg_cfg_step_high,3단계 이후 주간 증가량
+bg_cfg_step_high_tip,평판이 50(3단계)에 도달한 뒤 매주 추가되는 현상금입니다. 기본값은 1000입니다.
+bg_note_butcher_body_1,이번 도살은 정말 즐거웠어.\n뼈가 보기보다 약하더군.\n다음에는 살아 있는 놈을 남겨 둬.
+bg_note_butcher_body_2,이번 도살은 정말 즐거웠어.\n숨을 세어 봤어. 마흔일곱 번.\n마지막 숨은 조용했지.
+bg_note_butcher_body_3,이번 도살은 정말 즐거웠어.\n피가 천장까지 튀었지. 한참 웃었어.\n고기는 내가 골랐으니 나머지는 네 거야.
+bg_lord_name,상층 구역의 보스
+bg_lord_line_1,전에는 하층 구역 놈들을 사람으로 치지도 않았지.
+bg_lord_line_2,네가 있으니 이제 이 거리는 내 거야.
+bg_lord_line_3,알고 보니 그 여자들 중에도 꽤 볼 만한 게 있더군.
+bg_lord_line_4,씻기고 깨끗한 옷을 입히면 위에 있는 여자들과 다를 게 없어.
+bg_lord_line_5,다만 너무 사납더군.
+bg_lord_line_6,이것들 좀 처리해 줘. 다음에 또 오지.
+bg_ui_no_shoot,이 사람은 건드릴 수 없습니다. 상층 구역에서 아직 필요로 합니다.
+bg_wilde_name,조 와일드
+bg_wilde_line_1,이웃. 밖에서 얼마나 많은 사람이 죽었는지는 나보다 네가 더 잘 알겠지.
+bg_wilde_line_2,처음 네가 죽인 놈들은 죽어 마땅했어. 그래서 내버려 뒀지.
+bg_wilde_line_3,그런데 이젠 우리까지 죽이고 우리 사람들을 끌고 가더군.
+bg_wilde_line_4,그 보스는 분명 널 다시 찾아올 거야.
+bg_wilde_line_5,그자를 죽여. 그러면 하층 구역에 공을 세운 걸로 치지. 네가 벌인 일도 내가 덮어 주고.
+bg_wilde_line_6,안 한다면… 우린 더 이상 이웃이 아니야.
+bg_wilde_gun_1,순찰대가 카운터 밑의 산탄총을 가져갔다며.
+bg_wilde_gun_2,그 자리를 비워 둘 순 없지. 도로 갖다 놓으라고 했어. 다시 들키지는 마.
+bg_lord_boast_1,요즘 하층 구역이 어떤지 알아? 그 거리의 가게들이 이번 달에 전부 주인이 바뀌었어.
+bg_lord_boast_2,말 안 듣는 놈들이 어디로 갔는지는 너도 알겠지. 네 손에 묻은 것들이 이젠 내 장부야.
+bg_lord_boast_3,내가 가진 것 중에 돈이 제일 하찮아. 원하는 건 따로 있지. 그래서 널 찾아왔어.
+bg_lord_boast_4,총을 줘. 네 물건에 큰돈을 쳐주지. 평생 먹고살면서 누구 눈치도 안 볼 만큼.
+bg_lord_sell_yes,총을 한 정 판다 (보스의 호감 +100% · 30000크레딧)
+bg_lord_sell_no,팔지 않는다
+bg_lord_sold_reply,시원시원하군. 돈은 네 거야. 다음에는 더 많이 필요해. 물건을 준비해 둬.
+bg_lord_refuse_reply,상관없어. 재미가 좀 줄어들 뿐이지.
+bg_wilde_bomb_line,"죽어라, 쓰레기 같은 놈."
+bg_wilde_praise_1,잘했어. 네가 정말 해낼 줄은 몰랐는데.
+bg_wilde_praise_2,보스는 죽었어.\n하지만 그 잔당은 아직 하층 구역에 남아 있지.
+bg_wilde_praise_3,누군가는 일을 해야 해.\n그 누군가는 여전히 너야.
+bg_crew_name,와일드의 부하
+bg_crew_dispatch,"와일드가 보냈어.\n「{0}」, 하층 구역에 걸림돌이 되고 있지.\n끝내면 보너스야. {1}크레딧."
+bg_crew_ok_1,깔끔하군. 하층 구역이 기억할 거야.
+bg_crew_ok_2,돈이야. {0}크레딧. 다음 상대는 와일드 형님이 네가 직접 처리하길 원하셔.
+bg_crew_fail_1,지난번 상대는 우리가 직접 처리했어. 형님이 이번에는 넘어가 주신대.
+bg_crew_next,다음은 「{0}」. {1}크레딧이야. 끝내면 보너스는 전과 같아.
+bg_fence_startwith,해금: 상층 구역의 장물 처리
+bg_beggar_missing,줄 만한 물건이 없으시군요. …됐습니다.
+bg_butcher_later_reply,…묻지 않은 걸로 하지.
+bg_butcher_pitch,네가 직접 해결하기 곤란한… 사람들을 대신 처리해 줄 수 있어.
+bg_target_9,상층 구역의 감시 장비를 정비하는 기술자
+bg_target_10,뒷골목 진료소에서 신체 보강물을 수리하는 기술자
+bg_note_loot_line,옆에 놓인 물건들은 그자의 몸에서 챙긴 거야. 네가 가져.
+bg_beggar_thanks_1,"감사합니다… 감사합니다.\n주인님께는 별것 아닌 물건이겠지만,\n제겐 목숨이나 마찬가지입니다."
+bg_beggar_thanks_2,약을… 정말 주시는군요.\n시궁창에 처박힌 제 목숨을 건져 주셨어요.\n잊지 않겠습니다. 평생토록.
+bg_beggar_thanks_3,충분합니다. 충분해요.\n이제 가족들이 자리 잡을 수 있겠어요.\n잊지 않겠습니다.
+bg_beggar_thanks_4,(그가 떨리는 손으로 총을 품에 끌어안는다) …오늘부터 제 목숨은 주인님 것입니다.\n누구를 물라고 하시든 물겠습니다.
+bg_cfg_rep,성공 시 평판
+bg_cfg_rep_tip,"의뢰 하나를 완수했을 때 얻는 평판입니다. 기본값은 10이며, 높이면 더 빨리 단계가 오릅니다."
+bg_servant_fail_3,윗분들 앞에서 날 웃음거리로 만들었어.\n열쇠는 두고 가. 가게는 회수한다. 넌 꺼지고.
+bg_wilde_bomb_line_2,"참, 문은 이미 잠갔어. 도망칠 생각은 마."
+bg_bomb_end_reason,잘못된 편을 고른 대가
+bg_bomb_end_desc,"와일드와 보스는 오래전부터 서로 빚을 쌓아 왔습니다. 보스의 심부름을 하고 그와 거래까지 했으니, 와일드의 눈에 당신은 이미 보스의 한패입니다. 이 폭탄은 당신을 위한 것이자 보스를 위한 것입니다."
+bg_target_11,상층 구역 보스의 잔당
+bg_wilde_praise_4,잔당이 아직 하층 구역에 있어. 첫 의뢰는 그놈들이야. 일주일 뒤 내 사람들이 결과를 받으러 올 거야.
+bg_target_12,신출귀몰한 도둑
+bg_thief_name,도둑
+bg_thief_line_1,"사장님, 서두르지 마세요.\n누가 제 이름을 넘겼는지 알고 있어요."
+bg_thief_line_2,제 목숨은 별로 비싸지 않죠.\n하지만 절 죽이지 않고도 두 배를 벌게 해 드릴 수 있어요.
+bg_thief_line_3,저랑 체격이 비슷한 사람이 있어요.\n뒤처리가 깔끔한 사람을 보내세요.\n상층 구역이 원하는 건 얼굴을 알아볼 수 없는 시체예요.\n꼭 제 시체일 필요는 없잖아요.
+bg_thief_line_4,"승낙하시면 현상금은 두 배, 사람은 제가 마련할게요.\n거절하시면 원래대로 하죠. 다만 그러면 전 정말 죽는 거고요."
+bg_thief_accept,거래를 받아들인다
+bg_thief_refuse,거래를 거절한다
+bg_thief_accept_reply,"좋아요. 시체도, 돈도 확실히 마련해 드리죠."
+bg_thief_refuse_reply,…알겠어요. 더 방해하지 않을게요.
+bg_servant_thief_dispatch,이번 놈은 달라. 도망치고 숨고 말로 사람을 홀리지. 귀담아듣지 마.
+bg_servant_thief_praise,확인했다. 얼굴이 없어 누군지 알아볼 수도 없더군. 좋아. 이런 게 깔끔한 처리지.
+bg_servant_betray_1,잠깐.
+bg_servant_betray_2,네가 보낸 시체에 얼굴이 남아 있더군.
+bg_servant_betray_3,은혜도 모르는 배신자. 상층 구역은 너 같은 놈을 먹여 살리지 않아. 열쇠 두고 꺼져.
+bg_thief_no_hit,표적의 행방이 묘연합니다. 오늘 밤에는 찾을 수 없습니다.
+bg_cfg_debug,개발자 모드
+bg_cfg_debug_tip,테스트용: 도살자 거래를 수락한 것으로 처리하고 다음 표적을 신출귀몰한 도둑으로 고정합니다.
+bg_cfg_debug_today,개발자: 즉시 방문
+bg_cfg_debug_today_tip,테스트용: 다음에 가게를 열면 하인이 방문합니다. 진행 중인 의뢰가 있으면 즉시 정산합니다.
+bg_thief_note_title,쪽지
+bg_thief_note_body,"사장님, 저 살아 있어요. 그 시체가 제 대신 누웠고, 상층 구역에서도 확인했어요. 이제 절 찾는 사람은 없어요. 약속한 돈은 이 쪽지 아래 있어요. 적다고 생각하지 마세요. 다시 올 일은 없을 테니 찾지도 마시고요."
+bg_beggar_line_1,사장님… 자비를 베풀어 주세요.\n사흘째 굶었어요. 먹을 것 한 입만 주세요.
+bg_beggar_line_2,저예요… 지난주에 왔던 사람요. 놈들에게 맞았는데 상처가 곪았어요. 제발 약 좀 주세요.
+bg_beggar_line_3,가족들이 막 정거장에 왔는데 아무것도 없어요. 자리 잡을 수 있게 생활용품 좀 주실 수 있나요?
+bg_beggar_line_4,더는 맞고 살고 싶지 않아요. 제 몸을 지킬 무기를 주시면 이 목숨을 바치겠습니다.
+bg_cfg_debug_money,개발자: 돈 지급
+bg_cfg_debug_money_tip,켜면 다음에 가게를 열 때 100000크레딧을 지급합니다. 지급 후 자동으로 꺼집니다.
+bg_faction_status,단계 {0}/4 | 20 고가치 표적 · 50 현상금 증가 가속 · 100 비밀
+bg_faction_next_20,다음 단계 20: 고가치 표적
+bg_faction_next_50,다음 단계 50: 현상금 증가 가속 (매주 +1000)
+bg_faction_next_100,다음 단계 100: 상층 구역의 비밀
+bg_faction_all_done,모두 해금됨
+bg_rep_tier_0,무명
+bg_rep_tier_1,조금 알려짐
+bg_rep_tier_2,입소문이 남
+bg_rep_tier_3,인정받음
+bg_rep_tier_4,믿음직함
+bg_rep_tier_5,추천받음
+bg_rep_tier_6,신뢰받음
+bg_rep_tier_7,높이 평가됨
+bg_rep_tier_8,명성이 자자함
+bg_rep_tier_9,존경받음
+bg_rep_tier_10,막강한 영향력
+rep_perk_upper_black_glove_20_name,고가치 표적
+rep_perk_upper_black_glove_20_desc,수고할 가치가 있는 표적이 등장합니다. 성공하면 전리품을 하나 더 얻습니다.
+rep_perk_upper_black_glove_20_flavor,“윗분들이 이제 더 값진 물건을 맡겨 주는군.”
+rep_perk_upper_black_glove_50_name,현상금 증가 가속
+rep_perk_upper_black_glove_50_desc,매주 현상금 증가량이 500에서 1000으로 늘어납니다.
+rep_perk_upper_black_glove_50_flavor,“돈을 후하게 준다는 건 일이 그만큼 더 더러워진다는 뜻이지.”
+rep_perk_upper_black_glove_100_name,상층 구역의 비밀
+rep_perk_upper_black_glove_100_desc,상층 구역의 보스가 직접 찾아옵니다.
+rep_perk_upper_black_glove_100_flavor,“끝까지 살아남은 자에게만 열리는 문도 있지.”
+bg_sawyer_name,소여
+bg_sawyer_batch,전부 산다 (25% 할인)
+bg_sawyer_single,한 정만 산다 (정가)
+bg_sawyer_skip,이번에는 사지 않는다
+bg_sawyer_done,이 정도면 됐어. 이제 내 부하들이 더 확실하게 일할 거야. 보내면 성공할 확률이 높아지지. 가격은 그대로고.
+bg_sawyer_line_1,"사장, 조용히 얘기 좀 하지.\n부하들을 제대로 된 곳에서 훈련시키려는데, 훈련장 비용이며 이것저것 돈이 좀 모자라."
+bg_sawyer_line_2,"내가 구한 암시장 총들이야. 전부 사면 25% 깎아 주고, 한 정씩 고르면 정가야. 아직 {0} 모자라거든."
+bg_cfg_debug_sawyer,개발자: 소여 즉시 방문
+bg_cfg_debug_sawyer_tip,"켜면 다음에 가게를 열 때 소여가 방문하고, 이후 매일 찾아옵니다. 3000 달성을 빠르게 테스트할 수 있습니다."
+bg_sawyer_progress,적어 뒀어. 아직 {0} 모자라.
+bg_cfg_first_visit_tip,"새 게임에서 하인이 처음 의뢰를 들고 오는 날짜입니다. 기본값은 1일, 즉 시작 당일입니다."
+bg_sawyer_joke_1,이기적인 가게 주인이 청소비를 안 내고 직접 청소하더군. 그래서 자는 동안 부하들이 가게에 폐기물을 몇 무더기 버리게 했지. 결국 망했어.
+bg_sawyer_joke_2,부하들이 매일 집집마다 청소만 하니 물러졌어. 거리의 건달이 거리 청소부가 됐다니까.
+bg_sawyer_joke_3,왜 총을 부하들 쓰라고 남겨 두지 않느냐고? 암시장에서 더 좋은 장비를 구했거든.
+bg_sawyer_joke_4,매일 쓰레기통에 물건을 많이 넣어 둬. 추적당할 걱정은 안 해도 돼.
+bg_sawyer_joke_5,내가 본 가장 부유한 가게 주인은 신문만 치워 달라고 매일 청소비를 냈어.
+bg_sawyer_joke_6,여기 도둑들은 솜씨가 최고야. 암시장에서 아무리 명성이 높아도 보안대가 안 봐주면 털어 버리지.
+bg_sawyer_joke_7,"못 믿을 얘기 하나 해 줄까? 며칠 전 어느 가게에서 원자로가 터졌는데, 주인만 죽었대."
+bg_sawyer_joke_8,"우리도 보험업을 하려 했는데, 와일드 형님이 있으니 다들 양보해야지."
+bg_sawyer_joke_9,쓰레기통에서 교환한 물건을 꺼내는 거 잊지 마. 내 부하들이 좀 덜렁거려서 원자로 통 빼고는 다 가져가거든.
+bg_sawyer_joke_10,전화 사기도 생각해 봤는데 장래성이 없더군. 역시 청소가 돈이 돼.
+bg_sawyer_joke_11,그 하인 언제 소개해 줄 거야? 개처럼 부려 먹히면서 자기도 상층 사람인 줄 알더군.
+bg_sawyer_joke_12,"암시장에 새 고기가 들어왔어. 뭔 고긴지 아무도 모르는데, 좋은 고기는 절대 아니야."
+bg_sawyer_joke_13,제일 쓸모없는 건 소매치기들이야. 매일 정체도 모를 잡동사니를 훔쳐 와서는 우리한테 팔려고 하잖아.
+bg_crime_murder,살인 혐의
+bg_officer_name,부패한 보안관
+bg_officer_line_1,상층 구역 일을 하는 사람이 너야? 긴장 마. 잡으러 온 건 아니니까.
+bg_officer_line_2,네 카운터에서 벌어진 일은 전부 기록돼 있어. 그 서류를 없애 줄 수 있지. 내 몫만 주면. {0}.
+bg_officer_line_3,어때? 이 정도 돈으로 깨끗해지는 거야.
+bg_officer_accept,좋아. 돈을 줄 테니 기록을 지워 줘. ({0})
+bg_officer_accept_reply,똑똑하군. 기록은 바로 지우지. 앞으로 넌 네 일을 해. 난 못 본 척할 테니.
+bg_officer_thanks,돈도 받았고 기록도 깨끗해졌어. 또 문제가 생기면 찾아오지.
+bg_officer_refuse,됐어. 내가 알아서 감당할게.
+bg_officer_refuse_reply,마음대로 해. 몸조심이나 하라고.
+bg_officer_poor,이 돈도 없어? 그럼 이만하지. 2주 뒤에 다시 올게.
+rep_perk_upper_black_glove_officer_name,수상한 손님의 방문
+rep_perk_upper_black_glove_officer_desc,부패한 보안관이 찾아옵니다.
+rep_perk_upper_black_glove_officer_flavor,“그는 이 층의 누구보다 말끔한 옷을 입었다.”
+bg_sawyer_line_1_later,또 만났군. 물건은 카운터에 놨어. 조건은 전과 같아.
+bg_sawyer_line_2_later,"전부 사면 25% 할인, 낱개는 정가. 아직 {0} 모자라."
+bg_cfg_dev_quick,개발자 모드: 빠른 확인
+bg_cfg_dev_quick_tip,"평판을 최소 20으로 올리고 하인, 소여, 거지, 보안관이 당일 방문하게 합니다. 도살자 거래도 바로 해금합니다. 확인 후 끄세요."
+bg_target_13,암시장 거래를 주선하는 무기 중개상
+bg_target_14,하층 구역에서 불법 진료소를 운영하는 신체 보강 기술자
+bg_target_15,상층 구역에만 고기를 대는 밀수 요리사
+bg_target_16,데이터를 팔아 먹고사는 정보상
+bg_target_17,보안대의 심부름을 하는 정보원
+bg_target_18,변장에 능한 치명적인 암살자
+bg_assassin_name,쇠약한 할머니
+bg_assassin_line_1,"주인장… 실례하네. 하층 구역 저편에 사는데, 요즘 영 흉흉해서 말이야."
+bg_assassin_line_2,강도들이 하룻밤에 두 번이나 온다네. 늙은 데다 다리도 성치 않으니 도리가 없지.
+bg_assassin_line_3,"여기 총도 파나? 몸을 지킬 총 한 자루만 사고 싶은데, 가진 건 {0}뿐이라네. 이걸로 되겠나?"
+bg_servant_assassin_sold,며칠 전 총을 사러 온 그 할머니.\n암살자야.\n네가 그 여자에게 무기를 팔았더군.\n이번 일은 네가 알아서 해. 사람을 더 데려가고.
+bg_servant_assassin_safe,그 할머니.\n총을 팔지 않았더군.\n좋아.\n무기가 없으니 나머지는 너희 몫이다.\n이건 내가 따로 주는 상이야.
+bg_cfg_dev_rep,개발자: 평판 설정 (-1이면 유지)
+bg_cfg_dev_rep_tip,0~100을 입력하면 상층 구역 평판을 해당 값으로 설정합니다. -1이면 변경하지 않습니다.
+bg_cfg_dev_target,개발자: 다음 표적 번호 지정 (-1이면 해제)
+bg_cfg_dev_target_tip,"0~17로 다음 표적을 지정합니다. 17은 암살자, 11은 도둑, 10은 잔당입니다. 한 번 적용 후 -1로 초기화됩니다."
+bg_cfg_dev_officer,개발자: 보안관 오늘 방문
+bg_cfg_dev_officer_tip,선택하면 다음 개점 시 보안관이 즉시 나타납니다. 적용 후 자동으로 해제됩니다.
+bg_cfg_dev_assassin,개발자: 할머니 오늘 방문
+bg_cfg_dev_assassin_tip,선택하면 다음 개점 시 변장한 할머니가 즉시 나타나고 다음 표적으로 지정됩니다. 적용 후 자동으로 해제됩니다.
+bg_cfg_dev_preview,개발자: 자체 제작 인물 모두 미리 보기
+bg_cfg_dev_preview_tip,다음 개점 시 모드의 자체 제작 인물 9명이 줄지어 카운터로 옵니다. 초상화와 말풍선 색을 로그에 기록하고 자동으로 해제됩니다.
+bg_butcher_name,도살자
+bg_event_none,이번 주 사건 없음
+bg_event_rival,경쟁자의 의뢰 가로채기
+bg_event_witness,목격자
+bg_event_rush,상층 구역의 긴급 의뢰
+bg_note_rival_body,"도착했을 때 {0}, 그자는 이미 사라진 뒤였습니다. 누군가 한발 앞서 손을 쓰고 흔적까지 지웠습니다. 이번 의뢰는 맡지 않은 것으로 처리됩니다."
+bg_inspector_name,보안대 경관
+bg_witness_name,목격자
+bg_witness_line_1,"그날 밤 아래층에서 봤어요. 당신 사람들이 물건을 옮기고, 사람도 하나 들고 내려오더군요."
+bg_witness_line_2,문제를 일으키긴 싫어요. 입막음 값으로 {0}만 주면 돼요. 주시면 전 아무것도 모르는 거예요.
+bg_witness_pay,돈 받고 다시는 오지 마. ({0})
+bg_witness_pay_reply,시원하시네요. 이 일은 무덤까지 가져갈게요. 당신 기록에 원래 있던 일도 입 밖에 내지 않고요.
+bg_witness_refuse,한 푼도 없어. 어디 가서든 마음대로 떠들어.
+bg_witness_refuse_reply,좋아요. 그럼 보안대에 가서 그날 밤 본 일을 전부 말하죠. 당신 카운터 밑의 물건이 어디서 났는지도 덧붙이고요.
+bg_event_retaliate,경쟁자의 보복
+bg_rival_name,경쟁자의 부하
+bg_rival_line_1,지난주에 우리 의뢰 가로챈 거 기억하지? 우리 사장님 기분이 좀 상하셨거든.
+bg_rival_line_2,사과하는 뜻으로 {0} 내면 끝이야. 안 줘도 돼. 네 카운터에 있는 물건들도 꽤 마음에 드니까.
+bg_rival_pay,돈 받고 다시는 오지 마. ({0})
+bg_rival_pay_reply,말귀는 알아듣네. 이번 주에는 건드리지 않을게.
+bg_rival_refuse,꺼져.
+bg_rival_refuse_reply,그래. 그럼 몸조심해.
+bg_event_order,상부의 지명
+bg_order_require,{0}만 파견 가능
+bg_order_forbid,{0} 파견 금지
+bg_servant_order_require,이번에는 윗분들이 지명하셨어. {0}만 보내. 알아들었지?
+bg_servant_order_forbid,"이번에는 윗분들의 지시야. {0}, 그쪽은 쓰지 마. 알아들었지?"
+bg_servant_order_hint,시키는 대로 하면 현상금 25% 추가다. 망치면 알아서 감당해.
+bg_cfg_dev_audit,개발자: 점검 보고서 생성
+bg_cfg_dev_audit_tip,"다음 개점 시 저장 상태, 규칙 수치, 초상화 키, 텍스트 키, 설치된 모듈을 로그에 기록합니다. 적용 후 자동으로 해제됩니다."
+bg_tune_event_chance,조정: 주간 사건 확률 %
+bg_tune_event_chance_tip,"0이면 사건이 발생하지 않고, 100이면 매주 반드시 발생합니다."
+bg_tune_rival_cut,조정: 의뢰 가로채기 현상금 감소 %
+bg_tune_rival_cut_tip,의뢰 가로채기 사건에서 현상금이 줄어드는 비율입니다.
+bg_tune_witness_cut,조정: 목격자 입막음 값의 현상금 대비 비율 %
+bg_tune_witness_cut_tip,목격자가 요구하는 입막음 값의 비율입니다.
+bg_tune_rush_bonus,조정: 긴급 의뢰 현상금 보너스 %
+bg_tune_rush_bonus_tip,상층 구역의 긴급 의뢰 사건에서 현상금에 추가되는 비율입니다.
+bg_tune_crime,조정: 살인 혐의 금액의 현상금 대비 비율 %
+bg_tune_crime_tip,보안대 기록에 올라가는 살인 혐의 금액의 비율입니다. 실제 금액은 ±15% 범위에서 변동합니다.
+bg_tune_officer,조정: 보안관의 몫 %
+bg_tune_officer_tip,부패한 보안관이 기록을 지워 주는 대가로 요구하는 몫입니다.
+bg_tune_assassin,조정: 암살자에게 총 판매 시 성공률 감소 %
+bg_tune_assassin_tip,변장한 암살자를 암살할 때 모든 실행자의 성공률에서 차감되는 수치입니다.
+bg_tune_rival_penalty,조정: 경쟁자 보복 시 성공률 감소 %
+bg_tune_rival_penalty_tip,사과금을 내지 않으면 해당 주의 모든 실행자 성공률에서 차감되는 수치입니다.
+bg_order_reason_1_0,윗분들이 낯선 얼굴을 원하셔. 이 거리 사람들이 네 짓인 걸 알아채면 안 돼.
+bg_order_reason_1_1,와일드의 사람들은 윗분들도 믿으시지. 다른 사람을 쓰면 마음이 놓이지 않으신대.
+bg_order_reason_1_2,"소여는 물건만 넘기고 뒤처리는 안 하지만, 그 부하들은 손이 빨라."
+bg_order_reason_1_3,이번에는 좀 참혹한 꼴을 원하셔. 직접 그자를 지명하셨지.
+bg_order_reason_1_5,그 거지는 눈에 안 띄어. 옆을 지나가도 쳐다보는 사람이 없지.
+bg_order_reason_2_0,지난번에 보낸 놈들은 얼굴이 알려졌어. 다시 내보내지 마.
+bg_order_reason_2_1,요즘 와일드와 윗분들 사이가 안 좋아. 그 부하들에게 일을 맡기지 마.
+bg_order_reason_2_2,소여의 물건은 너무 눈에 띄어. 일이 터지면 바로 너한테까지 추적이 닿지.
+bg_order_reason_2_3,윗분들이 그자는 손이 너무 거칠고 현장이 끔찍하다시더군. 이번엔 쓰지 마.
+bg_order_reason_2_5,윗분들이 그 거지는 격이 떨어진대. 원하는 모양새를 낼 수 없다고.
+bg_cfg_dev_reset_beggar,개발자: 거지 이야기 초기화
+bg_cfg_dev_reset_beggar_tip,거지 이야기를 첫 단계로 되돌리고 당일 다시 방문하게 합니다. 적용 후 자동으로 해제됩니다.
+bg_servant_rush,이번 일은 서둘러.\n현상금은 {0}% 추가다.\n상대가 이미 눈치챘어. 손쓰기가 쉽지 않을 거야.
+bg_witness_scene_tech,그날 한밤중에 작업실 앞을 지나는데 불이 켜져 있었어요. 누가 뭘 들고 들어가더니 상자를 하나 더 들고 나왔죠. 바닥에는 검은 끌린 자국이 남았고요.
+bg_witness_scene_broker,그날 창고 뒷문이 덜 닫혀 있었어요. 두 사람이 그자를 부축해 안으로 데려가는 걸 봤죠. 선반의 상자들이 넘어졌는데 아무도 일으키지 않았어요.
+bg_witness_scene_cook,"그날 밤 주방 환풍기가 계속 돌아갔어요. 돌아가 보니 문은 열려 있고 불 위에는 음식이 있었는데, 사람은 없었어요."
+bg_witness_scene_snitch,"늘 보안대 쪽 골목 입구에 쭈그리고 있던 사람이었어요. 그날 밤 누군가 어둠 속으로 끌고 가더니, 다음 날엔 신발 한 짝만 남았죠."
+bg_witness_scene_oldlady,"그 할머니는 제 이웃이었어요. 친절한 분이었는데, 당신 사람들이 왜 그렇게 잔인했는지 모르겠어요."
+bg_witness_scene_thief,그 사람은 살려고 땅바닥에서 고통스럽게 몸부림쳤어요. 당신 사람들은 돈을 벌겠다고 칼 한 번 휘둘러 죽여 버렸고요.
+bg_witness_scene_union,그날 밤 노조 회의가 있었어요. 끝나고 그 사람은 큰길로 가지 않고 혼자 뒤편 거리로 들어갔죠. 갑자기 길 끝에서 전조등이 켜지더니 총알 세례를 받고 죽었어요……
+bg_witness_scene_home,그날 밤 아래층에서 봤어요. 당신 사람들이 물건을 옮기다가 검은 자루도 들고 내려와 차에 밀어 넣더군요.
+bg_note_rivalcut_body_1,"우리가 이번 일에 너보다 20% 낮은 값을 불렀고, 윗분들도 승낙하셨어. 다음에 거리에서 우리 사람을 보면 돌아가는 게 좋을 거야."
+bg_note_rivalcut_body_2,너 아니면 이 일을 못 할 줄 알았어? 값만 낮추면 할 사람은 많아. 이번 일 똑똑히 기억해. 다음에는 이렇게 친절하지 않을 테니.
+bg_note_rivalcut_body_3,우린 네 표적이 아니라 네 가격을 뺏는 거야. 일은 네가 하고 돈은 20% 덜 받아. 이 정도면 체면은 세워 준 거지.
+bg_servant_rivalcut,원래 네 몫은 {0}이었다.\n거리의 다른 패거리가 {1}을 불렀지.\n윗분들이 그 금액으로 승인하셨어.\n할 거면 해.\n안 해도 할 사람은 많아.
+bg_note_rivalmock_body_1,어젯밤에도 빈손이었지? 하룻밤 맡겨 둔 사람도 못 잡아 두더군. 우리가 대신 했으니 현상금은 꿈도 꾸지 마.
+bg_note_rivalmock_body_2,네가 보낸 사람은 돌아왔는데 표적은 안 돌아왔다며? 안 되겠으면 다음엔 빨리 말해. 우리가 맡을 수 있으니까. 값도 너보다 싸고.
+bg_note_rivalmock_body_3,넌 며칠이나 노렸지만 우린 하룻밤이면 됐어. 이번 의뢰는 우리 거야. 다음에도 그렇게 꾸물거리면 똑같을걸.
+bg_item_keycard_name,위조 통행증
+bg_item_keycard_desc,이름과 사진이 가짜인 보안대 통행증입니다.\n한 장을 소모해 오늘 밤 암살 성공률을 10% 높입니다.
+bg_ui_keycard,위조 통행증 사용 (이번 성공률 +10%)
+bg_ui_keycard_used,통행증 사용됨: 이번 판정 성공률 +10%
+bg_ui_keycard_none,위조 통행증이 없습니다.
+bg_ui_keycard_confirm_title,위조 통행증 사용
+bg_ui_keycard_confirm_body,"위조 통행증 한 장을 사용하겠습니까? 성공률 {0}% 보너스는 이번 판정에만 적용되며, 사용한 통행증은 사라집니다."
+bg_item_ledger_name,비밀 장부
+bg_item_ledger_desc,보안대 내부 거래를 기록한 장부입니다.\n가장 큰 혐의부터 최대 2000크레딧어치의 증거를 없앱니다. 장부도 함께 타 버립니다.
+bg_item_ledger_use,사용: 보안대 기록의 범죄 증거 소각 (1회 최대 2000크레딧)
+bg_item_phone_name,터치스크린 휴대폰
+bg_item_phone_desc,미등록 휴대폰입니다. 전 주인의 통화 기록이 남아 있습니다.\n사용하면 다음 의뢰가 반드시 긴급 의뢰가 됩니다.
+bg_item_phone_use,사용: 다음 의뢰를 긴급 의뢰로 변경
+bg_georgio_name,조르지오
+bg_georgio_choice,{0} 구매 ({1}크레딧)
+bg_georgio_choice_no,지금은 됐어
+bg_georgio_buy,이걸 살게.
+bg_georgio_buy_reply,좋아! 조르지오는 말이 통하는 사람과 거래하는 게 좋다네.
+bg_georgio_bought,"가져가게, 가져가. 조르지오한테 샀다는 건 들키지 말고."
+bg_georgio_no,다음에 할게.
+bg_georgio_no_reply,천천히 하게. 조르지오의 다음 보물은 아직 쓰레기 통로에 누워 있으니까.
+bg_georgio_no_cash,"돈이 모자라잖나, 친구. 조르지오는 외상 안 한다네."
+bg_georgio_none,"어, 물건이 어디 갔지… 다음에, 다음에 하세."
+bg_cfg_dev_georgio,개발자: 조르지오 오늘 방문
+bg_cfg_dev_georgio_tip,다시 개점하면 조르지오가 즉시 밀수품 두 개를 들고 방문합니다. 적용 후 자동으로 해제됩니다.
+bg_cfg_dev_georgio_all,개발자: 조르지오가 다섯 개 모두 가져옴
+bg_cfg_dev_georgio_all_tip,켜면 조르지오가 매번 밀수품 다섯 개를 전부 진열합니다. 보통은 두 개만 가져옵니다. ‘조르지오 오늘 방문’과 함께 사용하세요.
+bg_cfg_dev_golden_idol,개발자: 보급 상자에서 황금 빙봉 확정
+bg_cfg_dev_golden_idol_tip,"켜면 보급품 상인이 파는 모든 상자에 황금 빙봉이 들어갑니다. 48×48, 3×3칸을 차지하며 주사위 +2입니다. 확인 후 끄세요."
+bg_cfg_dev_rare_hat,개발자: 보급 상자에서 희귀 중절모 확정
+bg_cfg_dev_rare_hat_tip,켜면 모든 보급 상자에 희귀 중절모가 들어갑니다. 3×3칸을 차지하며 모든 손님의 예산을 25% 높입니다. 확인 후 끄세요.
+bg_cfg_dev_rare_hat_now,개발자: 희귀 중절모 즉시 지급
+bg_cfg_dev_rare_hat_now_tip,선택하면 희귀 중절모 하나를 배낭에 넣고 자동으로 해제됩니다. 걸어 두면 모든 손님의 예산 +25% 효과를 볼 수 있습니다.
+bg_cfg_dev_cloth_fruit,개발자: 천 열매 즉시 지급
+bg_cfg_dev_cloth_fruit_tip,선택하면 천 열매 하나를 배낭에 넣고 자동으로 해제됩니다. 걸어 두면 카운터 위 음식의 판매가가 두 배가 됩니다.
+bg_cfg_dev_assassin_card_now_tip,"선택하면 암살자의 명함을 앞쪽 카운터에 놓고, 공간이 없을 때만 배낭에 넣습니다. 이후 자동으로 해제됩니다. 명함을 얻은 뒤 전화번호부에서 4444로 전화하면 암살자에게 연락할 수 있습니다."
+bg_pop_ledger_done,기록에서 범죄 증거 하나가 불탔습니다. 보안대는 서류 한 장을 잃어버렸다고 생각할 겁니다.
+bg_pop_ledger_empty,보안대 기록에 범죄 증거가 없습니다. 장부는 사용하지 않았습니다.
+bg_pop_phone_done,어떤 번호로 전화를 걸었습니다. 다음 의뢰는 상부에서 반드시 서두르라고 할 겁니다.
+bg_pop_card_done,통행증을 사용했습니다. 이번 성공률에 보너스가 적용되었습니다.
+bg_ui_luck,"행운 보너스: +{0}% (행운 1당 성공률 +1%, 위 수치에 반영됨)"
+bg_ui_luck_none,행운 보너스: 없음 (액체 행운을 마시면 일시적으로 75 증가)
+bg_ui_luck_short,그중 행운 보너스 +{0}%
+bg_item_chicken_name,프라이드치킨 한 통
+bg_item_chicken_desc,아직 따뜻한 프라이드치킨입니다.\n한 통을 소모하면 오늘 밤 고용비가 10% 줄어듭니다.
+bg_ui_chicken,치킨 통
+bg_ui_chicken_used,치킨 통: 오늘 밤 사용함
+bg_ui_chicken_none,치킨 통 (없음)
+bg_ui_chicken_confirm_title,치킨 통 사용
+bg_ui_chicken_confirm_body,오늘 밤 치킨 한 통을 사용하겠습니까? 모든 실행자의 고용비가 10% 줄어듭니다.
+bg_pop_chicken_done,치킨 통을 열었습니다. 오늘 밤 고용비가 10% 줄었습니다.
+bg_georgio_intro_1,"안녕하신가! 나일세, 조르지오!"
+bg_georgio_intro_2,하층 구역 최고의 폐품 수집꾼이지.
+bg_georgio_intro_3,자넨 운이 좋아. 조르지오가 좋은 물건을 가져왔거든.
+bg_georgio_intro_4,"자, 경배하게."
+bg_georgio_intro_5,마음에 들면 말하게. 사양하지 말고.
+bg_georgio_hello_1,그동안 잘 지냈나?
+bg_georgio_hello_2,조르지오가 돌아왔다네!
+bg_georgio_hello_3,누가 왔는지 맞혀 보게!
+bg_georgio_hello_4,"친구, 아직 문을 열었군. 마침 잘됐네."
+bg_georgio_stock_1,조르지오가 뭘 가져왔는지 보게.
+bg_georgio_stock_2,꽤 재미있는 물건들이지 않나?
+bg_georgio_stock_3,두 개일세. 골라 보게.
+bg_georgio_stock_4,조르지오는 다른 구매자를 못 구할 걱정은 안 한다네…
+bg_georgio_stock_5,살 건지 말 건지 시원하게 말해 보게.
+bg_georgio_sold_1,아하! 자네 마음에 들 줄 조르지오는 알고 있었다네!
+bg_georgio_sold_2,"좋아, 아주 좋아!"
+bg_georgio_sold_3,최고야. 좋은 거래였네!
+bg_georgio_sold_4,잘 챙기게. 남한테 보이지 말고.
+bg_georgio_bye_1,"다음에 보세, 친구!"
+bg_georgio_bye_2,크레딧을 모아 두게. 조르지오의 다음 물건을 기다리면서 말일세.
+bg_georgio_bye_3,"또 보세, 친구!"
+bg_georgio_bye_4,조르지오가 다음에는 더 많은 부를 가져다주겠네.
+bg_ui_chicken_owned,치킨 통 (보유 {0})
+bg_ui_chicken_confirm_yes,사용
+bg_ui_chicken_confirm_no,취소
+bg_cfg_dev_chicken,개발자: 치킨 통 3개 지급
+bg_cfg_dev_chicken_tip,다음 개점 시 치킨 통 3개를 배낭에 넣습니다. 조르지오를 기다릴 필요가 없습니다. 지급 후 자동으로 해제됩니다.
+bg_target_19,비무장 빈민
+bg_servant_pauper_1,판자촌에서 병 줍는 놈.\n이름은 아무도 몰라.\n땅 한 구석을 차지하고 버티는데 보안대도 못 쫓아내더군.\n놈이 사라지면 땅은 우리 거야.
+bg_servant_pauper_2,동쪽 매립장 옆에 사는 가난뱅이야. 성한 신발 한 켤레도 없어.\n이번 일은 간단하지. 아무나 보내도 돼.
+bg_servant_pauper_3,구호품으로 연명하는 거지가 살면 안 될 곳에 살고 있어.\n윗분들 눈에 거슬린대. 돈은 적지만 일도 적어.
+bg_wilde_pauper_kill_1,이웃.
+bg_wilde_pauper_kill_2,이 의뢰를 받았더군. 사람도 이미 죽었고.
+bg_wilde_pauper_kill_3,그 거리 사람들은 다 아는 사람이야. 넌 물어보지도 않았지. 도망칠 힘도 없는 사람이었어.
+bg_wilde_pauper_kill_4,얼마 받았어? …대답할 필요 없어. 시세는 아니까. 이번에는 안 건드릴게. 아직 넌 쓸모가 있어.
+bg_wilde_pauper_offer_1,의뢰는 받았지만 아직 손쓰진 않았더군. 보면 알아.
+bg_wilde_pauper_offer_2,그 애는 아무것도 몰라. 부자들의 놀이에 끼고 싶은 사람은 아무도 없어.
+bg_wilde_pauper_offer_3,내가 처리하지. 그 애를 안전한 곳으로 보내고 가짜 시체도 하나 마련해 줄게.
+bg_wilde_pauper_offer_4,넌 하나만 해. 앞으로 사흘 동안 쓰레기장에 식량 2000킬로칼로리를 보내.
+bg_wilde_pauper_offer_5,"옮길 준비를 해야 하니, 그때까지 네가 쓰레기장에 가서 돌봐 줘."
+bg_wilde_pauper_accept,좋아. 사흘 안에 2000킬로칼로리.
+bg_wilde_pauper_decline,싫어. 이 의뢰는 내가 처리할게.
+bg_wilde_pauper_progress_1,사흘. 쓰레기장. 2000킬로칼로리. 기다리게 하지 마.
+bg_wilde_pauper_refuse_1,그 정도도 양보 못 하겠다는 거군.
+bg_wilde_pauper_refuse_2,널 돕는 게 아니었어.
+bg_wilde_pauper_refuse_3,오늘 상층 구역은 널 시켜 자리를 치우려고 돈을 주지. 내일은 네 목숨을 가져가려고 돈을 쓸 거야.
+bg_wilde_pauper_refuse_4,이 의뢰는 내가 맡았어. 너와 내 계산은 나중에 하자.
+bg_wilde_pauper_note_1,식량은 받았어. 그 사람들이 며칠 먹을 양은 돼.
+bg_wilde_pauper_note_2,돈은 봉투에 있어. 그 애는 이미 도시를 떠났어. 찾지 마.
+bg_wilde_pauper_log_1,와일드가 당신이 한 일을 알았습니다. 하층 구역 평판 -{0}.
+bg_wilde_pauper_log_2,와일드의 제안을 거절했습니다. 하층 구역 평판 -{0}.
+bg_wilde_pauper_log_3,와일드가 사흘을 줬습니다. {0}일 차 전까지 쓰레기장에 총 2000킬로칼로리를 보내세요.
+bg_wilde_pauper_log_4,와일드가 사례금 {0}크레딧을 보냈습니다.
+bg_cfg_dev_allsuccess,개발자: 모든 실행자 성공률 100%
+bg_cfg_dev_allsuccess_tip,테스트용: 모든 실행자의 성공률을 표시와 판정 모두 100%로 적용합니다. 끄면 원래대로 돌아옵니다.
+bg_cfg_dev_pauper,개발자: 다음 표적을 빈민으로 지정
+bg_cfg_dev_pauper_tip,다음 개점 시 다음 표적을 비무장 빈민으로 지정합니다. 한 번 적용 후 자동으로 해제됩니다.
+bg_cfg_dev_wilde,개발자: 와일드 오늘 방문
+bg_cfg_dev_wilde_tip,다음 개점 시 와일드가 당일 방문합니다. 한 번 적용 후 자동으로 해제됩니다.
+bg_servant_intro_name,"난 베일이야. 상층 구역에서는 그냥 ‘하인’이라고 부르지만, 넌 베일이라고 불러. …네가 하층 구역에서 출처도 모를 물건들을 굴린다는 놈인가? 윗분들이 보내서 왔다."
+bg_note_pauper_body_1,"끝났어.\n「{0}」, 저항도 안 하더군. 도망치지도 않고 나만 바라봤어.\n돈은 받았지만 이런 일로 다시 찾지는 마."
+bg_note_pauper_body_2,일은 끝났어.\n맨손인 데다 나이까지 들었으니 몸부림조차 없더군.\n이 일을 오래 했지만 손이 더럽게 느껴진 건 처음이야.
+bg_note_pauper_body_3,죽었어.\n누가 죽이려 하는지도 끝내 모르더군. 내게 물 한 잔 마시겠냐고 묻기까지 했어.\n돈은 받겠지만 두 번은 안 해.
+bg_lord_choice_sell,여기 있어.
+bg_lord_choice_sell_reply,시원시원하군. 돈은 보냈어. 물건은 가져가니 이걸로 끝난 거야.
+bg_lord_choice_refuse,안 팔아.
+bg_lord_choice_refuse_reply,…그래. 상층 구역 사람들은 빚은 안 져. 원한만 기억하지.
+bg_lord_order_text,이 총이 마음에 드는군. 카운터에 올려. 값은 내가 치르지.
+bg_cfg_dev_lord,개발자: 보스가 오늘 총 구매
+bg_cfg_dev_lord_tip,다음 개점 시 상층 구역의 보스가 바로 총을 사러 옵니다. 앞선 두 이야기를 끝낼 필요가 없습니다.
+bg_cfg_dev_settle,개발자: 정산일을 오늘로 변경
+bg_cfg_dev_settle_tip,현재 의뢰의 정산일을 오늘로 앞당겨 정산과 실패 판정을 테스트합니다.
+bg_servant_warn_1,일주일이 지났다. 사람은?
+bg_servant_warn_2,윗분들은 아직 모르셔. 이번에는 보고하지 않겠다.
+bg_servant_warn_3,윗분들은 인내심이 많지 않으셔.\n두 번은 못 감싸 줘.\n다음 주에는 빈손으로 돌아가게 하지 마.
+bg_cfg_dev_witness,개발자: 목격자 오늘 방문
+bg_cfg_dev_witness_tip,다음 손님이 목격자가 됩니다. ‘목격자 사살’ 혐의의 금액을 확인할 때 사용합니다.
+bg_badge_title,검은 장갑
+bg_badge_button,오늘 밤 서비스 열기
+bg_cfg_dev_items,개발자: 특수 아이템 한 세트 지급
+bg_cfg_dev_items_tip,"위조 통행증, 비밀 장부, 터치스크린 휴대폰, 치킨 통을 하나씩 배낭에 넣습니다. 지급 후 자동으로 해제됩니다."
+bg_georgio_food_1,친구! 와일드한테 먹을 걸 보내 주기로 했다면서?
+bg_georgio_food_2,그런 일에 직접 갈 필요 없네. {0}크레딧이면 조르지오가 오늘 밤 대신 배달해 주지.
+bg_georgio_food_yes,좋아. {0}크레딧 줄 테니 부탁해.
+bg_georgio_food_yes_reply,거래 성립! 조르지오가 바로 가겠네. 와일드한테는 끝났다고 하게.
+bg_georgio_food_no,괜찮아. 직접 갈게.
+bg_georgio_food_no_reply,마음대로 하게. 조르지오는 쓰레기장 냄새가 그립진 않다네.
+bg_georgio_wholesale,전부 가져가면 이번 물건은 20% 깎아 주겠네.
+bg_item_bingbong_name,빙봉
+bg_item_bingbong_desc,실밥이 풀린 초록색 인형입니다. 왼쪽 눈이 오른쪽보다 큽니다.\n효과: 주사위 눈 +1.
+bg_item_golden_idol_name,황금 빙봉
+bg_item_golden_idol_desc,금 받침대가 달린 손바닥만 한 빙봉 순금상입니다. 묵직합니다.\n효과: 주사위 눈 +2. 일반 빙봉과 중첩되며 종류별로 하나만 적용됩니다. 보급 상자에서만 나옵니다.
+bg_item_rare_hat_name,희귀 중절모
+bg_item_rare_hat_desc,"남색 리본을 두른 올리브빛 노란색 챙 넓은 모자입니다. 가게에 두면 손님들이 품격 있는 곳으로 여겨 지갑을 더 엽니다.\n효과: 모든 손님 예산 +25% (올림, 하나만 적용). 보급 상자에서만 나옵니다."
+bg_item_cloth_fruit_name,천 열매
+bg_item_cloth_fruit_desc,천과 실로 꿰맨 장식용 가짜 과일입니다.\n효과: 가게에서 파는 음식 가격이 두 배가 됩니다. 중복 적용되지 않습니다. 씨앗을 파는 농부 셋을 모두 신고하지 않아야 마지막 농부가 선물합니다.
+bg_cfg_bonus,성공 추가 보상
+bg_cfg_bonus_tip,의뢰 성공 시 현상금 외에 추가로 지급하는 크레딧입니다.
+bg_merc_cap,용병이 완숙한 경지에 이르렀습니다. 이제는 실패하지 않습니다.
+bg_merc_growth,용병 성공률
+bg_note_merc_growth,(용병이 쪽지 뒷면에 덧붙였습니다. 점점 손에 익어 다음에는 더 자신 있다고 합니다. 성공률 {0}%.)
+bg_note_shoot_boss,망설이지 말고 보스를 바로 쏴.
+bg_wilde_shoot_1,놈이 먼저 총을 꺼낼 때까지 기다리지 마.
+bg_wilde_shoot_2,"카운터 밑에 있는 거, 쓸 줄 알잖아."
+bg_wilde_shoot_3,망설이지 말고 보스를 바로 쏴.
+bg_broker_name,고급 밀수품 상인
+bg_broker_line_first,난 고급 밀수품 상인이야. 시시한 밀수상들과는 다르지. 나와 거래하면 기록이 안 남아. 대신 밀수품은 60% 할인된 가격으로만 사고팔아.
+bg_broker_line_again,전과 같아. 물건을 올려놔. 뒷일은 내가 책임질 테니.
+bg_cfg_dev_broker,밀수품 상인 오늘 방문
+bg_cfg_dev_broker_tip,"이번 한 번, 요일과 관계없이 고급 밀수품 상인이 당일 방문합니다."
+bg_broker_discount_row,도매상 제시가
+bg_servant_dream_1,이번에는 피를 볼 필요 없어.
+bg_servant_dream_2,보스께서 너희가 다루는… 떳떳하지 못한 물건을 좀 맛보고 싶으시대.
+bg_servant_dream_3,드림 더스트를 최소 여덟 개 구해 와. 하나마다 원래 값의 두 배를 주지.
+bg_servant_dream_4,준비할 시간은 일주일이다. 다음 주 이 시간에 받으러 올게.
+bg_servant_dream_due,물건은 다 준비됐나? 꺼내 놔. 세어 보게.
+bg_servant_dream_ask,이게 전부야
+bg_servant_dream_wait,좀 더 기다려 줘
+bg_servant_dream_paid,수량은 맞군. 돈 받아. 보스께서 만족하셨어. 앞으로도 이런 일이 있을 거야.
+bg_servant_dream_short,이것뿐이야? 최소 여덟 개라고 했잖아. 다음에도 이러면 여기서 장사할 생각 마.
+bg_dream_rob,하층 구역 화학자를 턴다
+bg_note_dream_ok,드림 더스트 한 무더기를 가져오는 데 성공했어. 늙은이가 저항하려 해서 기절시켰지.
+bg_note_dream_fail,"그 늙은이, 화학 폭약도 만들 줄 알더군! 어쩔 수 없이 물러났어."
+bg_item_lover_tape,Funeral Blues
+bg_lover_tape_author,익명
+bg_lover_name,절망에 빠진 연인
+bg_lover_scav_name,고물 수집가
+bg_lover_accept,수락한다
+bg_lover_refuse,거절한다
+bg_lover_hire_1,다 알아냈어요. 그 짐승 같은 도살자 짓이었어요.
+bg_lover_hire_2,그자가 파는 건 평범한 고기가 아니었어요.
+bg_lover_hire_3,그녀를 발견했을 때는 온전한 곳이 한 군데도 남아 있지 않았어요.
+bg_lover_hire_4,그자를 죽여 주세요. 드릴 크레딧은 없지만 열심히 고물을 모아 보답할게요.
+bg_lover_reply_accept,정말 감사해요. 달리 보답할 길이 없으니 고물을 더 많이 주워 올게요.
+bg_lover_reply_refuse,........알겠어요. 당신 잘못은 아니니까요.
+bg_lover_w1_1,도살자가 죽었다는 소식을 듣자마자 가서 가죽을 벗겼어요.
+bg_lover_w1_2,너무 편히 죽게 했어요. 해부할 때도 바닥에서 벌레처럼 꿈틀거리더군요.
+bg_lover_w1_3,그자의 몸에서 도려낸 고기예요. 보기 좋은 것들로 골랐어요.
+bg_lover_w1_4,다음에는 제대로 고물을 주워 올게요. 그 악당은 죽어도 쌌어요.
+bg_lover_w2_1,사람들이 하찮은 고물 때문에 치고받으며 죽기 살기로 싸워요.
+bg_lover_w2_2,어쩔 수 없이 구석에서 조용히 쓰레기만 뒤졌죠.
+bg_lover_w2_3,"그나마 이 테이프만 좀 값이 나갈 것 같아요. 낡은 카세트에서 지직거리며 나오고 있었는데, 무슨 말인지 모르겠어요. 가져가세요."
+bg_lover_w3_1,쓰레기장에 정말 아무것도 안 남았어요. 그녀가 있었다면 좋았을 텐데. 함께라면 뭐라도 찾았을 거예요.
+bg_lover_w3_2,함께한 시간은 행복했지만 짧았어요. 마지막 이별 때는 제대로 된 관 하나 사 줄 돈도 없었고요.
+bg_lover_w3_3,쓰레기장에서 벌레 먹은 널빤지 몇 장을 찾아 대충 묻어 줄 수밖에 없었어요.
+bg_lover_w3_4,됐어요. 이런 얘기는 그만하죠. 쥐고기를 좀 구했으니 받아 주세요.
+bg_lover_w4_1,고물을 줍다 찾은 보물이에요. 사 주신다면 많이 깎아 드릴게요.
+bg_lover_w4_2,요즘 쓰레기장도 흉흉해요. 죽어서도 편히 못 쉬죠. 며칠 전에는 도굴꾼들이 수집가들의 유해를 뒤지고 다녔어요.
+bg_lover_w4_3,쓸 만한 건 다 벗겨 갔죠. 그러다 썩은 관을 지키는 남자를 봤어요.
+bg_lover_w4_4,"처음에는 저도 좋은 물건이 잔뜩 들었겠거니 했어요. 도굴꾼들이 그 남자를 때려죽이고 관을 열었는데, 뭐가 나왔는지 아세요?"
+bg_lover_w4_5,그냥 가죽과 살이 들러붙은 뼈대뿐이었어요. 하하.
+bg_lover_ui_entry_hint,문을 닫았군요. 아직 끝내지 못한 일이 있다죠. 그 도살자는 아직 살아 있습니다.
+bg_lover_ui_kill,도살자 암살
+bg_lover_ui_target,표적: 도살자. 사람을 사람으로 여기지 않는 짐승입니다.
+bg_lover_ui_hint,이 의뢰는 낮 의뢰의 자리를 차지하지 않으며 다른 구매자에게도 알려지지 않습니다. 누구를 보내겠습니까?
+bg_lover_ui_done,도살자는 죽었습니다. 이 일은 끝났습니다.
+bg_lover_ui_tonight,오늘 밤에는 이미 사람을 보냈습니다. 결과를 기다리세요.
+bg_lover_ui_last_failed,지난번에는 실패했습니다. 도살자는 살아 있습니다. 내일 밤 다시 보낼 수 있습니다.
+bg_lover_ui_back,관련 서비스로 돌아가기
+bg_lover_ui_confirm,"{0}에게 도살자 암살을 맡깁니다. 비용은 {1}크레딧, 성공률은 {2}%입니다."
+bg_lover_ui_success,도살자는 죽었습니다. 이제 누구의 살점도 탐하지 못할 겁니다.
+bg_lover_ui_fail,"작전 실패. 도살자는 살아 있으며, 누군가 자신을 노린다는 사실도 눈치챘을 겁니다."
+bg_lover_ui_spent,{0}: {1}크레딧을 받고 밤의 어둠 속으로 사라졌습니다.
+bg_cfg_dev_lover,개발자: 절망에 빠진 연인 오늘 방문
+bg_cfg_dev_lover_tip,복수 이야기를 즉시 시작합니다. 한 번 적용 후 자동으로 해제됩니다.
+bg_note_payday,의뢰 잔금은 월요일에 정산할게. 테이블 위 전리품은 그 빌어먹을 놈 집에서 찾은 거야. 네가 가져.
+bg_cfg_dev_lover_meet,개발자: 연인 오늘 방문 (고용)
+bg_cfg_dev_lover_meet_tip,상태를 ‘이미 만났으나 아직 수락하지 않음’으로 바꿉니다. 오늘 연인이 도살자 암살을 의뢰하러 옵니다.
+bg_cfg_dev_lover_tape,개발자: Funeral Blues 테이프 지급
+bg_cfg_dev_lover_tape_tip,직접 제작한 테이프 하나를 카운터에 놓습니다. 재생하거나 팔 수 있습니다.
+bg_note_lover_body,도살자는 죽었습니다. 이제 누구의 살점도 탐하지 못할 겁니다.
+bg_lover_result_title,도살자 암살
+bg_lover_result_next_ok,내일 아침 카운터에 쪽지가 놓입니다.
+bg_lover_result_next_fail,실패했습니다. 내일 밤 가게 문을 닫은 뒤 다시 보낼 수 있습니다.
+bg_ui_hired_noverdict,파견: {0} | 비용: {1}크레딧
+bg_ui_result_in_note,결과는 내일 아침 카운터의 쪽지에 적혀 있습니다.
+bg_wilde_praise_5,"참, 어제 일 때문에 보안대 눈엣가시가 될까 봐 걱정하겠지. 걱정 마. 상층 사람을 죽인 증거는 용감하게 복제 인간을 제거한 감동적인 미담으로 바꿔 놨어. 이제 넌 훌륭한 시민이야."
+bg_cfg_dev_no_dice,개발자: 주사위 애니메이션 끄기
+bg_cfg_dev_no_dice_tip,20면체 주사위 애니메이션 없이 결과를 즉시 표시합니다. 연속 테스트에 적합합니다.
+bg_cfg_panel_classic,‘관련 서비스’를 간단한 목록으로 표시
+bg_cfg_panel_classic_tip,증거판 대신 실행자 목록을 표시합니다. 행을 누르면 바로 파견합니다. 변경 사항을 적용하려면 게임을 다시 시작해야 합니다.
+bg_net_tab,검은 장갑
+bg_net_rate,성공률 {0}%
+bg_net_exec_desc,실행자를 보내 오늘 밤 행동에 나섭니다.
+bg_panel_executors,실행자
+bg_panel_special,특수 서비스
+bg_panel_wallet,사용 가능한 크레딧: {0}
+bg_panel_rep,검은 장갑 평판: {0}
+bg_panel_target,표적
+bg_panel_cost,고용비: {0}크레딧
+bg_panel_rate,성공률: {0}%
+bg_panel_confirm,파견
+bg_peer_name,우호적인 동업자
+bg_sweet_name,알록달록 액체 상인
+bg_sweet_hello_1,안녕하세요. 온갖 액체를 팔고 있어요.
+bg_sweet_hello_2,보세요. 알록달록하니 먹음직스럽죠? 마시면 안 되는 것도 있지만요.
+bg_sweet_hello_3,구경하실래요? 앞으로 더 이상한 물건도 들어와요. 병당 가격은 모두 50크레딧이에요.
+bg_sweet_hello_4,이번에도 알록달록한 액체들이에요. 보실래요?
+bg_cfg_dev_sweet,액체 상인 오늘 방문
+bg_cfg_dev_sweet_tip,요일과 관계없이 다음 개점 시 액체 상인이 방문합니다. 한 번 적용 후 자동으로 해제됩니다.
+bg_cfg_dev_sweet_enabled,액체 상인 활성화
+bg_cfg_dev_sweet_enabled_tip,켜면 매주 일요일에 방문합니다. 기본값은 꺼짐입니다. 꺼져 있어도 위의 ‘오늘 방문’으로 부를 수 있습니다.
+bg_peer_hello_1,안녕하세요. 저도 장물아비지만 싸우고 죽이는 건 관심 없어요. 상자 열기나 해 보실래요?
+bg_peer_hello_2,안녕하세요. 이번에도 상자 관련 물건들이에요. 보실래요?
+bg_cfg_dev_peer,우호적인 동업자 오늘 방문
+bg_cfg_dev_peer_tip,요일과 관계없이 다음 개점 시 동업자가 방문합니다. 한 번 적용 후 자동으로 해제됩니다.
+bg_note_servant_intro,매주 월요일 상층 구역의 하인이 의뢰를 맡기러 옵니다. 비용과 성공률이 서로 다른 조력자를 골라 처리할 수 있습니다. 성공하면 다음 월요일에 하인이 보상을 주고 새 의뢰를 맡기며 호감도도 쌓입니다.
+bg_police_serpico_name,서피코
+bg_serpico_1,"제가 누군지 모르시겠지만, 저는 부임 첫날부터 당신 같은 악마가 있다는 걸 알았어요."
+bg_serpico_2,그렇게 많은 살인을 사주하고도 기록은 여전히 ‘살인 혐의’일 뿐이죠. 수사관들도 매일 느긋하게 조사하고 있고요.
+bg_serpico_3,보안대 전체에 썩은 뉴트리프루트 냄새가 진동해요. 그 악취를 퍼뜨린 자들 중 하나가 당신이고요.
+bg_serpico_4,반드시 당신의 살인 증거를 찾아낼 거예요. 제가 감옥에 갇히는 한이 있어도요.
+bg_serpico_5,지금 카운터를 열어 주세요. 수색하겠습니다.
+bg_serpico_r1,카운터 열어 보세요. 빨리요!
+bg_serpico_r2,곧 당신의 살인 증거를 전부 모을 거예요. 단두대로 보내기에 충분할 만큼요.
+bg_serpico_arrest,윗선에서 계속 덮으려 하네요. 체포 영장 따위 집어치워요. 지금 저랑 가시죠.
+bg_police_end_reason,서피코에게 끌려가다
+bg_police_end_desc,"윗선에서 거듭 처리를 미뤘지만, 참다못한 서피코는 당신을 구석으로 끌고 가 처형했습니다. 장물 사업은 곧 다른 사람이 차지했습니다. (팁: 이유 없이 체포됐다면 개발자 설정에서 ‘이 모드의 서피코 이야기 비활성화’를 켠 뒤 해당 날짜로 돌아가세요. 기본적으로 켜져 있는 설정입니다.)"
+bg_bribe_name,부패한 보안관
+bg_bribe_1,큰일 나게 생겼어.
+bg_bribe_2,요즘 서피코 경관이 매일 밤늦게까지 네 범죄 증거를 정리하더군.
+bg_bribe_3,윗선에서 계속 누르지 않았다면 벌써 체포됐을 거야.
+bg_bribe_4,걱정은 마. 내게 서피코의 직무 유기 증거가 있거든. 12000크레딧만 주면 무사하게 해 주지.
+bg_bribe_5,지금 돈이 없어도 낙담하지 마. 앞으로 몇 주 더 올 테니. 하지만 시간은 기다려 주지 않아.
+bg_bribe_ask,돈은 준비했어? 시간이 얼마 없어.
+bg_bribe_last,이번이 마지막이야. 시간이 다 됐어. 서피코가 아주 화가 났더군. 바로 감옥에 처넣을 기세야. 돈 낼래? 안 내면 행운이나 빌라고.
+bg_bribe_farewell_1,서피코를 뇌물 수수와 근무 중 음주 혐의로 체포해서 감옥에 넣었어.
+bg_bribe_farewell_2,다시는 수색하러 안 올 거야. 거래 즐거웠어. 난 간다.
+bg_bribe_choice_title,어떻게 하겠습니까?
+bg_bribe_choice_body,{0}크레딧을 주면 서피코는 더 이상 찾아오지 않습니다.
+bg_bribe_pay,{0}크레딧을 준다
+bg_bribe_refuse,주지 않는다
+bg_bribe_pay_reply,…말귀를 아는군. 다음 주에 소식을 전하러 오지.
+bg_bribe_refuse_reply,…그럼 몸조심해.
+bg_serpico_accept,조사에 응한다
+bg_serpico_accept_say,마음대로 하세요. 카운터는 저쪽입니다.
+bg_serpico_clean,불법 물품은 없네요. 이번에는 운이 좋았어요.
+bg_serpico_r3,당신 뒤에 얽힌 일이 한둘이 아닐 거예요.
+bg_serpico_r4,반드시 당신을 잡겠어요. 보복 따위 두렵지 않아요.
+bg_serpico_r5,가족들은 저를 배신자라고 했어요. 당신 같은 살인자를 잡으면 이웃들도 다시 저를 제대로 봐 주겠죠.
+bg_serpico_r6,보안대의 부정부패보다 당신이라는 가장 큰 위험부터 없애고 싶어요.
+bg_serpico_r7,이 세상은 썩어 문드러진 뉴트리프루트예요. 살인자와 이렇게 얌전히 대화해야 한다니.
+bg_cfg_dev_police_off,이 모드의 서피코 이야기 비활성화 (기본 켜짐)
+bg_cfg_dev_police_off_tip,"기본적으로 켜져 있습니다. 서피코와 부패한 보안관은 방문하지 않고 원작 이야기는 정상 진행됩니다. 이 설정을 꺼야 모드의 보안대 이야기(수요일 경고, 목요일 수색, 뇌물 요구, 체포)가 활성화됩니다."
+bg_jackson_name,잭슨 박사
+bg_jackson_1,요즘 어떻게 지내세요?
+bg_jackson_2,이 주문 제작품을 완성하는 데 몇 주나 걸렸어요…
+bg_jackson_3,그런데 의뢰인이 살해당해서 물건을 찾으러 오지 않더군요.
+bg_jackson_4,그래서 팔 수밖에 없겠어요. 필요하신가요?
+bg_cfg_dev_jackson_now,잭슨 박사 오늘 방문
+bg_cfg_dev_jackson_now_tip,잭슨 박사가 판매하는 물건을 확인할 수 있도록 즉시 한 번 방문하게 합니다. 적용 후 자동으로 해제됩니다.
+bg_poison_chemist_name,하층 구역의 독극물 화학자
+bg_poison_1,안녕하세요. 드림 더스트로 돈 벌 생각만 하는 평범한 화학자가 되긴 싫어요.
+bg_poison_2,흔적도 없이 사람을 죽이는 치명적인 독의 달인이 되고 싶죠.
+bg_poison_3,그런데 막상 직접 손쓰지는 못하겠더라고요. 그래서 팔려고요. 필요하실지도 모르잖아요.
+bg_poison_repeat,물건은 전과 같아요. 좀 사실래요? 직접 들이마시지는 마세요.
+bg_poison_price_hint,"1개당 36크레딧, 한 번에 4개"
+bg_cfg_dev_poison_now,독극물 화학자 오늘 방문
+bg_cfg_dev_poison_now_tip,독극물 화학자가 즉시 한 번 방문합니다. 적용 후 자동으로 해제됩니다.
+bg_landlord_name,집주인
+bg_landlord_1,안녕. 오늘은 임대료 받으러 온 게 아니야. 일을 하나 맡기려고.
+bg_landlord_2,네 이웃은 악질 체납자일 뿐 아니라 살인자이기도 해.
+bg_landlord_3,지난번에 임대료를 받으러 갔더니 돈이 없대. 내쫓으려 했더니 날 쏘려고 하더군.
+bg_landlord_4,어이가 없지! 빚을 갚는 건 당연한 도리잖아. 네가 그놈을 죽여 줘.
+bg_landlord_5,대신 네 덜렁거리는 부하들은 안 돼. 가게를 엉망으로 만들면 어떻게 다시 세를 놓겠어?
+bg_landlord_6,지금은 집에 틀어박혀 있지만 물과 음식은 사러 나오겠지. 독을 먹이든 총으로 쏘든 해.
+bg_landlord_7,성공하면 무려 1000크레딧을 주지. 못 하면 그놈이 밀린 임대료는 네가 내고.
+bg_tenant_name,빚진 세입자
+bg_tenant_1,여기도 그 멍청한 집주인 건물이지?
+bg_tenant_2,지난번에 임대료 받으러 왔길래 총 들고 쫓아냈어. 겁먹고 내빼는 꼴이 어찌나 통쾌하던지.
+bg_tenant_3,물 있어? 목말라.
+bg_landlord_ok_1,"좋아, 좋아. 1000크레딧이야. 이건 그놈이 남긴 물건이니 당연히 내 거지."
+bg_landlord_ok_2,필요해? 아주 싸게 줄게. 너한테만이야.
+bg_landlord_fail_1,쓸모없는 놈. 사람 하나 죽일 배짱도 없어? 됐어. 이제 네가 대신 임대료를 내. 매주 300크레딧 추가야.
+bg_cfg_dev_landlord_now,집주인 오늘 의뢰
+bg_cfg_dev_landlord_now_tip,집주인이 즉시 방문해 빚진 세입자의 살해를 의뢰합니다. 적용 후 자동으로 해제됩니다.
+bg_cfg_dev_tenant_now,빚진 세입자 오늘 방문
+bg_cfg_dev_tenant_now_tip,세입자가 물을 사는 일반 손님으로 즉시 방문합니다. 적용 후 자동으로 해제됩니다.
+bg_note_tenant_avenger,내 친구를 죽였으니 대가를 치르게 해 주마!
+bg_tenant_4,가짜 물을 팔 생각은 마. 보면 알아.
+bg_note_tenant_tip,【팁】독을 쓸 생각이라면 보통 물 한 병에 든 양으로는 부족합니다. 더 강한 용량이 필요합니다.
+bg_orator_name,연설가
+bg_orator_1,안녕하세요. 저는 연설가예요. 세력 평판을 바꿔 드릴 수 있죠.
+bg_orator_2,현재 대상은 {0}입니다. 관계를 개선하시겠어요?
+bg_orator_3,일정 금액을 지불하시면 평판을 올려 드려요.
+bg_orator_4,아니면 다른 세력의 미움을 사는 대신 이 세력의 환심을 살 수도 있어요. 관심 있으세요?
+bg_orator_repeat,현재 대상은 {0}입니다. 관계를 개선하시겠어요?
+bg_orator_pay,{0}크레딧을 낼게요.
+bg_orator_swap,다른 세력의 미움을 사고 이 세력의 환심을 산다
+bg_orator_refuse,괜찮아요.
+bg_orator_agree,좋아요. 관계를 개선해 드릴게요.
+bg_orator_bye,알겠어요. 다시 올게요.
+bg_cfg_dev_orator_now,개발자: 연설가 오늘 방문
+bg_cfg_dev_orator_now_tip,연설가가 즉시 한 번 방문합니다. 적용 후 자동으로 해제됩니다.
+bg_riot_servant_1,이번 주 임무는 특별하다. 최근 첩보가 들어왔어.
+bg_riot_servant_2,꽤 많은 민간인들이 폭동을 일으켜 상층 구역의 지배를 뒤엎으려 한다더군.
+bg_riot_servant_3,달걀로 바위 치기지. 하지만 보스께서는 손을 더럽히기 싫으시대. 그래서 네게 맡기러 왔다.
+bg_riot_servant_4,총을 사러 오는 폭도들을 전부 쏴 죽여. 기억해. 전부다. 한 명마다 300크레딧을 주지.
+bg_riot_servant_5,기한은 일주일. 그 뒤는 안 쳐준다. 최소 다섯 명은 죽여야 성공으로 인정하겠어.
+bg_riot_servant_6,하층 구역에서 따돌림당할 걱정은 마. 내가 손을 써 둘 테니.
+bg_riot_settle_ok_1,{0}명을 죽였군. 비참하게 죽는 꼴을 보고 싶었는데. 아주 좋아. 여기 {1}이다.
+bg_riot_settle_ok_2,너무 많이 죽였군. 평판을 수습해 줄 수 있는 건 여기까지야.
+bg_riot_settle_grace,겨우 {0}명? 최소 {1}명은 원했는데. 이번에는 보고하지 않겠다. 다음 주엔 빈손으로 돌아가게 하지 마.
+bg_riot_settle_fail,겨우 {0}명? 최소 {1}명은 원했는데. 두 번은 못 감싸 줘. 열쇠 두고 가. 가게는 회수한다.
+bg_riot_officer_line,걱정 마. 내가 잘 처리해 줄게.
+bg_riot_buyer_name,총을 사러 온 민간인
+bg_riot_news_name,"민간인 폭동, 상층 구역의 지배에 도전하다"
+bg_riot_news_desc,하층 구역의 민간인들이 무리 지어 상층 구역으로 향합니다. 이번에는 더 참지 않겠다고 합니다. 거리 곳곳에서 총을 구할 곳을 수소문하고 있습니다.
+bg_riot_buyer_1,쓸 만한 무기 있어요? 곧 큰일을 벌일 거예요.
+bg_riot_buyer_2,이젠 기댈 곳도 없어요. 상층 놈들이 두렵지도 않죠. 총 한 자루 주세요.
+bg_riot_buyer_3,높으신 분들은 따로 씨가 있나요? 왜 태어날 때부터 우리보다 위인 거죠? 죽여 버릴 거예요.
+bg_riot_buyer_4,상층 구역 놈들의 죄는 끝이 없어요. 직접 쏴 죽이겠어요.
+bg_riot_buyer_5,먹고살 길이 막혔어요. 반란 말고는 방법이 없죠. 이게 전 재산이에요. 총 한 자루 주세요.
+bg_riot_buyer_6,"이번 봉기가 별 소용 없을지도 몰라요. 그래도 나 하나가 더해져 이길 수도 있잖아요? 사장님, 무기 하나 주세요."
+bg_riot_buyer_7,"사람을 뼛속까지 뜯어먹는 놈들을 처형할 거예요. 총, 총 주세요!"
+bg_riot_buyer_8,놈들을 단두대로 보내자! 방패를 들어라!
+bg_riot_buyer_9,우린 신분 때문에 서로 적이 될 때가 많죠. 그래도 이번엔 이렇게 해야 살길을 찾을 수 있어요.
+bg_riot_buyer_10,죽여! 죽여! 죽여!
+bg_riot_buyer_11,거창한 죽음까진 바라지 않아요. 하찮은 죽음만은 피하고 싶죠. 쓸 만한 장비 하나 주세요.
+bg_riot_buyer_12,"사장님, 아직 총 있어요? 전 재산을 써서라도 살게요."
+bg_riot_buyer_13,총 한 자루 주세요. 평화를 사랑하지만 굴욕을 대가로 얻는 평화는 싫어요.
+bg_riot_buyer_14,상층 구역의 가혹한 세금에 가족을 다 잃었어요. 혼자 남았으니 두려울 것도 없죠. 무기 하나 주세요.
+bg_riot_buyer_15,추모 화환 살 돈도 없을 만큼 가난해졌어요. 이건 제 장례 비용이에요. 무슨 무기를 살 수 있을까요?
+bg_riot_buyer_16,형은 이미 앞에서 싸우고 있어요. 저도 뒤처질 순 없죠.
+bg_riot_buyer_17,돈값은 점점 떨어지는데 윗놈들의 탐욕은 더 커져요. 뭐라도 해야 해요.
+bg_riot_buyer_18,여기서 썩느니 위에서 죽어 놈들 터에 재수라도 없게 만들겠어요.
+bg_riot_buyer_19,기술은 이토록 발전했는데 빈부 격차는 점점 커져요. 법이 소용없다면 무기를 들어야죠.
+bg_riot_buyer_20,우린 평생 햇빛을 못 볼 줄 알았어요. 이제 저도 위에 올라가 볼 기회가 생겼네요.
+bg_riot_buyer_21,상인 눈에 민간인 폭동은 그저 돈을 더 크게 벌 기회겠죠.
+bg_riot_name_1,천 영감
+bg_riot_name_2,아란
+bg_riot_name_3,샤오우
+bg_riot_name_4,쇠머리
+bg_riot_name_5,아전
+bg_riot_name_6,절름발이
+bg_riot_name_7,회색 고양이
+bg_riot_name_8,왕발
+bg_riot_name_9,흉터 얼굴
+bg_riot_name_10,외눈박이
+bg_riot_name_11,골초
+bg_riot_name_12,벙어리
+bg_riot_name_13,동전
+bg_riot_name_14,쥐
+bg_riot_name_15,반쪽 귀
+bg_riot_name_16,헌 신발
+bg_riot_name_17,샤오장
+bg_riot_name_18,리 영감
+bg_riot_name_19,아창
+bg_riot_name_20,얼거우
+bg_riot_name_21,곰보
+bg_riot_name_22,헤이쯔
+bg_riot_name_23,마른 원숭이
+bg_riot_name_24,왕머리
+bg_cfg_dev_riot_start,개발자: 폭동 주간 즉시 시작
+bg_cfg_dev_riot_start_tip,"현재 주차와 관계없이 폭동 주간을 활성화합니다. 가격 +50%, 방문 인원 -1, 총을 사는 민간인이 방문합니다."
+bg_cfg_dev_riot_settle,개발자: 폭동 즉시 정산
+bg_cfg_dev_riot_settle_tip,다음 손님 무리에 폭동 정산 방문자를 추가합니다.
+bg_cfg_dev_riot_kills,개발자: 처치 수를 5로 설정
+bg_cfg_dev_riot_kills_tip,폭동 처치 수를 5로 설정해 성공 정산을 확인합니다.
+bg_cfg_dev_give_money,12000크레딧 획득
+bg_cfg_dev_give_money_tip,지갑에 12000크레딧을 추가합니다. 한 번 적용 후 자동으로 해제됩니다.
+bg_loan_name,고리대금업자
+bg_loan_1,안녕하세요. 막 가게를 연 장물아비들을 위한 대출 서비스를 하고 있어요. 초반을 무사히 넘기게 해 드리죠.
+bg_loan_2,700크레딧을 빌려 드릴게요. 대신 3주 뒤에 2000크레딧을 갚으셔야 해요. 빌리시겠어요?
+bg_loan_take,700크레딧 빌려줘요.
+bg_loan_decline,괜찮아요.
+bg_loan_take_reply,"좋아요. 3주 뒤 오늘, 2000을 받으러 올게요."
+bg_loan_decline_reply,그럼 안 왔던 걸로 하죠.
+bg_loan_due,제 돈을 받으러 왔어요. 준비됐나요?
+bg_loan_pay,2000크레딧 갚을게요.
+bg_loan_refuse,지금은 그만한 돈이 없어요.
+bg_loan_pay_reply,계산은 끝났어요. 또 필요하면 찾아 주세요.
+bg_loan_default_line,못 갚으시는 모양이군요. 그럼 저도 봐드릴 수 없어요. 짐 싸서 나가세요.
+bg_loan_end_reason,고리대금업자에게 가게에서 쫓겨나다
+bg_loan_end_desc,빌릴 때는 선뜻 약속했지만 갚을 때는 빈털터리였습니다. 가게를 빼앗겼고 장물 사업도 끝났습니다.
+bg_cfg_dev_loan_now,고리대금업자 즉시 방문
+bg_cfg_dev_loan_now_tip,"처음 누르면 돈을 빌려주러, 이미 빌린 뒤 누르면 빚을 받으러 옵니다. 적용 후 자동으로 해제됩니다."
+bg_cal_servant,상층 구역의 하인
+bg_cal_servant_d,의뢰를 맡기거나 현상금을 정산합니다
+bg_cal_bribe,부패한 보안관
+bg_cal_bribe_d,이번 주 입막음 값을 받으러 옵니다
+bg_cal_tenant,빚진 세입자
+bg_cal_tenant_d,물과 음식을 사러 옵니다
+bg_cal_peer,우호적인 동업자
+bg_cal_peer_d,보급 상자나 키카드를 팔러 옵니다
+bg_cal_serpico,서피코
+bg_cal_serpico_d,경고하러 옵니다. 다음 날 수색합니다
+bg_cal_serpico_check_d,보안대가 카운터를 수색하러 옵니다
+bg_cal_orator,연설가
+bg_cal_orator_d,세력 평판을 조정해 줍니다
+bg_cal_landlord,집주인
+bg_cal_landlord_d,세입자 일을 정산하러 옵니다
+bg_cal_jackson,잭슨 박사
+bg_cal_jackson_d,밀수꾼 보관함 (개조)을 팔러 옵니다
+bg_cal_chemist,하층 구역의 독극물 화학자
+bg_cal_chemist_d,나이트메어 더스트 4개를 팔러 옵니다
+bg_cal_loan,고리대금업자
+bg_cal_loan_offer_d,2000을 빌려주러 옵니다
+bg_cal_loan_collect_d,3000을 받으러 옵니다. 못 갚으면 끝입니다
+bg_cal_wilde,조 와일드
+bg_cal_wilde_d,말을 전하러 옵니다
+bg_cal_wilde_praise_d,잘했다며 칭찬하러 옵니다
+bg_cal_lover,절망에 빠진 연인
+bg_cal_lover_d,약속대로 방문합니다
+bg_cal_riot,총을 사러 온 민간인
+bg_cal_riot_d,폭동 주간에 총을 사러 옵니다
+bg_cal_sawyer,소여
+bg_cal_sawyer_d,총과 물건을 들고 방문합니다
+bg_cal_beggar,거지
+bg_cal_beggar_d,약속대로 방문합니다
+bg_cal_witness,목격자
+bg_cal_witness_d,입막음 값을 요구합니다. 안 주면 신고합니다
+bg_cal_rival,경쟁자의 행동대원
+bg_cal_rival_d,시비를 걸러 옵니다
+bg_cal_broker,고급 밀수품 상인
+bg_cal_broker_d,밀수품을 사러 옵니다. 예산은 방문할 때마다 늘어납니다
+bg_cfg_dev_calendar_off,달력 일정 비활성화
+bg_cfg_dev_calendar_off_tip,기본적으로 일정이 표시됩니다. 이 설정을 켜면 원작 달력에 이 모드 인물의 방문 일정이 표시되지 않습니다.
+bg_tenant_return,전과 같아. 마실 물 있어?
+bg_assassin_broker_name,암살자
+bg_assassin_broker_1,최근 그 집주인한테 한 방 먹었다며.
+bg_assassin_broker_2,집 살 돈을 내게 주면 집주인을 처리해 줄 수 있어.
+bg_assassin_broker_3,집도 당연히 네 것이 되겠지. 그놈 물건 중 좋은 것도 꽤 챙겨서 나눠 줄게.
+bg_assassin_broker_4,급히 답할 필요 없어. 내 명함이야. 마음 정하면 언제든 전화해.
+bg_assassin_broker_phone_1,마음은 정했어? 돈은 충분히 준비하고.
+bg_assassin_broker_phone_ok,좋아. 선물은 내일 아침 카운터에 놓을게.
+bg_assassin_broker_phone_poor,돈도 없으면서 시간 낭비시키지 마. 다 모으면 다시 전화해.
+bg_assassin_broker_phone_bye,마음대로 해. 번호는 갖고 있어. 생각 바뀌면 전화하고.
+bg_assassin_broker_phone_done,일은 끝났어. 이 번호로 다시 전화하지 마.
+bg_assassin_broker_choice_yes,다 모았어
+bg_assassin_broker_choice_no,잘못 걸었어
+bg_assassin_card_name,암살자의 명함
+bg_assassin_card_desc,금박을 입힌 검은 명함입니다. 뒷면에는 손으로 쓴 번호 하나뿐입니다: 4444.
+bg_cfg_dev_assassin_now,개발자: 암살자 오늘 방문
+bg_cfg_dev_assassin_now_tip,4주 차 월요일에 오는 암살자를 즉시 방문시킵니다. 적용 후 자동으로 해제됩니다.
+bg_cfg_dev_assassin_card,개발자: 암살자의 명함 지급
+bg_cfg_dev_assassin_card_tip,암살자의 명함을 앞쪽 카운터에 놓습니다. 적용 후 자동으로 해제됩니다.
+bg_cfg_dev_supply_puzzle2,개발자: 두 번째 수수께끼 즉시 지급 (스도쿠 쪽지)
+bg_cfg_dev_supply_puzzle2_tip,스도쿠 쪽지를 앞쪽 카운터에 놓고 193896 번호를 해금합니다. 적용 후 자동으로 해제됩니다.
+bg_cfg_dev_assassin_kill,개발자: 집주인 즉시 제거
+bg_cfg_dev_assassin_kill_tip,전화와 지불을 건너뛰고 암살자와 거래를 마쳤을 때의 모든 효과를 적용합니다. 적용 후 자동으로 해제됩니다.
+bg_assassin_card_close_hint,"명함을 두 번 눌러 확인하고, 아무 곳이나 눌러 닫으세요."
+bg_assassin_broker_choice_yes_price,다 모았어 ({0}크레딧)
+bg_assassin_broker_choice_yes_short,"다 모았어 ({0}크레딧, {1} 부족)"
+bg_pasteur_name,파스텔 사의 조수
+bg_pasteur_hotline_name,파스텔 사 신고 전화
+bg_pasteur_1,안녕하십니까. 파스텔 사의 하층 구역 대리인입니다.
+bg_pasteur_2,최근 악당들이 저희 뉴트리프루트 씨앗의 유전자를 조작해서 맹독성이 생겼습니다.
+bg_pasteur_3,"주범은 이미 체포했습니다만, 그 딸이… 됐습니다. 말해서 뭐 하겠습니까."
+bg_pasteur_4,"찾아온 이유는 일부 씨앗이 여전히 하층 구역에 유통되고 있고, 이미 재배되고 있을 가능성도 높다는 점을 알려 드리기 위해서입니다."
+bg_pasteur_5,저희는 하층 구역 주민들이 독성 뉴트리프루트에 피해를 입길 바라지 않습니다. 부탁 하나 드리지요. 이 씨앗을 파는 사람을 보시면 전화해 주십시오. 사람을 보내 적절히 처리하겠습니다.
+bg_farmer_name,농부
+bg_farmer_1,이 좋은 씨앗 좀 봐요. 부자 양반들이 파는 것보다 훨씬 낫죠. 키우면 씨앗이 나와 다시 심을 수도 있어요.
+bg_farmer_2,얼른 이 씨앗을 나누고 싶었어요. 필요한 농부들에게 팔아 주세요. 계속 씨앗을 맺는 뉴트리프루트가 있으면 사람들이 굶지 않을 거예요.
+bg_farmer_3,신고하지 마세요. 몰래 가져온 씨앗이에요. 하층 구역 사람들의 굶주림을 끝낼 전환점이 될 수 있어요.
+bg_farmer_gift_1,이 씨앗이 생긴 뒤로 뉴트리프루트를 창고에 다 넣지도 못해요. 가장 크고 좋은 걸 골랐으니 드릴게요. 고마워요.
+bg_farmer_cloth_line,요즘 거둔 수확물이에요. 예쁘게 자랐죠. 가게 음식값을 꽤 높여 줄 거예요.
+bg_pasteur_phone_hello,파스텔 사 신고 전화입니다. 신고할 사람을 말씀해 주시면 직원을 보내 확인하겠습니다.
+bg_pasteur_phone_ok,알겠습니다. 즉시 보내겠습니다. 파스텔 사에 기여해 주셔서 감사합니다.
+bg_pasteur_phone_joke,…지금 농담하시는 건지 모르겠습니다.
+bg_pasteur_note_ok,파스텔 사에 기여해 주셔서 감사합니다. 500크레딧을 입금했습니다.
+bg_arrest_sec_2,할 말은 본부에 가서 하십시오.
+bg_arrest_client_1,저… 저는 농사만 짓는 사람인데요. 잘못 아신 거 아니에요?
+bg_arrest_sec_1,보안대입니다. 이곳에서 불법 씨앗을 판다는 신고가 들어왔습니다. 함께 가시죠.
+bg_pasteur_note_joke,농담하시는 건지 모르겠습니다.
+bg_cfg_dev_pasteur_now,파스텔 사의 조수 오늘 방문
+bg_cfg_dev_pasteur_now_tip,1주 차 수요일의 특별 손님을 오늘 첫 손님으로 추가합니다. 8887 신고 전화도 해금합니다. 적용 후 자동으로 해제됩니다.
+bg_cfg_dev_farmer_now,첫 번째 농부 오늘 방문
+bg_cfg_dev_farmer_now_tip,첫 번째 농부가 뉴트리프루트 씨앗 봉지를 팔러 와 카운터 밖에 진열합니다. 적용 후 자동으로 해제됩니다.
+bg_cfg_dev_report_ok,신고: 올바른 대상 체포
+bg_cfg_dev_report_ok_tip,현재 손님을 씨앗을 파는 농부로 판정합니다. 500크레딧을 지급하고 보안대가 데려간 뒤 쪽지를 남깁니다. 적용 후 자동으로 해제됩니다.
+bg_cfg_dev_report_bad,신고: 잘못된 대상 체포
+bg_cfg_dev_report_bad_tip,잘못 신고한 분기를 실행합니다. 상층 구역 평판 10을 잃고 쪽지를 남깁니다. 적용 후 자동으로 해제됩니다.
+bg_pasteur_card_name,파스텔 사의 명함
+bg_pasteur_card_desc,상아색 명함입니다. 앞면에는 번호 하나뿐입니다: 8887.
+bg_cfg_dev_pasteur_card,파스텔 사의 명함 즉시 지급
+bg_cfg_dev_pasteur_card_tip,8887 신고 전화 명함을 지급하고 번호를 해금합니다. 적용 후 자동으로 해제됩니다.
+bg_pasteur_phone_ask,저희가 찾는 사람입니까?
+bg_pasteur_phone_yes,"네, 빨리 와 주세요"
+bg_pasteur_phone_no,죄송합니다. 잘못 걸었어요
+bg_pasteur_phone_bye,알겠습니다. 실례했습니다.
+bg_seed_gmo_name,유전자 개량 뉴트리프루트 씨앗
+bg_seed_gmo_desc,유전자를 편집한 씨앗입니다. 재배 후 다시 심을 씨앗을 얻을 수 있습니다.
+bg_broker_inspect,서두르지 마. 장비로 확인부터 하지. {0}.
+bg_broker_caught_title,가짜 물건을 들켰습니다
+bg_broker_caught_body,그가 병을 들고 한참 살펴봅니다. {0}
+bg_cfg_safe_mode,안전 모드 (문제 발생 시 켜기)
+bg_cfg_safe_mode_tip,"매 프레임 확인, 진열 및 거래 검사, 전화, 달력, 서비스 패널 등 원작 흐름에 연결되는 이 모드의 모든 후크를 끕니다. 충돌 원인을 확인할 때 사용하며 변경 후 게임을 다시 시작해야 합니다."
+bg_inspector_report,어제 익명 신고를 받았습니다. 여기 밀수품이 있다더군요.
+bg_inspector_accept,수색에 응한다
+bg_inspector_accept_say,수색하세요. 카운터는 저쪽이에요.
+bg_inspector_clean,불법 물품은 없군요. 이번에는 운이 좋았습니다.
+bg_inspector_found_where,(그가 {0}에서 {1}을 찾아냈습니다.)
+bg_inspector_open,정기 점검입니다. 협조해 주십시오.
+bg_inspector_open_1,익명 신고가 들어왔습니다.
+bg_inspector_open_2,여기에 밀수품이 있다더군요.
+bg_inspector_open_3,정기 점검입니다.
+bg_cfg_dev_tenant_return,세입자 오늘 재방문
+bg_cfg_dev_tenant_return_tip,빚진 세입자가 오늘 다시 방문해 ‘전과 같아. 마실 물 있어?’ 대사를 확인합니다. 적용 후 자동으로 해제됩니다.
+bg_cfg_dev_officer_off,부패한 보안관 비활성화
+bg_cfg_dev_officer_off_tip,켜면 돈을 받고 증거를 지워 주는 보안관이 방문하지 않습니다. 이미 잡힌 일정도 즉시 취소됩니다. 기본값은 꺼짐이며 정상 방문합니다.
+bg_eleanor_v3_3,이건 선물이에요. 값싼 물건이지만 받아 주셨으면 해요.
+bg_eleanor_choice_say,데이터 드라이브는 갖고 있어. 사람을 보내 어머니를 구해 줄게. (2000크레딧)
+bg_eleanor_choice,데이터 드라이브는 갖고 있어. 사람을 보내 어머니를 구해 줄게. (2000크레딧)
+bg_eleanor_thanks,고마워요… 이 은혜는 잊지 않을게요. 어머니가 자리 잡으시면 다시 찾아올게요.
+bg_eleanor_name,엘리너
+bg_eleanor_v1_1,"어머니를 구해 주셔서 정말 고마워요. 누명을 벗겨 드릴 순 없게 됐지만, 가족과 함께라면 이렇게 평온하게 살아갈 수 있겠죠."
+bg_eleanor_v1_2,이 은혜는 잊지 않을게요. 고마워요.
+bg_eleanor_v1_3,근처에 작은 농장을 빌려 농사를 지으려고 해요. 꼭 돌아와서 보답할게요.
+bg_eleanor_v2_1,제가 기른 작물이에요. 어머니 덕분에 크고 실하게 자랐죠. 그중 가장 좋은 걸 가져왔어요. 괜찮으시면 받아 주세요.
+bg_eleanor_v2_2,사업을 좀 더 넓혀 보려고 해요. 다음에 가져와 보여 드릴게요.
+bg_eleanor_v3_1,또 왔어요. 여기 사람들은 정말 친절하네요. 보세요. 이 술도 그분들이 만드는 법을 알려 줬어요.
+bg_eleanor_v3_2,포도도 심었어요. 이제 술을 아주 많이 빚을 수 있겠죠.
+bg_eleanor_r1,"또 왔어요. 이번에는 새로 빚은 술을 가져왔는데, 마음에 드는 게 있는지 보세요."
+bg_eleanor_r2,요즘 농장 수확이 좋아서 조금 가져왔어요.
+bg_cfg_dev_eleanor_save,엘리너의 어머니 즉시 구출
+bg_cfg_dev_eleanor_save_tip,돈을 차감하지 않고 어머니를 구출한 것으로 처리합니다. 엘리너가 다음 날 감사 인사를 하러 옵니다.
+bg_cfg_dev_eleanor_visit,엘리너 오늘 방문
+bg_cfg_dev_eleanor_visit_tip,다음 방문일을 오늘로 바꿉니다. 방문 후에는 다시 7일 간격으로 정합니다.
+bg_cfg_dev_probe_items,아이템 ID 조사
+bg_cfg_dev_probe_items_tip,작물과 술 관련 아이템 ID를 로그에 기록합니다. 블룸베리 등의 실제 ID를 확인할 때 사용합니다.
+bg_peer_card_name,동업자의 명함
+bg_peer_card_desc,짙은 초록색 작은 명함입니다. 뒷면에는 7777이라고 손으로 적혀 있습니다. 전화하면 다음 날 찾아옵니다.
+bg_peer_phone_1,여보세요? 저예요. 물건이 필요하면 말만 하세요.
+bg_peer_phone_ok,좋아요. 내일 아침 늘 가던 곳으로 갈게요.
+bg_peer_phone_bye,알겠어요. 명함은 갖고 계세요.
+bg_peer_phone_booked,어제 이미 전화하셨잖아요. 내일 갈게요.
+bg_peer_phone_cool,요즘 좀 바빠요. {0}일 뒤에 다시 전화해 주세요.
+bg_peer_choice_book,내일 물건 좀 가져와 주세요.
+bg_peer_choice_bye,아무것도 아니에요. 끊을게요.
+bg_peer_card_line,제 명함이에요. 언제든 전화하세요.
+bg_officer_warn_1,누가 말을 좀 전해 달라더군.
+bg_officer_warn_2,네 기록의 수사 진행도가 벌써 {0}이야. 60을 넘으면 윗선에서 서피코를 움직일 거야.
+bg_officer_warn_3,내가 받아야 할 걸 아직 못 받았으니 네 이름도 서류에 계속 남아 있지. 잘 생각해. 월요일에 또 올게.
+bg_cal_officer_warn,부패한 보안관
+bg_cal_officer_warn_d,수사 진행도가 기준을 넘어 상부가 움직일 것이라고 경고합니다
+bg_cal_serpico_arrest_d,수사 진행도가 60을 넘었습니다. 이번 주에 체포하러 옵니다
+bg_hostile_name,적대적인 동업자
+bg_hostile_1,"호오, 요즘 이름 날리는 장물 동업자 아닌가."
+bg_hostile_2,네가 나타나서 우리 피해가 막심해. 좀 도와줘야 하지 않겠어?
+bg_hostile_3,앞으로 매주 {0}크레딧을 내. 지금부터야.
+bg_hostile_4,"안 그러면 네 가게도 장사도 전부 뒤집어 놓을 거야. 어때, 낼 거야 말 거야?"
+bg_hostile_repeat,이번 주 {0}크레딧 받으러 왔어. 준비됐지?
+bg_hostile_pay_reply,말귀는 알아듣네. {0}크레딧이야. 다음 주에 또 올게.
+bg_hostile_refuse_reply,그럼 우리도 봐줄 수 없지. 며칠 동안 편히 장사할 생각 마.
+bg_hostile_choice_pay,【지불】여기 {0}크레딧.
+bg_hostile_choice_refuse,【거절】한 푼도 못 줘.
+bg_hostile_ui_kill,적대적인 동업자 암살
+bg_hostile_ui_title,적대적인 동업자
+bg_hostile_ui_target,매주 {0}크레딧을 요구하며 내지 않으면 가게를 괴롭히는 사람입니다.
+bg_hostile_ui_hint,"여러 명을 함께 고용할 수 있습니다. 성공률과 비용은 합산되며, 총 성공률이 100이면 반드시 성공합니다."
+bg_hostile_ui_tonight,오늘 밤에는 이미 보냈습니다. 내일 소식을 기다리세요.
+bg_hostile_ui_exec,{0}　성공률 {1}%　비용 {2}
+bg_hostile_ui_total,총 성공률: {0}%　총비용: {1}
+bg_hostile_ui_go,선택한 인원 파견
+bg_hostile_ui_none,아직 사람을 고르지 않았습니다.
+bg_hostile_ui_noexec,지금 연락할 수 있는 인원이 없습니다.
+bg_hostile_fail_note_body,실패했어. 상대 화력이 너무 강했어.
+bg_hostile_fail_note_title,실패
+bg_hostile_note_body,어젯밤 몇 시간이나 격전을 벌였지만 다행히 전부 물리쳤어. 당분간 다시 찾아오진 못할 거야.
+bg_hostile_note_title,돌아왔다
+bg_hostile_ui_success,표적을 처리했습니다.
+bg_hostile_ui_fail,실패했습니다. 표적은 살아 있습니다.
+bg_hostile_ui_spent,이번 작전에 {0}크레딧을 썼습니다.
+bg_hostile_ui_next_done,이제 보호비를 받으러 오는 사람은 없을 겁니다.
+bg_hostile_ui_next_alive,다음 주에도 평소처럼 찾아올 겁니다.
+bg_cfg_dev_hostile,적대적인 동업자 오늘 방문
+bg_cfg_dev_hostile_tip,요일과 관계없이 다음 개점 시 적대적인 동업자가 방문합니다. 적용 후 자동으로 해제됩니다.
+bg_supply_name,보급품 상인
+bg_peer_supply_line,당신을 만나고 싶다는 친구가 있어요. 하지만 먼저 시험을 해 봐야 한대요.
+bg_supply_puzzle1_title,친구의 시험
+bg_supply_puzzle1_body,"숫자 네 개를 알아내 순서대로 전화해. 0 5 8 3 — 숫자 하나만 맞고 자리도 맞다. 6 4 2 9 — 숫자 하나만 맞지만 자리는 틀리다. 7 3 5 1 — 숫자 두 개가 맞고, 하나는 자리가 맞고 하나는 틀리다. 9 6 5 4 — 숫자 네 개가 모두 틀리다. 8 1 9 3 — 숫자 하나만 맞지만 자리는 틀리다."
+bg_blank_card_name,빈 명함
+bg_blank_card_desc,수수께끼를 푼 자만이 내 흔적을 찾을 수 있다.
+bg_sudoku_name,스도쿠 쪽지
+bg_sudoku_desc,"스도쿠에서 여섯 칸을 비우고 빨간 점을 찍었습니다. 위쪽 줄부터 아래로, 각 줄에서는 왼쪽에서 오른쪽으로 빈칸의 숫자를 읽으세요. 그 여섯 자리 숫자가 전화번호입니다."
+bg_supply_box_name,보급 상자
+bg_supply_box_desc,단단히 봉한 서류 가방입니다. 값진 물건 4~6개가 들어 있습니다.\n일회용 키카드 (보급)로 열 수 있습니다.
+bg_supply_hello_1,"좋아, 좋아. 사람 제대로 봤군. 내가 파는 물건들이야."
+bg_supply_hello_2,지난번 번호는 작은 시험용이어서 한 번만 쓸 수 있어. 쪽지를 하나 더 주지.
+bg_supply_hello_2b,다시 풀면 내가 시간 날 때마다 불러낼 수 있을 거야.
+bg_supply_hello_3,조건은 전과 같아. 상자는 아무거나 골라. 하나에 888이야.
+bg_supply_phone_1,여보세요… 누구지?
+bg_supply_phone_2,풀었군. 내일 가게로 갈게. 888크레딧 준비해.
+bg_supply_phone_3,또 풀었어? 제법인데.
+bg_supply_phone_4,내일 보자. 전과 같아. 상자 하나에 888.
+bg_supply_phone_booked,내일이라고 했잖아. 기다려.
+bg_supply_phone_dead,한 번 시험하려고 만든 번호야. 이제는 못 써.
+bg_supply_phone_cool,며칠은 일이 있어. {0}일 뒤에 다시 전화해.
+bg_cfg_dev_supply,보급품 상인 오늘 방문
+bg_cfg_dev_supply_tip,단서를 다시 지급하고 다음 개점 시 보급품 상인이 방문하게 합니다. 적용 후 자동으로 해제됩니다.
+bg_panel_night_raid,야간 작전 · 보석상 털기
+bg_heist_win_title,무사히 탈출
+bg_heist_win_body,물건을 가방에 넣고 뒷문으로 빠져나와 어둠 속으로 사라졌습니다. 오늘 밤 당신 얼굴을 제대로 본 사람은 없습니다.
+bg_heist_dead_title,쓰러지다
+bg_heist_dead_body,손가락 사이로 피가 빠져나갔습니다. 다시 눈을 떴을 때는 가게의 낡은 소파였습니다. 와일드의 부하들이 끌고 돌아온 것입니다. 치료비는 계산대에서 빠져나갔고 보석은 하나도 남지 않았습니다.
+bg_heist_caught_title,보안대 도착
+bg_heist_caught_body,경광등이 거리를 밝히고 당신은 땅바닥에 제압당했습니다. 물건이 사방에 흩어졌습니다. 이번에는 아무것도 가져오지 못했습니다.
+bg_heist_empty_title,빈손으로 귀환
+bg_heist_empty_body,뒷문으로 빠져나왔지만 가방은 비어 있습니다. 그래도 목숨은 건졌습니다.
+bg_heist_cooldown_title,오늘 밤은 너무 이릅니다
+bg_heist_cooldown_body,아직 교대 시간이 아닙니다. 지금 들어가면 주간 근무자들과 마주칩니다. 며칠 뒤에 다시 시도하세요.
+bg_heist_abort_title,작전을 중단했습니다
+bg_heist_abort_body,"아무것도 가져오지 않고 뒷문으로 물러났습니다. 이번 방문으로 길은 익혔지만, 다시 찾아가지는 않을 것입니다."
+bg_heist_note_title,어젯밤 일
+bg_heist_note_body,어젯밤 피를 너무 많이 흘려 쓰러졌더군. 사람을 보내 구해 왔어. 치료비는 네 계산대에서 꺼내라고 했지. — 와일드
+bg_cfg_dev_heist,야습 · 보석상 털기
+bg_cfg_dev_heist_tip,밤까지 기다리지 않고 즉시 보석상 야습 장면에 들어갑니다.
+bg_heist_menu_option,사치품점을 털러 간다
+bg_heist_loc_title,사치품점
+bg_sec_heist_loc_title,보안대 장비 창고
+bg_sec_tip_1,다리에 후유증이 남아서 이젠 쓸모없는 도둑 신세네요. 그래도 머리는 좋으니 또 괜찮은 곳을 알아냈어요.
+bg_sec_tip_2,근처에 보안대 장비 창고가 있어요. 물건은 많고 경비는 적죠. 이번에는 조금 올려서 {0}이에요. 반드시 남는 장사라니까요. 어때요?
+bg_sec_tip_pay_reply,좋아요. 출입 보안은 파악했어요. 오늘 밤 가서 싹 비워도 돼요.
+bg_heist_greet,어서 오세요. 편히 둘러보세요. 마음에 드는 걸 말씀하시면 꺼내 드릴게요.
+bg_cfg_heist_enabled,보석상 야습 활성화 (개발 중)
+bg_cfg_heist_enabled_tip,로컬 버전에서는 기본 활성화됩니다. 창작마당 업로드 버전은 컴파일 시 이 기능을 비활성화합니다.
+bg_tipster_name,다친 도둑
+bg_tipster_1,안녕하세요. 이번에는 실패해서 빈손이에요. 대신 훔칠 사치품이 잔뜩 있는 곳을 알려 드릴 수 있어요.
+bg_tipster_2,그런데 지금 약 살 돈도 없어서 먼저 좀 도와주셔야 해요.
+bg_tipster_3,{0}크레딧만 주시면 위치를 알려 드릴게요.
+bg_tipster_pay,{0}크레딧을 지불한다.
+bg_tipster_pay_reply,좋아요. 쪽지에 위치를 그렸어요. 빠른 이동 시스템의 그 정거장이에요. 오늘 밤 바로 갈 수 있어요.
+bg_tipster_wait,다음 주에 와요.
+bg_tipster_wait_reply,네. 다음 주에 다시 와 볼게요.
+bg_tipster_refuse,다시는 오지 마요.
+bg_tipster_refuse_reply,쳇… 후회하지 마세요.
+bg_cfg_dev_heist_tipster,다친 도둑 오늘 방문
+bg_cfg_dev_heist_tipster_tip,다음 개점 시 사치품점 위치를 파는 도둑이 방문합니다. 요구 금액은 2000크레딧입니다.
+bg_orator_poor,(그가 양손을 펼친다) 돈이 모자라네요. 다음에 하죠.
+bg_odin_name,오딘 하랄드손
+bg_odin_retry,지난 일은 실패했지만 돈은 그대로 주지. 일은 계속해야 해.
+bg_odin_a1,나야. 요즘 상황이 어렵군. 적이 끊임없이 병력을 보내 공격하고 있어.
+bg_odin_a2,몰래 일을 좀 해 줬으면 해. 여기서 놈들 의료소가 멀지 않거든.
+bg_odin_a3,의료소를 폭파해 줘. 그러면 진격을 늦출 수 있겠지. 성공하면 후하게 보상하겠어.
+bg_odin_b1,지난 일은 잘했어. 적의 사기가 눈에 띄게 꺾였더군.
+bg_odin_b2,근처 무기고에 적의 중화기가 쌓여 있다는 정보도 들어왔어.
+bg_odin_b3,그것들을 폭파해야 해. 이번 보수는 지난번보다 많을 거야.
+bg_odin_c1,정말 잘해 줬어. 마지막으로 한 가지만 더 부탁하지. 이것만 끝내면
+bg_odin_c2,우리 혁명군도 우리만의 영토를 확보할 수 있어. 전선으로 이어지는 도로를 폭파해 줘.
+bg_odin_c3,그러면 우리가 상황을 완전히 장악할 수 있어.
+bg_odin_bye_1,혁명군을 도와줘서 고마워. 이 은혜는 잊지 않겠어.
+bg_odin_bye_2,(그가 카운터에 휘장을 놓는다) 받아. 앞으로 이 도시에서 널 건드릴 자는 없을 거야.
+bg_odin_accept,맡을게.
+bg_odin_accept_reply,좋아. 인원은 네가 정해. 너무 오래 기다리게 하진 마.
+bg_odin_later,좀 더 생각할게.
+bg_odin_later_reply,다음 주에 다시 오지.
+bg_odin_task1,의료소 폭파
+bg_odin_task2,무기고 폭파
+bg_odin_task3,전선 도로 폭파
+bg_odin_ui_title,혁명군 의뢰
+bg_odin_ui_task,이번 의뢰: {0}
+bg_odin_ui_money,성공 보수: {0}크레딧
+bg_odin_ui_hint,"여러 명을 보낼 수 있습니다. 성공률과 비용은 합산되며, 성공률이 100이면 반드시 성공합니다."
+bg_odin_ui_none,최소 한 명을 고르세요.
+bg_odin_ui_buy,"폭약 구매 ({0}크레딧, 성공률 +10)"
+bg_odin_ui_charged,폭약 준비됨 (성공률 +10)
+bg_odin_note1_title,의료소 폭파 완료
+bg_odin_note1_body,의료소를 폭파하는 데 성공했어. 혼란을 틈타 챙긴 보급품이야.
+bg_odin_note2_title,무기고 폭파 완료
+bg_odin_note2_body,무기고를 폭파했어. 좋은 물건도 몇 개 챙겼지.
+bg_odin_note3_title,도로가 끊겼다
+bg_odin_note3_body,간선도로 절반이 무너졌어. 놈들 차량은 도시 밖에 막혔고 혁명군은 당당히 하층 구역으로 들어왔지. 길에서 주운 좋은 물건들도 네가 가져.
+bg_odin_fail_title,실패
+bg_odin_fail_body,실패해서 아무것도 못 얻었어. 의뢰는 아직 남아 있으니 오늘 밤 다시 보낼 수 있어.
+bg_odin_badge_name,혁명군 휘장
+bg_odin_badge_desc,초록색 띠가 달린 혁명군 휘장입니다.\n가게 진열장에 놓으면 소문을 들은 혁명군 사람들이 물건을 사러 찾아옵니다.
+bg_cfg_dev_odin,오딘 오늘 방문
+bg_cfg_dev_odin_tip,주차와 날짜 조건을 무시하고 오늘 손님 목록에 바로 추가합니다.
+bg_odin_shortage_name,전선 도로 단절
+bg_odin_shortage_public,전선 도로가 끊겨 보급이 들어오지 않습니다
+bg_odin_shortage_news,"전선으로 향하는 간선도로가 폭파돼 차량이 도시 밖에 막혔습니다. 도시의 식량, 의약품, 총기 가격이 날마다 치솟습니다."
+bg_odin_pay_line,지난 의뢰 보수 {0}이야. 약속한 대로.
+bg_revbuyer_name,혁명군 대원
+bg_revbuyer_1,입구에 걸린 휘장을 보고 들어왔어.
+bg_revbuyer_2,여기 물건들은 전선에서 다 쓸 수 있어. 가격은 잘 쳐주지.
+bg_odin_shortage_med_name,의료소 폭파
+bg_odin_shortage_med_news,도시의 의료소가 폭파됐습니다. 약과 붕대 공급이 끊겨 의료품 가격이 폭등하고 있습니다.
+bg_odin_shortage_arm_name,무기고 폭파
+bg_odin_shortage_arm_news,도시 밖 무기고가 폭파돼 총기와 탄약 공급이 끊겼습니다.
+bg_rent_loc_title,임대 건물
+bg_rent_panel_title,임대 건물 · 임대료 수금
+bg_rent_pick,문을 두드려 수금 (가구당 한 번만 협상 가능)
+bg_rent_owed,체납
+bg_rent_done,처리됨
+bg_rent_u1_b_line,이것밖에 못 구했어요. 쓰레기장에도 정말 남은 게 없더라고요.
+bg_rent_u1_b_o1,이 정도면 됐어요. 나머지는 보태 드릴게요. (300크레딧 지불)
+bg_rent_u1_b_o2,먹고살 데 쓰세요. 제가 대신 낼게요. (600크레딧)
+bg_rent_u1_b_o3,집 안에 물건이 아직 많잖아요
+bg_rent_u1_b_r1,당신이 300크레딧을 보태고 그가 나머지를 마련했습니다. 이 집 임대료는 모두 납부됐습니다.
+bg_rent_u1_b_r2,600을 전부 대신 냈습니다. 그는 멍하니 서서 한동안 말을 잇지 못했습니다.
+bg_rent_u1_b_r3,그의 말에 답하지 않고 사람들을 불러 옮길 수 있는 물건을 전부 가져갔습니다. 모두 임대료로 계산했습니다.
+bg_rent_u2_b_line,(문을 열자 여자가 넋을 잃고 바닥에 주저앉아 있습니다. 손 옆에는 한 남자의 부고가 떨어져 있습니다. 그녀는 한 번도 당신을 제대로 쳐다보지 않습니다.)
+bg_rent_u2_b_o1,방 안의 물건으로 임대료를 대신한다
+bg_rent_u2_b_o2,조용히 문을 닫고 임대료를 대신 낸다 (600크레딧)
+bg_rent_u2_b_r1,방 안의 물건을 전부 임대료로 계산했습니다. 그녀는 끝내 고개를 들지 않았습니다.
+bg_rent_u2_b_r2,조용히 문을 닫고 600크레딧을 대신 냈습니다. 그녀는 여전히 당신을 보지 않았습니다.
+bg_rent_lord_1,안녕. 지난번에는 실례가 많았어. 이번에 부탁 하나 더 하려고.
+bg_rent_lord_2,요즘 세입자들이 너무 들떠 있어. 거칠어서 툭하면 때리려고 하더군.
+bg_rent_lord_3,대신 임대료 좀 받아 줘. 오래 걸리진 않을 거야. 며칠 동안 밤에 문 닫고 잠깐씩 가면 돼.
+bg_rent_lord_4,끝내면 1500크레딧을 줄게. 어때?
+bg_rent_lord_5,그럼 그렇게 정하지. 밤에 가게 문을 닫고 임대 건물에 가 봐. 소식 기다릴게.
+bg_cfg_dev_rent_lord_now,개발자: 집주인이 오늘 수금 의뢰
+bg_cfg_dev_rent_lord_now_tip,다음 손님이 들어올 때 집주인이 직접 수금을 부탁합니다. 대사 네 줄을 마치면 임대 건물이 등록됩니다. 확인 후 선택을 해제하세요.
+bg_rent_tip,3가구에서 수금하면 성공입니다. 중간에 나가도 진행 상황이 유지돼 다른 날 다시 올 수 있습니다. 집주인은 일주일 뒤 정산하러 옵니다.
+bg_rent_done_title,모두 처리했습니다
+bg_rent_wait_line,4가구를 모두 처리했습니다. 집주인이 {0}일 차에 가게로 정산하러 온다고 했으니 그때 만나세요.
+bg_rent_leave,일을 마치고 나간다
+bg_rent_leave_partial,일단 가게로 돌아간다 (나중에 다시 방문)
+bg_rent_pick_door,문을 눌러 들어가기
+bg_rent_hall_tip,문을 눌러 수금하세요. 3가구에서 수금하면 성공입니다. 언제든 복도로 돌아가거나 건물을 나갈 수 있습니다.
+bg_rent_back_hall,← 복도로 돌아가기
+bg_rent_leave_short,나가기
+bg_rent_next,다음 집
+bg_rent_ok_title,수금 성공
+bg_rent_no_title,수금 실패
+bg_rent_ok_line,그가 돈을 세어 건네며 중얼거립니다.
+bg_rent_no_line,문이 거칠게 닫혔습니다. 한 푼도 받지 못했습니다.
+bg_rent_roll_a,주사위
+bg_rent_roll_need,기준값
+bg_rent_end_win,4가구 방문 완료. 수금한 가구:
+bg_rent_end_win2,— 충분합니다. 집주인에게 결과를 보고할 수 있습니다.
+bg_rent_end_lose,4가구 방문 완료. 수금한 가구:
+bg_rent_end_lose2,— 부족합니다. 집주인의 잔소리를 듣고 임대료도 오를 것입니다.
+bg_rent_pay_line,해낼 줄 알았어. 약속한 {0}크레딧이야.
+bg_rent_fail_line,대단한 줄 알았더니 며칠이 지나도 쓸모없군. 이제 네 임대료는 {0} 더 오른다.
+bg_rent_u1_name,리 영감
+bg_rent_u1_line,안 내겠다는 게 아니에요. 정말 방법이 없어요. 먹고살기도 막막해서요.\n시간을 조금만 더 주실래요? 쓰레기장에서 고물을 주워 올게요. 아니면 집을 다 비워 가세요. 며칠만 더 살게 해 주세요.
+bg_rent_u1_o1,며칠 더 드릴게요. 나중에 올게요
+bg_rent_u1_o2,(방 안의 물건을 전부 가져간다)
+bg_rent_u1_o3,임대료는 받지 않을게요
+bg_rent_u2_name,아전
+bg_rent_u2_line,며칠만 더 주실 수 있나요? 남편이 돈 벌러 나갔어요. 곧 돌아올 거예요.
+bg_rent_u2_o1,알겠어요. 며칠 더 드릴게요
+bg_rent_u2_o2,(방 안의 물건을 전부 빼앗는다)
+bg_rent_u2_o3,임대료는 받지 않을게요
+bg_rent_u3_name,흉터 류
+bg_rent_u3_line,그 멍청한 집주인이 겁나서 더 쓸모없는 놈을 보냈군. 꺼져.
+bg_rent_u3_o1,(700크레딧으로 조력자를 고용해 내쫓는다)
+bg_rent_u3_o2,좋아. 임대료는 안 받겠어
+bg_rent_u3_o3,며칠 뒤에 다시 와서 혼내 주지
+bg_rent_u4_name,위층 노부부
+bg_rent_u4_line,늙어서 돈을 벌 수가 없어요. 장례 치를 돈도 지난번에 다 냈고요. 사람을 불러 우리를 들어내세요.
+bg_rent_u4_o1,제가 대신 낼게요 (600크레딧)
+bg_rent_u4_o2,사람을 불러 들어낸다 (100크레딧)
+bg_rent_u4_o3,며칠 더 사세요
+bg_cfg_dev_rent_now,개발자: 임대 건물 즉시 등록
+bg_cfg_dev_rent_now_tip,빠른 이동 시스템에 임대 건물이 나타납니다. 4가구 중 3가구에서 수금하면 됩니다. 한 번만 생성됩니다. 확인 후 선택을 해제하세요.
+bg_cfg_dev_rent_reset,개발자: 수금 진행 상황 초기화
+bg_cfg_dev_rent_reset_tip,"건물 등록, 4가구 진행 상황, 미지급 보수 1500 및 임대료 인상 표시를 모두 지워 다시 진행할 수 있게 합니다. 확인 후 선택을 해제하세요."
+bg_cfg_dev_sec_tip_now,개발자: 다친 도둑이 오늘 장비 창고 정보 제공
+bg_cfg_dev_sec_tip_now_tip,다친 도둑이 추가 손님으로 방문해 보안대 정보를 바로 제시합니다. 2주 대기와 30% 확률을 건너뜁니다. 확인 후 선택을 해제하세요.
+bg_rent_u1_r1,리 영감이 거듭 감사하며 며칠만 더 달라고 합니다. 물건은 건드리지 않았습니다. 이 집은 나중에 다시 방문할 수 있습니다.
+bg_rent_u1_r3,손을 내저으며 임대료를 면제해 준다고 했습니다. 리 영감은 한참 멍하니 있다 눈시울을 붉혔습니다.
+bg_rent_u1_r2,옮길 수 있는 물건을 전부 가져가 집주인 장부에 임대료로 적었습니다. 리 영감은 구석에 웅크린 채 아무 말도 하지 않았습니다.
+bg_rent_u2_r1,아전이 안도하며 거듭 감사했습니다. 이 집은 나중에 다시 방문할 수 있습니다.
+bg_rent_u2_r2,가져갈 수 있는 물건을 전부 챙겨 집주인에게 임대료 대신 넘겼습니다. 아전은 문가에 서서 아무 말도 하지 않았습니다.
+bg_rent_u2_r3,손을 내저으며 면제해 준다고 했습니다. 아전은 잠시 멈칫하다 고개를 숙여 감사했습니다.
+bg_rent_loot_got,(물건 {0}개를 가져갔습니다)
+bg_rent_u3_r1,조력자 둘을 불러 흉터 류를 침구째 내던지고 집 절반을 비웠습니다. 이 집은 처리한 것으로 인정됩니다.
+bg_rent_u3_r2,어깨를 으쓱하며 면제해 준다고 했습니다. 흉터 류는 코웃음 치며 눈앞에서 문을 닫았습니다.
+bg_rent_u4_r1,노부부 대신 600을 냈습니다. 밀린 임대료를 모두 채워 수금한 것으로 인정됩니다.
+bg_rent_u4_r2,100을 주고 사람을 불러 노부부를 들어냈습니다. 복도가 조용해졌습니다. 이 집 임대료는 받을 수 없습니다.
+bg_rent_u4_r3,며칠 더 살라고 했습니다. 노부부가 거듭 감사하며 문틈으로 쌀 반 봉지를 건넸습니다.
+bg_rent_no_cash,{0}크레딧이 없어 실행할 수 없습니다.
+bg_rent_u3_r3,며칠 뒤에 다시 와서 혼내 주겠다고 했습니다. 그는 콧방귀를 뀌고 문을 닫았습니다.
+bg_rent_u3_join_line,내가 잘못 봤어. 그 개 같은 집주인과는 다르군. 네 얘기도 조금 들었어. 나도 함께하지. 필요하면 찾아. 최선을 다할게.
+bg_rent_u3_join_o1,좋아. 나와 함께 일하자
+bg_rent_u3_join_o2,며칠 뒤에 다시 와서 혼내 주지
+bg_rent_u3_join_r1,"흉터 류가 부하가 됐습니다. 오늘 밤부터 작전 인원으로 고를 수 있습니다. 수수료 20%, 성공률 75%입니다."
+bg_rent_u3_join_r2,며칠 더 머물게 했습니다. 그는 콧방귀를 뀌고 문을 닫았습니다.
+bg_deed_killer_name,살인 청부업자
+bg_deed_line,집주인은 처리했어. 네 이름으로 위조한 소유권 문서야.
+bg_deed_opt_keep,영업을 계속한다
+bg_deed_opt_end,영업을 끝낸다
+bg_deed_keep_ask,그럼 계속 가게를 운영할게.
+bg_deed_keep_reply,문서는 잘 보관하고 남한테 보이지 마. 이제 서류상으로 이 가게는 네 거야.
+bg_deed_end_ask,그만둘래. 오늘로 영업 끝이야.
+bg_deed_end_reply,좋아. 이 종이면 누구든 가게가 네 거라고 믿을 거야.
+bg_deed_end_title,영업 종료
+bg_deed_end_body,위조 소유권 문서를 카운터에 내려치며 그만두겠다고 선언했습니다. 집주인은 죽었고 채권자도 사라졌습니다. 이제 월요일 아침에 문을 두드릴 사람은 없습니다. 내일 일은… 내일 생각하면 됩니다.
+bg_item_deed_name,위조 소유권 문서
+bg_item_deed_desc,진짜 문서는 집주인과 함께 묻혔습니다.\n이 위조 문서면 누구든 가게가 당신 것이라고 믿을 겁니다.
+bg_food_thief_name,식량 도둑
+bg_food_thief_line1,배급소를 털 때마다 늘 뉴트리프루트 몇 개뿐이야. 팔리지도 않고 배도 안 차지.
+bg_food_thief_line2,크게 한탕해서 식량을 더 가져오고 싶어. 다들 날 다시 보게 말이야.
+bg_food_thief_line3,그런데 쓸 만한 무기가 없어. 총 한 자루 지원해 줄래? 앞으로 훔친 물건은 많이 깎아 줄게.
+bg_food_thief_offer_desc,총 한 정
+bg_food_thief_collect_desc,총 한 정
+bg_food_thief_need_gun,총은? 빈손으로는 안 되지.
+bg_food_thief_ok,좋은 총이군! 이번 일 끝나면 네 장사는 내가 봐줄게.
+bg_food_thief_bye,다음에 보자.
+bg_cfg_dev_food_thief,개발자: 식량 도둑 오늘 방문
+bg_cfg_dev_food_thief_tip,식량 도둑이 추가 손님으로 즉시 방문해 총 한 정 지원을 요청합니다. 적용 후 자동으로 해제됩니다.
+bg_pick_name,소매치기
+bg_mkt_thief_name,도둑
+bg_mkt_thief_line1,장터 의뢰를 해금했다며? 필요한 도구를 마련해 주면 장물을 나눠 줄게. 괜찮은 거래지?
+bg_mkt_thief_line2,장터 의뢰를 잘 봐 둬. 언제든 손쓸 수 있으니까.
+bg_pick_line1,아무리 소매치기 솜씨가 좋아도 들키기 쉬워서 시시한 잡동사니밖에 못 훔쳐.
+bg_pick_line2,기계 손 하나 지원해 줄래? 그 모듈 추출기 말이야. 개조하면 더 좋은 걸 많이 훔칠 수 있을 거야.
+bg_pick_sell_line,"이번에는 잘 풀렸어. 봐, 전부 좋은 물건이야."
+bg_pick_sell_bye,필요하면 또 찾아.
+bg_cfg_dev_pick_now,개발자: 소매치기 오늘 방문
+bg_cfg_dev_pick_now_tip,"소매치기가 추가 손님으로 즉시 방문합니다. 아직 지원하지 않았다면 기계 손을 요청하고, 지원했다면 물건을 진열합니다. 적용 후 자동으로 해제됩니다."
+bg_stash_name,암살자
+bg_stash_line1,안녕. 또 만났군. 이번엔 작은 부탁이 있어.
+bg_stash_line2,큰일을 준비하느라 폭약을 많이 가져왔는데 보안대에 꼬리가 밟혔어. 폭약 세 개를 여기 맡기고 싶어.
+bg_stash_line3,며칠 안에 보안대가 수색하러 올 수도 있어. 좀 도와줄래? 보답은 확실히 할게.
+bg_stash_search_line,보안대입니다! 폭약을 숨겼다는 신고가 들어왔습니다. 수색하겠습니다.
+bg_stash_collect_line,폭약을 찾으러 왔어. 잘 보관했겠지.
+bg_stash_accept_ask,좋아. 맡아 둘게.
+bg_stash_accept_reply,"사람 잘 봤다니까. 자, 받아. 다음 주 이 시간에 찾으러 올게."
+bg_stash_refuse_ask,그건 못 도와줘.
+bg_stash_refuse_reply,알겠어. 못 들은 걸로 해.
+bg_stash_opt_accept,수락한다
+bg_stash_opt_refuse,거절한다
+bg_cfg_dev_stash_now,개발자: 암살자 오늘 방문 (폭약 보관)
+bg_cfg_dev_stash_now_tip,암살자가 추가 손님으로 즉시 방문해 C4 세 개를 맡깁니다. 일주일 뒤 찾으러 옵니다. 적용 후 자동으로 해제됩니다.
+bg_stash_done_ask,이게 전부야.
+bg_stash_opt_done,이게 전부야
+bg_stash_ok_line,신세는 기억할게. 집주인 암살 비용을 좀 깎아 주지.
+bg_stash_bad_line,뭐 한 거야? 폭약 보관 하나 못 해? 다시는 연락하지 마.
+bg_cfg_dev_clear_deed,개발자: 집주인 암살 및 위조 문서 이야기 초기화
+bg_cfg_dev_clear_deed_tip,"집주인 사망, 암살자 거래, 위조 문서 관련 저장 표시를 모두 지웁니다. 원작 대출 상환으로 가게를 샀는데 살인 청부업자가 찾아오는 저장 파일에 사용하세요."
+bg_cfg_dev_gc_log,개발자: GC 표본 로그 출력
+bg_cfg_dev_gc_log_tip,2초마다 힙 메모리와 GC 횟수를 로그에 기록합니다. 일정 간격의 끊김 현상을 조사할 때 사용합니다. 기본 꺼짐입니다.
+bg_req_sec_heist_title,보안대 털기
+bg_req_sec_heist_desc,보안대 문을 열 쇠지렛대 3개가 필요해. 안의 좋은 물건들을 싹 털면 보안대 무기 상자 2개를 나눠 줄게.
+bg_req_sec_heist_who,암시장 연락책
+bg_req_noble_title,상층 구역 귀족 털기
+bg_req_noble_desc,어둠 속에서 집에 잠입할 손전등 3개가 필요해. 값비싼 물건을 훔치면 사치품을 나눠 줄게.
+bg_req_rev_title,혁명군 기습
+bg_req_rev_desc,철조망을 자르고 혁명군 무기고를 기습할 전선 절단기 3개가 필요해. 성공하면 큰 총 2정을 나눠 줄게.
+bg_req_wh_title,창고 확장
+bg_req_wh_desc,요즘 훔친 장물이 너무 많아 둘 곳이 없어. 보관 구역 확장 키트 하나가 필요해. 그러면 장물 한 묶음을 줄게.
+bg_pick_thanks,정말 고마워. 다음에 좋은 물건 가져올게.
+bg_chenchen_name,사치품 상인 천천
+bg_chenchen_line_first_1,가게 찾기 정말 힘들었어. 집안에서 네 얘기를 많이 들었지. 나한테도 꽤 쓸모가 있겠더군.
+bg_chenchen_line_first_2,내 이름은 천천이야. 솔직히 좀 바보 같은 이름이지. 가족들도 날 먹고 놀 줄만 아는 게으르고 무식한 놈으로 봐.
+bg_chenchen_line_first_3,그래서 집을 나왔어. 내 사업으로 증명해 보이려고. 지금은 주로 사치품을 다뤄. 내 명함이야. 네 물건은 30% 할인된 가격에 사 줄게.
+bg_chenchen_line_again,전과 같아. 물건 올려놔. 전부 정가의 70%에 사지.
+bg_chen_name,사치품 상인 천천
+bg_chen_1,가게 찾기 정말 힘들었어. 집안에서 네 얘기를 많이 들었지. 나한테도 꽤 쓸모가 있겠더군.
+bg_chen_2,내 이름은 천천이야. 솔직히 좀 바보 같은 이름이지. 가족들도 날 먹고 놀 줄만 아는 게으르고 무식한 놈으로 봐.
+bg_chen_3,그래서 집을 나왔어. 내 사업으로 증명해 보이려고. 지금은 주로 사치품을 다뤄. 내 명함이야. 네 물건은 30% 할인된 가격에 사 줄게.
+bg_chen_card_name,천천의 명함
+bg_chen_card_desc,‘사치품 상인 천천’이라고 인쇄된 명함입니다. 모서리에 금박 무늬가 있고 뒷면에 전화번호 4321이 적혀 있습니다.
+bg_chen_hello,또 거래하러 왔어? 팔 사치품이 있나?
+bg_cfg_dev_chen_now,개발자: 사치품 상인 천천 오늘 방문
+bg_cfg_dev_chen_now_tip,"천천이 오늘 추가 손님으로 방문합니다. 처음이면 소개하고, 이미 만났다면 바로 물건을 매입합니다. 적용 후 자동으로 해제됩니다."
+bg_cfg_dev_relic_now,개발자: 붉은 해골 수집품 즉시 지급
+bg_cfg_dev_relic_now_tip,‘골동품 수집품·붉은 해골’을 앞쪽 카운터에 놓습니다. 공간이 없으면 배낭에 넣습니다. 적용 후 자동으로 해제됩니다.
+bg_cfg_dev_chen_quest_now,개발자: 천천 의뢰 즉시 시작 (오늘 방문)
+bg_cfg_dev_chen_quest_now_tip,다음 목요일까지 기다리지 않고 천천이 오늘 수집품 절도 의뢰를 맡깁니다. 적용 후 자동으로 해제됩니다.
+bg_cfg_dev_chen_underling_now,개발자: 천천 의뢰의 부하 오늘 방문 (진품/모조품)
+bg_cfg_dev_chen_underling_now_tip,의뢰 수락 후 사용합니다. 부하가 오늘 방문해 진품을 넘길지 모조품을 만들지 묻습니다. 적용 후 자동으로 해제됩니다.
+bg_cfg_dev_chen_settle_now,개발자: 천천 오늘 정산
+bg_cfg_dev_chen_settle_now_tip,다음 목요일까지 기다리지 않고 천천이 오늘 정산하러 옵니다. 적용 후 자동으로 해제됩니다.
+bg_cfg_dev_chen_reset,개발자: 천천 이야기 초기화
+bg_cfg_dev_chen_reset_tip,"첫 만남, 의뢰, 부하, 정산, 전화 대기 시간을 초기화해 처음부터 다시 확인할 수 있습니다. 적용 후 자동으로 해제됩니다."
+bg_chen_phone,나 찾았어? 내일 물건 사러 와 달라는 거면 말해.
+bg_chen_phone_yes,내일 가게로 와. 팔 사치품이 좀 있어.
+bg_chen_phone_cool,요즘 물건 정리 중이야. {0}일 뒤에 다시 전화해.
+bg_chen_phone_ok,좋아. 내일 갈게. 좋은 물건 꺼내 놔.
+bg_chen_phone_tired,…방금 바쁘다고 했잖아.
+bg_chen_phone_no,됐어. 아무것도 아니야.
+bg_chen_phone_bye,그럼 끊자.
+bg_item_relic_name,붉은 해골 수집품
+bg_item_relic_desc,붉은 해골 수집품? 부자들의 취향은 참 이상합니다. 어떤 잠재력을 깨우는지도 모릅니다.\n효과: 범죄로 남는 증거 15% 감소.
+bg_tag_luxury,사치품
+bg_tag_luxury_chip,[사치품]
+bg_relic_name,골동품 수집품
+bg_relic_desc,빛바랜 금상입니다. 수집가는 목숨처럼 아낍니다.
+bg_chen_q1,사치품 상인인데 수집품 하나 없어서야 말이 안 되잖아.
+bg_chen_q2,최근 거래하다 수집가를 알게 됐어. 부탁이 하나 있어.
+bg_chen_q3,"그 사람한테 수집품 하나를 빌려 와. 갚을 필요도, 그 사람이 찾으러 올 일도 없는 식으로. 나보다 잘 알겠지? 돈은 많아. 성공하면 1500크레딧을 줄게."
+bg_chen_q_done,좋은 물건이네. 마음에 들어. 약속한 {0}크레딧이야. 받아.
+bg_chen_note_title,쪽지
+bg_chen_note_body_real,끝났습니다. 진품을 넘겼습니다.
+bg_chen_note_body_fake,끝났습니다. 모조품을 넘기고 진품은 남겨 뒀습니다.
+bg_chen_settle_fake_1,약속한 {0}크레딧이야. 거기에 {1}크레딧 더 주지.
+bg_chen_settle_fake_2,생각보다 훨씬 아름답더군. 번쩍번쩍해. 집에서 가장 높은 곳에 뒀으니 누구든 볼 수 있어.
+bg_chen_settle_fake_3,눈도 없는 놈들이 가짜라고 하길래 전부 쫓아냈지. 다음에도 좋은 일 있으면 부를게.
+bg_chen_settle_real_1,약속한 {0}크레딧이야.
+bg_chen_settle_real_2,그 수집가 참 지저분하더군. 물건이 더러워서 집까지 더럽혔어.
+bg_chen_settle_real_3,그래서 창고에 처박았지. 딱 봐도 가짜야. 다음엔 그런 말 안 믿을 거야.
+bg_chen_underling_name,부하
+bg_chen_underling_line,"보스, 방금 다 들었습니다. 훔친 뒤에 바로 그 사람에게 주면 되죠?"
+bg_chen_underling_opt_yes,진품을 바로 넘긴다
+bg_chen_underling_opt_no,모조품을 주고 진품은 갖는다 (1500크레딧 지불)
+bg_chen_underling_yes_say,그래. 진품을 바로 넘겨.
+bg_chen_underling_yes,알겠습니다. 바로 처리하겠습니다.
+bg_chen_underling_no_say,모조품을 주고 진품은 내가 가질게. (1500크레딧 지불)
+bg_chen_underling_no,네. 모조품은 제가 마련하겠습니다. 1500크레딧은 장부에서 빼겠습니다.
+bg_chen_underling_poor,"보스, 모조품을 만들려면 1500이 필요한데 돈이 부족합니다."
+bg_chen_q_opt_yes,수락한다
+bg_chen_q_opt_no,거절한다
+bg_chen_q_accept_say,내게 맡겨.
+bg_chen_q_accept,잘됐네. 훔치면 네 사람을 시켜 바로 넘겨 줘. 다음 주에 돈을 줄게.
+bg_chen_q_refuse_say,이 일은 안 맡겠어.
+bg_chen_q_refuse,그럼 어쩔 수 없지. 괜히 기대했군.
+bg_chen_q_wait,물건은? 그 골동품 말이야. 다른 걸로 속일 생각은 마.
+bg_chen_phone_quest,마침 내일 볼일이 있어서 찾아가려던 참이야. 거래는 서두르지 말자.
+bg_chen_phone_quest_ok,좋아. 기다릴게.
+bg_chen_phone_quest_bye,내일 보자.
+bg_collector_loc_title,수집가의 저택
+bg_chen_ui_title,수집품 훔치기
+bg_chen_ui_task,천천이 수집가에게서 갚을 필요 없는 수집품 하나를 ‘빌려’ 오라고 합니다.
+bg_chen_ui_money,성공 보수: {0}크레딧 (다음 날 정산)
+bg_chen_ui_hint,여러 명을 동시에 보낼 수 있으며 성공률은 합산됩니다. 실패해도 의뢰는 취소되지 않으며 같은 날 밤 다시 보낼 수 있습니다.
+bg_chen_ui_none,최소 한 명을 보내세요.
+bg_chen_q_skip,그럼 됐어. 이 일은 그만둘게.
+bg_chen_q_ok,좋아. 좋은 소식 기다리지.
+bg_chen_q_hint,(수락하면 오늘 밤 카운터의 서비스 패널에서 수집품 절도 인원을 파견할 수 있습니다.)
+bg_chen_skip,안 되겠어. 이 일은 못 하겠으니 다른 사람을 찾아.
+bg_chen_skip_body,"알았어, 알았어. 무리한 부탁이었군. 못 들은 걸로 해."
+bg_chen_ui_skip_pre,의뢰 포기
+bg_chen_ui_skip_done,이번 의뢰는 무산됐습니다. 천천에게는 더 말하지 않습니다.
+bg_chen_abort_line,미안하지만 더 기다릴 수 없어. 이 일은 없던 걸로 하자.
+bg_chen_fail_line,이것도 못 해? 참나.

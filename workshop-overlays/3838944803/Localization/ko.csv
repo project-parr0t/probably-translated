@@ -162,7 +162,7 @@ talk.helios.1.b_reply,물론이죠. 너무 오래 기다리게 하진 마세요.
 talk.helios.1.c,컨소시엄의 협력자들은 어떻게 되죠?
 talk.helios.1.c_win,잘 지내죠. 고집을 부리는 이들만 빼면요. 그녀는 밴더린 가문이 최근 가보를 저당 잡혔다고 말합니다.
 talk.helios.1.c_lose,그녀의 미소가 싸늘해집니다. 다시는 묻지 마세요.
-talk.helios.2.open,다음 달 물값이 8퍼센트 오릅니다. 하층 구역에서 또 폭동이 일어나겠군요. 어떻게 보십니까?
+talk.helios.2.open,다음 달 물값이 8퍼센트 올라요. 하층 구역에서 또 폭동이 일어나겠네요. 어떻게 생각하세요?
 talk.helios.2.a,시설을 운영하는 데 돈이 드니 공정한 일입니다.
 talk.helios.2.a_reply,드디어 말이 통하는 분이 있군요. 저 낡은 유물들보다는 낫네요.
 talk.helios.2.b,저는 가게 수도 요금만 신경 씁니다.
@@ -178,13 +178,13 @@ talk.helios.3.b_reply,"그녀는 어깨를 으쓱합니다. 구금 중이에요.
 talk.helios.3.c,그 소송은 참 절묘한 시기에 터졌네요.
 talk.helios.3.c_win,"그녀는 한참 당신을 바라보다가, 미소 짓습니다. 이곳에선 우연이란 흔하죠. 그녀는 평의회 서명자의 이름을 슬쩍 흘립니다."
 talk.helios.3.c_lose,"조심하세요, 그녀가 낮은 목소리로 말합니다. 말이 너무 많아 곤란해진 사람도 있으니까요."
-talk.vanderlin.1.open,"흠, 또 풋내기로군. 이 살롱의 카펫은 증조부께서 지구에서 가져오신 걸세, 알고 있나?"
+talk.vanderlin.1.open,"흠, 또 벼락부자로군. 이 살롱의 카펫은 증조부께서 지구에서 가져오신 걸세, 알고 있나?"
 talk.vanderlin.1.a,어쩐지 아주 훌륭하더군요. 돈으로 살 수 없는 것도 있죠.
 talk.vanderlin.1.a_reply,예의는 아는군. 앉게.
-talk.vanderlin.1.b,"죄송합니다, 경."
+talk.vanderlin.1.b,"죄송합니다, 밴더린 경."
 talk.vanderlin.1.b_reply,흠. 적어도 사람을 어떻게 불러야 하는지는 아는군.
 talk.vanderlin.1.c,그 카펫은 아직 밴더린 가문의 소유인가요?
-talk.vanderlin.1.c_win,그의 표정이 바뀝니다. 그는 기침을 합니다. 컨소시엄 사람들은 카펫보다 더 많은 걸 원하지. 그는 콜 가문에 얽힌 오래된 이야기를 들려줍니다.
+talk.vanderlin.1.c_win,그의 표정이 바뀝니다. 그는 기침을 합니다. 컨소시엄 사람들은 카펫보다 더 많은 걸 원하지. 그는 콜에 얽힌 오래된 이야기를 들려줍니다.
 talk.vanderlin.1.c_lose,무례하군! 그는 지팡이로 바닥을 칩니다. 먼저 예의부터 배우게.
 talk.vanderlin.2.open,"요즘은 예술품마저 감정받고, 경매에 부쳐지고 꼬리표가 붙지. 자네는 전당포를 운영하네. 물건의 가치는 무엇으로 정해지나?"
 talk.vanderlin.2.a,"그 물건의 역사와, 그것을 간직해 온 사람들이요."
@@ -195,9 +195,9 @@ talk.vanderlin.2.c,요즘 밴더린 가문에서 물건을 처분하고 있나�
 talk.vanderlin.2.c_win,"긴 침묵이 흐릅니다. 그러고는, 조용히 말합니다. 처분하는 게 아니라, 강요당한 거야. 그는 컨소시엄이 어떻게 그렇게 했는지 알려줍니다."
 talk.vanderlin.2.c_lose,"우리 집안일은, 그가 차갑게 말합니다, 전당포 주인이 참견할 일이 아니네."
 talk.vanderlin.3.open,"평의회가 세워질 때, 밴더린 가문은 일곱 서명자 중 하나였네. 지금은 어떤가? 서기들이 명령을 내리지."
-talk.vanderlin.3.a,이 정거장은 경 같은 가문들이 세우셨죠.
+talk.vanderlin.3.a,이 정거장은 밴더린 가문 같은 명문가들이 세우셨죠.
 talk.vanderlin.3.a_reply,"아직 기억하는 이가 있군. 자네는 앞날이 밝겠어, 젊은이."
-talk.vanderlin.3.b,"세상이 변했네요, 경."
+talk.vanderlin.3.b,"세상이 변했네요, 밴더린 경."
 talk.vanderlin.3.b_reply,그래. 변했지. 그는 창밖을 바라보며 한숨을 쉽니다.
 talk.vanderlin.3.c,그 일곱 가문 중 지금도 발언권이 있는 곳은 몇이나 되나요?
 talk.vanderlin.3.c_win,"두 곳 반이지, 그가 비웃습니다. 할로는 그중 한 곳을 팔아넘기고 사무총장 자리에 올랐네."
@@ -209,7 +209,7 @@ talk.rev.1.b,"고마워요, 한 잔이면 충분해요."
 talk.rev.1.b_reply,그럼요. 그녀는 공손히 웃고 자리를 뜹니다.
 talk.rev.1.c,"여기서 일하시니, 많이 들으시겠네요."
 talk.rev.1.c_win,"그녀는 망설이며, 테이블을 닦습니다. 할로 사무총장은 매주 목요일 가선 안 될 곳에 가요."
-talk.rev.1.c_lose,전 술만 따를 뿐이에요. 그녀의 눈빛이 경계합니다.
+talk.rev.1.c_lose,전 술만 따를 뿐이에요. 그녀의 눈빛에 경계심이 어립니다.
 talk.rev.2.open,저 사람들 좀 보세요. 저들이 마시는 술 한 잔이면 하층 구역 가족이 한 달은 먹고살 수 있겠어요.
 talk.rev.2.a,언젠가는 달라질 거예요.
 talk.rev.2.a_reply,"그녀는 미소 짓습니다, 이번에는 진심으로요. 저들이 생각하는 것보다 빨리요."
@@ -252,7 +252,7 @@ heist_status,"남은 시간 {0} · 행동 횟수 {1}
 heist_cost," (발각 {0}%, 체포 {1}%, 시간 {2})"
 heist_bag_full,[공간이 없습니다. 두고 갑니다.]
 heist_time_up,발소리가 들립니다. 순찰대가 오고 있습니다. 지금 떠나야 합니다.
-heist_escaped,"물건 {0}개를 들고 빠져나옵니다. 아무도 보지 못했습니다. 이제 장물이라, 경찰 수색에서 쉽게 찾아낼 수 있습니다. 열기가 가라앉기를 기다리거나, 미라의 사람들이 옮기도록 하세요."
+heist_escaped,"물건 {0}개를 들고 빠져나옵니다. 아무도 보지 못했습니다. 이제 장물이라, 경찰 수색에서 쉽게 찾아낼 수 있습니다. 수사망이 느슨해지기를 기다리거나, 미라의 사람들에게 처분을 맡기세요."
 heist_escaped_empty,빈손으로 떠났습니다. 그래도 아무도 보지 못했습니다.
 heist_caught,거기 누구야? 손전등이 얼굴을 비춥니다. 발각됐습니다.
 heist_caught_drop,모두 버리고 달아난다.
@@ -360,18 +360,17 @@ commission.helios_signet.accepted,역시 똑똑하군. 인장은 그의 서재 �
 commission.helios_signet.done,"콜이 인장을 빛에 비춰 본다. ""만족스럽군. 다음에 컨소시엄에서 일이 들어오면, 자네에게 가장 먼저 연락하지."""
 commission.rev_ledger.offer,"평의회는 누가 누구에게 돈을 줬는지 적힌 장부를 보관하고 있어요. 그걸 가지고 나오면 아래층 사람들이 이용할 수 있어요. 저희에겐 {0} 크레딧밖에 없지만, 은혜는 기억할게요."
 commission.rev_ledger.accepted,재무 기록은 기록 보관소 서가에 있어요. 복도 카메라를 조심하세요.
-commission.rev_ledger.done,미라가 서빙 카트 아래로 장부를 슬쩍 넣었어요. “고마워요. 이제 많은 사람이 잠을 설칠 거예요.”
+commission.rev_ledger.done,미라가 서빙 카트 아래로 장부를 슬쩍 넣습니다. “고마워요. 이제 많은 사람이 잠을 설칠 거예요.”
 fence_button,미라의 사람들에게 넘기기
-fence_none,수상한 물건은 가지고 있지 않네요. 생기면 다시 오세요.
+fence_none,추적 위험이 높은 장물은 가지고 있지 않네요. 생기면 다시 오세요.
 fence_done,미라가 조용히 물건 {0}개를 받아 들고 크레딧 칩을 건넸어요: {1} 크레딧. “아래층에서 천천히 팔 거예요. 당신까지 추적되진 않을 거예요.”
-ch2_1,"가게로 돌아와 책상 램프 아래에서 원본을 펼쳐 봤어요. 3페이지부터 숫자가 맞지 않았어요. “횡령된” 농장 자금은 전부 헬리오스 컨소시엄의 페이퍼 컴퍼니로 흘러갔어요. 수혜자는 파스텔, 뉴트리프루트 종자 회사였어요. 헬리오스가 최대 주주였죠."
-ch2_2,마지막 페이지에서 감사 결론은 붉은 펜으로 지워지고 “농장주의 개인 횡령”으로 바뀌어 있었어요. 서명은 빅터 할로. 옆에는 컨소시엄 인장이 찍혀 있었어요.
-ch2_3,"엘리너의 어머니는 누명을 썼어요. 그녀는 뉴트리프루트 종자가 다시 열매를 맺게 하는 방법을 찾아냈고, 그 때문에 파스텔은 손해를 봤어요. 이 원본은 평의회와 컨소시엄 사람들을 감옥에 보낼 수 있어요. 누구에게 넘기느냐에 달렸죠."
-ch2_end,"카이, 미라, 밴더린 경, 또는 하층 구역의 엘리너에게 넘길 수 있어요.
-평의회는 머지않아 침입 사실을 알아차릴 거예요. 남은 시간은 최대 7일이에요."
-test_mode_label,테스트 모드 (살롱과 잠입 즉시 해제)
-test_mode_tooltip,"활성화하면 새 상층 구역 게임(또는 불러온 상층 구역 저장 파일)에서 금요일 살롱, 밴더린 저택, 의회 기록 보관소와 도난 의뢰 두 건이 즉시 해금되며, 보안/공학 키카드, 정보 파일 두 개와 3000 크레딧을 지급합니다. 저장 파일마다 한 번만 적용됩니다.\n테스트 단축키(Ctrl 누른 상태): 1 오스카, 2 테오, 3 사샤, 4 조향 의뢰인: 다음 방문을 오늘로 예약; 5 중개인 또는 꽃 공급업자; 6 테스트 키트(기계, 재료, 에너지 셀, 5000 크레딧); 7 모드 아이템 종류별 하나씩; 8 모든 모드 기계를 즉시 하룻밤 작동; 9 +10000 크레딧 및 +2000 와일드의 호의.\nAlt+7: 종류별 상자와 격실, 그리고 키카드를 지급합니다.\n일반 플레이에서는 끄세요."
-test_mode_applied,[테스트 모드] 살롱과 잠입 해제됨; 키카드와 정보가 소지품에 추가됨
+ch2_1,가게로 돌아와 책상 램프 아래에서 원본을 펼쳐 봅니다. 3페이지부터 숫자가 맞지 않습니다. “횡령된” 농장 자금은 전부 헬리오스 컨소시엄의 페이퍼 컴퍼니로 흘러갔습니다. 수혜자는 뉴트리프루트 종자 회사인 파스텔 사입니다. 헬리오스가 최대 주주입니다.
+ch2_2,마지막 페이지에서 감사 결론은 붉은 펜으로 지워지고 “농장주의 개인 횡령”으로 바뀌어 있습니다. 서명은 빅터 할로. 옆에는 컨소시엄 인장이 찍혀 있습니다.
+ch2_3,"엘리너의 어머니는 누명을 썼습니다. 뉴트리프루트에 다시 씨앗이 맺히게 하는 방법을 찾아냈고, 그 때문에 파스텔 사는 손해를 봤습니다. 이 원본은 평의회와 컨소시엄 사람들을 감옥에 보낼 수 있습니다. 누구에게 넘기느냐에 달렸습니다."
+ch2_end,"카이, 미라, 밴더린 경, 또는 하층 구역의 엘리너에게 넘길 수 있습니다.\n평의회는 머지않아 침입 사실을 알아차릴 것입니다. 남은 시간은 최대 7일입니다."
+test_mode_label,테스트 모드 (살롱과 잠입 즉시 해금)
+test_mode_tooltip,"활성화하면 새 상층 구역 게임(또는 불러온 상층 구역 저장 파일)에서 금요일 살롱, 밴더린 저택, 평의회 기록 보관소와 도난 의뢰 두 건이 즉시 해금되며, 보안/공학 키카드, 정보 파일 두 개와 3000 크레딧을 지급합니다. 저장 파일마다 한 번만 적용됩니다.\n테스트 단축키(Ctrl 누른 상태): 1 오스카, 2 테오, 3 사샤, 4 조향 의뢰인: 다음 방문을 오늘로 예약; 5 중개인 또는 꽃 공급업자; 6 테스트 키트(기계, 재료, 에너지 셀, 5000 크레딧); 7 모드 아이템 종류별 하나씩; 8 모든 모드 기계를 즉시 하룻밤 작동; 9 +10000 크레딧 및 +2000 와일드의 호의.\nAlt+7: 종류별 상자와 격실, 그리고 키카드를 지급합니다.\n일반 플레이에서는 끄세요."
+test_mode_applied,[테스트 모드] 살롱과 잠입 해금됨; 키카드와 정보가 소지품에 추가됨
 talk_line,"[{0}]
 {1}"
 ui_back,뒤로
@@ -428,7 +427,7 @@ rep_perk_ULF_COUNCIL_CONTRACT_name,시청 계약
 rep_perk_ULF_COUNCIL_CONTRACT_desc,"7일마다 공화국 조달 대금 1,200 크레딧을 받습니다."
 rep_perk_ULF_COUNCIL_CONTRACT_flavor,이제 평의회 건물의 낡은 가구와 장비는 우선 당신을 거쳐 가요.
 rep_perk_ULF_COUNCIL_AUDIT_name,정기 감사
-rep_perk_ULF_COUNCIL_AUDIT_desc,7일마다 감사가 진행되어 200 크레딧의 벌금이 부과돼요 (남은 현금만큼만 낼 수도 있어요).
+rep_perk_ULF_COUNCIL_AUDIT_desc,7일마다 감사가 진행되어 200 크레딧의 벌금이 부과됩니다. 현금이 부족하면 남은 현금을 모두 냅니다.
 rep_perk_ULF_COUNCIL_AUDIT_flavor,"감사관들은 언제나 예의 바르지만, 언제나 문제를 찾아내요."
 rep_perk_ULF_COUNCIL_WATCH_name,감시 대상
 rep_perk_ULF_COUNCIL_WATCH_desc,매일 아침 증거가 3 증가해요. 평의회 기록 보관소 잠입 시 발각되거나 붙잡힐 확률이 1.5배예요.
@@ -492,7 +491,7 @@ ch2_kai_decline_1,마음대로 하세요. 며칠 뒤에 다시 오죠. 그때도
 ch2_kai2_decline_1,좋아요. 제 사촌만큼이나 고집이 세시군요. 행운을 빌게요.
 ch2_salon_hint,감사 보고서는 아직 당신에게 있습니다(경찰 수색까지 {0}일). 오늘 밤 이곳에 그걸 쓸 만한 사람이 둘 있습니다.
 ch2_salon_mira,보고서: 미라 만나기
-ch2_salon_vanderlin,보고서: 영주 만나기
+ch2_salon_vanderlin,보고서: 밴더린 경 만나기
 ch2_not_yet,생각해 봐야겠어요.
 ch2_mira_1,(미라가 당신을 식료품 저장실로 데려가 문을 닫습니다.) 꺼내 온 거예요? 기록 보관소 사본을요?
 ch2_mira_2,"하층에는 지하 신문이 있고, 이곳 상층에는 수백 명의 웨이터와, 운전기사, 청소부가 있어요. 내일 아침이면 모든 식탁에 사본이 한 부씩 놓일 겁니다."
@@ -501,11 +500,11 @@ ch2_mira_ask,우리에게 주시겠어요?
 ch2_mira_give,잠입국에 넘긴다.
 ch2_mira_give_reply,"고마워요. 오늘부터 당신도 우리 편이에요, 원하든 원하지 않든요. 조심하세요. 내일은 거리가 소란스러울 테니까요."
 ch2_mira_wait_reply,"너무 오래 기다리지 마세요. 그걸 쥐고 있는 하루하루, 위험은 더 커지니까요."
-ch2_vanderlin_1,"(영주가 손짓해 당신을 테라스로 부릅니다.) 젊은이, 기록 보관소에서 뭔가 사라졌다고 들었네. 자네 표정을 보니, 주머니 속에 있는 듯하군."
+ch2_vanderlin_1,"(밴더린 경이 손짓해 당신을 테라스로 부릅니다.) 젊은이, 기록 보관소에서 뭔가 사라졌다고 들었네. 자네 표정을 보니, 주머니 속에 있는 듯하군."
 ch2_vanderlin_2,"헬리오스의 벼락출세한 자들은 파스텔의 씨앗을 통해 10년 동안 이 정거장의 피를 빨아먹었네. 평의회는 다음 달에 청문회를 열 것이고, 나는 이것을 모든 평의원 앞에 내놓을 걸세."
 ch2_vanderlin_3,"할로는 사임하고, 컨소시엄은 농장을 잃고, 그 가엾은 여인은 풀려날 걸세. 자네에게 후하게 보상하겠네, 밴더린 가문도 자네를 기억할 테고."
 ch2_vanderlin_ask,내게 맡기겠나?
-ch2_vanderlin_give,영주에게 넘긴다.
+ch2_vanderlin_give,밴더린 경에게 넘긴다.
 ch2_vanderlin_give_reply,"현명한 선택이네. 내 집사가 내일 자네 가게로 찾아갈 걸세. 농장은, 누군가 인수해야겠지."
 ch2_vanderlin_wait_reply,"잘 생각해 보게. 하지만 너무 오래 기다리게 하진 말게, 젊은이."
 freight_title,화물 승강기
@@ -544,27 +543,27 @@ freight_caught_back_result,"승강기로 끌려가고 이름이 기록에 올라
 ch2_el_0,"서류에 적힌 주소를 따라, 배급소 맞은편의 셋방을 찾아갑니다. 문을 세 번 두드립니다. 문이 살짝 열립니다."
 ch2_el_1,"누구세요? 집세 때문에 온 거라면, 월말에 준다고 했잖아요."
 ch2_el_2,감사 보고서요? 우리 어머니 사건의? 이걸 기록 보관소에서 훔쳤어요?
-ch2_el_3,"(그녀가 떨리는 손으로, 한 장씩 넘깁니다.) 파스텔. 역시 그놈들이었어."
+ch2_el_3,(그녀가 떨리는 손으로 한 장씩 넘긴다.) 파스텔 사. 역시 그 사람들이었어요.
 ch2_el_ask,이걸 저한테 주겠다고요?
 ch2_el_give,그녀에게 넘긴다.
-ch2_el_give_1,"이 아래에는 신문사가 있고, 돈 없는 사람들의 사건을 맡아 주는 변호사도 있어요. 이게 있으면, 사건을 다시 수사해야만 할 거예요."
+ch2_el_give_1,"이 아래에는 신문사가 있고, 돈 없는 사람들의 사건을 맡아 주는 변호사도 있어요. 이게 있으면 법원이 재심을 해야만 할 거예요."
 ch2_el_give_2,"고마워요. 어떻게 갚아야 할지 모르겠네요. 어머니가 나오시면, 올라가서 당신을 찾아갈게요."
 ch2_el_wait,"이해해요. 위험하니까요. 마음이 바뀌면, 제가 어디 사는지 알잖아요."
 ch2_ep_kai_1,"좋은 아침. 돈은 계좌에 넣어 뒀어요, 한 푼도 빠짐없이."
-ch2_ep_kai_2,"할로는 협조적이었어요. 콜은 더 그랬고요. 청문회는 예정대로 열릴 거예요, 그리고 판결은 놀랍지 않을 거예요."
+ch2_ep_kai_2,"할로는 협조적이었어요. 콜은 더 그랬고요. 청문회는 예정대로 열리고, 판결도 예상대로 나올 거예요."
 ch2_ep_kai_3,농장 주인은요? 아직 수감 중이에요. 누군가는 감옥에 가야죠. 여긴 원래 그런 식으로 돌아가요.
 ch2_ep_kai_4,그런 눈으로 보지 마세요. 오늘 당신은 자기 자신과 와일드 가문을 도왔어요. 앞으로 우리 둘이 함께할 거래가 많을 겁니다.
 ch2_notify_kai,"카이의 지급액: +{0} 크레딧, 와일드의 호의 +{1}"
 ch2_ep_mira_1,(미라는 제복을 입지 않았다. 구겨진 신문을 계산대에 내려놓는다.) 봤죠? 1면이에요.
-ch2_ep_mira_2,오늘 상층 구역 웨이터 절반이 출근하지 않았어. 평의회가 할로를 ‘조사 중’이라는 이유로 직무 정지시켰대. 컨소시엄 주가는 30퍼센트나 떨어졌고.
-ch2_ep_mira_3,"농장 주인의 심리가 연기됐어. 아직 풀려난 건 아니지만, 이제 정거장 전체가 지켜보고 있어. 그들도 함부로 건드리지 못할 거야."
-ch2_ep_mira_4,경찰이 집집마다 찾아다니고 있어. 곧 네게도 올 거야. 우리도 지켜볼게. 넌 혼자가 아니야.
+ch2_ep_mira_2,오늘 상층 구역 웨이터 절반이 출근하지 않았어요. 평의회가 할로를 ‘조사 중’이라는 이유로 직무 정지시켰대요. 컨소시엄 주가는 30퍼센트나 떨어졌고요.
+ch2_ep_mira_3,"농장 주인의 심리가 연기됐어요. 아직 풀려난 건 아니지만, 이제 정거장 전체가 지켜보고 있어요. 그들도 함부로 건드리지 못할 거예요."
+ch2_ep_mira_4,경찰이 집집마다 찾아다니고 있어요. 곧 당신에게도 올 거예요. 우리도 지켜볼게요. 당신은 혼자가 아니에요.
 ch2_ep_vanderlin_1,"(다름 아닌 밴더린 경이다. 그는 골동품을 살피듯 당신의 작은 가게를 둘러본다.) 집사를 보내려 했네, 하지만 직접 오는 편이 낫겠더군."
 ch2_ep_vanderlin_2,"어제 오후 내가 그 보고서를 평의회에서 낭독했네. 할로는 즉시 사임했고, 컨소시엄에는 농장을 반환하라는 명령이 내려졌지."
 ch2_ep_vanderlin_3,그 부인은 오늘 아침 석방됐네. 전례에 따라 하층 구역에서 살아야 하지. 농장은 당분간 밴더린 가문이 신탁 관리하네. 누군가 인수해야 할 걸세.
 ch2_ep_vanderlin_4,"자네 몫일세. 오늘부터 밴더린 가문은 자네에게 신세를 졌네. 이곳에선, 그 빚이 돈보다 값지지."
 ch2_notify_vanderlin,경의 사례금: +{0} 크레딧
-ch2_ep_eleanor_1,안녕하세요! 저예요. 법원에서 청문회에 올라올 수 있도록 임시 출입증을 내줬어요.
+ch2_ep_eleanor_1,안녕하세요! 저예요. 법원에서 재판에 출석하러 올라올 수 있도록 임시 출입증을 내줬어요.
 ch2_ep_eleanor_2,"신문에 그 보고서가 실렸어요. 변호사 말로는 원본이 있으니, 법원이 사건을 재심해야 한대요. 엄마는 재심을 기다리며 다음 주에 풀려나요!"
 ch2_ep_eleanor_3,"그런데 파스텔 쪽 사람들이 원본을 가져간 사람을 찾느라 며칠째 신문사 주변을 맴돌고 있어요, 조심하세요."
 ch2_ep_eleanor_4,이건 그 모든 일이 있기 전에 엄마 생신 선물로 산 거예요. 도저히 팔 수가 없었어요.
@@ -603,7 +602,7 @@ uc.charity.3,"재단에서 비용을 대니, 편하게 가격을 제시하세요
 uc.pleasure.name,유흥을 찾는 이
 uc.pleasure.1,"가게 주인, 잠깐 따로 이야기합시다."
 uc.pleasure.2,여기서... 그다지 떳떳하지 않은 즐길 거리를 구할 수 있다고 들었소.
-uc.pleasure.3,"담배, 술, 뭐든 상관없소. 아내만 모르면 돼."
+uc.pleasure.3,"담배, 술, 뭐든 상관없소. 아내만 모르면 되오."
 uc.luxury.name,안목 있는 쇼핑객
 uc.luxury.1,오늘 참 따분하군요. 구경이나 해볼까 했어요.
 uc.luxury.2,가장 좋은 걸 보여주세요.
@@ -611,7 +610,7 @@ uc.engineer.name,기술자
 uc.engineer.1,안녕하세요. 링 정비소에서 일합니다.
 uc.engineer.2,교체한 모듈과 계측기는 아직 멀쩡해요. 버리긴 아깝죠. 싸게 드릴게요.
 uc.engineer.3,"필요 없는 기계 부품이 있다면, 저도 사겠습니다."
-uc.doctor.name,개인 주치의
+uc.doctor.name,개인 의원 의사
 uc.doctor.1,안녕하십니까. 개인 의원에서 진료하고 있습니다.
 uc.doctor.2,의원에서 거래처를 바꾸면서 이 재고를 처분해야 합니다.
 uc.doctor.3,"모두 정식 경로로 들여온 물품입니다, 서류도 갖췄고요."
@@ -625,7 +624,7 @@ uc.moving.2,필요 없는 건 전부 가져왔어요. 한번 보세요.
 uc.moving.3,"아, 괜찮은 생활용품이 있다면, 저도 몇 개 사겠습니다."
 uc.estate.name,유산 정리 대리인
 uc.estate.1,안녕하세요. 작고하신 신사의 유품 처분을 의뢰받았습니다.
-uc.estate.2,"상속인들은 현금만 원해서, 이 물건들은 금방 팔릴 겁니다."
+uc.estate.2,"상속인들은 현금만 원해서, 이 물건들을 빨리 처분해야 합니다."
 uc.estate.3,모든 물건이 유언장에 기록돼 있습니다. 출처도 확실합니다.
 uc.auction.name,경매장 직원
 uc.auction.1,어젯밤 경매에서 몇몇 물건이 유찰됐습니다.
@@ -634,7 +633,7 @@ uc.auction.3,상자째 가져가시면 가격을 얘기해보죠.
 uc.water.name,고급 생수 판매원
 uc.water.1,"안녕하세요, ‘클리어스프링’에서 배달을 왔습니다."
 uc.water.2,이 생수는 빙층 깊은 곳에서 길어 올립니다. 병마다 검사를 거치죠.
-uc.water.3,정수 샘플도 몇 개 가져왔습니다.
+uc.water.3,정수 장비 샘플도 몇 개 가져왔습니다.
 uc.collector.name,수집가
 uc.collector.1,안녕하세요. 수집을 하고 있습니다.
 uc.collector.2,"수집실이 가득 차서, 몇 점은 처분해야겠어요."
@@ -653,7 +652,7 @@ ul_kai_lease_desc,"카이가 집주인의 변호사와 술 한잔하며 얘기�
 ul_kai_police_title,경찰서에 말 한마디
 ul_kai_police_desc,"경찰서에서 카이에게 신세를 진 사람이 한마디 해 둡니다. 원래라면 감옥에 갈 밀수품이 적발돼도 경고만 받고 끝납니다. 일회성 호의이며, {0}일 후 다시 이용할 수 있습니다."
 ul_kai_informant_title,내부 정보망
-ul_kai_informant_desc,카이에게는 경찰서에 ‘동료’가 있습니다. 매일 밤 비용을 내면 정기 단속 하루 전에 소식을 들을 수 있습니다. 기습 단속은 막아 주지 못합니다.
+ul_kai_informant_desc,카이에게는 경찰서에 ‘동료’가 있습니다. 매일 밤 비용을 내면 정기 단속 하루 전에 소식을 들을 수 있습니다. 기습 단속에는 도움을 줄 수 없습니다.
 ul_kai_fixer_i_title,해결사
 ul_kai_fixer_i_desc,카이의 해결사를 고용합니다. 매일 밤 비용을 내면 경찰이 아직 수거하지 않은 증거를 치우고 목격자를 입막음해 의심도를 더 빠르게 낮춥니다.
 ul_kai_fixer_ii_title,숙련 해결사
@@ -748,7 +747,6 @@ oscar.rd.notify,잠긴 가족 보관함이 주인을 인식하지 못해 영구�
 oscar.gift.notify,건국 가문의 진품 하나가 카운터에 나타났습니다.
 oscar.arrest.c1,잠깐! 난 밴더린이야!
 oscar.arrest.s1,알고 있다. 네 할아버지는 이미 경찰서에서 기다리고 계셔.
-perfume_unlocked_notify,해제됨: 신경 향 합성. 향수 작업대가 카운터에 놓였습니다.
 eleanor_ep.kai.1,법원에서 증인 출입증을 줬어요. 다음 주면 만료돼요.
 eleanor_ep.kai.2,카이 와일드 쪽 사람들은 말이 많아요. 원본이 어디로 갔는지 알아요.
 eleanor_ep.kai.3,당신을 용서하지 않아요.
@@ -764,33 +762,30 @@ eleanor_ep.vanderlin.4,가져가세요. 적당하다고 생각하는 만큼 내�
 eleanor_ep.eleanor.1,법원에서 증인 출입증을 줬어요. 재심이 열릴 거예요.
 eleanor_ep.eleanor.2,"파스텔 쪽 사람들이 원본을 누가 유출했는지 묻고 있어요. 누가 물으면, 아무것도 모른다고 해요."
 eleanor_ep.eleanor.3,온실에 남은 마지막 꽃들이에요. 변호사 비용이 필요해요.
-eleanor_ep.lost.1,법원에서 증인 출입증을 줬어요. 증언할 일이 남아 있는지는 모르겠지만요.
+eleanor_ep.lost.1,법원에서 증인 출입증을 줬어요. 이젠 증언할 일도 남아 있지 않지만요.
 eleanor_ep.lost.2,원본은 사라졌어요. 그래도 심리는 예정대로 열려요.
 eleanor_ep.lost.3,변호사 비용이 필요해요. 이 꽃들의 가치만큼 내 주세요.
 eleanor_ep.accept,고마워요.
 eleanor_ep.done,며칠 뒤에 다시 올게요.
 eleanor_ep.kai.deal,"생각해 봤어요. 내겐 가게가 필요하고, 당신에겐 꽃이 필요하죠. 함께 일해요. 용서한 건 아니에요."
-eleanor_ep.mira.deal,"파업 중인 정원사들이 협동조합을 만들었어요. 꽃을, 싸게 공급할게요. 함께 일해요."
-eleanor_ep.vanderlin.deal,밴더린 신탁 농장은 꽃을 사 줄 사람이 필요해요. 어머니가 당신과 얘기하래요. 우리보다 당신 말을 더 잘 들어줄 거예요.
+eleanor_ep.mira.deal,파업 중인 정원사들이 협동조합을 만들었어요. 그들이 꽃을 싸게 공급할 거예요. 함께 일해요.
+eleanor_ep.vanderlin.deal,밴더린 신탁 농장은 꽃을 사 줄 사람이 필요해요. 어머니는 당신이 농장 측과 얘기해 보면 좋겠대요. 우리보다 당신 말을 더 잘 들어줄 거예요.
 eleanor_ep.eleanor.deal,재심에서 이겼어요. 어머니는 상층 구역에 남게 됐어요. 2주마다 꽃을 가져올게요. 최저가로요.
 eleanor_ep.lost.deal,하층 구역으로 돌아갈게요. 가져가세요. 이제 빚은 없어요.
 eleanor_ep.notes,이건 어머니의 향수 기록이에요. 어머니는 향이 장부보다 솔직하다고 하곤 했죠.
-eleanor_ep.desk,(작은 향수 작업대를 카운터에 놓는다.) 이게 필요할 거예요.
 eleanor_ep.arrest.c1,법원 증인 출입증이 있어요. 직접 확인하세요.
 eleanor_ep.arrest.s1,"서류에 문제 없습니다. 소란을 피워 죄송합니다, 아가씨."
 eleanor_ep.arrest.s2,"(엘리너가 당신을 바라보고, 아무 말 없이, 걸어 나간다.)"
 item_ul_wood_carving_name,천연 목각품
-item_ul_wood_carving_flavor,진짜 나무로 깎은 작은 새. 이 역의 나무 대부분은 건국 가문 사람들의 거실에 놓여 있다.
+item_ul_wood_carving_flavor,진짜 나무로 깎은 작은 새. 이 정거장의 나무 대부분은 정거장 설립 가문 사람들의 거실에 놓여 있다.
 item_ul_stone_weight_name,천연석 문진
 item_ul_stone_weight_flavor,초록 맥이 흐르는 천연석. 종이를 누르려고 어느 행성에서 여기까지 실어 왔다.
 item_ul_true_wine_name,진짜 빈티지 와인
 item_ul_true_wine_flavor,"진짜 온실 포도로 만든 와인. 합성 와인과 달리, 해마다 맛이 다르다."
 item_ul_seed_jar_name,‘지구 씨앗 병’
-item_ul_seed_jar_flavor,라벨에는 ‘역 건설 당시의 원본’이라 적혀 있다. 뚜껑은 인쇄된 플라스틱이다. 병은 비어 있다.
-item_ul_family_case_name,잠긴 가족 보관함
+item_ul_seed_jar_flavor,라벨에는 ‘정거장 건설 당시의 원본’이라 적혀 있다. 뚜껑은 3D 프린터로 찍어 낸 플라스틱이다. 병은 비어 있다.
+item_ul_family_case_name,잠긴 가문 보관함
 item_ul_family_case_flavor,오스카가 맡긴 수수께끼의 보관함입니다.
-item_ul_flowers_name,천연 꽃
-item_ul_flowers_flavor,"온실 흙내가 아직 남은 진짜 꽃과 허브 다발. 향수 재료이자, 상층 구역에서 가장 비싼 장식품이다."
 item_ul_perfume_notes_name,조향사의 기록
 item_ul_perfume_notes_flavor,"엘리너 어머니의 향수 노트, 페이지 사이에 압화가 끼워져 있다. 첫 장에는 ‘향은 장부보다 솔직하다’라고 적혀 있다."
 item_ul_crystal_precursor_name,결정체 전구물질
@@ -808,9 +803,7 @@ item_ul_holo_damaged_flavor,"라이트필드에 죽은 점이 가득하고 이�
 item_ul_holo_certified_name,인증 라이트필드 작품
 item_ul_holo_certified_flavor,복제할 수 없는 고유 인증 라이트필드 작품. 인증서의 서명은 그럴듯하다.
 item_ul_holo_original_name,사샤의 원본
-item_ul_holo_original_flavor,"사샤의 획기적인 작품. 헬리오스 광고가 이를 베꼈고, 이제 역 전체가 알고 있다."
-ul_kai_greenhouse_title,온실 인맥
-ul_kai_greenhouse_desc,카이는 건국 가문 온실을 돌보는 정원사를 압니다. 조향 노트와 향수 작업대를 받아 신경 향 합성을 해금합니다. 꽃은 카이 인맥을 통해 최고가로 들어옵니다.
+item_ul_holo_original_flavor,"사샤가 이름을 알린 작품. 헬리오스 광고가 이를 베꼈고, 이제 정거장 전체가 알고 있다."
 npc_sasha_name,사샤
 npc_angry_collector_name,성난 수집가
 npc_appraiser_name,밴더린 감정사
@@ -819,7 +812,7 @@ sasha.arrest.c2,헬리오스에 다음 포스터는 안 그릴 거라고 전해�
 sasha.arrest.s1,"위조 인증서, 여러 건이군. 갑시다, 예술가 양반."
 sasha.1.1,"홀로 작품을 사나요? 내 예전 작품들이에요. 라이트필드가 좀 망가졌지만, 그래서 싸요."
 sasha.1.2,왜 고치지 않느냐고 묻지 마요. 어차피 아무도 원하지 않을 테니까. 사람들이 내가 베낀다고 하더군요.
-sasha.1.3,날 베낀 사람들의 작품이 역의 광고 화면마다 걸려 있어요.
+sasha.1.3,날 베낀 사람들의 작품이 정거장의 광고 화면마다 걸려 있어요.
 sasha.1.4,두 작품이에요. 죽은 화소는 가장자리에 있어요. 눈이 있으면 원래 무엇이었는지 알아볼 수 있어요.
 sasha.1.accept,음. 램프 아래에 걸지 마세요. 필드가 더 번져요.
 sasha.1.done,"잘 다뤄 주세요. 적어도 내가 다룬 것보다는, 잘요."
@@ -849,35 +842,35 @@ collector.c_refuse,[거절]
 collector.c_name,[그에게 말하기: 사샤]
 collector.refund,적어도 양심은 있군. 다음엔 좀 더 잘 살펴보시오.
 collector.refuse1,좋소. 아주 좋아.
-collector.refuse2,위층 사람들 모두 이 가게가 어떻게 장사하는지 알게 될 거요.
+collector.refuse2,상층 구역 사람들 모두 이 가게가 어떻게 장사하는지 알게 될 거요.
 collector.name1,사샤? 그 표절범?
 collector.name2,"그랬을 줄 알았소. 고맙소, 점주님."
 collector.dump.1,밴더린 감정사가 가짜라고 하더군. 다시는 보고 싶지 않아.
 collector.dump.2,이걸 가져가겠소? 가격은 아무거나 부르시오.
 collector.dump.3,"그래도 액자는 괜찮네, 적어도 액자는 진짜니까."
-collector.dump.accept,가져가요. 보기만 해도 참을 수가 없어요.
+collector.dump.accept,가져가시오. 보기만 해도 참을 수가 없소.
 collector.dump.done,앞으로는 인쇄할 수 없는 것만 사겠어. 전에도 그렇게 말했지만.
-sasha.5.named,날 팔아넘겼지. 알고 있어.
-sasha.5.named2,상관없어. 그래도 왔어. 다른 사람은 없으니까.
-sasha.5.1,찾았어. 헬리오스가 갖고 있던 내 원본 라이트필드 파일의 사본이야. 광고보다 2년 전 타임스탬프가 찍혀 있어.
-sasha.5.2,"이게 공개되면, 누가 누구를 베꼈는지 모두 알게 될 거야."
-sasha.5.3,하지만 밴더린 가문도 날 쫓고 있어. 가문의 명예를 더럽혔다고 하더라.
-sasha.5.4,내가 할 수 있는 건 하나뿐이야. 네가 골라.
+sasha.5.named,절 팔아넘겼죠. 알고 있어요.
+sasha.5.named2,상관없어요. 그래도 왔어요. 달리 찾아갈 사람이 없으니까요.
+sasha.5.1,찾았어요. 헬리오스가 갖고 있던 제 원본 라이트필드 파일의 사본이에요. 광고보다 2년 전 타임스탬프가 찍혀 있어요.
+sasha.5.2,"이게 공개되면, 누가 누구를 베꼈는지 모두 알게 될 거예요."
+sasha.5.3,하지만 밴더린 가문도 날 쫓고 있어요. 가문의 명예를 더럽혔다고 하더군요.
+sasha.5.4,제가 할 수 있는 건 하나뿐이에요. 골라 주세요.
 sasha.5.c_partner,"[동업하기: 복원 작업실을 열고, 증거는 묻어두기]"
 sasha.5.c_hand,[밴더린 가문에 넘기기]
 sasha.5.c_expose,[헬리오스를 폭로하도록 돕기]
-sasha.5.partner1,현실적이네. 현실적인 건 싫어. 굶는 건 더 싫고.
-sasha.5.partner2,"작업대는 네 거야. 복원도 하고, 위조도 할 수 있어."
-sasha.5.partner3,"일주일에 한 점. 내 몫은 40%, 네 몫은 60%야. 밴더린 가문에 들키지 마."
-sasha.5.hand1,하. 그럴 줄 알았어.
-sasha.5.hand2,알았어야 했는데. 여기 위쪽에선 진실도 최고가를 부르는 사람에게 가니까.
-sasha.5.expose1,좋아. 세상에 알려.
-sasha.5.expose2,타임스탬프를 밴더린 가문에도 보냈어. 이제 그들은 미워할 사람이 따로 생겼지.
-sasha.5.expose3,작업대 가져가. 제대로 된 작업대야. 진품만 인증해.
-sasha.5.expose4,그리고 이것도. 내 첫 작품이야. 아무도 손댄 적 없어. 헐값에 팔지 마.
+sasha.5.partner1,현실적이네요. 현실적인 건 싫어요. 굶는 건 더 싫고요.
+sasha.5.partner2,"작업대는 사장님 거예요. 복원도 하고, 위조도 할 수 있어요."
+sasha.5.partner3,"일주일에 한 점씩 가져올게요. 제 몫은 40%, 사장님 몫은 60%예요. 밴더린 가문에 들키지 마세요."
+sasha.5.hand1,하. 그럴 줄 알았어요.
+sasha.5.hand2,알았어야 했는데. 여기 위쪽에선 진실도 최고가를 부르는 사람에게 가니까요.
+sasha.5.expose1,좋아요. 세상에 알려요.
+sasha.5.expose2,타임스탬프를 밴더린 가문에도 보냈어요. 이제 그들에게는 더 미워할 사람이 생겼죠.
+sasha.5.expose3,작업대는 가져가세요. 제대로 된 작업대예요. 진품만 인증하죠.
+sasha.5.expose4,그리고 이것도 드릴게요. 제 첫 작품이에요. 아무도 손댄 적 없어요. 헐값에 팔지 마세요.
 appraiser.take1,"사샤 씨, 밴더린 가문에서 당신을 모시고자 합니다. 모두를 위해 비공개 합의가 최선입니다."
 appraiser.take2,"점주님, 가문에서 감사의 표시를 전합니다. 오늘 일은 누구에게도 말씀하지 말아 주십시오."
-appraiser.first1,"안녕하십니까. 밴더린 감정 사무소입니다, 정기 점검입니다."
+appraiser.first1,안녕하십니까. 밴더린 감정 사무소에서 정기 점검을 나왔습니다.
 appraiser.first2,요즘 시장에 나온 라이트필드 작품 중 인증서가 지나치게 훌륭한 것들이 꽤 있더군요.
 appraiser.first3,"가문에서도 관심을 두고 있습니다. 등록부에는 우리 이름이 올라가 있으니까요, 어쨌든."
 appraiser.first4,"깨끗한 물건은 손대지 않습니다. 깨끗하지 않은 물건은, 제가 가져가죠."
@@ -886,21 +879,21 @@ appraiser.again2,긴장하지 마십시오. 긴장하는 사람은 대개 이유
 appraiser.again3,잠깐 살펴보고 가겠습니다.
 appraiser.notify_taken,밴더린 감정사가 위조 인증 작품 {0}점을 압수했습니다
 appraiser.notify_clean,밴더린 감정사가 문제를 발견하지 못했습니다
-sasha.new.a1,새 작품이야. 이번엔 내 이름으로.
-sasha.new.a2,"인증서는 진짜야, 가격도 그래. 비싸진 않아. 돈보다 이름이 더 빨리 돌아오네."
-sasha.new.a3,화랑가보다 싸게 줄게. 이유는 묻지 마. 신세 졌잖아.
-sasha.new.b1,또 하나야. 요즘 손이 잘 풀리네.
-sasha.new.b2,헬리오스가 광고를 내렸어. 역이 이제 한산해. 마음에 들어.
-sasha.new.b3,가서 팔아. 그리고 조명 아래 걸지 마. 말했잖아.
-sasha.new.accept,응.
-sasha.new.done,2주 뒤에.
+sasha.new.a1,새 작품이에요. 이번엔 제 이름으로 냈어요.
+sasha.new.a2,인증서는 진짜예요. 가격도 그렇고요. 비싸진 않아요. 돈벌이보다 명성을 되찾는 게 더 빠르네요.
+sasha.new.a3,화랑 판매가보다 싸게 드릴게요. 이유는 묻지 마세요. 신세 졌잖아요.
+sasha.new.b1,또 하나예요. 요즘 손이 잘 풀리네요.
+sasha.new.b2,헬리오스가 광고를 내렸어요. 정거장이 이제 한산하네요. 마음에 들어요.
+sasha.new.b3,가져가서 파세요. 그리고 조명 아래 걸지 마세요. 말씀드렸잖아요.
+sasha.new.accept,네.
+sasha.new.done,2주 뒤에 봐요.
 sasha.deliver.notify,사샤가 복원 작품을 배달했습니다. 사샤에게 {0}크레딧을 지불했습니다
 sasha.deliver.skip,사샤가 이번 주 배달을 건너뛰었습니다. 사샤 몫({0}크레딧)을 감당할 수 없습니다
 npc_theo_name,테오
 npc_broker_name,파티 중개인
 npc_lady_name,건국 가문의 영애
 npc_navyintel_name,해군 정보부 요원
-theo.1.1,"안녕하세요, 안녕. 연구소에서 일해요. 헬리오스요."
+theo.1.1,"안녕하세요, 안녕하세요. 연구소에서 일해요. 헬리오스요."
 theo.1.2,연구소에서 매달 물품을 한 묶음씩 폐기해요. 버리기엔 아깝죠.
 theo.1.3,좋은 물건이에요. 시중에 나온 것보다 낫죠. 내부 사용 기한만 막 지났을 뿐이에요.
 theo.1.4,가격은 협상 가능해요. 제가 급해서요.
@@ -919,7 +912,7 @@ broker.3.1,안녕하세요. 테오라는 연구원을 찾고 있습니다.
 broker.3.2,그 사람이 제게 물건을 배달하기로 했거든요.
 broker.3.case,"계산대 뒤에 있는 저 가방, 낯이 익군요."
 broker.3.3,상품은 괜찮군. 내 손님들은 까다롭네.
-broker.3.4,"최고급 술을 주시오. 테오가 보이면, 파티는 기다려주지 않는다고 전해 주시오."
+broker.3.4,최고급 술을 주세요. 테오가 보이면 파티는 기다려 주지 않는다고 전해 주시고요.
 broker.3.accept,탁월한 안목이군요.
 broker.3.done,테오에게 안부 전해 주시오.
 theo.4.1,그런 눈으로 보지 마세요. 그냥 잠을 못 잤을 뿐이에요.
@@ -931,15 +924,15 @@ theo.4.c_cash,[현금만 받기]
 theo.4.c_no,[그에게 판매 거절하기]
 theo.4.sample,좋은 분이시네요. 뭐라도 먹고 방해되지 않게 나갈게요.
 theo.4.cash,현금이라… 확인해 볼게요. {0}크레딧이네요. 가진 돈이 전부예요.
-theo.4.no,그래. 그래. 네 탓은 안 할게.
-theo.4.accept,"이 정도면 됐어, 이 정도면."
-theo.4.done,이제 돌아가야 해. 기계를 멈출 수 없어.
-theo.4b.1,"묻지 마. 넘어졌어. ...아니, 누가 때렸어."
-theo.4b.2,누군가 내 기숙사에 대해 연구소 경비에 밀고했어.
-theo.4b.3,"아무것도 찾진 못했지만, 도망치다 크게 넘어졌어."
-theo.4b.4,약이 필요해. 피를 멎게 하고 통증을 가라앉힐 약.
-theo.4b.accept,고마워. 이 정도면 되겠어.
-theo.4b.done,"누가 물어보면, 날 본 적 없다고 해."
+theo.4.no,알겠어요. 알겠어요. 당신 탓은 안 할게요.
+theo.4.accept,"이 정도면 됐어요, 이 정도면."
+theo.4.done,이제 돌아가야 해요. 기계를 멈출 수 없어요.
+theo.4b.1,"묻지 마세요. 넘어졌어요. ...아니, 누가 때렸어요."
+theo.4b.2,누군가 제 기숙사 일을 연구소 경비에 밀고했어요.
+theo.4b.3,"아무것도 찾진 못했지만, 도망치다 크게 넘어졌어요."
+theo.4b.4,약이 필요해요. 피를 멎게 하고 통증을 가라앉힐 약이요.
+theo.4b.accept,고마워요. 이 정도면 되겠어요.
+theo.4b.done,"누가 물어보면, 절 본 적 없다고 해 주세요."
 lady.1,안녕하세요. 테오 씨의 작품을 여기서 살 수 있다고 들었습니다.
 lady.2,"우리 모임은 규모가 작고, 모두 그의 솜씨를 좋아하죠."
 lady.3,가격은 문제가 아닙니다. 비밀을 지켜 주시는 게 중요하죠.
@@ -948,22 +941,22 @@ lady.c_sell,[견본 판매 ({0} 크레딧)]
 lady.c_none,[없어요]
 lady.sold,훌륭하군요. 오늘은 평범한 오후 다과회였던 걸로 하죠.
 lady.none,아쉽군요. 좋은 하루 보내세요.
-theo.6.1,"그들은 전부 원해. 기계와 제조법, 그리고 나까지."
-theo.6.2,이제 그만둘래. 이 정거장을 떠나고 싶어.
-theo.6.3,통행료가 필요해. 게다가 부두에도 그들 사람이 있어.
-theo.6.4,날 이용하지 않은 사람은 당신뿐이야.
-theo.6.5,"제발, 도와줘."
-theo.6.c_pay,[{0} 크레딧의 통행료를 내고 연구실 인수하기]
-theo.6.c_advance,[중개인이 통행료를 대신 내게 하고 연구실 인수하기 (파티용 등급 아이스 {0}개를 빚짐)]
+theo.6.1,"그들은 전부 원해요. 기계와 제조법, 그리고 저까지요."
+theo.6.2,이제 그만둘래요. 이 정거장을 떠나고 싶어요.
+theo.6.3,승선료가 필요해요. 게다가 부두에도 그들 사람이 있어요.
+theo.6.4,저를 이용하지 않은 사람은 사장님뿐이에요.
+theo.6.5,"제발, 도와주세요."
+theo.6.c_pay,[{0} 크레딧의 승선료를 내고 연구실 인수하기]
+theo.6.c_advance,[중개인이 승선료를 대신 내게 하고 연구실 인수하기 (파티용 등급 아이스 {0}개를 빚짐)]
 theo.6.c_report,[신고하기]
 theo.6.c_mira,[미라의 사람들에게 넘기기]
-theo.6.pay,그렇게나 많이... 어떻게 고마워해야 할지 모르겠어.
-theo.6.advance,"중개인에게 말할게. 내 표값은 그가 대신 내고, 네가 {1}일 안에 파티용 등급 아이스 {0}개를 빚지는 거야. 직접 받으러 올 거야."
-theo.6.take1,제조법 기록이야. 사건의 핵심이지. 봉인이 풀렸어. 결정기와 스캐너도 네 거야.
-theo.6.take2,나처럼 되지 마. 만들고 싶으면 만들어. 만지지는 말고.
-theo.6.report,"당신도 그렇군. 그래, 그럴 줄 알았어."
-theo.6.mira1,하층 구역이라고? 좋아. 살아만 있으면 돼.
-theo.6.mira2,기록은 가져가게 둬. 다시는 그걸 보고 싶지 않아.
+theo.6.pay,그렇게나 많이... 어떻게 감사드려야 할지 모르겠어요.
+theo.6.advance,"중개인에게 말할게요. 제 표값은 그가 대신 내고, 사장님은 {1}일 안에 파티용 등급 아이스 {0}개를 갚으시면 돼요. 직접 받으러 올 거예요."
+theo.6.take1,제조법 기록이에요. 장비 상자 열쇠도 있어요. 상자 봉인은 풀렸어요. 결정기와 스캐너도 사장님 거예요.
+theo.6.take2,저처럼 되지 마세요. 만들고 싶으면 만드세요. 직접 쓰지는 말고요.
+theo.6.report,"당신도 그렇군요. 그래요, 그럴 줄 알았어야 했는데."
+theo.6.mira1,하층 구역이요? 좋아요. 살아만 있으면 돼요.
+theo.6.mira2,기록은 가져가게 두세요. 다시는 그걸 보고 싶지 않아요.
 theo.arrest.c1,"안 돼, 잠깐만요! 전 그냥 연구원이에요!"
 theo.arrest.s1,해군 정보부가 이 사건을 맡는다. 우리와 함께 가자.
 theo.arrest.s2,협조해 주셔서 감사합니다. 현상금은 계좌로 입금됩니다.
@@ -973,77 +966,40 @@ broker.arrest.s2,협조해 주셔서 감사합니다. 현상금은 계좌로 입
 lady.arrest.c1,우리 가문 성이 뭔지 아십니까?
 lady.arrest.s1,"알고 있습니다, 부인. 해군 정보부에서 질문이 있습니다. 테오라는 연구원에 대해서요."
 theo.report.notify,해군 정보부가 테오를 연행했습니다. 파티 중개인은 다시 오지 않을 겁니다.
-theo.report.seized,해군 정보부가 테오를 연행하고 가게의 사건 기록을 압수했습니다. 파티 중개인은 다시 오지 않을 겁니다.
+theo.report.seized,해군 정보부가 테오를 연행하고 가게의 장비 상자를 압수했습니다. 파티 중개인은 다시 오지 않을 겁니다.
 intel.1,어제 일은 고마워요.
 intel.2,테오는 모든 걸 말할 겁니다. 파티 손님 명단을 하나씩 확인하겠어요.
 intel.3,공화국은 협조하는 상인을 기억합니다.
-theo.unlocked.notify,사건 기록의 봉인이 풀렸습니다. 아이스 생산이 해금됐습니다. 파티 중개인이 단골이 됩니다.
+theo.unlocked.notify,장비 상자의 봉인이 풀렸습니다. 아이스 생산이 해금됐습니다. 파티 중개인이 단골이 됩니다.
 theo.mira.news,지하 신문에 상류층 파티에 관한 기사가 실렸습니다. 상층 구역이 발칵 뒤집혔습니다.
 theo.mira.letter,테오에게서 편지가 왔습니다. 발신인 주소는 없습니다. 안에는 암호화된 데이터 칩이 들어 있습니다.
 broker.due.1,좋은 저녁입니다. 갚을 때가 됐군요.
 broker.due.2,테오의 통행료는 내가 냈어. 이제 빚은 네 거야.
-broker.due.3,파티용 등급 아이스 {0}개. 어디 있지?
+broker.due.3,파티용 등급 아이스 {0}개는 어디 있습니까?
 broker.due.c_give,[아이스 {0}개 넘기기]
 broker.due.c_fail,[아직 준비되지 않았어요]
 broker.due.ok,좋아. 시간 잘 지키는 사람이 마음에 들어.
 broker.due.fail1,유감이군. 내 업계에선 기한을 놓치면 두 번째 기회는 없어.
-broker.due.fail2,"그건 그렇고, 경찰서에 있는 친구 몇 명이 네 가게를 궁금해하더군."
+broker.due.fail2,"그건 그렇고, 경찰서에 있는 친구 몇 명이 당신 가게에 관심이 있더군요."
 broker.v1.1,좋은 저녁입니다. 오늘 밤 전망대에서 파티가 열립니다. 손님들 눈이 까다롭죠.
 broker.v1.2,새로운 건 있나?
 broker.v2.1,또 만났군. 지난번 물건이 반응이 좋았어. 어떤 분이 네 물건을 콕 집어 찾더군.
 broker.v2.2,뭘 갖고 있는지 보자고.
 broker.v3.1,진정해. 그냥 지나가다 들렀어. 진열대를 좀 보자고.
-broker.v3.2,결정 등급이라면 가격은 협상할 수 있어.
+broker.v3.2,결정 등급이라면 가격은 협상할 수 있습니다.
 broker.ask,늘 그렇듯 등급별로 값을 치르지.
-broker.more,더 있나?
+broker.more,더 있습니까?
 broker.c_crystal,[결정 등급 1개 판매 ({0} 크레딧)]
 broker.c_party,[파티용 등급 1개 판매 ({0} 크레딧)]
 broker.c_street,[거리 등급 1개 판매 ({0} 크레딧)]
 broker.c_none,[이상입니다]
 broker.sold,좋아.
-broker.bye,거래 즐거웠네.
+broker.bye,좋은 거래였습니다.
 broker.bye_none,아무것도 없다고? 그럼 다음에 보지. 파티는 기다려 주지 않아.
-item_ul_perfume_desk_name,뉴로 향수 조합대
-item_ul_perfume_desk_desc,천연 꽃으로 뉴로 향수를 조합합니다. 프린터는 분자는 복제해도 원산지는 복제할 수 없습니다.
-item_ul_perfume_desk_flavor,온실 목재로 만든 조합대에 머리카락처럼 가는 증류관이 달려 있습니다. 정거장의 모든 향수는 출력품입니다. 이곳에서 나오는 향은 흙내음을 품고 있습니다.
-item_ul_perfume_desk_note_name,향수 조합대 설명서
-item_ul_perfume_desk_note_flavor,"천연 꽃을 꽃 투입구에 넣고, 제조법을 고른 뒤 배터리를 연결하세요.
-단일 노트: 꽃 2개, 하룻밤, ‘단일’ 향수 1병.
-어코드: 꽃 4개, 이틀 밤, ‘어코드’ 향수 1병, 가끔 ‘솔리테어’ 1병.
-제조가 시작되면 꽃이 소모됩니다. 제조 도중 제조법을 바꿔도 달라지는 건 없습니다. 전력 없는 밤에는 작업이 멈추지만 꽃은 사라지지 않습니다."
-item_ul_reactor_case_name,콜드 크리스탈 반응기
-item_ul_reactor_case_desc,콜드 크리스탈 반응기가 들어 있는 밀봉 장비 케이스. 밀수품 · 고급.
-item_ul_reactor_case_flavor,헬리오스 연구소의 폐기 번호가 찍힌 봉인이 붙은 은회색 장비 케이스. 보기보다 무겁습니다.
-item_ul_reactor_case_note_name,반응기 설명서
-item_ul_reactor_case_note_flavor,"봉인 상태: 봉인이 온전합니다. 열리지 않으며 아무것도 넣을 수 없습니다. 테오와의 일이 해결될 때까지 그저 상자일 뿐입니다.
-봉인 해제: 결정 전구체 1개와 응축 탭 1개가 한 배치입니다. 배치마다 콜드 크리스탈 2개를 얻습니다. 밤마다 최대 4배치까지 가능합니다.
-안전한 투입량은 2배치입니다. 추가 배치마다 사고 확률이 높아집니다. 사고가 나면 시약이 망가지고, 반응기는 하룻밤 수리를 위해 멈추며, 증거가 남습니다."
-item_ul_crystallizer_name,극저온 결정기
-item_ul_crystallizer_desc,콜드 크리스탈을 천천히 아이스로 가공합니다. 설정이 높을수록 오래 걸리지만 더 높은 등급을 얻습니다. 밀수품 · 고급.
-item_ul_crystallizer_flavor,문에 서리가 끼어도 녹지 않는 길고 좁은 금속 캐비닛. 눈금은 세 개지만 표시창은 없습니다.
-item_ul_crystallizer_note_name,결정기 설명서
-item_ul_crystallizer_note_flavor,"콜드 크리스탈을 투입구에 넣고 응축 설정을 고른 뒤 배터리를 연결하세요.
-설정 I - 약하게: 하룻밤, 거리 등급.
-설정 II - 일정하게: 이틀 밤, 대부분 파티용 등급.
-설정 III - 강하게: 사흘 밤, 대개 결정 등급이나 더 낮을 때도 있습니다.
-설정을 바꿔도 이미 기다린 밤은 그대로 계산됩니다.
-갓 만든 제품은 순도 보고서가 없어 구매자가 절반만 지불합니다. 먼저 순도 스캐너에 넣으세요."
-item_ul_purity_scanner_name,순도 스캐너
-item_ul_purity_scanner_desc,아이스의 순도 보고서를 발급합니다. 보고서가 없으면 절반 가격에 팔립니다.
-item_ul_purity_scanner_flavor,모서리 화면이 깨진 퇴역 연구실 스캐너. 상층 구역에서는 보고서가 물건보다 값집니다.
-item_ul_purity_scanner_note_name,스캐너 설명서
-item_ul_purity_scanner_note_flavor,"검사하지 않은 아이스를 투입구에 넣고 배터리를 연결한 뒤 하룻밤 두세요.\n하룻밤 동안 투입구의 모든 아이스 제품을 검사해 거리·파티용·결정 등급으로 판정하고, 제값을 받을 수 있게 합니다."
-item_ul_perfume_single_name,뉴로 향수 ‘단일’
-item_ul_perfume_single_flavor,"한 송이의 생화로 조향했습니다. 가볍게 시작해 은은한 여운이 남습니다.,인쇄한 향수는 꽃향기가 납니다. 이건 진짜 꽃입니다."
-item_ul_perfume_accord_name,뉴로 프래그런스 ‘어코드’
-item_ul_perfume_accord_flavor,여러 생화를 겹겹이 조합했습니다. 향이 15분마다 변합니다. 상류층 여성들은 이를 ‘숨 쉬는 향기’라 부릅니다.
-item_ul_perfume_master_name,뉴로 프래그런스 ‘솔리테어’
-item_ul_perfume_master_flavor,"이 꽃들과 오늘 밤의 온실 공기로 만들었습니다.,세상에 단 한 병뿐입니다. 어떤 조향법으로도 재현할 수 없습니다.,수집가들이 줄을 섭니다."
 item_ul_ice_raw_name,콜드 크리스탈
 item_ul_ice_raw_flavor,작고 차가우며 아직 형태가 잡히지 않은 회백색 콜드 크리스탈입니다. 밀수품 · 고위험. 이 상태로는 팔리지 않으니 결정화기에 넣으세요.
 item_ul_ice_unverified_name,아이스 (미검사)
 item_ul_ice_unverified_flavor,"보관함에서 막 꺼낸 아이스입니다. 등급은 알 수 없습니다. 순도 보고서가 없으면, 구매자는 절반만 지불합니다."
-mach_label_flowers,꽃
 mach_label_output,산출물
 mach_label_recipe,제조법
 mach_label_reagents,시약
@@ -1053,8 +1009,6 @@ mach_label_gear,응축
 mach_label_tray,검사 트레이
 mach_label_work,작업대
 mach_label_mode,모드
-mach_perfume_mode_single,단일 향
-mach_perfume_mode_accord,어코드
 mach_cryst_gear_1,I - 약
 mach_cryst_gear_2,II - 보통
 mach_cryst_gear_3,III - 강
@@ -1062,34 +1016,22 @@ mach_status_idle,대기 중
 mach_status_ready,오늘 밤 가동
 mach_status_progress,작업 중: 밤 {0}/{1}
 mach_status_down,수리: {0}일 남음
-mach_perfume_status_need,꽃 {0}/{1}
 mach_reactor_status_sealed,봉인됨: 봉인 유지
 mach_reactor_status_need,시약 필요
 mach_reactor_load,"{0} 적재 (안전 한도 {1}), 사고 {2}%"
 mach_cryst_status_need,콜드 크리스탈 필요
-mach_cryst_status,{0} 설정: {1}/{2}일
+mach_cryst_status,{0}개 응고 중: {1}/{2}박
 mach_scanner_status_pending,검사 대상 {0}
 mach_scanner_status_done,검사 완료 {0}
 mach_scanner_status_need,아이스 투입
 mach_log_down,{0} 수리 중이라 오늘 밤 가동하지 않습니다.
-mach_log_perfume,향수 작업대에서 {0} 한 병을 완성했습니다.
 mach_log_reactor,반응기에서 콜드 크리스탈 {0}개를 생산했습니다.
 mach_log_accident,밤사이 반응기 사고가 발생했습니다. 시약이 망가졌으며 하룻밤 수리가 필요합니다. 이웃들이 소리를 들었습니다 (증거 +{0}).
 mach_log_cryst,결정화기에서 아이스 {0}봉지를 제조했습니다.
 mach_log_scanner,순도 검사기에서 아이스 {0}봉지를 검사했습니다.
-npc_flower_mira_name,협동조합 정원사
-npc_flower_vanderlin_name,영지 농장 관리인
-npc_flower_network_name,온실 배달원
-flower.eleanor.1,앞으로 2주간 드릴 꽃이에요. 엄마가 골랐어요. 작년보다 라벤더가 낫대요.
-flower.kai.1,저예요. 이번 꽃은 온실에서 직접 골랐어요. 한번 보세요.
-flower.mira.1,"협동조합 꽃이에요, 약속한 대로요. 미라가 말하길: 흥정은 하지 마세요, 우리 사람들은 아직 파업 중이에요."
-flower.vanderlin.1,이번 주 영지 농장 꽃입니다. 가문과의 평판을 고려해 가격을 매겼습니다.
-flower.network.1,와일드 씨 주문입니다. 온실 꽃이에요. 꽃대마다 번호가 붙어 있죠.
-flower.accept,좋습니다. 다음에도 같은 시간에 하죠.
-flower.done,전 이만 갈게요. 꽃은 서늘한 곳에 보관하세요.
-test_hotkey_queued,테스트: 오늘 고객 대기열에 {0} 방문 {1}건을 추가했습니다.
-test_hotkey_none,테스트: {0} 대사는 대기열에 추가할 방문이 더 없습니다.
-test_hotkey_kit,"테스트 키트 배송 완료: 기계 5대, 재료, 손상된 라이트필드 작품, 자가충전 셀, 터보 부스터(기본 및 고급), 크레딧 +5000; 아이스 및 세탁 해제."
+test_hotkey_queued,테스트: {0}의 {1}번째 방문을 오늘 고객 대기열에 추가했습니다.
+test_hotkey_none,테스트: {0} 이야기에는 대기열에 추가할 방문이 더 없습니다.
+test_hotkey_kit,"테스트 키트 배송 완료: 기계 5대, 재료, 손상된 라이트필드 작품, 자가 충전 에너지 셀, 터보 부스터(기본 및 고급), 크레딧 +5000; 아이스 및 세탁 해금."
 test_hotkey_all,테스트: 모드 아이템을 하나씩 모두 지급했습니다({0}개). 들어가지 않은 것은 카운터에 있습니다.
 test_hotkey_machines,테스트: 모드 기계 {0}대가 하룻밤 즉시 작동했습니다.
 test_hotkey_money,"테스트: 크레딧 +10000, 와일드의 호의 +2000."
@@ -1108,18 +1050,18 @@ net_group_store,상점
 net_group_favor,호의
 net_group_informant,정보원
 net_group_service,서비스
-ul_kai_showcase_i_title,쇼케이스 확장 I
-ul_kai_showcase_i_desc,카이가 아는 진열 전문가가 쇼케이스를 재배치해 더 많은 상품을 진열합니다. 매일 진열장에서 구매하는 고객이 {0}명 늘어납니다.
+ul_kai_showcase_i_title,진열장 확장 I
+ul_kai_showcase_i_desc,카이가 아는 진열 전문가가 진열장을 재배치해 더 많은 상품을 진열합니다. 매일 진열장에서 구매하는 고객이 {0}명 늘어납니다.
 ul_kai_showcase_ii_title,진열장 확장 II
-ul_kai_showcase_ii_desc,전문가가 쇼케이스를 다시 확장하고 온도 조절 진열대를 설치합니다. 매일 진열장에서 구매하는 고객이 {0}명 늘어납니다.
+ul_kai_showcase_ii_desc,전문가가 진열장을 다시 확장하고 온도 조절 진열대를 설치합니다. 매일 진열장에서 구매하는 고객이 {0}명 늘어납니다.
 ul_kai_dossier_title,확장 서류철
 ul_kai_dossier_desc,카이가 더 많은 서류를 담을 수 있는 가죽 서류철을 줍니다.
-ul_kai_reno_i_title,상점 개조 I
+ul_kai_reno_i_title,가게 개보수 I
 ul_kai_reno_i_desc,카이가 상층 구역에서만 일하는 작업반을 불러 가게를 제대로 개조합니다. 가게의 기본 매력도가 {0}포인트 상승합니다.
-ul_kai_reno_ii_title,상점 개조 II
-ul_kai_reno_ii_desc,석재와 맞춤형 조명으로 매장을 전면 개조합니다. 기본 매장 매력이 추가로 {0} 증가합니다.
-ul_kai_reno_iii_title,매장 리모델링 III
-ul_kai_reno_iii_desc,카이는 건국 가문 저택을 설계하는 디자이너를 섭외합니다. 매장이 잡지에 실릴 만큼 멋져집니다. 기본 매장 매력이 추가로 {0} 증가합니다.
+ul_kai_reno_ii_title,가게 개보수 II
+ul_kai_reno_ii_desc,석재와 맞춤형 조명으로 매장을 전면 개조합니다. 기본 매력도가 추가로 {0}포인트 상승합니다.
+ul_kai_reno_iii_title,가게 개보수 III
+ul_kai_reno_iii_desc,카이는 건국 가문 저택을 설계하는 디자이너를 섭외합니다. 매장이 잡지에 실릴 만큼 멋져집니다. 기본 매력도가 추가로 {0}포인트 상승합니다.
 ul_kai_power_title,상업용 전력
 ul_kai_power_desc,카이가 건물 관리부에 말을 넣어 전력선을 상업용 등급으로 업그레이드합니다. 충전기와 파워블록의 충전 속도가 {0}% 빨라집니다.
 ul_kai_market_title,비공개 의뢰 목록
@@ -1206,17 +1148,17 @@ perk.ul_craftsman.desc,아이템을 업그레이드할 때 재료를 소모하�
 perk.ul_admirer.name,익명의 후원자
 perk.ul_admirer.desc,"매장을 열면, 가끔 서명 없는 선물을 발견합니다."
 perk.ul_night_life.name,밤의 유흥
-perk.ul_night_life.desc,매일 밤 최대 2곳의 유흥 장소를 방문할 수 있습니다.
+perk.ul_night_life.desc,매일 밤 야간 활동 장소를 최대 2곳 방문할 수 있습니다.
 perk.ul_vinyl.name,레코드 수집가
 perk.ul_vinyl.desc,카세트 플레이어용 음악 테이프를 모두 가지고 시작합니다.
 perk.ul_well_known.name,유명 인사
 perk.ul_well_known.desc,모든 세력 평판이 +15로 시작합니다.
 perk.ul_bad_luck.name,불운한 해
-perk.ul_bad_luck.desc,불운
+perk.ul_bad_luck.desc,운이 나빠집니다. 아마도.
 perk.ul_cigar.name,시가 습관
-perk.ul_cigar.desc,"정기적으로, 피우지 않으면 거래에 8% 불이익을 받습니다. 끊을 수 있습니다."
+perk.ul_cigar.desc,주기적으로 시가를 피우지 않으면 거래에 8% 불이익을 받습니다. 끊을 수 있습니다.
 perk.ul_wine.name,와인 습관
-perk.ul_wine.desc,"정기적으로, 마시지 않으면 거래에 8% 불이익을 받습니다. 끊을 수 있습니다."
+perk.ul_wine.desc,주기적으로 술을 마시지 않으면 거래에 8% 불이익을 받습니다. 끊을 수 있습니다.
 perk.ul_gambler.name,도박꾼
 perk.ul_gambler.desc,기회가 되면 늘 복권을 삽니다. 모든 복권 콘텐츠가 처음부터 해금됩니다. 끊을 수 있습니다.
 perk.ul_clutter.name,전 세입자의 잡동사니
@@ -1226,16 +1168,16 @@ perk.ul_small_unit.desc,주 소지품 칸이 24×10에서 20×10으로 줄어듭
 perk.ul_secret.name,숨기고 싶은 과거
 perk.ul_secret.desc,"누군가, 당신의 과거를 알고 협박하고 있습니다. 매주 입막음 돈을 내세요. 그렇지 않으면 폭로되어 대부분 세력의 평판이 크게 떨어집니다."
 perk.ul_illness.name,만성 질환
-perk.ul_illness.desc,불치성 자가면역 질환이 있어 살려면 매주 면역혈청 주사를 맞아야 합니다. 시작할 때 1회분을 갖고 있습니다.
+perk.ul_illness.desc,불치성 자가면역 질환이 있어 살려면 매주 이뮤니백스 주사를 맞아야 합니다. 시작할 때 주사기 1개를 갖고 있습니다.
 perk.ul_no_news.name,신문 없음
 perk.ul_no_news.desc,"매일, 신문을 받지 않으며 달력에도 예정된 소식이 표시되지 않습니다(기본 게임의 구독 취소와 동일)."
-perk.ul_homebody.name,집순이
+perk.ul_homebody.name,집에 있기 좋아함
 perk.ul_homebody.desc,외출을 좋아하지 않습니다. 이틀에 한 번만 외출할 수 있습니다.
 scenario.organ.title,장기 밀매상
 scenario.organ.desc,이곳 사람들은 장기가 부족하지 않습니다. 인쇄 장기는 싸고 합법이죠. 그들이 원하는 건 자연산입니다. 자연산은 한 곳에서만 나옵니다.
 scenario.organ.with1,해부 기계와 배터리
 scenario.organ.with2,장기 냉장고
-"scenario.organ.with3","병원의 쏜과 친분을 쌓으세요. 쏜은 매주 장기를 사러 방문합니다."
+scenario.organ.with3,진료소의 쏜과 아는 사이: 매주 장기를 사러 방문합니다.
 scenario.organ.tag,고위험
 item_ul_organ_heart_name,자연산 심장
 item_ul_organ_heart_flavor,인쇄되지 않은 심장입니다. 상층 구역 진료소는 이런 것만 받습니다.
@@ -1255,14 +1197,14 @@ item_ul_organ_cooler_name,장기 냉장고
 item_ul_organ_cooler_desc,안에 보관한 장기는 상하지 않습니다.
 item_ul_organ_cooler_flavor,의료용입니다. 진료소 라벨은 긁어냈습니다.
 item_ul_dissector_name,해부 기계
-item_ul_dissector_desc,"시신을, 넣고 하룻밤 기다리면 온전한 장기를 꺼낼 수 있습니다."
+item_ul_dissector_desc,시신을 넣고 하룻밤 기다리면 온전한 장기를 꺼낼 수 있습니다.
 item_ul_dissector_flavor,중고 의료 장비입니다. 전 주인은 다시는 보고 싶어 하지 않습니다.
 item_ul_dissector_note_name,해부 기계 설명서
 item_ul_dissector_note_flavor,"시신 칸에 시신 한 구를 넣으면 전력이 있는 밤에 해부합니다.
 한 구에서 보통 쓸 만한 장기를 한두 개, 운이 좋으면 서너 개 얻습니다. 어떤 장기가 나올지는 무작위이며, 오래된 시신일수록 적게 나옵니다.
-냉장 보관하지 않은 장기는 매일 상태가 나빠져 4일째에 상합니다. 시신은 2일까지만 보관할 수 있습니다.
-장기마다 온전도 상태가 있습니다: 온전(정가), 손상(-50%), 파손(-99%). 이전에 해부된 시신에서는 손상된 장기가 더 잘 나옵니다.
-[모드 영향]:
+시신은 실온에서 3일 동안 보관할 수 있습니다. 자연 장기는 희귀한 척추와 뇌신경을 포함해 총 7종입니다. 냉장 보관하지 않으면 매일 신선도가 떨어져 4일 후에 완전히 상합니다.
+장기마다 온전도 상태가 있습니다: 온전(정가), 손상(-50%), 파손(-99%). 오래된 시신에서는 손상된 장기가 더 잘 나옵니다.
+[모듈 효과]:
 효율은 전력 소모에 영향을 줍니다.
 성능은 장기 획득 수에 영향을 줍니다 (성능 1%당 장기를 한 개 더 얻을 확률 +1%; 100%를 넘는 나머지 확률은 장기 하나를 추가로 굴립니다).
 품질은 온전도 상태에 영향을 줍니다 (계수: 0.5)."
@@ -1274,7 +1216,7 @@ dissector_status_rotten,상함
 dissector_log_done,해부 기계가 온전한 장기 {0}개를 회수했습니다.
 dissector_log_rotten,시신이 상했습니다. 해부 기계는 아무것도 회수하지 못했습니다.
 battle.title,교전 지역
-battle.panel_quiet,혁명군과 치안부가 며칠 전 이곳에서 싸웠습니다. 오늘 밤은 조용합니다.
+battle.panel_quiet,혁명군과 경찰이 며칠 전 이곳에서 싸웠습니다. 오늘 밤은 조용합니다.
 battle.panel_fight,"방금, 총격이 멎었습니다. 땅에서 더 많이 찾을 수 있지만 순찰도 더 많습니다."
 battle.tries_left,오늘 밤 {0}회 더 수색할 수 있습니다({1}회 중).
 battle.wounded,다쳤습니다. 붕대 같은 것으로 상처를 치료하면 계속 수색할 수 있습니다.
@@ -1291,7 +1233,7 @@ battle.fight_tonight,오늘 밤 교전 지역에서 전투가 벌어지고 있�
 npc_clinic_name,쏜
 clinic.intro.1,"화이트 타워 진료소 조달 담당, 쏜입니다."
 clinic.intro.2,우리는 자연산만 받습니다. 나머지는 직접 인쇄할 수 있으니까요.
-clinic.intro.3,"며칠에, 한 번 들르겠습니다. 신선한 물건이면 좋은 가격을 쳐 드리죠."
+clinic.intro.3,며칠에 한 번 들르겠습니다. 신선한 물건이면 좋은 가격을 쳐 드리죠.
 clinic.visit.1,물건을 받으러 왔습니다.
 clinic.wanted_now,이번에는 {0}이(가) 급히 필요합니다. 50% 더 드리죠.
 clinic.ask,무엇을 갖고 있습니까?
@@ -1302,85 +1244,13 @@ clinic.c_sell,"{0}, {1}크레딧입니다."
 clinic.c_sell_wanted,"{0}, {1}크레딧입니다(긴급)."
 clinic.bye_next,며칠 뒤에 봅시다. 냉장 보관하세요.
 clinic.arrest.c1,이곳에서 이식 수술을 기다리는 사람이 몇 명인지 아십니까?
-clinic.arrest.s1,화이트 타워 진료소 조달 담당입니다. 같이 가시죠.
+clinic.arrest.s1,"화이트 타워 진료소 조달 담당자, 함께 가시죠."
 scenario.perfume.title,조향사
 scenario.perfume.desc,약초와 가게 재고를 증류해 에센스를 만드세요. 나만의 향수를 조향해 가게에서 뿌리거나 상층 구역 고객에게 판매할 수 있습니다.
 scenario.perfume.with1,"향기 추출기, 조향 키트, 조향사 안내서와 완충 에너지 셀 3개"
 scenario.perfume.with2,"향료 테라리움, 기본 씨앗 4봉과 깨끗한 물 750ml 두 병"
 scenario.perfume.with3,"매일 향수 사용 효과, 맞춤 주문, 합법/불법 판매 경로"
 scenario.perfume.tag,상층 구역 모드
-npc_perfume_buyer_name,비올라
-perfume_buyer.intro.1,비올라예요. 앰버 거리의 부티크를 대신해 물건을 사요.
-perfume_buyer.intro.2,자연산 꽃을 쓴다고 들었어요.
-perfume_buyer.intro.3,일주일에 한 번 와서 있는 건 전부 살게요.
-perfume_buyer.visit.1,또 그날이네요.
-perfume_buyer.wanted_now,이번 주에는 {0}이(가) 잘 팔려요. 추가로 쳐 드릴게요.
-perfume_buyer.ask,이번에는 뭐가 있나요?
-perfume_buyer.more,다른 것도 있나요?
-perfume_buyer.sold,좋아요.
-perfume_buyer.c_none,[여기까지.]
-perfume_buyer.c_sell,"{0}, {1} 크레딧."
-perfume_buyer.c_sell_wanted,"{0}, {1} 크레딧 (그녀가 원하는 물건)."
-perfume_buyer.bye,다음 주에 봐요.
-ice_maker.scenario.title,아이스 제조업자
-ice_maker.scenario.desc,완전한 콜드 크리스탈 장비를 갖추고 상층 구역으로 이사 왔습니다. 파티 모임의 구매자가 매주 아이스를 사러 옵니다. 할당량을 채우면 돈을 받습니다. 경찰 기록은 깨끗하지 않습니다 (경찰 평판 -10).
-ice_maker.scenario.with1,봉인 해제된 콜드 크리스탈 반응기
-ice_maker.scenario.with2,극저온 결정기 및 순도 스캐너
-ice_maker.scenario.with3,시약 몇 가지와 배터리 3개
-ice_maker.scenario.with4,매주 찾아오는 구매자
-ice_maker.scenario.tag,고위험
-ice_maker.collector_name,준
-ice_maker.supplier_name,루벤
-ice_maker.grade.0,길거리 등급
-ice_maker.grade.1,파티 등급
-ice_maker.grade.2,결정 등급
-ice_maker.intro.1,새 가게 주인이신가요? 전 준이에요.
-ice_maker.intro.2,여기서 파티 모임 몇 군데에 물건을 대고 있어요.
-ice_maker.intro.3,지난 공급업자가 지난달에 잡혀갔거든요.
-ice_maker.intro.4,장비를 통째로 들여왔다고 들었어요.
-ice_maker.intro.5,"다음 주 같은 시간에, {0}개를 가져갈게요. {1} 등급 이상으로요."
-ice_maker.intro.6,스캔 안 된 건 안 돼요. 손님들이 순도 보고서를 원하거든요.
-ice_maker.intro.7,"등급별로 값을 쳐 드려요, 가방당, 현장에서 바로요."
-ice_maker.intro.8,매주 누군가 시약을 가져올 거예요. 가격은 그 사람과 정하세요.
-ice_maker.intro.9,한 번이라도 수량이 모자라면 경고예요. 그래도 소문은 나겠죠.
-ice_maker.intro.10,두 번째부터는 대가를 치르게 돼요.
-ice_maker.col.1,그날이 왔네요.
-ice_maker.col.2,이번 주엔 {0}예요. {1} 등급 이상으로요.
-ice_maker.col.3,검사된 것만요. 순도 보고서가 없으면 가지고 계세요.
-ice_maker.col.c_give,[건네기 ({0})]
-ice_maker.col.c_short,[수량이 부족해요]
-ice_maker.col.paid,수량 확인됐어요. {0} 크레딧입니다.
-ice_maker.col.next,다음 주엔 {0}개가 필요해요. {1} 등급 이상으로요.
-ice_maker.col.again,"다음 주에도, {0}개예요. {1} 등급 이상으로요."
-ice_maker.short.none,한 개도 없어요?
-ice_maker.short.some,{0}개뿐이에요? 그거라도 가져갈게요. {1} 크레딧이에요.
-ice_maker.short1.1,이번엔 경고예요. 이 바닥 사람들 모두 알게 될 거예요.
-ice_maker.short1.2,모임 사람들도 벌써 물어보고 있어요.
-ice_maker.short2.1,또 수량이 부족하네요.
-ice_maker.short2.2,"파티는 없지만, 장소 대관료는 내야죠. 그건 당신 책임이에요. {0} 크레딧입니다."
-ice_maker.short2.3,한 번만 더 그러면 돈 문제로 끝나지 않을 거예요.
-ice_maker.short3.1,내가 경고했죠.
-ice_maker.short3.2,다신 찾아오지 마세요.
-ice_maker.short3.3,여기서 무슨 일을 하는지 경찰도 곧 알게 될 거예요.
-ice_maker.extra.ask,남는 것도 살게요. 가격은 똑같아요.
-ice_maker.extra.more,더 있어요?
-ice_maker.extra.c_none,[여기까지]
-ice_maker.extra.c_0,[길거리 등급 1개 판매 ({0})]
-ice_maker.extra.c_1,[파티 등급 1개 판매 ({0})]
-ice_maker.extra.c_2,[결정 등급 1개 판매 ({0})]
-ice_maker.extra.sold,좋아요.
-ice_maker.extra.bye,다음 주에 봐요.
-ice_maker.arrest.c1,경찰을 불렀다고요? 좋아요.
-ice_maker.arrest.s1,보안팀입니다. 여기서 밀수품 거래가 있다는 신고를 받았습니다.
-ice_maker.arrest.s2,저희와 함께 가시죠.
-ice_maker.supply.arrest.c1,전 그냥 배달만 했어요!
-ice_maker.supply.first.1,난 루벤이야. 준이 보냈어.
-ice_maker.supply.first.2,결정 전구체와 응축 정제야. 일주일에 한 번씩 가져오지.
-ice_maker.supply.first.3,다른 데보다 조금 싸. 어디서 났는지는 묻지 마.
-ice_maker.supply.v1,늘 하던 대로야. 전구체랑 정제.
-ice_maker.supply.v2,"이번 주 물량이야. 수량 확인했고, 빠진 건 없어."
-ice_maker.supply.accept,거래하지.
-ice_maker.supply.done,다음 주에 봐.
 luxury.scenario.title,고급품 거래상
 luxury.scenario.desc,우주 정거장의 모든 것은 출력할 수 있어. 그래서 출력할 수 없는 물건이 가장 비싸지. 밴더린 가문 신탁에서 며칠마다 진품을 보내 줘. 그걸 상층 구역 사람들에게 팔면 돼. 이곳 손님들은 더 많이 쓰거든.
 luxury.scenario.with1,진열장 확장
@@ -1397,7 +1267,7 @@ luxury.v2.1,방금 부두 세관을 통과한 물건들이야.
 luxury.v2.2,몇 개는 외부 행성에서 왔어. 운송에 2년이나 걸렸지.
 luxury.v3.1,좋은 아침.
 luxury.v3.2,늘 하던 조건대로야. 감정가에서 할인해 줄게.
-luxury.heard,며칠 전에 네가 판 물건 하나를 신탁에서 확인하러 가져왔어. 난 널 모른다고 했지.
+luxury.heard,며칠 전에 손님 한 명이 네가 판 물건을 신탁으로 가져와 확인을 요청했어. 난 널 모른다고 했지.
 luxury.heard_stop,또 하나가 감정을 받으러 들어왔어. 인증 안 된 물건은 이제 그만이야. 묻지 마.
 luxury.fake.1,그리고 내 개인 소장품도 몇 개 있어. 인증서는 없어. 진품보다 훨씬 싸지.
 luxury.fake.2,팔고 나서 무슨 일이 생겨도 신탁과는 상관없어. 나도 마찬가지고.
@@ -1435,7 +1305,7 @@ crate.item.noble.name,귀족 밀봉 상자
 crate.item.noble.flavor,"어느 유서 깊은 가문의 저택에서 나온 옻칠 상자. 문장은 절반쯤 긁혀 나갔다. 가보가 나올 때도 있고, 그들이 버린 물건이 나올 때도 있다."
 crate.item.bench.name,상자 작업대
 crate.item.bench.desc,"키카드로 밀봉 상자를 여는 작업대입니다. 지금 열거나 하룻밤 두어 개봉할 수 있습니다."
-crate.item.bench.flavor,"유압 지렛대,와 쇠지렛대, 여기저기 흩어진 못이 잔뜩 있다. 전기가 아니라, 힘으로 작동한다."
+crate.item.bench.flavor,"유압 지렛대와 쇠지렛대, 여기저기 흩어진 못이 잔뜩 있다. 전기가 아니라, 힘으로 작동한다."
 crate.item.bench.note_name,상자 작업대 설명서
 crate.item.bench.note_flavor,"밀봉 상자를 작업대에 올려놓으세요. 상자 하나마다 맞는 키카드 한 장이 필요합니다.
 하룻밤에 최대 2개를 열 수 있습니다. 버튼을 누르면 지금 1개를 엽니다.
@@ -1447,7 +1317,7 @@ crate.bench.status_ready,오늘 밤 {0}개 개봉 예정 (총 {1}개)
 crate.bench.pry,지금 열기
 crate.open.empty,상자가 비어 있었다.
 crate.open.summary,물품 {1}개. 최고 물품: {0}.
-crate.pry.damaged,{0} 손상됨.
+crate.pry.damaged,{0}개 손상됨.
 crate.log.opened,상자 작업대가 밀봉 상자를 열었다. {0}
 crate.smuggler.name,밀수꾼
 crate.smuggler.first.1,밀봉 상자 산다는 사람이 너야?
@@ -1463,27 +1333,27 @@ crate.smuggler.done,다음 주에 보자.
 crate.smuggler.arrest.c1,맹세코 안에 뭐가 들었는지 몰라요!
 crate.smuggler.arrest.s1,그럼 서로 가서 곰곰이 생각해 보시지. 상자도 압수한다.
 appraiser.scenario.title,감정사
-appraiser.scenario.desc,"당신은 감정위원회 자격증을 보유하고 있습니다. 상층 구역 수집가들이 신경 쓰는 것은 단 하나, 진품,인지 복제품인지입니다."
+appraiser.scenario.desc,"당신은 감정위원회 자격증을 보유하고 있습니다. 상층 구역 수집가들이 신경 쓰는 것은 단 하나, 진품인지 복제품인지입니다."
 appraiser.scenario.with1,감정위원회 초급 자격증 (진열장에 이미 배치됨)
 appraiser.scenario.with2,"재질 스캐너: 진품과 복제품, 위조품을 구별합니다"
 appraiser.scenario.with3,며칠마다 귀중품을 가져오는 경매소 또는 수집가
 appraiser.scenario.with4,상층 구역 평판 +5
 appraiser.scenario.tag,상층 구역 모드
 item_ul_appraiser_scanner_name,재질 스캐너
-item_ul_appraiser_scanner_desc,"수집품,이나 사치품 또는 술에 사용하면 진품인지, 복제품인지 위조품인지 판별합니다. 수집품에 사용하면 감정 패널도 열립니다."
+item_ul_appraiser_scanner_desc,"수집품이나 사치품 또는 술에 사용하면 진품인지, 복제품인지 위조품인지 판별합니다. 수집품에 사용하면 감정 패널도 열립니다."
 item_ul_appraiser_scanner_flavor,프린터는 형태를 복제할 수 있다. 하지만 400년 묵은 산화 흔적까지 복제할 수는 없다.
 item_ul_appraiser_guide_name,상층 구역 수집품 가격 안내서
 item_ul_appraiser_guide_desc,감정위원회의 수집품 가격표. 열어서 읽을 수 있다.
 appraiser.piece.painting.name,감정용 회화
 appraiser.piece.painting.flavor,물감은 지구에서 운송해 왔다고 한다.
-appraiser.piece.holo.name,감정용 광장 작품
-appraiser.piece.holo.flavor,광장 예술 작품. 진품은 광장에 희미한 노이즈가 있지만 복제품에는 없다.
+appraiser.piece.holo.name,감정용 라이트필드 작품
+appraiser.piece.holo.flavor,라이트필드 예술 작품. 진품은 라이트필드에 희미한 노이즈가 있지만 복제품에는 없다.
 appraiser.piece.vase.name,감정용 골동품 화병
 appraiser.piece.vase.flavor,진짜 점토를 구워 만들었다. 이 정거장에는 이제 가마가 남아 있지 않다.
 appraiser.piece.watch.name,감정용 기계식 시계
 appraiser.piece.watch.flavor,태엽을 감아야 한다. 상층 구역 사람들은 이를 운치라고 부른다.
 appraiser.piece.carving.name,감정용 목각품
-appraiser.piece.carving.flavor,"진짜 나무를 깎아 만들었다. 냄새도 나무, 냄새다."
+appraiser.piece.carving.flavor,진짜 나무를 깎아 만들었다. 나무 냄새도 난다.
 appraiser.piece.brooch.name,감정용 브로치
 appraiser.piece.brooch.flavor,브로치. 금이 진짜인지는 스캔해 봐야 안다.
 appraiser.scan.notify.1,{0}: 진품
@@ -1509,14 +1379,14 @@ appraiser.tip.prov.no,소장 이력: 없음
 appraiser.tip.unscanned,재질: 스캔하지 않음
 appraiser.tip.scan,재질 스캔: {0}
 appraiser.fake.premium.1.1,복제품이라고요? 경매소에서 지난주에 진품으로 매입했는데.
-appraiser.fake.premium.1.2,"아직 도록에 싣지 않아서 다행이군요. {0} 크레딧,에 경매소의 감사까지 드리죠."
+appraiser.fake.premium.1.2,아직 도록에 싣지 않아서 다행이군요. 경매소의 감사 표시로 {0} 크레딧을 드리죠.
 appraiser.fake.premium.2.1,위조품이군요. 인증서조차 가짜예요.
 appraiser.fake.premium.2.2,판매자와 이야기를 좀 해야겠군요. {0} 크레딧은 가지세요.
 appraiser.fake.normal.1.1,복제품이라고요? 할아버지는 진품이라고 하셨는데.
 appraiser.fake.normal.1.2,경매에서 알게 되는 것보단 낫군요. 여기 {0} 크레딧을 더 드리죠.
 appraiser.fake.normal.2.1,가짜라고요? 이거 비싸게 샀는데.
 appraiser.fake.normal.2.2,좋아요. {0} 크레딧을 더 드리죠. 이 일은 비밀로 해 주세요.
-appraiser.premium.ok,"진품,이며 감정가도 정확합니다. 감정원에서 {0} 크레딧을 추가합니다."
+appraiser.premium.ok,진품이며 감정가도 정확합니다. 경매장에서 {0} 크레딧을 추가로 지급합니다.
 appraiser.client.name,상층 구역 주민
 appraiser.client.req.1,유산을 정리하다가 이런 물건들을 찾았어요.
 appraiser.client.more.1,보험사에서 감정서를 원해요.
@@ -1535,7 +1405,7 @@ appraiser.visit.collector.2,수수료를 받지 않는 사람의 의견을 듣�
 appraiser.visit.done,감정서를 가져가겠습니다. 다음 주에 보죠.
 navy.scenario.title,해군 계약업자
 navy.scenario.desc,"공화국 해군 보급 허가증을 갖고 있습니다. 병참장교가 매주 보급을 요청하며, 대원들을 무장시켜 외곽 구역의 잔해에서 물자를 회수할 수도 있습니다. 회수품을 누구에게 넘길지는 전적으로 당신에게 달렸습니다."
-navy.scenario.with1,보급 요청과 분대 파견에 필요한 계약업자 허가증
+navy.scenario.with1,보급 요청 확인과 분대 파견에 쓰는 해군 단말기(계약업자 허가증)
 navy.scenario.with2,"전기충격 진압봉, 소형 배낭, 초기 보급품"
 navy.scenario.with3,퇴역한 하사관 한 명과 매주 찾아오는 병참장교
 navy.scenario.tag,상층 구역
@@ -1580,9 +1450,9 @@ navy.reyes.c_done,[이게 전부입니다]
 navy.reyes.c_deliver,[납품: {0}]
 navy.reyes.got,"확인했어. {0} 크레딧을, 네 계좌로 송금했다."
 navy.reyes.c_intel,[넘겨주기: {0}]
-navy.reyes.intel_ask.dock,"부두 밀수 명단이군. 정보부에서 원해. 돈으로 받을래, 아니면 부탁 하나 들어줄래?"
-navy.reyes.intel_ask.vanderlin,"밴더린 가문의 할당량 장부군. 이걸 주면 평의회가 회의를 소집할 거야. 돈으로 받을래, 아니면 부탁 하나 들어줄래?"
-navy.reyes.intel_ask.rev,"잠입국 연락처군. 값어치가 꽤 나가. 대가는 알겠지. 돈으로 받을래, 아니면 부탁 하나 들어줄래?"
+navy.reyes.intel_ask.dock,"부두 밀수 명단이군. 정보부에서 원해. 돈으로 받을래, 아니면 내가 부탁 하나 들어줄까?"
+navy.reyes.intel_ask.vanderlin,"밴더린 가문의 할당량 장부군. 이걸 주면 평의회가 회의를 소집할 거야. 돈으로 받을래, 아니면 내가 부탁 하나 들어줄까?"
+navy.reyes.intel_ask.rev,"잠입국 연락처군. 값어치가 꽤 나가. 어떤 일이 생길지는 알겠지. 돈으로 받을래, 아니면 내가 부탁 하나 들어줄까?"
 navy.reyes.c_intel_cash,[현금 ({0} 크레딧)]
 navy.reyes.c_intel_favor,[무료. 대신 빚 하나 지는 거야]
 navy.reyes.intel_ok_cash,정보부에서 돈을 낼 거야. 정보 출처에 네 이름은 남지 않아.
@@ -1591,7 +1461,7 @@ navy.reyes.close,좋아.
 navy.reyes.close_due,좋아. 기한이 지난 건 계약대로 보증금에서 차감할 거야.
 navy.reyes.no_new,아직 처리하지 않은 주문이 있군. 이번 주엔 새 주문이 없어.
 navy.reyes.new_intro,이번 주 주문은 {0}건이야.
-navy.reyes.new_outro,전부 허가증 기록에 적혀 있어.
+navy.reyes.new_outro,보급 요청서를 해군 단말기로 보냈다. 거기서 확인해.
 navy.reyes.bye,다음 주에 보자.
 navy.intel.dock.name,정보: 부두 밀수 명단
 navy.intel.dock.flavor,선박 이름과 정박 위치. 레이스가 방문할 때 해군 정보부에 판매하세요.
@@ -1604,7 +1474,7 @@ navy.clerk.v1,보급부에서 서류를 복사해요. 월급으론 집세도 못
 navy.clerk.v2,제복은 신경 쓰지 마세요. 휴가 중이에요.
 navy.clerk.v3,레이스를 위해 계약한다고 들었어요. 그럼 구매자도 알겠네요.
 navy.clerk.offer.dock,부두 밀수 명단 사본이에요. {0} 크레딧이요.
-navy.clerk.offer.vanderlin,"감사부에서 빼낸 밴더린 할당량 장부예요., {0} 크레딧이요."
+navy.clerk.offer.vanderlin,감사부에서 빼낸 밴더린 할당량 장부예요. {0} 크레딧이요.
 navy.clerk.offer.rev,잠입국 연락처예요. 베끼는데 손이 떨렸어요. {0} 크레딧이요.
 navy.clerk.c_no,[괜찮습니다]
 navy.clerk.c_buy,[{0} 크레딧에 구매]
@@ -1647,7 +1517,7 @@ retire_kai_now_2,상층 구역 시민이 되신 걸 환영합니다.
 retire_kai_later_1,마음대로 해요. 이 카드는 갖고 있어요.
 retire_kai_later_2,"마음이 정해지면, 이걸로 연락해요."
 item_ul_kai_card_name,카이 와일드의 명함
-item_ul_kai_card_flavor,카이 와일드의 개인 명함. 자산이 {0:N0} 이상일 때 사용하면 은퇴할 수 있습니다.
+item_ul_kai_card_flavor,카이 와일드의 개인 명함. 가게를 매입하고 자산이 {0:N0} 이상일 때 사용하면 은퇴할 수 있습니다.
 retire_card_not_here,이 카드는 가게에서만 사용할 수 있습니다.
 retire_card_short,은퇴하려면 크레딧 {0:N0}이 더 필요합니다.
 retire_card_no_deed,아직 가게 소유주가 아닙니다. 은퇴할 수 없습니다.
@@ -1657,87 +1527,75 @@ retire_end_open,가게를 팔고 상층 구역으로 이사했습니다. 가진 
 retire_end_prof_newcomer,"처음 이곳에 온 해에는, 집세 낼 크레딧 하나하나까지 세었죠."
 retire_end_prof_organ,냉장고를 팔았습니다. 당신이 예전에 무슨 일을 했는지 묻는 사람은 없습니다.
 retire_end_prof_perfume,여전히 향수를 조향합니다. 이제 팔지 않을 뿐이죠.
-retire_end_prof_ice,"반응로는 사라졌고 조제법은 불태웠습니다., 적어도 그렇게 말하고 다니죠."
+retire_end_prof_ice,반응로는 사라졌고 조제법은 불태웠습니다. 적어도 그렇게 말하고 다니죠.
 retire_end_prof_crate,경매에 나온 군용 상자를 여전히 보러 갑니다. 입찰은 한 번도 하지 않죠.
 retire_end_prof_appraiser,"사람들이 진품인지 물으면, 당신은 “알기 어렵네요”라고 답합니다."
 retire_end_prof_luxury,집에 있는 물건 중 절반은 예전에 팔았다가 다시 사들인 것들입니다.
 retire_end_prof_navy,해군 계약이 끝났습니다. 갱신하지 않았죠.
 retire_end_sold_organ,건강 검진 결과는 아주 좋습니다. 각 장기의 값어치를 의사보다 더 잘 알죠.
-retire_end_sold_ice,보안팀은 아이스 사건 자료를 보관하고 있습니다. 그 안에 당신 이름은 없죠.
+retire_end_sold_ice,경찰은 아이스 사건 자료를 보관하고 있습니다. 그 안에 당신 이름은 없죠.
 retire_end_faction_council,공화국 당국이 영주권을 발급했습니다. 번호가 아주 낮군요.
 retire_end_faction_helios,헬리오스는 매년 카드를 보냅니다. 법무 부서 서명이 있죠.
 retire_end_faction_vanderlin,"밴더린 만찬에서, 당신은 상석에 앉습니다."
 retire_end_faction_rev,청소부는 서재 청소를 늘 빼먹습니다. 당신은 이유를 묻지 않죠.
 retire_end_close,카이는 이따금 들릅니다. 사업 이야기는 하지 않죠.
 mach_status_nopower,전력 없음: 배터리를 삽입하세요
-dissector_log_nopower,해부 기계의 전원이 꺼져 있었습니다. 시신은 아직 기계 안에 있습니다.
+dissector_log_nopower,해부 기계에 전력이 공급되지 않았습니다. 시신은 아직 기계 안에 있습니다.
 battle.ground_full,바닥에 더 놓을 공간이 없습니다. 그대로 두고 갑니다.
-navy.p2.notify,"계약자 등급 상승: 6 (함대). 레예스가 함대 계약을 가져옵니다. 하나를 완료하면, 다음 주에 다음 계약이 옵니다."
-navy.status.level_fleet,계약자 등급 {0} (함대). 징발품 {1}개 납품 완료.
+navy.p2.notify,"계약업자 등급 상승: 6 (함대). 레이스가 함대 계약을 가져옵니다. 하나를 완료하면, 다음 주에 다음 계약이 옵니다."
+navy.status.level_fleet,계약업자 등급 {0} (함대). 보급 요청 {1}건 납품 완료.
 navy.order.fleet,함대 계약: {0}
 navy.order.short_fleet,함대 계약: {0} x {1} (보유 {2})
-navy.reyes.fleet.1,가게를 인수했다면서요.
-navy.reyes.fleet.2,함대는 자기 사업장을 가진 계약자하고만 계약합니다.
-navy.reyes.fleet.3,"오늘부터 함대 계약자입니다. 주문도 더 많고, 보수도 더 좋습니다."
-navy.reyes.fleet.4,"함대 계약도 맡게 됩니다. 대량 주문이죠. 납기는 2주입니다. 하나를 완료하면, 다음 주에 다음 계약을 가져오겠습니다."
-navy.reyes.fleet_new,함대 계약이 하나 추가됐습니다.
+navy.reyes.fleet.1,이제 가게가 네 것이라면서.
+navy.reyes.fleet.2,함대는 자기 사업장을 가진 계약업자하고만 계약한다.
+navy.reyes.fleet.3,"오늘부터 넌 함대 계약업자다. 주문도 더 많고, 보수도 더 좋을 거야."
+navy.reyes.fleet.4,함대 계약도 맡게 된다. 대량 주문이지. 납기는 2주다. 하나를 끝내면 다음 주에 새 계약을 가져오겠다.
+navy.reyes.fleet_new,함대 계약도 하나 더 있네.
 navy.auction.lots_4,"작은 상자, 중간 상자, 그리고 이번 주에는 컨테이너 하나와 잉여 물자 한 배 분량이 나왔습니다."
 navy.auction.c_lot3,[선적분에 입찰 ({0} 크레딧)]
 luxury.p2.notify,"신탁이 당신 가게에 전시대를 열었습니다. 모로가 더 값비싼 물품과, 개인 고객의 예약품을 가져옵니다."
-luxury.p2.1,가게를 사셨군요? 신탁은 이미 알고 있습니다.
-luxury.p2.2,자기 사업장을 가진 상인에게 신탁 전시대를 내어 드립니다.
-luxury.p2.3,이제 좋은 물품을 몇 점 더 가져오겠습니다. 고객이 예약한 것도 있죠.
-luxury.p2.4,예약품은 잘 보관해 두세요. 다음에 제가 웃돈을 얹어 가져가겠습니다.
-luxury.vit.ask,고객들이 지난번에 예약한 물품입니다. 가지고 계신가요?
-luxury.vit.none,지난번 예약품이 없으시군요. 괜찮습니다.
+luxury.p2.1,가게를 샀군? 신탁은 이미 알고 있어.
+luxury.p2.2,자기 가게가 있는 거래상에게는 신탁에서 전용 전시대를 내줘.
+luxury.p2.3,이제 좋은 물건을 몇 점 더 가져올게. 귀한 손님들이 예약한 것도 있어.
+luxury.p2.4,예약품은 잘 보관해 둬. 다음에 내가 웃돈을 얹어 가져갈게.
+luxury.vit.ask,지난번에 손님들이 예약한 물건 말이야. 가지고 있어?
+luxury.vit.none,지난번 예약품은 없군. 그럼 됐어.
 luxury.vit.c_ok,[알겠습니다]
 luxury.vit.c_give,"[건네기 ({0}개, {1} 크레딧)]"
 luxury.vit.c_keep,[가지고 있기]
-luxury.vit.paid,대금을 치렀습니다. 고객들이 기뻐하겠네요.
-luxury.vit.kept,"좋습니다. 예약은 취소하는, 걸로 하죠."
-luxury.vit.offer,이번에는 전시용 물품을 {0}개 더 가져왔습니다.
-luxury.vit.reserve_1,{0}은(는) 예약됐습니다. 다음에 방문하면 가치의 {1}%를 쳐 드리고 다시 사겠습니다.
-luxury.vit.reserve_2,{0}과(와) {1}은(는) 예약됐습니다. 다음에 방문하면 가치의 {2}%를 쳐 드리고 다시 사겠습니다.
+luxury.vit.paid,대금은 보냈어. 손님들이 기뻐하겠군.
+luxury.vit.kept,알겠어. 그럼 예약은 취소야.
+luxury.vit.offer,이번에는 전시용 물품을 {0}개 더 가져왔어.
+luxury.vit.reserve_1,{0}은(는) 예약됐어. 다음에 와서 가치의 {1}%를 쳐 주고 다시 사 갈게.
+luxury.vit.reserve_2,{0}과(와) {1}은(는) 예약됐어. 다음에 오면 가치의 {2}%를 쳐 주고 되사 갈게.
 luxury.c_item_res,"[{0}. ({1} 크레딧, 예약됨)]"
 luxury.tip_reserved,모로의 고객이 이와 같은 물품을 예약했습니다. 다음 방문 때 가치의 {0}%를 지불합니다.
-phase2.debug_done,확장이 이미 해제됐습니다.
+phase2.debug_done,확장이 이미 해금됐습니다.
 organ.phase2.1,가게를 인수했다면서요. 축하합니다.
-organ.phase2.2,화이트 타워 사립 병원에서도 납품을 원합니다. 연결해 드렸어요.
-organ.phase2.3,"매주 담당자가 올 겁니다. 방문할 때마다 12개씩, 저보다 더 비싸게 사 줄 거예요."
+organ.phase2.2,화이트 타워 사립 병원에서도 납품을 원합니다. 연결해 드렸습니다.
+organ.phase2.3,"매주 담당자가 올 겁니다. 방문할 때마다 12개씩, 저보다 더 비싸게 사 줄 겁니다."
 organ.phase2.4,시체 안치소의 무연고 시신도 병원에서 판매할 겁니다.
-organ.phase2.5,병원에서 해부 기계를 퇴역시켰길래 가져왔어요. 매장 안에 있습니다.
+organ.phase2.5,병원에서 교체한 해부 기계를 가져왔습니다. 가게 안에 있습니다.
 npc_hospital_name,베버 박사
 hospital.intro.1,화이트 타워 사립 병원입니다. 베버예요. 쏜이 보냈습니다.
-hospital.intro.2,"환자는 기다려 주지 않습니다. 자연 장기만, 취급하고 신선해야 합니다."
+hospital.intro.2,환자는 기다려 주지 않습니다. 자연 장기만 취급하고 신선해야 합니다.
 hospital.intro.3,일주일에 한 번 오겠습니다.
 hospital.visit.1,수거하러 왔습니다.
-hospital.bodies,이번 주 영안실에 미수습 시신이 {0}구 있습니다. 한 구당 {1}크레딧입니다. 가져가시겠습니까?
+hospital.bodies,이번 주 영안실에 인수자가 없는 시신이 {0}구 있습니다. 한 구당 {1}크레딧입니다. 가져가시겠습니까?
 hospital.c_bodies,전부 가져가겠습니다. ({0}크레딧)
 hospital.c_no_bodies,이번에는 괜찮습니다.
 hospital.bodies_done,가게에 두었습니다. 너무 오래 두지 마세요.
-hospital.no_room,가게에 자리가 없습니다. 웨버가 남은 시신을 가져갔습니다.
+hospital.no_room,가게에 자리가 없습니다. 베버가 남은 시신을 가져갔습니다.
 hospital.ask,장기는요?
-hospital.more,더 필요한 건 없습니까?
+hospital.more,더 팔 장기는 없습니까?
 hospital.sold,좋습니다.
 hospital.c_none,오늘은 여기까지입니다.
 hospital.c_sell,"{0}, {1}크레딧."
 hospital.bye,다음 주에 뵙겠습니다.
 hospital.arrest.c1,저는 의사 면허가 있습니다!
 hospital.arrest.s1,그건 판사에게 설명하시죠. 같이 가시죠.
-ice_maker.phase2.1,가게를 샀다며.
-ice_maker.phase2.2,준이 더 원해. 이제부터 전구체 열두 개와 정제 열두 개를 매주 가져오지.
-ice_maker.phase2.3,"할당량을 채우면, 추가로 최대 열두 개까지 가져갈 거야."
-ice_maker.phase2.4,그녀가 이 결정화기를 가져오라고 했어. 어디서 났는지는 묻지 마.
-perfume.phase2.1,이제 가게가 네 거야? 그럼 더 큰 거래를 할 수 있겠네.
-perfume.phase2.2,이제부터 일주일에 두 번 올게. 부티크 가격으로.
-perfume.phase2.3,"온실에 남는 꽃이 있어. 올 때마다 조금씩 가져올게, 원가로."
-perfume.phase2.4,이 향수 작업대를 써. 가게에 있어.
-perfume.phase2.flowers,"온실 꽃이야. 이번엔 {0}개를 가져왔어, 총 {1}개야. 받을래?"
-perfume.phase2.c_flowers,네. ({0}크레딧)
-perfume.phase2.c_no_flowers,이번에는 됐어요.
-perfume.phase2.no_room,가게에 자리가 없습니다. 비올라가 남은 꽃을 가져갔습니다.
 crate.phase2.1,가게가 네 것이 됐다며. 이제 큰 물건도 가져올 수 있겠어.
-crate.phase2.2,윗층의 누군가가 귀족 저택 창고를 통째로 비웠어.
+crate.phase2.2,위층의 누군가가 귀족 저택 창고를 통째로 비웠어.
 crate.phase2.3,이제 올 때마다 특별한 상자 세 개를 가져올게. 돈은 미리 준비해 둬.
 crate.phase2.4,작업대 하나로는 부족할 거야. 이걸 받아.
 crate.smuggler.noble_batch,이번엔 특별한 상자 세 개야. 물량은 이게 전부야.
@@ -1763,25 +1621,23 @@ appraiser.auction.cons.c_no,그대로 두겠습니다.
 appraiser.auction.cons.taken,{0}개군요. 다음 주에 정산하겠습니다.
 appraiser.auction.lots,이번 주 주요 경매 물품입니다. 보시죠.
 appraiser.auction.done,전표는 제가 가져가겠습니다. 경매 후에 뵙죠.
-kai.consign.intro.1,물건이 좀 있어. 여기서 대신 팔아 줘.
-kai.consign.intro.2,"정가의 {0}%를 선금으로 내면 돼. 3일 안에 팔면 내가 {1}%를 가져가고, 그보다 늦으면 {2}%야."
-kai.consign.intro.3,다음 주에 정산할게. 안 팔린 물건은 내가 가져가고 보증금은 돌려줄게.
-kai.consign.hello,정산할 시간이야.
-kai.consign.phase2.1,이제 가게가 네 거야? 축하해.
-kai.consign.phase2.2,"그럼 더 가져오지. 앞으로 매주 {0}개씩 가져올게. 3일 안에 팔면 내가 {1}%를 가져가고, 그보다 늦으면 {2}%야."
-kai.consign.sold,"{0}개 판매, 총 {1}. 내 {2}% 몫은 {3}이야."
-kai.consign.none_sold,이번 주엔 팔린 게 없어.
-kai.consign.missing,"가게에 {0}개가 없어. 정가로는 {1}이니, 내 몫은 {2}야."
-kai.consign.recalled,안 팔린 {0}개는 내가 가져갈게.
-kai.consign.owed,전부 합쳐 {0}이야. 지금 가져갈게.
-kai.consign.new,"새 물건 {0}개야. 보증금은 {1}이고, 조건은 같아."
-kai.consign.debt,카이에게 {0}을 아직 갚지 않았어. 다음 정산에 합산할게.
-kai.consign.full,더는 자리가 없어. 카이는 위탁품 {0}개만 두고 갔어.
+kai.consign.intro.1,물건이 좀 있어요. 여기서 대신 팔아 주세요.
+kai.consign.intro.2,"정가의 {0}%를 보증금으로 먼저 내시면 돼요. 사흘 안에 팔면 제가 {1}%를 가져가고, 그보다 늦으면 {2}%예요."
+kai.consign.intro.3,다음 주에 정산할게요. 안 팔린 물건은 제가 가져가고 보증금은 돌려드릴게요.
+kai.consign.hello,정산하러 왔어요.
+kai.consign.phase2.1,이제 가게가 사장님 것이 됐나요? 축하해요.
+kai.consign.phase2.2,"그럼 더 가져오죠. 앞으로 매주 {0}개씩 가져올게요. 3일 안에 팔면 제가 {1}%를 가져가고, 그보다 늦으면 {2}%예요."
+kai.consign.sold,"{0}개를 팔아 총 {1}이네요. 제 몫은 {2}%, {3}이에요."
+kai.consign.none_sold,이번 주엔 팔린 게 없어요.
+kai.consign.missing,"가게에 {0}개가 없네요. 정가로는 {1}이니, 제 몫은 {2}예요."
+kai.consign.recalled,안 팔린 {0}개는 제가 가져갈게요.
+kai.consign.owed,전부 합쳐 {0}이에요. 지금 가져갈게요.
+kai.consign.new,"새 물건 {0}개예요. 보증금은 {1}이고, 조건은 같아요."
+kai.consign.debt,카이에게 갚지 못한 {0}이 남았습니다. 다음 정산에 합산됩니다.
+kai.consign.full,공간이 부족해 카이가 위탁품 {0}개만 두고 갔습니다.
 kai.consign.tip,"카이의 위탁품입니다. 판매되면 {0}%를 가져가며, 다음 방문 때 정산합니다."
 phase2.no_room_gift,가게에 자리가 없습니다. {0}이 내일 가져올 겁니다.
 luxury.no_room,가게에 자리가 없습니다. 모로가 들어가지 않은 물건을 가져가고 환불해 드렸습니다.
-ice_maker.phase2.direct,루벤은 돌아오지 않을 거야. 그쪽 사람들이 두 번째 크라이오 결정화기를 가게에 두고 갔어.
-ice_maker.phase2.direct_sender,택배원
 ul_cn.name_lower_levels_citizen,상층 거주자
 ul_cn.name_lower_level_citizen,상층 거주자
 ul_cn.name_lower_levels_worker,정비공
@@ -1811,7 +1667,7 @@ readme.p2.body,"1. 이곳의 집세는 하층 구역의 3배이며 매주 내야
 readme.p4.title,카이 와일드와 밀러 박사
 readme.p4.body,"1. 카이는 상층 구역의 해결사입니다. 부업(장기, 상자, 해군 외주)이나 뒷수습(청소부, 비밀 장부 세탁, 경찰 기부)이 필요하면 전화하세요.\n\n2. 이곳에서는 밀러 박사가 잭슨 박사를 대신합니다. 기계, 에너지 셀, 모듈과 직업 소모품을 판매합니다. 낮에는 가끔 찾아오며, 밤에는 훨씬 큰 판매대가 있는 작업실로 직접 방문할 수 있습니다."
 readme.p5.title,세력과 단골
-readme.p5.body,"이곳에는 공화국, 헬리오스 컨소시엄, 밴더린 가문, 잠입국, 경찰이라는 다섯 세력이 있습니다.\n\n단골은 매주 가게를 찾습니다. 물건을 하나 팔 때마다 해당 세력의 평판이 조금씩 오릅니다(일반 판매로 최대 +60). 한 세력에게 판다고 다른 세력의 평판이 내려가지는 않습니다.\n· 경찰: 아서 경정이 담배와 술을 삽니다.\n· 잠입국: 연락원이 약과 통조림을 삽니다.\n· 공화국: 세무 조사관이 소액의 준수 부담금을 걷습니다.\n· 밴더린: 오스카가 사치품을 삽니다.\n· 헬리오스: 집사가 신선 식품을 삽니다."
+readme.p5.body,"이곳에는 공화국, 헬리오스 컨소시엄, 밴더린 가문, 잠입국, 경찰이라는 다섯 세력이 있습니다.\n\n단골은 매주 가게를 찾습니다. 물건을 하나 팔 때마다 해당 세력의 평판이 조금씩 오릅니다(일반 판매로 최대 +60). 한 세력에게 판다고 다른 세력의 평판이 내려가지는 않습니다.\n· 경찰: 아서 경감이 담배와 술을 삽니다.\n· 잠입국: 연락원이 약과 통조림을 삽니다.\n· 공화국: 세무 조사관이 소액의 준수 부담금을 걷습니다.\n· 밴더린: 오스카가 사치품을 삽니다.\n· 헬리오스: 집사가 신선 식품을 삽니다."
 readme.p6.title,영업이 끝난 뒤
 readme.p6.body,"폐점 후에는 야간 지도를 확인하세요.\n· 밀러의 작업실: 기계, 더 큰 배낭, 기록용 칩과 소모품을 사기 좋은 곳입니다.\n· 재활용장: 고철과 재활용 재료를 뒤져 보세요.\n· 교전 구역: 모든 직업이 1일째부터 갈 수 있습니다! 시신을 우클릭하면 소지품을 뒤질 수 있습니다(수색한 시신은 가져올 수 없습니다). 장기 연구실을 운영한다면 수색하지 않은 시신을 챙겨 올 수도 있습니다.\n\n등 뒤를 조심하세요. 내일도 가게 문을 열어야 합니다."
 readme.p7.title,알아 두면 좋은 팁
@@ -1828,11 +1684,11 @@ scenario.organ.with4,대형 밀수 공간(6×5): 안에 든 밀수품은 검문 
 battle.corpse_carried,{0}구의 시신을 가게로 끌고 돌아옵니다.
 battle.corpse_no_room,가게에 공간이 없습니다. {0}구의 시신을 전장에 두고 옵니다.
 clinic.c_shop,진료소에서 장비도 판매하나요?
-clinic.shop,조금은. 진료소에서 교체한 구형 장비들이지. 작동은 해.
+clinic.shop,조금은 있습니다. 진료소에서 교체한 구형 장비들이죠. 작동은 합니다.
 clinic.c_buy_dissector,"해부기, {0}크레딧입니다."
 clinic.c_buy_cooler,"장기 냉각기, {0}크레딧입니다."
 clinic.c_shop_back,오늘은 됐어요.
-clinic.shop_done,카운터 위에 놓았어.
+clinic.shop_done,카운터 위에 놓았습니다.
 item_ul_smuggler_bay_name,대형 밀수 공간
 item_ul_smuggler_bay_desc,"개조된 밀수 공간으로, 일반형보다 한 칸 더 넓습니다. 안에 든 물건은 검문에 걸리지 않습니다."
 heist_loot_carried,물품 {0}개를 가게로 가져옵니다.
@@ -1878,17 +1734,13 @@ pex.get.eng_crate,공학 보급품 상자
 pex.give.perfume4,뉴로 향수 4개
 pex.get.neural,신경 코어 모듈 1개(상한 적용)
 type_ul_upper_stock,상층 재고
-clinic.trade,"장기를 카운터 위에 놓으세요. 진료소에서 교체한 해부기와 냉각기도 가져왔습니다., 원하신다면 말이죠."
-ice_maker.buy.intro,며칠마다 들를게. 가진 건 뭐든 카운터 위에 올려놓으면 가격을 흥정하지. 순도 검사를 마친 물건은 더 쳐 주겠어.
-ice_maker.buy.1,뭐 좀 있나? 어디 보자고.
-ice_maker.buy.deal,거래 성립.
-ice_maker.buy.bye,며칠 뒤에 보자고.
+clinic.trade,장기를 카운터 위에 놓으세요. 진료소에서 교체한 해부기와 냉각기도 가져왔습니다. 원하시면 구매하실 수 있습니다.
 uc.corporate.name,기업 구매 담당자
 uc.corporate.1,헬리오스 조달부입니다. 장비와 자재를 조달하고 있습니다.
 uc.corporate.2,"품질만 좋다면, 가격은 문제없습니다."
 net_group_studio,밀러 스튜디오
 ul_kai_studio_i_title,스튜디오 투자
-ul_kai_studio_i_desc,"카이가 당신을 대신해 밀러 박사의 스튜디오에 자금을 조금 투자합니다. 쓸 만한 장비를 눈여겨봅니다. 대형 배낭, 고급 모듈 같은 물건이 더 자주 등장합니다."
+ul_kai_studio_i_desc,"카이가 당신을 대신해 밀러 박사의 스튜디오에 자금을 조금 투자합니다. 밀러 박사가 쓸 만한 장비를 눈여겨봅니다. 대형 배낭, 고급 모듈 같은 물건이 더 자주 등장합니다."
 ul_kai_studio_ii_title,스튜디오 투자 II
 ul_kai_studio_ii_desc,추가 투자입니다. 밀러 박사가 당신을 주요 고객으로 대우하며 좋은 장비가 더 자주 등장합니다.
 ul_kai_studio_special_title,특별 재고
@@ -1936,7 +1788,7 @@ pnotes.p4.body,"향수 구매자는 매주 와요.
 
 전부 팔지는 마세요.
 하나는 직접 간직하세요."
-ul_dialog_minor_patrol_3,상층 구역 순찰도 또 하루가 지났네.
+ul_dialog_minor_patrol_3,오늘도 상층 구역을 순찰하는 하루네.
 ul_dialog_minor_patrol_4,여기 사람들은 날 경비견 보듯 해.
 ul_dialog_minor_patrol_6,"어서 날 경사로 진급시켜 줘,"
 ul_dialog_minor_patrol_7,아니면 책상이라도 하나 주든가...
@@ -1952,17 +1804,17 @@ ul_kai_tap_i_desc,"카이가 건물의 급수관을 가게까지 연결해 줍�
 ul_kai_tap_ii_title,정수 급수관
 ul_kai_tap_ii_desc,다단계 여과 장치가 달린 급수관입니다. 고품질 물을 하루 3~5리터 얻습니다.
 ul_kai_spring_tap_title,샘물 급수관
-ul_kai_spring_tap_desc,카이가 창립 가문이 소유한 샘물 급수관을 분기해 줍니다. 하루 2~4리터의 순수한 물을 얻습니다.
+ul_kai_spring_tap_desc,카이가 건국 가문이 소유한 샘물 급수관을 분기해 줍니다. 하루 2~4리터의 순수한 물을 얻습니다.
 tap_faucet_desc,{0}. 오늘 남은 물 약 {1}L. 용기를 들고 클릭해 물을 받으세요.
 tap_empty,오늘치 물을 모두 사용했습니다. 내일 다시 오세요.
 uc.water_resident.name,물을 사러 온 주민
 uc.water_resident.1,건물 정수기가 또 고장 났어요. 관리실에선 다음 주에나 고친대요.
-uc.water_resident.2,깨끗한 물 있나요?
+uc.water_resident.2,병에 든 샘물 있나요? 밀봉된 걸로요.
 uc.water_corp.name,기업 조달 담당자
 uc.water_corp.1,회의실과 임원 전용 층에 물이 필요합니다. 고품질만 받습니다.
 uc.water_corp.2,순도만 맞으면 가격은 문제없습니다. 빈 통은 가져왔으니 바로 부어 주세요.
 pex.give.smuggler,"밀수 공간(5×5, 장기상의 확장된 밀수 공간도 가능) + 블루 블러드 3봉지 + 빨간색 등급 물품 3개(가치 900 이상)"
-pex.give.smuggler_big,대형 밀수품 적재 공간 + 분홍색 주사기 8개 (해당 공간 확장에 사용한 키트 반환)
+pex.give.smuggler_big,대형 또는 소형 밀수 공간 + 블루 블러드 8봉지 (해당 공간 확장에 사용한 키트 반환)
 pex.get.smuggler,"개조 밀수 공간(10x10, 검문 시 수색되지 않음)"
 salon_talk_leave,(지금은 됐어요)
 salon_guest_line3,· {0} ({1}) 평판 {2}{3}
@@ -1977,23 +1829,23 @@ salon_menu_guests,손님들과 어울리기
 salon_menu_jobs,의뢰와 장물 거래
 salon_menu_jobs_n,의뢰와 장물 거래 ({0})
 test_hotkey_appraisal,테스트: 확대경을 추가합니다. 다음 손님이 감정품을 종류별로 하나씩 가져옵니다.
-apguide.header,감정 안내서 · 내부용
+apguide.header,감정위원회 · 내부용
 apguide.p1.title,감정하는 법
-apguide.p1.body,"손님이 물건을 카운터에 올려놓고 가격을 묻습니다.\n\n1. 물건에 마우스를 올리면 상태와 출처가 표시됩니다.\n2. 재료 스캐너로 원본, 인쇄품, 위조품인지 확인합니다.\n3. 확대경(또는 스캐너)으로 감정 창을 열고 가격을 입력한 뒤 제출합니다.\n\n가치 = 기본 가격 × 상태 × 출처 × 재질\n\n감정가가 정확할수록 감정 위원회 평판이 빠르게 오릅니다.\n경매장과 수집가가 매주 가져오는 고급품은 감정을 잘하면 추가 보상을 줍니다."
+apguide.p1.body,"손님이 물건을 카운터에 올려놓고 가격을 묻습니다.\n\n1. 물건에 마우스를 올리면 상태와 출처가 표시됩니다.\n2. 재질 스캐너로 진품, 복제품, 위조품인지 확인합니다.\n3. 확대경(또는 스캐너)으로 감정 창을 열고 가격을 입력한 뒤 제출합니다.\n\n가치 = 기본 가격 × 상태 × 출처 × 재질\n\n감정가가 정확할수록 감정 위원회 평판이 빠르게 오릅니다.\n경매장과 수집가가 매주 가져오는 고급품은 감정을 잘하면 추가 보상을 줍니다."
 apguide.p2.title,감정품 (I)
 apguide.p3.title,감정품 (II)
-apguide.kind.painting,기본 가격 2400\n지구에서 실어 온 그림입니다. 고급품.
-apguide.kind.holo,기본 가격 2000\n원본에는 희미한 라이트필드 잡음이 있지만 인쇄품에는 없습니다. 고급품.
+apguide.kind.painting,기본 가격 2400\n지구에서 실어 온 물감으로 그렸습니다. 고급품.
+apguide.kind.holo,기본 가격 2000\n진품에는 희미한 라이트필드 잡음이 있지만 복제품에는 없습니다. 고급품.
 apguide.kind.vase,기본 가격 1600\n실제로 구운 점토입니다. 정거장에는 가마가 남아 있지 않습니다. 고급품.
 apguide.kind.watch,기본 가격 1200\n태엽을 감아야 합니다. 이곳 사람들은 그걸 운치라고 부르죠.
 apguide.kind.carving,기본 가격 1000\n진짜 나무를 깎아 만들었습니다. 냄새만 맡아도 알 수 있죠.
 apguide.kind.brooch,기본 가격 800\n금이 진짜인지는 스캔해야 알 수 있습니다.
 apguide.p4.title,상태와 출처
-apguide.p4.body,상태 (도움말 참조):\n· 최상: ×100%\n· 양호: ×85%\n· 보통: ×65%\n· 손상: ×40%\n\n출처:\n· 소장 기록 있음: ×120%\n· 기록 없음: 변동 없음\n\n예시: 소장 기록이 있는 최상급 시계 (원본)\n1200 × 100% × 120% = 1440
+apguide.p4.body,상태 (도움말 참조):\n· 최상: ×100%\n· 양호: ×85%\n· 보통: ×65%\n· 손상: ×40%\n\n출처:\n· 소장 기록 있음: ×120%\n· 기록 없음: 변동 없음\n\n예시: 소장 기록이 있는 최상급 시계 (진품)\n1200 × 100% × 120% = 1440
 apguide.p5.title,재질 스캐너
-apguide.p5.body,"스캐너로 물건의 재질을 확인합니다:\n· 원본: ×100%\n· 인쇄품: ×10%\n· 위조품: ×5%\n\n스캔하지 않은 물건에는 ""재질: 미확인""으로 표시됩니다.\n물건을 스캔하면 감정 창도 열립니다."
+apguide.p5.body,"스캐너로 물건의 재질을 확인합니다:\n· 진품: ×100%\n· 복제품: ×10%\n· 위조품: ×5%\n\n스캔하지 않은 물건에는 ""재질: 미확인""으로 표시됩니다.\n물건을 스캔하면 감정 창도 열립니다."
 apguide.p6.title,감정 규칙
-apguide.p6.body,"· 손님은 물건이 원본인 것처럼 가격을 제시합니다.\n· 인쇄품과 위조품은 푼돈 가치밖에 없습니다. 값을 높게 매기면 가짜를 보증하는 셈입니다.\n· 감정가가 너무 높거나 낮으면 손님이 거절하며, 두 번 거절하면 떠납니다.\n· 감정 후 수집가가 물건을 팔기도 합니다. 원본은 보관하거나 경매장에 위탁하세요. 프린터는 모양을 복제할 수 있어도 400년간 쌓인 산화 흔적은 복제할 수 없습니다."
+apguide.p6.body,"· 손님은 물건이 진품인 것처럼 가격을 제시합니다.\n· 복제품과 위조품은 푼돈 가치밖에 없습니다. 값을 높게 매기면 가짜를 보증하는 셈입니다.\n· 감정가가 너무 높거나 낮으면 손님이 거절하며, 두 번 거절하면 떠납니다.\n· 감정 후 수집가가 물건을 팔기도 합니다. 진품은 보관하거나 경매장에 위탁하세요.\n\n프린터는 모양을 복제할 수 있어도 400년간 쌓인 산화 흔적은 복제할 수 없습니다."
 opt_vanilla_decor,상층 게임에서 기본 상점 장식 사용
 opt_vanilla_decor_tip,"켜면 상층 게임에서도 상점의 기본 외관을 유지합니다 (벽, 유리문, 책상 선반과 콘솔을 교체하지 않습니다). 상층 콘텐츠는 그대로 이용할 수 있습니다. 책상 선반의 물건은 카운터 뒤로 옮겨집니다. 저장을 다시 불러오면 유리문과 콘솔이 바뀝니다."
 perk.ul_blacklisted.desc_nosalon,밴더린 가문 평판 -30으로 시작합니다.
@@ -2035,7 +1887,7 @@ item_ul_organ_license_name,장기 판매 허가증
 item_ul_organ_printer_desc,바이오 잉크와 세포 샘플로 장기를 출력합니다. 전력이 있는 밤에만 작동합니다.
 item_ul_organ_printer_flavor,출력물은 작동합니다. 누구나 출력된 장기인 걸 알아볼 수 있습니다.
 item_ul_organ_printer_name,3D 장기 프린터
-item_ul_organ_printer_note_flavor,"잉크/샘플 슬롯에 바이오 잉크와 세포 샘플을 넣고 출력할 장기를 선택하세요. 전력이 있는 밤에 작동합니다. 심장은 잉크 2개와 이틀, 폐나 신장은 잉크 1개와 하룻밤이 필요합니다. 출력할 때마다 세포 샘플도 1개씩 소모합니다. 출력 상태는 무작위입니다(온전 60%, 손상 30%, 파손 10%).\n세포 샘플은 직접 얻어야 합니다. 상하지 않은 자연 장기를 샘플 장기 슬롯에 넣으면 전력이 있는 밤에 샘플을 얻으며 장기는 소모됩니다. 온전한 장기에서는 샘플 8개, 손상된 장기에서는 6개, 파손된 장기에서는 3개를 얻습니다. 슬롯에 장기가 있으면 출력보다 샘플 채취가 우선입니다.\n출력 장기는 자연 장기 가치의 50%입니다. 상하지 않아 냉장고가 필요 없습니다. 판매 허가증이 없으면 중급 밀수품으로 취급되며, 수상한 의사만 방문할 때마다 하나씩 삽니다.\n카이에게 장기 판매 허가증을 사면 합법적으로 판매할 수 있습니다. 장기 은행 담당자가 3일마다 주문서를 가져오며, 기한 내 납품하면 보수 2배와 상층 구역 평판을 받습니다. 사립 병원은 7일마다 온전한 장기 3개를 주문하고 개당 2.5배를 지급합니다. 진열장에 간판을 두면 2일마다 주문이 들어오고, 미용 클리닉 구매자가 폐와 신장을 사러 옵니다.\n[모듈 효과]:\n  효율: 전력 소비량\n  성능: 출력 속도(성능 1%당 하룻밤 더 진행할 확률 +1%)\n  품질: 출력 상태(계수: 0.5)"
+item_ul_organ_printer_note_flavor,"잉크/샘플 슬롯에 바이오 잉크와 세포 샘플을 넣고 출력할 장기를 선택하세요. 전력이 있는 밤에 작동합니다. 심장은 잉크 2개와 이틀, 폐나 신장은 잉크 1개와 하룻밤이 필요합니다. 출력할 때마다 세포 샘플도 1개씩 소모합니다. 출력 상태는 무작위입니다(온전 60%, 손상 30%, 파손 10%).\n세포 샘플은 직접 얻어야 합니다. 상하지 않은 자연 장기를 샘플 장기 슬롯에 넣으면 전력이 있는 밤에 샘플을 얻으며 장기는 소모됩니다. 온전한 장기에서는 샘플 8개, 손상된 장기에서는 6개, 파손된 장기에서는 3개를 얻습니다. 슬롯에 장기가 있으면 출력보다 샘플 채취가 우선입니다.\n출력 장기는 자연 장기 가치의 50%입니다. 상하지 않아 냉장고가 필요 없습니다. 판매 허가증이 없으면 중급 밀수품으로 취급되며, 수상한 의사만 방문할 때마다 하나씩 삽니다.\n카이에게 장기 판매 허가증을 사면 합법적으로 판매할 수 있습니다. 장기 은행 담당자가 3일마다 주문서를 가져오며, 기한 내 납품하면 보수 2배와 상층 구역 평판을 받습니다. 사립 병원은 7일마다 온전한 장기 3개를 주문하고 개당 2.5배를 지급합니다. 진열장에 간판을 두면 2일마다 주문이 들어오고, 미용 클리닉 구매자가 폐와 신장을 사러 옵니다.\n[모듈 효과]:\n  효율: 전력 소비량\n  성능: 출력 속도(심장은 성능 1%당 하룻밤 더 진행할 확률 +1%; 폐와 신장은 잉크와 샘플이 충분하면 같은 밤에 1개를 더 출력할 확률이 성능 1%당 +1%)\n  품질: 출력 상태(계수: 0.5)"
 item_ul_organ_printer_note_name,프린터 설명서
 item_ul_printed_heart_desc,"3D로 출력한 심장입니다. 자연 장기 가치의 50%이며, 상하지 않아 냉장고가 필요 없습니다."
 item_ul_printed_heart_flavor,조금 창백하지만 뛰고 있습니다.
@@ -2046,10 +1898,10 @@ item_ul_printed_kidney_name,출력 신장
 item_ul_printed_lung_desc,"3D로 출력한 폐입니다. 자연 장기 가치의 50%이며, 상하지 않아 냉장고가 필요 없습니다."
 item_ul_printed_lung_flavor,실제 폐보다 가볍습니다.
 item_ul_printed_lung_name,출력 폐
-item_ul_sign_organ_desc,네온사인입니다. 진열장에 놓으면 장기 은행 담당자가 더 자주 방문하고 미용 진료소 구매자가 출력 폐와 신장을 사러 옵니다.
+item_ul_sign_organ_desc,네온사인입니다. 진열장에 놓으면 장기 은행 담당자가 더 자주 방문하고 미용 진료소 구매자가 합법 출력 장기를 사러 옵니다.
 item_ul_sign_organ_name,장기 은행 네온사인
 obank.1,간판을 봤어요.
-obank.2,규정에 맞는 출력 폐나 신장이 있나요? 심장은 필요 없습니다.
+obank.2,"규정에 맞는 출력 장기가 있나요? 심장, 폐, 신장 모두 삽니다."
 obank.name,미용 진료소 구매자
 ocoord.ask,주문한 {0} 가져오셨나요? 이건 {1}크레딧을 드립니다.
 ocoord.bye,다음에 또 봐요.
@@ -2061,17 +1913,17 @@ ogguide.header,해부 필수 안내서
 ogguide.item_desc,장기 거래상을 위한 입문 안내서입니다. 클릭해 읽으세요.
 ogguide.item_name,해부 필수 안내서
 ogguide.k.cooler,밖에 둔 장기는 날마다 상태가 나빠져 4일째에 상합니다. 냉장고 안에서는 신선하게 보관됩니다.
-"ogguide.k.corpse","밤에 전장을 수색하세요. 교전이 격렬할수록 시신이 많고 신선합니다. 조용한 밤에는 오래된 시신이 주로 남습니다. 수색 중 다칠 수 있으니 치료하고 계속하세요. 가져갈 시신은 배낭이 아닌 주머니에 넣으세요. 하룻밤에 최대 두 구까지 가져갈 수 있으며, 한 구마다 공화국, 경찰, 잠입국 중 무작위로 한 곳의 평판이 0.5 하락합니다."
+ogguide.k.corpse,"밤에 교전 구역을 수색하세요. 교전이 격렬한 밤에는 시신이 더 많고 신선합니다. 조용한 밤에는 오래된 시신이 주로 남습니다. 수색 중 다칠 수 있지만 치료하면 계속할 수 있습니다. 가져갈 시신은 배낭이 아닌 주머니에 넣으세요. 하룻밤에 최대 두 구까지 가져갈 수 있습니다. 순찰대에 들키지 않으면 평판이 떨어지지 않습니다. 발각되면 범죄가 기록되고 평판이 떨어지며, 이후 이틀 밤 동안 경계가 강화됩니다."
 ogguide.k.dissector,시신을 넣으면 전력이 있는 밤에 작동합니다. 시신 한 구에서 보통 장기 한두 개를 얻으며 운이 좋으면 서너 개까지 나옵니다. 신선한 시신일수록 장기 상태가 좋습니다. 시신은 오래 보관되지 않습니다.
 ogguide.k.heart,가장 값비싼 장기입니다. 모든 구매자가 원합니다. 온전한 장기는 정가에 팔리고 손상된 장기는 절반값이며 파손된 장기는 거의 가치가 없습니다.
 ogguide.k.ink,"바이오 잉크도 밀러 박사에게서 삽니다. 심장에는 2개, 폐나 신장에는 1개가 필요합니다."
 ogguide.k.kidney,가장 쉽게 팔 수 있는 장기입니다. 누구나 하나씩 원합니다.
-ogguide.k.license,"카이에게 1,400 크레딧을 주고 사세요. 허가증이 없으면 출력 장기는 중급 밀수품이며, 수상한 의사만 한 번에 하나씩 삽니다."
-ogguide.k.lung,중간 가격대 장기입니다. 미용 진료소에서도 폐를 삽니다 (백색 경로 참고).
-ogguide.k.order,허가증을 받으면 장기 은행 담당자가 3일마다 주문을 가져옵니다. 제때 납품하면 두 배의 보수와 상층 구역 평판을 받습니다. 사립 병원은 7일마다 온전한 장기 3개를 대량 주문합니다.
+ogguide.k.license,"카이에게 1,400 크레딧을 주고 사세요. 허가증이 없으면 출력 장기는 중급 밀수품입니다. 수상한 의사와 암시장 손님 모두 사지만, 범죄로 기록됩니다."
+ogguide.k.lung,중간 가격대 장기입니다. 미용 진료소에서도 폐를 삽니다 (합법 경로 참고).
+ogguide.k.order,"허가증을 받으면 출력 장기는 합법 의료품이 되어 일반 의료품 구매자도 받습니다. 장기 은행 담당자는 3일마다 주문을 가져오며, 제때 납품하면 두 배의 보수와 상층 구역·경찰 평판을 얻습니다. 사립 병원은 7일마다 온전한 장기 3개를 대량 주문하며, 납품하면 공화국·경찰 평판도 오릅니다."
 ogguide.k.printer,"밀러 박사에게서 삽니다. 잉크와 샘플을 넣고 출력할 장기를 선택하면 전력이 있는 밤에 작동합니다. 심장은 이틀, 폐나 신장은 하루가 걸립니다."
 ogguide.k.sample,"샘플은 직접 채취해야 합니다. 자연 장기를 프린터의 샘플 슬롯에 넣으세요. 전력이 있는 밤 한 번이면 장기가 소모됩니다. 온전한 장기는 샘플 8개, 손상된 장기는 6개, 파손된 장기는 3개를 줍니다. 출력할 때마다 샘플 1개를 사용합니다."
-ogguide.k.sign,허가증과 함께 받습니다. 진열장에 놓으면 주문이 이틀마다 들어오고 미용 진료소에서 폐와 신장을 사러 옵니다.
+ogguide.k.sign,"허가증과 함께 받습니다. 진열장에 놓으면 주문이 이틀마다 들어오고 미용 진료소에서 합법 출력 장기를 전부 사러 옵니다(심장, 폐, 신장)."
 ogguide.n.heart,심장
 ogguide.n.kidney,신장 (좌우)
 ogguide.n.lung,폐 (좌우)
@@ -2080,7 +1932,7 @@ ogguide.p1.body,상층 구역에는 출력 장기가 많습니다. 싸고 합법
 ogguide.p1.title,시작하기 전에
 ogguide.p2.title,암시장 경로: 공급
 ogguide.p3.title,자연 장기
-ogguide.p4.body,자연 장기는 위험도가 높은 밀수품입니다. 다음 구매자에게 판매하세요:\n\n- 진료소의 쏜: 일주일마다 방문하며 예산이 가장 넉넉합니다.\n- 수상한 의사: 검은 램프를 진열장에 놓고 두 번 클릭해 부르세요 (붉게 빛납니다). 다음 날 올 수도 있습니다. 장기 가치의 85%만 지불합니다.\n- 혁명군 야전 의무병: 8일째부터 가끔 방문합니다.\n- 부유한 환자: 15일째부터 가끔 방문하며 50%를 더 지불합니다.\n- 암시장 고객도 살 수 있지만 가격은 그저 그렇습니다.\n\n이들에게 판매하면 범죄 수치가 오릅니다. 밤에 카이의 해결사를 고용해 흔적을 지우세요. 그렇지 않으면 경찰이 찾아옵니다.
+ogguide.p4.body,"자연 장기(심장, 좌우 폐와 신장, 희귀한 척추와 뇌신경)는 위험도가 높은 밀수품입니다. 다음 구매자에게 판매하세요:\n\n- 진료소의 쏜: 5일마다 방문하며 예산이 가장 넉넉합니다.\n- 수상한 의사: 검은 램프를 진열장에 놓고 두 번 클릭해 해당 의사로 전환하세요(붉게 빛납니다). 다음 날 올 수도 있습니다. 장기 가치의 85%만 지불합니다.\n- 혁명군 야전 의무병: 8일째부터 가끔 방문합니다.\n- 부유한 환자: 15일째부터 가끔 방문하며 50%를 더 지불합니다.\n- 간호사 노바: 10일째부터 가끔 병원 “폐기물”을 가져와 전량 30% 할인해 판매합니다.\n- 암시장 고객도 사지만 가격은 그저 그렇습니다.\n\n이들에게 판매하면 범죄 수치가 오릅니다. 밤에 카이의 해결사를 고용해 흔적을 지우세요. 그렇지 않으면 경찰이 찾아옵니다."
 ogguide.p4.title,암시장 경로: 구매자
 ogguide.p5.title,합법 경로: 출력
 ogguide.p6.title,합법 경로: 구매자
@@ -2100,15 +1952,15 @@ phosp.intro.2,대량 주문이며 온전한 장기만 받습니다. 주문서를
 phosp.name,사립 병원 구매자
 phosp.new,"사립 병원 주문: {0}, 다음 주 수령, 총 {1}크레딧."
 phosp.part,{0} {1}/{2}
-phosp.sep, /
-phosp.slip_desc,사립 병원이 다음에 방문할 때 납품하세요: {0}. 온전한 장기만 받습니다. 주문 전체를 납품하면 {1}크레딧과 상층 구역 평판 +{2}를 받습니다.
+phosp.sep, / 
+phosp.slip_desc,"사립 병원이 다음에 방문할 때 납품하세요: {0}. 온전한 장기만 받습니다. 물품 1개를 납품할 때마다 공화국 평판 +1을 받습니다. 주문 전체를 납품하면 {1} 크레딧과 상층 구역 평판 +{2}, 추가로 경찰 평판 +2와 공화국 평판 +1을 받습니다."
 phosp.slip_done,사립 병원 주문 (무효)
 phosp.slip_name,사립 병원 주문
 porder.delivered,"주문 납품 완료: 추가 크레딧 {0}, 상층 구역 평판 +{1}."
 porder.missed,주문을 놓쳤습니다. 다음 주문의 보수가 20% 감소합니다.
 porder.new,"새 주문: {0}, 담당자가 다음에 방문할 때까지 납품하세요. 보수는 {1}크레딧입니다."
 porder.skipped,주문을 두 번 연속 놓쳐 장기 은행이 이번 주문을 건너뜁니다.
-porder.slip_desc,담당자가 다음에 방문할 때 납품하세요. 제때 납품하면 {0}크레딧과 상층 구역 평판 +1을 받습니다.
+porder.slip_desc,"담당자가 다음에 방문할 때 납품하세요. 제때 납품하면 {0}크레딧과 상층 구역 평판 +1, 경찰 평판 +1을 받습니다."
 porder.slip_done,장기 은행 주문 (무효)
 porder.slip_name,장기 은행 주문: {0}
 porder.want_any,{0} 1개 (손상품도 가능)
@@ -2118,9 +1970,9 @@ printer_label_mode,출력
 printer_label_organ,샘플 장기
 printer_log_done,3D 장기 프린터가 {0} 출력을 완료했습니다.
 printer_log_extract,3D 장기 프린터가 세포 샘플 {0}개를 채취했습니다.
-printer_mode_heart,"심장 (잉크 2 + 샘플 1, 2일)"
-printer_mode_kidney,"신장 (잉크 1 + 샘플 1, 1일)"
-printer_mode_lung,"폐 (잉크 1 + 샘플 1, 1일)"
+printer_mode_heart,"심장 (잉크 {0} + 샘플 {1}, {2}박)"
+printer_mode_kidney,"신장 (잉크 1 + 샘플 1, 하룻밤)"
+printer_mode_lung,"폐 (잉크 1 + 샘플 1, 하룻밤)"
 printer_status_need,잉크 {0}/{1}
 printer_status_organ,샘플 채취 중
 printer_status_sample,샘플 {0}/{1}
@@ -2132,7 +1984,7 @@ richpat.2,온전한 것만 받습니다. 손상된 건 안 돼요. 돈은 문제
 richpat.name,부유한 환자
 richpat.premium,부유한 환자 할증
 test_hotkey_update,상자 테스트: 격실 4개와 범용 키카드 4장을 지급했습니다.
-ul_kai_organ_license_desc,카이가 서류를 처리합니다. 출력 장기는 밀수품이 아닌 합법 상품이 되고 밀러 박사는 3D 장기 프린터를 판매하기 시작합니다. 장기 은행 담당자가 주문하러 찾아옵니다. 제때 납품하면 두 배의 보수와 상층 구역 평판을 받습니다. 사립 병원은 7일마다 대량으로 주문합니다. 장기 판매 허가증과 장기 은행 네온사인도 받습니다. 네온사인을 진열장에 놓으면 주문이 더 자주 들어오고 미용 진료소 구매자가 폐와 신장을 사러 옵니다.
+ul_kai_organ_license_desc,"카이가 규제 관련 서류를 처리합니다. 출력 장기는 합법 상품이 되어 일반 의료품 구매자도 사 갑니다. 장기 은행 담당자는 두 배의 보수를 주는 주문을 맡기며, 제때 납품하면 상층 구역과 경찰 평판도 받습니다. 사립 병원은 7일마다 대량으로 주문하며, 납품하면 공화국과 경찰 평판을 받습니다. 장기 판매 허가증과 장기 은행 네온사인도 받습니다. 네온사인을 진열장에 놓으면 주문이 더 자주 들어오고 미용 진료소 구매자가 규정에 맞는 출력 장기를 사러 옵니다."
 ul_kai_organ_license_title,장기 판매 허가증
 diff_restored,저장 데이터에서 상층 구역 난이도가 사라져 복원했습니다.
 diff_restored_guess,저장 데이터에서 상층 구역 난이도가 사라졌습니다. 원래 단계는 알 수 없어 보통으로 복원했습니다.
@@ -2168,19 +2020,19 @@ regulars.name.11,저우 박사
 regulars.name.12,탕 양
 regulars.name.13,쉬 씨
 regulars.name.14,청 노인
-regulars.name.15,지 양
-kai.consign.intro.4,이 물건들은 몇 사람 손을 거쳤어. 가끔 봉인이 뜯긴 것도 있어. 팔기 전에 포장을 확인해.
-kai.consign.change,참고해. 거래 조건이 바뀌었어.
-kai.consign.new_pending,새 물건 {0}개야. 조건은 같아. 보증금부터 내.
-kai.consign.new_short,가진 현금으로 {0}개분 보증금 {1}까지 낼 수 있네. 나머지 {2}개는 내가 맡아 둘게.
-kai.consign.new_none,보증금 낼 돈이 부족하군. 이번 물량은 내가 가져갈게. 다음 주에 보자.
-kai.consign.new_full,가게에 자리가 없네. 이번 물량은 내가 가져갈게.
-kai.consign.sold2,"{0}개 팔렸고 총액은 {1}이야. {2}개는 3일 안에 {3}%로, 나머지는 {4}%로 팔렸어. 내 몫은 {5}야."
-kai.consign.waived,{0}개에 불만이 들어왔어. 봉인이 뜯긴 물건들이야. 그 물건들은 내 몫을 받지 않을게. 내 책임이야.
-kai.consign.deposit,보증금 {0}을 냈네. 정산할 때 차감할게.
-kai.consign.refund,보증금이 내 몫보다 많네. 여기 {0}을 돌려줄게.
+regulars.name.15,지 씨
+kai.consign.intro.4,이 물건들은 몇 사람 손을 거쳤어요. 가끔 봉인이 뜯긴 것도 있어요. 팔기 전에 포장을 확인하세요.
+kai.consign.change,말씀드릴 게 있어요. 거래 조건이 바뀌었어요.
+kai.consign.new_pending,새 물건 {0}개예요. 조건은 같아요. 보증금부터 내 주세요.
+kai.consign.new_short,가진 현금으로 {0}개분 보증금 {1}까지 낼 수 있겠네요. 나머지 {2}개는 제가 맡아 둘게요.
+kai.consign.new_none,보증금을 낼 돈이 부족하시네요. 이번 물량은 제가 가져갈게요. 다음 주에 봐요.
+kai.consign.new_full,가게에 자리가 없네요. 이번 물량은 제가 가져갈게요.
+kai.consign.sold2,"{0}개 팔렸고 총액은 {1}이에요. 3일 안에 판 {2}개는 {3}%, 나머지는 {4}%가 제 몫이에요. 합해서 {5}을(를) 받을게요."
+kai.consign.waived,{0}개에 불만이 들어왔어요. 봉인 문제예요. 그 물건들은 제 몫을 받지 않을게요. 제 책임이에요.
+kai.consign.deposit,보증금으로 {0}을 내셨죠. 거기서 차감할게요.
+kai.consign.refund,보증금이 제 몫보다 많네요. 여기 {0}을 돌려드릴게요.
 kai.consign.refund_notify,카이가 보증금 {0}을 돌려줬습니다.
-kai.consign.even,정산 끝났어.
+kai.consign.even,정산 끝났어요.
 kai.consign.dubious_flavor,포장 봉인이 뜯긴 흔적이 있습니다.
 kai.consign.complaint,손님이 {0}의 봉인이 뜯긴 걸 알아채고 불만을 제기했습니다. 상층 구역 평판 -{1}.
 kai.consign.tip2,"카이 위탁품. 보증금 {0}. {2}일째까지 팔면 {1}%, 그 이후에는 {3}%를 가져갑니다. 다음 방문 때 정산합니다."
@@ -2262,7 +2114,7 @@ regulars.gift,{0}님이 감사의 선물을 두고 갔습니다: {1}.
 regulars.reserve_new,{0}을 구해 주세요. 다음에 와서 가져갈게요. 두 배로 드리죠.
 regulars.reserve_ask,예약한 {0} 들어왔나요?
 regulars.reserve_missed,{0}님이 예약한 {1}이 없었습니다. 호감도 -1.
-regulars.story.0.3,원 씨는 딸의 결혼식 비용을 모으고 있습니다. 여기서는 겉치레에 돈이 더 든다고 하네요.
+regulars.story.0.3,원 씨는 딸의 결혼식 비용을 모으고 있습니다. 여기서는 체면에 돈보다 더 큰 대가가 든다고 하네요.
 regulars.story.0.5,다음 달에 딸이 결혼합니다. 결혼식에 쓸 물건 몇 가지를 여기서 샀다고 하네요.
 regulars.story.1.3,"루 씨는 기업 감사 담당자로, 하루 종일 남의 장부를 들여다봅니다. 이곳 장부는 맞아떨어져서 찾아온다고 하네요."
 regulars.story.1.5,루 씨가 승진했습니다. 회사에서 물건을 살 때 당신 가게를 언급하겠다고 합니다.
@@ -2292,11 +2144,11 @@ regulars.story.13.3,"쉬 씨는 오래된 명문가의 먼 친척입니다. “�
 regulars.story.13.5,가족 모임에서 누군가 어디서 물건을 샀냐고 묻자 당신 가게를 알려줬다고 합니다.
 regulars.story.14.3,"청 노인은 매주 찾아옵니다. 물건은 조금만 사고, 주로 이야기 상대를 원합니다."
 regulars.story.14.5,손자가 찾아올 예정입니다. 제대로 된 선물을 고르고 싶다고 합니다.
-regulars.story.15.3,"지 양은 평의회 직원입니다. 말수가 적고, 하는 일이 “지루하다”고만 합니다."
+regulars.story.15.3,"지 씨는 평의회 직원입니다. 입이 무거워서, 하는 일이 “지루하다”고만 합니다."
 regulars.story.15.5,평의회가 몇몇 가게를 감사할 예정이라고 합니다. 당신 가게는 명단에 없다고 하네요.
 ncguide.reissued,가게에 상점 운영 안내서가 놓여 있습니다. 초보 점주를 위한 입문 안내서입니다.
 "ul_kai_organ_route_title","기계와 해부 노트"
-"ul_kai_organ_route_desc","교전 구역에는 누구나 갈 수 있지만, 기계가 없으면 시신은 쓸모가 없습니다. 카이가 기계 두 대(해부기와 장기 냉각기), 사혈 도구, 『해부 필수 안내서』를 보내 주고, 매주 장기를 사러 오는 병원의 쏜을 소개합니다(쏜의 명함과 전화번호는 별도 판매). 장기상은 이 경로로 시작합니다."
+ul_kai_organ_route_desc,"교전 구역에는 누구나 갈 수 있지만, 기계가 없으면 시신은 쓸모가 없습니다. 카이가 기계 두 대(해부기와 장기 냉각기), 채혈 키트, 『해부 필수 안내서』를 보내 주고, 5일마다 장기를 사러 오는 진료소의 쏜을 소개합니다(쏜의 명함과 전화번호는 별도 판매). 장기상은 이 경로로 시작합니다."
 net_group_organ,장기 거래
 ul_kai_crate_route_title,밀봉 상자 개봉 경로
 ul_kai_crate_route_desc,"카이가 상자와 해독 네트워크를 모두 열어 줍니다. 키카드 기록기를 지급하고, 밀수업자의 정기 방문과 전화 예약, 암시장 장물상 전화, 주간 군수품 상인과 가게 매입 후 대량 물품 거래를 해금합니다. 밀러 박사도 기록기, 공 키카드와 칩을 판매합니다."
@@ -2306,11 +2158,11 @@ regulars.wish_feature,단골의 희망 물품
 regulars.reserve_feature,단골의 예약품
 ul_kai_police_donation_title,경찰서 기부
 ul_kai_police_donation_desc,카이가 당신 가게 이름으로 경찰 유가족 기금에 기부하고 당직실에 질 좋은 식품 상자 몇 개를 보냅니다. 경찰 평판 +{0}. {1}일 후 다시 기부할 수 있습니다.
-perk.ul_aug_surge.name,증강체 급증
-perk.ul_aug_surge.desc,샷건을 가지고 시작합니다. 첫 주부터 증강체가 손님 사이에 섞여 들어오며 위기는 끝나지 않습니다. 너무 많이 놓치면 게임 오버입니다. 증강체를 처치하면 현상금(+25%)과 경찰 평판을 얻습니다.
-kai.consign.paused,위탁 판매는 잠시 보류할게요. 물건 이야기는 나중에 하죠. 다른 도움이 필요하면 전화해요.
+perk.ul_aug_surge.name,오그 급증
+perk.ul_aug_surge.desc,산탄총을 가지고 시작합니다. 첫 주부터 오그가 손님 사이에 섞여 들어오며 위기는 끝나지 않습니다. 너무 많이 놓치면 게임 오버입니다. 오그를 처치하면 현상금(+25%)과 경찰 평판을 얻습니다.
+kai.consign.paused,위탁 판매는 잠시 보류할게요. 물건 이야기는 나중에 해요. 다른 도움이 필요하면 전화하세요.
 balance_k3_notice,"상층 구역 가격이 조정되었습니다. 상점 구매 비용은 이제 {0}이며, 고객은 약간 더 많은 돈을 가지고 다니고 장기 판매 가격은 낮아졌습니다."
-item_ul_cigar_box_name,Luvister 시가 (상자)
+item_ul_cigar_box_name,루비스터 시가 (상자)
 item_ul_cigar_box_flavor,손짓 한 번에 누리는 사치. 손으로 말아 만든 진짜 잎 시가 열 개가 든 보관함입니다. 이곳에서는 모든 거래가 한 개 권하는 데서 시작됩니다.
 item_ul_beeswax_candle_name,향초
 item_ul_beeswax_candle_flavor,불을 붙이면 방에 꽃향기가 퍼집니다. 진짜 밀랍이라 천천히 타고 그을음도 없습니다. 공기 할당량에는 여전히 포함됩니다. 아무도 신경 쓰지 않죠.
@@ -2349,13 +2201,13 @@ item_ul_rejection_suppressant_flavor,이식 포트에 딸깍 끼우는 카트리
 item_ul_suture_kit_name,자동 봉합 응급 키트
 item_ul_suture_kit_flavor,출혈을 멈추고 통증을 없애 상처를 봉합합니다. 이곳 사람들은 병원에서 줄 서길 원치 않죠.
 item_ul_pain_patch_name,비중독성 진통 패치
-item_ul_pain_patch_flavor,중독성 없이 통증을 없앱니다. 아래층에서는 Fanta 알약밖에 살 수 없습니다.
+item_ul_pain_patch_flavor,중독성 없이 통증을 없앱니다. 아래층에서는 판타 알약밖에 살 수 없습니다.
 item_ul_hemostatic_gel_name,흉터 없는 지혈 젤
 item_ul_hemostatic_gel_flavor,10초면 출혈이 멎고 흉터도 남지 않습니다. 이곳 사람들은 흉터를 원치 않죠.
 item_ul_antibiotic_ampoule_name,정품 항생제
-item_ul_antibiotic_ampoule_flavor,진짜 항생제 한 번 주사분입니다. 아래층에서는 가짜도 많은 모조 Phagimycin을 먹습니다.
+item_ul_antibiotic_ampoule_flavor,진짜 항생제 한 번 주사분입니다. 아래층에서는 가짜도 많은 모조 파지마이신을 먹습니다.
 item_ul_antidote_injector_name,광범위 해독 주사기
-item_ul_antidote_injector_flavor,바늘 없는 하이포스프레이입니다. 파티에서 아이스를 너무 많이 했나요? 한 번 맞으면 괜찮아집니다. 아래층에는 Naloxone뿐입니다.
+item_ul_antidote_injector_flavor,바늘 없는 하이포스프레이입니다. 파티에서 아이스를 너무 많이 했나요? 한 번 맞으면 괜찮아집니다. 아래층에는 날록손뿐입니다.
 item_ul_allergy_pen_name,알레르기 응급 주사기
 item_ul_allergy_pen_flavor,한 번 누르세요. 진짜 땅콩과 꽃가루에 알레르기 있을 여유가 있는 건 이곳 사람들뿐입니다.
 item_ul_disinfect_wipes_name,의료용 살균 티슈
@@ -2386,18 +2238,18 @@ ngoods.melted,녹음
 ngoods.melted_log,Haadasgen {0}통을 냉동 칸 밖에 두어 녹았습니다. 현재 가치는 90%입니다.
 ngoods.sentinel_done,카트리지가 포트에 딸깍 끼워집니다. 떨림이 멈춥니다.
 item_ul_haadasgen_desc,냉장고의 냉동 칸에 보관하면 판매가가 조금 올라갑니다. 밤새 밖에 두면 녹아 가치가 90%로 떨어집니다.
-item_ul_hemostatic_gel_desc,불안정한 상처에 사용하면 출혈을 멈추고 상처 단계를 한 단계 낮춥니다.
+item_ul_hemostatic_gel_desc,불안정한 상처에 사용하면 출혈을 멈추고 상처 단계를 두 단계 낮춥니다. 일회용입니다.
 item_ul_suture_kit_desc,불안정한 상처에 사용하면 출혈을 멈추고 상처 단계를 두 단계 낮춥니다. 2회 사용 가능.
 item_ul_gauze_dressing_desc,불안정한 상처에 사용하면 출혈을 멈추고 상처 단계를 한 단계 낮춥니다. 상자당 3회 사용 가능.
 item_ul_disinfect_wipes_desc,불안정한 상처에 사용하면 상처를 안정시킵니다. 상자당 5회 사용 가능.
 item_ul_pain_patch_desc,불안정한 상처에 사용하면 중독 없이 상처를 안정시킵니다. 상자당 5회 사용 가능.
-item_ul_allergy_pen_desc,불안정한 상처에 사용하면 출혈을 멈추고 상처 단계를 한 단계 낮춥니다.
-item_ul_antidote_injector_desc,마약 금단 증상을 완화합니다. 기본 게임의 Nomore보다 효과가 두 배 오래갑니다.
-item_ul_rejection_suppressant_desc,센티널 붕괴 증후군 전용입니다. 정품 Immunivax 주사와 같은 효과를 냅니다.
+item_ul_allergy_pen_desc,부상 직후에 사용하세요. 한 번 주사하면 바로 탐색을 계속할 수 있습니다. 상처를 안정시키거나 부상 정도를 낮추지는 않습니다.
+item_ul_antidote_injector_desc,마약 금단 증상을 완화합니다. 기본 게임의 노모어보다 효과가 두 배 오래갑니다.
+item_ul_rejection_suppressant_desc,센티널 붕괴 증후군 전용입니다. 정품 이뮤니백스 주사와 같은 효과를 냅니다.
 uc.deli.name,델리 배달원
 uc.deli.1,산책로 아래 델리에서 왔습니다. 오늘 주문하신 물건입니다.
-uc.deli.2,오늘 아침에 전부 만들었어요. 진짜 채소와 진짜 고기입니다.
-uc.deli.3,"아이스크림은 냉동고에, 샐러드와 케이크는 냉장고에 넣으세요. 여기 두면 상합니다."
+uc.deli.2,델리 음식은 오늘 아침에 만들었어요. 진짜 채소와 진짜 고기로요. 나머지는 어차피 오는 길이라 가게에서 함께 가져온 식료품이에요.
+uc.deli.3,델리 음식은 냉장고에 넣으세요. 아이스크림이 있다면 냉동고에 넣으시고요. 여기 두면 상합니다.
 act1.name.republic,공화국 관리
 act1.name.weight,웨이트
 act1.name.dex,덱스 경관
@@ -2410,8 +2262,8 @@ act1.rep1.1,안녕하세요. 공화국의 관련 부서에서 나왔습니다. �
 act1.rep1.2,그렇다고 아직 합법 신분이라는 뜻은 아닙니다.
 act1.rep1.3,새 지침을 전하러 왔습니다.
 act1.rep1.4,문제없이 60일 거주하면 상층 구역 영구 거주 허가증을 살 권리가 생깁니다.
-act1.rep1.5,세금 목록입니다. 행운을 빕니다.
-act1.w1.1,두 블록을 돌아도 팔 배터리가 하나도 없네.
+act1.rep1.5,행운을 빕니다.
+act1.w1.1,두 블록을 돌아도 배터리 하나를 살 수가 없네.
 act1.w1.2,정전 때문에 다들 죽을 지경이야.
 act1.w1.3,가게가 왜 비어 있지?
 act1.w1.p1,긴 이야기야.
@@ -2419,7 +2271,7 @@ act1.w1.p2,복권에서 백만을 땄는데… 공화국이 돈을 가져갔어.
 act1.w1.4,운 좋은 사람이네!
 act1.w1.5,운 나쁜 사람이기도 하고.
 act1.w1.6,"뭐, 괜찮아. 돕게 돼서 기뻐."
-act1.w1.7,나는 마음씨 좋은 「정직한 화살」이니까.
+act1.w1.7,나는 마음씨 좋은 「의인」이니까.
 act1.w1.p3,어릴 때 네 이야기를 들었어.
 act1.w1.p4,어른들이 널 하층 구역의 「전설」이라고 불렀지.
 act1.w1.8,내 가게는 몇 블록 떨어져 있어. 그쪽이 더 바쁘지.
@@ -2428,7 +2280,7 @@ act1.w1.10,내일 인기 있는 위탁품을 가져올게.
 act1.w1.11,오늘은 푹 쉬어.
 act1.w1.12,"잘 있어, 새 가게 주인."
 act1.w2.1,물건 가져왔어. 상층 구역 사람들이 좋아하는 것들이야.
-act1.w2.p1,팔린 물건은 어떻게 나눌까요?
+act1.w2.p1,판매 수익은 어떻게 나누나요?
 act1.w2.2,"나는 60, 자네는 40."
 act1.w2.3,일주일 뒤에 돈 받으러 올게.
 act1.w2.4,행운을 빌어.
@@ -2436,9 +2288,9 @@ act1.dex1.1,*무전 잡음*
 act1.dex1.2,"안녕하세요, 사장님. 덱스입니다. 이 구역은 제 담당이죠."
 act1.dex1.3,오늘 순찰 중입니다.
 act1.dex1.4,표준 절차에 따라…
-act1.dex1.5,여러분의 신변 안전을 보장하겠습니다.
+act1.dex1.5,사장님의 신변 안전을 보장하겠습니다.
 act1.dex1.6,밀수품이 있다면 서둘러 치우십시오.
-act1.oscar.1,오랜만이야! 새 가게지?
+act1.oscar.1,친구! 새로 연 가게지?
 act1.oscar.2,"오스카 밴더린이야. 그래, 그 밴더린 말이야."
 act1.oscar.3,가문에서 「재정 관리」를 시작했어.
 act1.oscar.4,할아버지가 집안 물건 목록을 만들기 시작했지.
@@ -2451,9 +2303,9 @@ act1.oscar.c_no,안 돼.
 act1.oscar.no,젠장.
 act1.bruce1.1,"사장님, 물건 살래요?"
 act1.bruce1.2,상층 구역 재활용 센터에서 일해요.
-act1.bruce1.3,"유통기한 임박 식품, 퇴역 장비, 주인 없는 물건 같은 거죠."
+act1.bruce1.3,"유통기한 임박 고급 식품, 퇴역 장비, 주인 없는 물건 같은 거죠."
 act1.bruce1.4,이런 건 값이 꽤 나가요.
-act1.bruce1.5,가격을 부르면 다시 올게요.
+act1.bruce1.5,먼저 한번 보세요.
 act1.bruce.r.1,"사장님, 또 저예요. 브루스요."
 act1.bruce.r.2,오늘 센터에서 꽤 건졌어요. 한번 보세요.
 act1.landlord.1,새로 온 사람이 자네인가?
@@ -2467,7 +2319,7 @@ act1.landlord.no,안 돼.
 act1.landlord.c_ok,알겠습니다.
 act1.landlord.bye,흥.
 act1.w3.1,임대료 얘기 들었어.
-act1.w3.2,첫 주는 웨이트가 대신 내 줄게.
+act1.w3.2,첫 주 임대료는 ‘의인’이 대신 내 줄게.
 act1.w3.3,건물주가 내게 진 빚이 좀 있거든.
 act1.w3.4,"이런 게 친절이라는 거야, 꼬마야."
 act1.w3.5,창고에 너무 오래 쌓여 있던 물건을 또 가져왔어.
@@ -2496,7 +2348,7 @@ act1.vb.give,감사합니다. 주인어른께서 기억하실 겁니다.
 act1.vb.c_deny,[상자를 언급하지 않는다] 못 봤습니다.
 act1.vb.deny,그렇군요… 귀찮게 해 드려 죄송합니다.
 act1.kai.1,안녕하세요. 상층 구역에 오신 걸 환영합니다.
-act1.kai.2,"카이 와일드입니다. 네, 하층 구역 조 와일드의 사촌이죠."
+act1.kai.2,"카이 와일드입니다. 네, 하층 구역 조 와일드의 형제죠."
 act1.kai.3,정확히는 조의 사촌이죠.
 act1.kai.4,상층 구역은 깨끗해 보여요. 여기 도둑들은 안목이 더 좋을 뿐이죠.
 act1.kai.5,귀중품 하나를 잃으면 작은 가게는 버티지 못할 수도 있어요.
@@ -2535,7 +2387,7 @@ act1.dex2.9,조심하십시오.
 act1.old2.1,"젊은 사장, 먹을 것 좀 있나?"
 act1.old2.2,요즘 이곳 단속이 심해져 재활용 센터에서도 먹을 걸 못 찾겠어.
 act1.old2.3,아무거나 좋네. 배를 채울 것만 있으면 돼.
-act1.old2.4,공짜로 받진 않겠네. 다음엔 내 물건을 가져오지.
+act1.old2.4,공짜로 받진 않겠네. 다음엔 내 물건을 공짜로 주겠네.
 act1.old2.c_cash,[{0} 크레딧을 준다]
 act1.old2.cash,"젊은 사장, 잊지 않겠네."
 act1.old2.c_food,[음식을 준다]
@@ -2544,7 +2396,7 @@ act1.old2.c_no,저도 가진 게 별로 없어요.
 act1.old2.no,"다음에 보세, 젊은 사장."
 act1.w4.1,가게가 훨씬 좋아졌네.
 act1.w4.2,운 좋은 사람이네!
-act1.w4.3,하필 상층 구역에서 「정직한 화살」의 도움까지 받고 말이야.
+act1.w4.3,하필 상층 구역에서 「의인」의 도움까지 받고 말이야.
 act1.w4.p1,정말 고마워요.
 act1.w4.4,"이게 자네 몫, 이쪽은 내 몫이야."
 act1.w4.5,오는 길에 물건도 더 가져왔어. 받아.
@@ -2563,10 +2415,10 @@ weight.settle.sold,이번 주 계산대에서 {0}개 팔았네. 합계는 {1} �
 weight.settle.missing,가게에 {0}개가 없군. 정가로 팔린 것으로 계산하겠네. 합계는 {1} 크레딧이야.
 weight.settle.none,아직 팔린 게 없나? 서두를 것 없어. 물건은 그대로 두게.
 weight.settle.cut,약속대로 내 몫은 {0}%야. {1} 크레딧이지.
-weight.settle.repay,빌려준 돈으로 이번에는 자네 몫에서 {0}을 가져가겠네. 남은 금액은 {1}이야.
+weight.settle.repay,대출금은 이번에 자네 몫에서 {0}을 빼서 갚는 걸로 하지. 남은 빚은 {1}이야.
 weight.settle.owe,지난번에 갚지 못한 {0}도 있지.
 weight.owe_notify,현금이 부족합니다. 웨이트에게 {0} 크레딧을 아직 빚졌으며 다음 정산 때 처리됩니다.
-weight.full,계산대가 가득 찼습니다. 웨이트가 나머지를 가져갔습니다 (남은 수량 {0}개).
+weight.full,계산대가 가득 찼습니다. 웨이트가 나머지를 가져갔습니다 (가게에 두고 간 수량 {0}개).
 weight.tip,웨이트 위탁품: 판매가의 {0}%를 가져갑니다.
 weight.week.1,"또 한 주가 지났군, 가게 주인. 장부를 확인하자."
 weight.week.2,새 물건이야.
@@ -2577,11 +2429,11 @@ item_ul_tax_list_name,상층 구역 세금 목록
 item_ul_tax_list_flavor,"보안 부담금, 공화국 정착세, 밴더린 지구 부담금, 상층 구역 거주세… 마지막 항목: 잔액 0."
 act1.oldr.gift_notify,브루스가 {0}을 주었습니다. 계산대에 놓여 있습니다.
 act1.oldr.bye,"그럼 이만 가 보겠네, 젊은 사장."
-act1.old2.5,고맙네.
-ul_dialog_minor_lottery_2,이사 온 뒤로 하층 구역에 돌아간 적이 없어.
+act1.old2.5,고마워요.
+ul_dialog_minor_lottery_2,너도 복권에 당첨돼서 여기 올라온 거지? 가게만 봐도 알겠어.
 ul_dialog_minor_lottery_6,그래도 가끔 하층 구역의 싸고 든든한 음식이 그리워. 여긴 뭐든 엄청 비싸거든.
-act1.kai.card_fixed,카이의 명함이 가게에 있습니다. 이제 와일드의 전화와 인맥망을 이용할 수 있습니다.
-kai.consign.kept,남은 {0}개는 가지고 직접 파세요. 보증금은 제가 갖겠습니다.
+act1.kai.card_fixed,카이의 명함이 가게에 있습니다. 이제 와일드의 전화와 네트워크를 이용할 수 있습니다.
+kai.consign.kept,남은 {0}개는 가지고 직접 파세요. 그 물건들의 보증금은 돌려드리지 않을게요.
 act1.arthur.1,불시 점검하러 온 건 아니야.
 act1.arthur.2,"걱정 마, 사장."
 act1.arthur.3,담배 두 갑. 좋은 술도 있으면 줘.
@@ -2593,14 +2445,14 @@ act1.arthur.8,동료 몇 명은 벌써 실종됐어.
 act1.arthur.9,빌어먹을 상황이야.
 act1.arthur.bye1,조심해.
 act1.arthur.bye2,몸조심해.
-act1.bruce1.bye,"다음에 또 들르지, 젊은 사장."
+act1.bruce1.bye,"다음에 또 들를게요, 사장님."
 act1.name.arthur,아서 경감
 act1.oscar.fee,여기 800 크레딧 있네.
 act1.w5.1,이번엔 내 차례로 불운이 찾아왔군!
 act1.w5.2,요즘 혁명군이 정말 난리야.
 act1.w5.3,이 전쟁은 대체 언제까지 계속될까?
 act1.w5.4,내 사업도 전쟁에 휘말렸어.
-act1.w5.5,마음씨 좋은 「정직한 화살」도 한동안 정거장을 떠나야겠어.
+act1.w5.5,마음씨 좋은 「의인」도 한동안 정거장을 떠나야겠어.
 act1.w5.6,마지막으로 물량을 한 번 더 가져왔어. 이건 선물이야.
 act1.w5.7,내 친구 전화번호야. 미리 말은 해뒀어.
 act1.w5.8,받아. 귀중품을 취급하는 사람이야.
@@ -2638,7 +2490,7 @@ dealer.intro.4,처음엔 소량으로 주문하세요. 거래액이 충분히 �
 dealer.intro.5,이번에는 첫 거래 특별가로 소량을 보내 드리죠.
 dealer.name,귀중품 상인
 dealer.ready,내일 배송됩니다. 현금을 준비해 두세요.
-dealer.reg.1,귀중품 상입니다. 말씀하세요.
+dealer.reg.1,귀중품 상인입니다. 말씀하세요.
 dealer.reg.2,이번엔 얼마나 필요하십니까?
 item_ul_antibiotic_ampoule_desc,불안정한 상처에 사용하면 감염을 막고 상처를 안정시킵니다.
 item_ul_blood_bag_l_flavor,가득 채운 혈액 팩. 수술 한 번에 쓸 수 있는 양이다.
@@ -2647,7 +2499,7 @@ item_ul_blood_bag_m_flavor,상층 구역의 진료소는 어디서 났는지는 
 item_ul_blood_bag_m_name,혈액 팩(중형)
 item_ul_blood_bag_s_flavor,라벨에는 혈액형과 날짜만 적혀 있다. 출처는 적혀 있지 않다.
 item_ul_blood_bag_s_name,혈액 팩(소형)
-item_ul_blood_kit_desc,채혈하지 않은 시신이 가게에 있을 때 사용하면 혈액 팩 하나를 채취합니다. 시신이 신선할수록 팩이 커집니다.
+item_ul_blood_kit_desc,채혈하지 않은 시신 위로 드래그하면 혈액 팩 하나를 채취합니다. 시신이 신선할수록 팩이 커집니다.
 item_ul_blood_kit_flavor,"진료소에서 퇴역한 채혈 장비 일체. 튜브와 바늘, 수동 펌프, 클램프가 검은 상자에 담겨 있다."
 item_ul_blood_kit_name,채혈 키트
 item_ul_chicken_pie_flavor,손만 대도 결대로 바스러지는 파이 껍질. 안에는 크림소스에 버무린 닭고기와 버섯이 들어 있다.
@@ -2662,7 +2514,7 @@ item_ul_junk_cigar_box_flavor,시가는 다 없어졌지만 상자는 아직 쓸
 item_ul_junk_cigar_box_name,빈 시가 상자
 item_ul_junk_perfume_bottle_flavor,명품 향수병. 한 방울도 남지 않았지만 은은한 향은 아직 남아 있다.
 item_ul_junk_perfume_bottle_name,빈 향수병
-item_ul_junk_smartband_flavor,끊어진 밴드와 금 간 화면. 주인은 닦지도 않고 버렸다.
+item_ul_junk_smartband_flavor,끊어진 밴드와 금 간 화면. 주인은 데이터도 지우지 않고 버렸다.
 item_ul_junk_smartband_name,고장 난 스마트 밴드
 item_ul_junk_toothbrush_flavor,금도금 손잡이는 금이 갔고 칫솔모는 납작하게 닳았다. 상층 구역 사람들은 석 달마다 새것으로 바꾼다.
 item_ul_junk_toothbrush_name,고장 난 전동 칫솔
@@ -2690,12 +2542,12 @@ item_ul_roast_veggies_flavor,"피망과 주키니, 방울토마토를 가장자�
 item_ul_roast_veggies_name,구운 채소 모둠
 item_ul_smuggler_bay_small_desc,비좁은 3×3 밀수 공간입니다. 안에 든 물건은 검문 때 수색되지 않습니다.
 item_ul_smuggler_bay_small_name,소형 밀수 공간
-item_ul_thorne_card_flavor,진료소의 손. 뒷면에 전화번호가 손글씨로 적혀 있다: {0}.
-item_ul_thorne_card_name,손의 명함
+item_ul_thorne_card_flavor,진료소의 쏜. 뒷면에 전화번호가 손글씨로 적혀 있다: {0}.
+item_ul_thorne_card_name,쏜의 명함
 item_ul_veg_soup_flavor,"수경재배 선반에서 기른 당근과 호박, 셀러리를 아침 내내 뭉근히 끓였다."
 item_ul_veg_soup_name,텃밭 채소 수프
 ngoods.adrenaline_done,심장이 빠르게 뛰기 시작합니다. 조금 더 버틸 수 있습니다.
-pex.get.cigar,Luvister 시가 1상자
+pex.get.cigar,루비스터 시가 1상자
 pex.get.rep_random,"경찰, 잠입국, 공화국 당국 중 무작위 한 곳 평판 +5"
 pex.get.samurai,「Samurai」 실험용 페로몬 추출물 1병
 pex.get.siyang,「Siyang」 자동 리필 향수 1병
@@ -2719,15 +2571,15 @@ phone.doctor.name,개인 의사
 phone.doctor.ok,좋습니다. 내일 자동 봉합 응급 키트를 가지고 가겠습니다.
 phone.doctor.unlocked,가게에 개인 의사의 명함이 있습니다. 전화로 {0}번에 연락하세요.
 phone.no_answer,...응답이 없습니다.
-phone.thorne.bye,그럼 전화선 붙잡고 있지 마.
-phone.thorne.card_tip,가게 전화로 {0}번에 전화하면 손이 내일 와서 장기를 삽니다(재사용 대기시간 6일).
-phone.thorne.cool,방금 네 가게에 다녀왔잖아.
-phone.thorne.hello,"진료소야, 손이야. 뭐 있어?"
-phone.thorne.intro1,"아, 너구나. 명함 갖고 있었네. 잘했어."
-phone.thorne.intro2,재고가 너무 많으면 전화해. 시간 내서 들를게.
-phone.thorne.name,손(진료소)
-phone.thorne.ok,그럼 내일이야. 냉장 보관해.
-phone.thorne.unlocked,가게에 손의 명함이 있습니다. 전화로 {0}번에 연락하세요.
+phone.thorne.bye,그럼 전화는 끊으십시오.
+phone.thorne.card_tip,가게 전화로 {0}번에 전화하면 쏜이 내일 와서 장기를 삽니다(재사용 대기시간 6일).
+phone.thorne.cool,사장님 가게에 막 다녀왔습니다.
+phone.thorne.hello,진료소의 쏜입니다. 물건 있습니까?
+phone.thorne.intro1,"아, 사장님이군요. 명함을 보관해 두셨군요. 잘하셨습니다."
+phone.thorne.intro2,재고가 많아지면 전화하십시오. 시간 내서 들르겠습니다.
+phone.thorne.name,쏜(진료소)
+phone.thorne.ok,그럼 내일 가겠습니다. 냉장 보관해 두십시오.
+phone.thorne.unlocked,가게에 쏜의 명함이 있습니다. 전화로 {0}번에 연락하세요.
 reg.arthur.hi1,"나야. 늘 사던 걸로. 담배랑, 있으면 술 한잔."
 reg.arthur.hi2,이번 주에도 둘이 더 사라졌어. 묻지 마. 담배나 줘.
 reg.arthur.hi3,근무가 끝나면 여기 말고는 가고 싶은 데가 없어. 괜찮은 술 있어?
@@ -2736,7 +2588,7 @@ reg.liaison.ask,다음번까지 {0} 하나 구해 줄 수 있습니까? 급합�
 reg.liaison.bye,고맙습니다. 오늘은 저를 못 본 걸로 하세요.
 reg.liaison.hi1,문 쪽 보지 마세요. 물건만 사고 바로 갈 겁니다.
 reg.liaison.hi2,약이든 통조림이든 뭐든요. 하층 구역 사람들이 기다리고 있습니다.
-reg.liaison.hi3,가진 게 많지 않습니다. 제값을 쳐 주시면 우리도 기억하겠습니다.
+reg.liaison.hi3,가진 게 많지 않습니다. 적당한 가격에 주시면 우리도 기억하겠습니다.
 reg.liaison.name,잠입국 연락책
 reg.liaison.remind,"지난번에 말씀드린 {0}, 구하셨습니까? 누군가의 목숨이 달린 일입니다."
 reg.notify,{0}: {1}
@@ -2777,7 +2629,7 @@ ul_dialog_minor_lottery_5,몇 년이나 걸렸지만 결국 자리 잡았어. �
 ul_kai_doctor_contact_desc,"카이가 상층 구역 개인 의사({0})를 소개하고 명함을 줍니다. 전화로 예약하면 다음 날 방문하며, 항상 자동 봉합 응급 키트를 가져옵니다(7일마다 1회)."
 ul_kai_doctor_contact_title,개인 의사 연락처
 ul_kai_thorne_contact_desc,카이가 쏜의 개인 번호({0})와 명함을 줍니다. 재고가 있을 때 전화하면 다음 날 와서 장기를 삽니다(6일마다 1회).
-ul_kai_thorne_contact_title,손의 연락처
+ul_kai_thorne_contact_title,쏜의 연락처
 act1.dex.bye,좋습니다. 저는 이만 돌아가겠습니다. 무슨 일 생기면 경찰서로 전화하십시오.
 "battle.corpse_limit","하룻밤에 시신을 {0}구까지 가져올 수 있습니다. 들고 있던 나머지 {1}구는 두고 왔습니다."
 "battle.corpse_carried_rep2","시신 {0}구를 가게로 가져왔습니다. {1}."
@@ -2800,13 +2652,13 @@ act1.dex.bye,좋습니다. 저는 이만 돌아가겠습니다. 무슨 일 생�
 "act1.bruce.samurai","아, 그리고 재활용장에서 묘한 향수 한 병을 주웠어요. 전 필요 없으니 사장님 거예요."
 "pex.give.samurai5","사용하지 않은 ""Samurai"" 실험용 페로몬 추출물 5병(사용한 병은 제외)"
 "ul_item_business_permit_desc","공화국에서 발급한 허가증입니다. 상층 구역에서 합법적으로 사업을 운영하려면 필요합니다."
-"ul_dialog_info_bad_harvest_mid","{0}일 후 상층 구역의 주요 영양과일 농장 한 곳에서 흉작이 발생할 예정입니다."
+ul_dialog_info_bad_harvest_mid,{0}일 후 상층 구역의 주요 뉴트리프루트 농장 한 곳에서 흉작이 발생할 예정입니다.
 "ul_name_cartel_handler","6구역 담당자"
 "ul_dialog_tourist_junk_deal_1","이 위쪽 사람들은 뭘 버리나요? 쓰다 남은 자잘한 물건 같은 거 있나요?"
 "ul_dialog_tourist_junk_deal_2","상층 구역 재활용장에서 나온 물건을 찾고 있어요. 잡동사니든 재활용 자재든 괜찮아요."
 "ul_dialog_tourist_junk_deal_3","상층 구역 생활의 흔적이 될 만한 물건이면 돼요. 빈 향수병이면 정말 좋겠네요!"
 "ul_dialog_tourist_junk_deal_4","상층 구역 잡동사니나 재활용 자재 있나요? 대화 소재로 딱 좋겠어요!"
-"battle.no_route","해체기가 없어서 시신을 가져와도 아직 쓸모가 없습니다. 카이의 인맥(""상층 인맥"" 탭)에서 ""기계와 해체 안내서""({0} 크레딧)를 판매합니다. 기계 2대와 장기를 매주 사러 오는 구매자가 포함됩니다."
+battle.no_route,"해부기가 없어서 시신을 가져와도 아직 쓸모가 없습니다. 카이의 네트워크(""상층 인맥"" 탭)에서 ""기계와 해부 노트""({0} 크레딧)를 판매합니다. 기계 2대와 장기를 매주 사러 오는 구매자가 포함됩니다."
 "trait.model_citizen.name","경찰 인맥"
 "trait.model_citizen.desc","경찰 평판 40을 추가로 받고 시작합니다. 매주 경찰 관계자가 무기와 의료품을 한 묶음 판매하러 찾아옵니다."
 "trait.well_connected.name","마당발"
@@ -2818,7 +2670,7 @@ trait.diplomatic.desc,"거래로 얻는 평판이 33% 증가하고, 거래로 �
 "trait.intimidating.name","위압적"
 "trait.intimidating.desc","저지르는 모든 범죄에서 사용 가능한 증거가 33% 적게 남습니다."
 "trait.proficient_scavenger.name","능숙한 수색꾼"
-"trait.proficient_scavenger.desc","재활용장과 총격전 구역을 방문할 때마다 수색 횟수가 2회 추가됩니다. 재활용장은 보통 5회에서 7회로, 총격전 구역은 4회에서 6회로 늘어납니다."
+trait.proficient_scavenger.desc,"재활용장과 교전 구역을 방문할 때마다 수색 횟수가 2회 추가됩니다. 재활용장은 보통 5회에서 7회로, 교전 구역은 4회에서 6회로 늘어납니다."
 "trait.ul_dealer_regular.name","거래상의 단골"
 "trait.ul_dealer_regular.desc","고급품 거래상에게 1000을 쓰면 대량 주문을 제안받으며, 재사용 대기시간이 7일에서 5일로 줄어듭니다."
 "trait.ul_surgeon_hands.name","외과의의 손길"
@@ -2830,7 +2682,7 @@ trait.ul_night_watch.desc,"가게 문을 닫은 뒤 선택지가 하나 더 생�
 "trait.saving.name","웨이트의 호의"
 "trait.saving.desc","1일 차에 웨이트가 방문한 뒤 크레딧 600을 추가로 받습니다."
 "trait.sawyer_crew.name","케사의 패거리"
-"trait.sawyer_crew.desc","개인 거래소가 열린 상태로 시작합니다. 가게가 훼손된 경우가 아니라면 청소는 항상 무료이며, 훼손된 곳을 청소하는 비용도 훨씬 저렴합니다."
+trait.sawyer_crew.desc,"개인 교환소가 열린 상태로 시작합니다. 가게가 훼손된 경우가 아니라면 청소는 항상 무료이며, 훼손된 곳을 청소하는 비용도 훨씬 저렴합니다."
 "trait.revolution_sympathizer.name","혁명군 지지자"
 "trait.revolution_sympathizer.desc","잠입국 평판 25를 추가로 받고 시작합니다. 잠입국에서 시장 의뢰를 더 자주 받습니다."
 "trait.wild_favorite.name","카이의 총애"
@@ -2856,13 +2708,13 @@ trait.ul_weight_trust.desc,"웨이트가 작별 인사를 한 뒤, 5일마다 �
 "trait.minimalist.name","미니멀리스트"
 "trait.minimalist.desc","주 인벤토리 크기가 24x10에서 20x10으로 줄어듭니다."
 "trait.maimed.name","불구"
-"trait.maimed.desc","재활용장이나 총격전 구역에 갈 수 없습니다. 물건을 뒤지거나 시신을 가져올 수도 없습니다."
+trait.maimed.desc,재활용장이나 교전 구역에 갈 수 없습니다. 물건을 뒤지거나 시신을 가져올 수도 없습니다.
 "trait.wild_bad_side.name","카이의 미움"
 "trait.wild_bad_side.desc","카이의 인맥에서 모든 업그레이드 비용이 20% 증가하고 보험료가 50% 증가합니다."
 "trait.ul_no_referral.name","추천인 없음"
 "trait.ul_no_referral.desc","카이의 인맥이 7일 차가 아니라 14일 차에 열립니다."
-"trait.ul_witness.name","총격전 구역의 목격자"
-"trait.ul_witness.desc","총격전 구역에서 누군가 당신을 봤습니다. 시신을 3구씩 가져올 때마다 다음 날 찾아와 입막음 대가로 150을 요구합니다. 거절하면 경찰 평판이 5 감소합니다."
+trait.ul_witness.name,교전 구역의 목격자
+trait.ul_witness.desc,교전 구역에서 누군가 당신을 봤습니다. 시신을 3구씩 가져올 때마다 다음 날 찾아와 입막음 대가로 150을 요구합니다. 거절하면 경찰 평판이 5 감소합니다.
 "trait.bad_lease.name","비싼 임대료"
 "trait.bad_lease.desc","초기 임대료가 100크레딧 더 비쌉니다."
 "trait.agoraphobia.name","광장공포증"
@@ -2881,8 +2733,8 @@ trait.ul_weight_trust.desc,"웨이트가 작별 인사를 한 뒤, 5일마다 �
 "trait.colorful_character.desc","특성 슬롯이 3개 늘어나 4개에서 7개가 됩니다. 이 특성도 슬롯 하나를 차지하므로 최대 6개를 더 선택할 수 있습니다."
 "trait.hoarder.name","수집광"
 "trait.hoarder.desc","게임을 시작하면 인벤토리 아래쪽에 옮길 수 없는 잡동사니 더미가 세 개 있습니다. 각 더미를 치울 수 있으며, 치우면 재활용품과 재료가 나옵니다."
-"trait.aug_menace.name","개조체의 위협"
-"trait.aug_menace.desc","개조체 관련 콘텐츠가 처음부터 해금됩니다. 개조체를 처치하면 보수가 25% 더 많습니다. 개조체의 위협은 끝나지 않으며, 어떤 난이도에서든 개조체를 너무 많이 놓치면 게임이 끝납니다."
+trait.aug_menace.name,오그의 위협
+trait.aug_menace.desc,"오그 관련 콘텐츠가 처음부터 해금됩니다. 오그를 처치하면 보수가 25% 더 많습니다. 오그의 위협은 끝나지 않으며, 어떤 난이도에서든 오그를 너무 많이 놓치면 게임이 끝납니다."
 "trait.ul_fresh_only.name","신선한 것만"
 "trait.ul_fresh_only.desc","발견하는 시신은 모두 신선도가 75% 이상이지만, 시신을 발견할 확률은 20% 낮아집니다."
 "trait.ul_friend_relic.name","친구의 유품"
@@ -2892,7 +2744,7 @@ trait.ul_weight_trust.desc,"웨이트가 작별 인사를 한 뒤, 5일마다 �
 "trait.police.1","사장님, 저예요. 경찰서에서 재고를 정리하는데 사장님이 먼저 떠올랐어요."
 "trait.police.2","다 정식 물건이에요. 골라 보세요."
 "trait.friend.name","사교계 인사의 친구"
-"trait.friend.first","그녀가 사장님 가게 얘기를 자주 하더군요. 처음 왔으니 여기, ‘지구’ 한 병 드릴게요."
+trait.friend.first,"그녀가 사장님 가게 얘기를 자주 하더군요. 처음 왔으니 여기, ‘Earth’ 한 병 드릴게요."
 "trait.friend.hi1","또 저예요. 이번 주엔 새 향수가 들어왔나요?"
 "trait.friend.hi2","제일 좋은 걸 보여주세요. 오늘은 돈을 넉넉히 가져왔어요."
 "trait.witness.name","구역의 목격자"
@@ -2923,10 +2775,10 @@ trait.estate.service,유품 정리 (밤 일정 사용)
 "trait.watch.name","창고에서 온 남자"
 "trait.watch.b1","어젯밤 경비를 선 사람이 당신이었죠? 화물이 나갈 때 마침 졸고 있었더군요."
 "trait.watch.b2","이거 받아요. 앞으로도 그렇게 ‘졸고’ 있어요."
-"trait.watch.take","{0}을 받으세요."
+trait.watch.take,{0}을 받는다.
 "trait.watch.refuse","거절한다."
-"trait.watch.taken","영리하군. 우린 만난 적 없어."
-"trait.watch.refused","…마음대로 해. 난 여기 온 적 없어."
+trait.watch.taken,영리하시네요. 우린 만난 적 없어요.
+trait.watch.refused,…마음대로 해요. 전 여기 온 적 없어요.
 "trait.trust.name","배달꾼"
 "trait.trust.1","웨이트 씨가 이걸 가져다 달라고 했어요. 늘 하던 대로라더군요."
 "trait.trust.2","반값에 넘기라고 하셨어요. 얼마에 팔든 그건 당신 몫이래요."
@@ -2961,17 +2813,17 @@ trait.estate.service,유품 정리 (밤 일정 사용)
 "trait.ul_who_is_he.desc","?"
 "who.name","???"
 "who.dots","..."
-"who.c_gift","[그에게 사치품을 준다 (먼저 줄 물건을 계산대에 올려둘 것. 그러지 않으면 가장 싼 물건을 가져간다)]"
+who.c_gift,[그에게 사치품을 준다 (먼저 줄 물건을 계산대에 올려둘 것. 그러지 않으면 선물로 줄 수 있는 물건 중 가장 싼 것을 가져간다)]
 "who.c_cash","[그에게 {0} 크레딧을 준다]"
 "item_ul_who_note_name","쪽지"
 "item_ul_who_note_desc","그가 남긴 쪽지. 거기에는 한 단어만 적혀 있다: {0}"
-"who.note.1","층"
-"who.note.2","아래"
-"who.note.3","그"
-"who.note.4","잊"
-"who.note.5","지"
-"who.note.6","마"
-"who.note.7","부탁해요"
+who.note.1,주세요
+who.note.2,말아
+who.note.3,잊지
+who.note.4,구역을
+who.note.5,하층
+who.note.6,그
+who.note.7,제발
 "who.mentor.1","오랜만이야."
 "who.mentor.2","상층 구역에도 너 같은 사람이 있을 줄은 몰랐네."
 "who.mentor.3","누군가 네 이름으로 하층 구역에 식량을 기부하고 있어. 상층 구역의 귀한 물건과 바꿨다고 하더군."
@@ -3048,7 +2900,7 @@ item_ul_buckshot_box_flavor,12게이지 탄 하나에 납 산탄 아홉 알. 좁
 item_ul_hollowpoint_rounds_flavor,9mm 할로포인트 탄환. 연한 표적에 맞으면 흉하게 벌어진다.\n경찰이 질색하는 물건이다.
 "item_ul_incendiary_rounds_name","소이탄(7.62x39mm, 상자)"
 item_ul_incendiary_rounds_flavor,탄두가 붉은 7.62 탄환. 상자가 조금 따뜻하다. 엄폐한 상대를 끌어내기 좋다.
-"item_ul_he_rounds_name","고폭탄(12.7x99mm, 상자)"
+item_ul_he_rounds_name,"고폭탄(7.62x51mm, 상자)"
 item_ul_he_rounds_flavor,7.62 폭발탄. 탄두 끝마다 작은 신관이 있으니 상자를 떨어뜨리지 마라.
 "item_ul_ap_rounds_name","철갑탄(7.62x51mm, 상자)"
 item_ul_ap_rounds_flavor,무거운 7.62 텅스텐 심 탄환. 장갑 조끼를 그대로 뚫고 지나간다.
@@ -3065,7 +2917,7 @@ item_ul_ap_rounds_flavor,무거운 7.62 텅스텐 심 탄환. 장갑 조끼를 �
 "item_ul_mil_powercell_name","군용 고에너지 전력 셀"
 "item_ul_mil_powercell_flavor","이것 하나로 가정용 발전소 전체를 돌릴 수 있다."
 "ul_item_bottle_hot_sauce_flavor","작은 핫소스 병. 웬만한 음식은 이걸로 살릴 수 있다."
-"blood.battle_rep","{0} 소속 사람이 네가 교전 구역에서 시체의 피를 빼내는 걸 봤다: -1"
+blood.battle_rep,{0} 소속 사람이 네가 교전 구역에서 시체의 피를 빼내는 걸 봤다: -0.5
 uc.fence.name,암시장 장물아비
 uc.fence.1,남들이 손도 안 대는 물건을 사들여.
 uc.fence.2,"희귀품, 사치품, 서류 없는 물건까지. 시세의 70%에 사지."
@@ -3100,8 +2952,8 @@ crate.item.label_format,{0} (라벨)
 crate.item.blind_format,{0} (미확인)
 crate.item.compartment.name,잠긴 격실
 crate.item.compartment.flavor,상자 밑바닥에서 떼어 낸 작은 잠금 상자.
-crate.lock.outer,{0} 또는 범용 키카드가 필요합니다.
-crate.lock.compartment,격실 키카드가 필요합니다.
+crate.lock.outer,{0} 또는 범용 키카드가 필요합니다. 오른쪽 클릭 후 ‘키카드로 열기’를 선택하거나 키카드를 상자 위로 끌어다 놓으세요.
+crate.lock.compartment,격실 키카드나 범용 키카드가 필요합니다(우클릭 후 ‘키카드로 열기’를 선택하거나 키카드를 격실로 끌어 놓으세요).
 crate.manifest.label,주 내용물: {0}
 crate.manifest.medical,의료용품
 crate.manifest.weapons,무기와 탄약
@@ -3119,13 +2971,13 @@ crate.card.weapons.desc,공화국 특수 무기 상자 한 개를 엽니다. 일
 crate.card.luxury.name,재벌 키카드
 crate.card.luxury.desc,재벌 사치품 상자 한 개를 엽니다. 일회용입니다.
 crate.card.medical.name,의료 키카드
-crate.card.medical.desc,공화국 특수 의료 상자 한 개를 엽니다. 일회용입니다.
+crate.card.medical.desc,공화국 특수 의료 상자 한 개를 엽니다(상층 구역 상자 전용). 일회용입니다.
 crate.card.compartment.name,격실 키카드
 crate.card.compartment.desc,잠긴 격실 한 개를 엽니다. 일회용입니다.
 crate.card.universal.name,범용 키카드
-crate.card.universal.desc,상층 구역의 라벨 상자나 미확인 상자 중 하나를 엽니다. 일회용입니다.
+crate.card.universal.desc,"상층 구역의 라벨 상자, 미확인 상자 또는 귀족 상자의 내부 격실 중 하나를 엽니다. 일회용입니다."
 crate.open.window_title,상자 개봉
-crate.open.done,"개봉 완료: 파랑 {0}, 보라 {1}, 금색 {2}, 빨강 {3}. 내용물을 모두 꺼내면 빈 상자가 사라집니다."
+crate.open.done,"개봉 완료: 파랑 {0}, 보라 {1}, 금색 {2}, 빨강 {3}. 내용물을 모두 꺼내고 창을 닫으면 빈 상자가 사라집니다."
 crate.open.opened_suffix, (개봉됨)
 crate.item.weapons.name,공화국 특수 무기 상자
 crate.item.weapons.flavor,일련번호를 갈아 낸 공화국 군수부의 밀봉 상자. 대부분 총기 부품과 탄약이 들었다.
@@ -3186,7 +3038,7 @@ act1.name.revarthur,아서 라플뢰르
 act1.dex3.1,"안녕하세요, 사장님. 오늘도 순찰 중입니다."
 act1.dex3.2,하지만 이번이 마지막 순찰입니다.
 act1.dex3.3,며칠 전에 밀수품을 대량으로 압수했습니다.
-act1.dex3.4,그게 바로… 「정직한 화살」의 창고에서 나왔습니다. 꽤 큰 공을 세운 셈이죠.
+act1.dex3.4,그게 바로… 「의인」의 창고에서 나왔습니다. 꽤 큰 공을 세운 셈이죠.
 act1.dex3.5,보셨죠? 하층 구역 사람들은 역시 구더기나 다름없습니다.
 act1.dex3.p1,저는…
 act1.dex3.6,오해하지 마십시오. 사장님은 빼고 하는 말입니다.
@@ -3226,7 +3078,7 @@ act1.arthur2.1,"요즘 더럽게 바빠. 전투에 원정에 회의에, 도둑�
 act1.arthur2.2,"나도 좀 쉬어야겠어, 사장."
 act1.arthur2.3,이따 담배 한 갑 줘. 좋은 술도 있으면 주고.
 act1.arthur2.4,그 순찰 도는 덱스 녀석 말이야…
-act1.arthur2.5,기어이 「정직한 화살」의 창고를 압수해 버렸어!
+act1.arthur2.5,기어이 「의인」의 창고를 압수해 버렸어!
 act1.arthur2.6,내가 아주 골치 아프게 됐지.
 act1.arthur2.7,그래도 나쁜 뜻으로 그런 건 아니야. 윗선에서 경찰서에 그 녀석을 처리하라길래 일단 교전 구역으로 보냈어.
 act1.arthur2.8,이번엔 내가 중간에 끼었어.
@@ -3258,7 +3110,7 @@ act1.arthur3.10,이곳 상층에선 ‘W’라고 불러.
 act1.arthur3.11,이니셜로 불리는 전설도 몇 안 남았어. 지금까지 살아 있는 사람 말이야.
 act1.arthur3.12,"‘W’가 상층 밀수 거래의 거의 3분의 1을 맡았는데, 공화국의 최근 수사에 따르면……"
 act1.arthur3.13,그 돈 대부분이 다시 하층으로 흘러들어 갔대.
-act1.arthur3.14,"하, 더 복잡해졌네. 보안대도 그 창고에 장비 한 무더기를 보관하고 있었어."
+act1.arthur3.14,"하, 더 복잡해졌네. 경찰도 그 창고에 장비 한 무더기를 보관하고 있었어."
 act1.arthur3.15,"젠장, 여기 담배나 술 좀 있어?"
 act1.arthur3.2,돌아오는 길에 내가 붙잡아서 다행이야.
 act1.arthur3.3,다른 감찰관한테 탈영한 걸 들켰으면 그 자리에서 총 맞았을 거야.
@@ -3285,9 +3137,9 @@ act1.dex4.13,아닙니다. 저는 끝까지 공화국에 충성하고 상층 구
 act1.dex4.2,(씁쓸하게 웃는다)
 act1.dex4.3,혁명군이 매주 몇 차례씩 돌격해 옵니다.
 act1.dex4.4,전부 막아 냈습니다. 한 번도 못 뚫었죠.
-act1.dex4.5,동료들은 공화국이 보안대를 총알받이로 쓴다고 합니다.
+act1.dex4.5,동료들은 공화국이 경찰을 총알받이로 쓴다고 합니다.
 act1.dex4.6,저는 그렇게 생각하지 않습니다. 곧 지원군이 올 겁니다.
-act1.dex4.7,그리고 보안대만으로도 이미 놈들의 발을 완전히 묶어 놨다고 믿습니다.
+act1.dex4.7,그리고 경찰만으로도 이미 놈들의 발을 완전히 묶어 놨다고 믿습니다.
 act1.dex4.8,이번 주는 제가 보급 담당입니다.
 act1.dex4.9,의료용품이 좀 필요합니다. 밀수품은 안 됩니다.
 act1.dex4.bye,"마음이 옳다고 하는 대로 하십시오, 사장님. 몸조심하시고요."
@@ -3297,7 +3149,7 @@ act1.jace1.1,"저기요, 집에 가져갈 식량이랑 물이 좀 필요해요."
 act1.jace1.2,있나요? 조금이라도 도움이 돼요. 돈은 정가의 절반밖에 못 드려요.
 act1.jace1.nosold,"하, 애들이 또 굶겠네요."
 act1.jace1.sold1,아무튼… 정말 고마워요.
-act1.jace1.sold2,다른 가게에는 얼굴을 못 내밀어요. 보안대에서 곧 저를 수배할 거예요.
+act1.jace1.sold2,다른 가게에는 얼굴을 못 내밀어요. 경찰에서 곧 저를 수배할 거예요.
 act1.jace1.sold3,제 짐작이 맞으면… 그때 신고하지 말아 주세요.
 act1.jace1.sold4,며칠 뒤에 들를게요. 어르신이 신기한 물건을 좀 가져다주라고 하셨거든요.
 act1.jace1.sold5,"안녕히 계세요, 친절한 분."
@@ -3413,7 +3265,7 @@ item_ul_ammo_9mm_std_name,9mm 표준 FMJ 탄약
 item_ul_ammo_press_desc,밤새 4개 구경의 군용 탄약을 재장전합니다. 기본 게임의 성능·품질·절전 모듈과 터보\n부스터를 지원합니다.
 item_ul_ammo_press_flavor,청록색 표시창이 달린 탁상형 유압 터릿 프레스.\n황동 탄피를 내다 팔지 말고 새 탄약으로 되살려 보자.
 item_ul_ammo_press_name,군용 탄약 재장전기
-item_ul_ammo_press_note_flavor,"[탄약 재장전기] 4개 구경의 신규 탄약 12종을 모두 생산합니다(구버전 모드 탄약도\n전투에 쓸 수 있지만, 이 기계로는 생산할 수 없습니다).\n- 파란색 표준(1박): 금속 기초 재료 1개(황동 탄피/납심 탄두 소재/금속 주괴) →\n9mm/12G 2상자 또는 7.62 1상자(레일건은 금속 기초 재료 2개로 이틀 밤에 보라색\n등급 1상자).\n- 보라색 특수(1박): 발사약/뇌관/회로 + 금속 기초 재료 → 보라색 등급 9mm/12G\n1상자, 7.62 제식 보통탄 2상자 또는 보라색 등급 레일건 탄약 1상자(레일건은 금속 기초\n재료 2개 필요).\n- 금색 철갑(1박): 텅스텐 심 + 금속 기초 재료 → 금색 7.62 철갑탄 1상자 또는 최상급\n보라색 9mm/12G 철갑탄 2상자(티타늄 총열 소재나 세라믹 방탄판 사용 시 1상자 추가).\n금색 레일건 탄약은 금색 등급 철갑 심 2개 + 금속 기초 재료(또는 사보 코일 1개 +\n금속 기초 재료)가 필요합니다.\n- 빨간색 표준(2박, 7.62/레일건 전용): 사보 코일(380크레딧) + 금색 등급 철갑 심 +\n금속 기초 재료 → 빨간색 등급 탄약 1상자.\n- 과부하 대량 생산(1박, 7.62/레일건 전용): 군용 고에너지 전력 셀(2400크레딧) + 금색\n등급 철갑 심 + 금속 기초 재료 → 하룻밤에 7.62 열화 합금 철갑 탄띠 4상자 또는\n초전도 초고속 레일건 탄약 3상자(또는 레일건 모드에서 전력 셀 + 금속 기초 재료 →\n텅스텐 다트 레일건 사보탄 6상자)!\n성능 모듈은 생산 시간을 줄이고, 품질 모듈을 쓰면 일정 확률로 1상자가 더 나옵니다!"
+item_ul_ammo_press_note_flavor,"[탄약 재장전기] 4개 구경의 신규 탄약 12종을 모두 생산합니다(구버전 모드 탄약도\n전투에 쓸 수 있지만, 이 기계로는 생산할 수 없습니다).\n- 파란색 표준(1박): 금속 기초 재료 1개(황동 탄피/납심 탄두 소재/금속 주괴) →\n9mm/12G 2상자 또는 7.62 1상자(레일건은 금속 기초 재료 2개로 이틀 밤에 보라색\n등급 1상자).\n- 보라색 특수(1박): 발사약/뇌관/회로 + 금속 기초 재료 → 보라색 등급 9mm/12G\n1상자, 7.62 제식 보통탄 2상자 또는 보라색 등급 레일건 탄약 1상자(레일건은 금속 기초\n재료 2개 필요).\n- 금색 철갑(1박): 텅스텐 심 + 금속 기초 재료 → 금색 7.62 철갑탄 1상자 또는 최상급\n보라색 9mm/12G 철갑탄 2상자(티타늄 총열 소재나 세라믹 방탄판 사용 시 1상자 추가).\n금색 레일건 탄약은 금색 등급 철갑 심 2개 + 금속 기초 재료(또는 사보 코일 1개 +\n금속 기초 재료)가 필요합니다.\n- 빨간색 표준(2박, 7.62/레일건 전용): 사보 코일(380크레딧) + 금색 등급 철갑 심 +\n금속 기초 재료 → 빨간색 등급 탄약 1상자.\n- 과부하 대량 생산(1박, 7.62/레일건 전용): 군용 고에너지 전력 셀(2000크레딧) + 금색\n등급 철갑 심 + 금속 기초 재료 → 하룻밤에 7.62 열화 합금 철갑 탄띠 4상자 또는\n초전도 초고속 레일건 탄약 3상자(또는 레일건 모드에서 전력 셀 + 금속 기초 재료 →\n텅스텐 다트 레일건 사보탄 6상자)!\n성능 모듈은 생산 시간을 줄이고, 품질 모듈을 쓰면 일정 확률로 1상자가 더 나옵니다!"
 item_ul_ammo_press_note_name,탄약 재장전기 사용 설명서
 item_ul_ammo_rail_hyper_flavor,"빨간색 등급 초전도 탄약. 손에 쥐면 낮게 웅웅거리며, 가장 강한 적도 잠재울 수 있다."
 item_ul_ammo_rail_hyper_name,초전도 초고속 레일건 탄약
@@ -3614,7 +3466,7 @@ navy.cmd.op_exempt_desc_on,유효한 해군 계약업자 허가증을 보유하�
 navy.cmd.op_exempt_sub_off,면제 없음
 navy.cmd.op_exempt_sub_on,허가증으로 면제 중
 navy.cmd.op_exempt_title,장비함 검사 면제
-navy.cmd.op_gear_desc,"이 단말기를 닫고 가게 위에 표시된 {0}의 4칸 장비함을 열어 무기, 방어구, 보급품, 배낭을 챙기세요.\n\n배낭 크기가 전리품 적재량을 결정합니다. 준비가 끝나면 허가증을 다시 누르세요."
+navy.cmd.op_gear_desc,"이 단말기를 닫고 가게 위에 표시된 {0}의 4칸 장비함을 열어 무기, 방어구, 보급품, 배낭을 챙기세요.\n\n배낭 크기가 전리품 적재량을 결정합니다. 준비가 끝나면 해군 단말기를 다시 누르세요."
 navy.cmd.op_gear_sub,{0} 전용 장비함
 navy.cmd.op_gear_title,대원 장비함 열기
 navy.cmd.op_heal_desc,가게에서 가장 싼 의료품 1개를 써서 {0} 대원의 체력을 {1} 회복합니다. 체력이 50 미만이면 출격할 수 없습니다.
@@ -3726,15 +3578,15 @@ navy.drama.raid.n_caught,"감사에서 이상이 발견됐습니다. 벌금 -{0}
 navy.drama.raid.n_clean,"불시 감사를 통과했습니다. 의심도 -18, 준수 보너스 +400 크레딧!"
 navy.drama.raid.n_defy,"레이스에게 맞섰습니다. 의심도 +25, 혁명군 대비도 +2!"
 navy.drama.sab.1,카탸가 뒤로 문을 닫고 접어 둔 보급창 도면을 카운터 너머로 밀어 준다.
-navy.drama.sab.2,"오늘 밤 레이스의 탄약 보급함이 정박해 있을 때 외곽 고리의 해군 보급창을 칠 거야. 총기 하나, 탄약 하나, 그리고 방어구나 문 파쇄용 성형작약 하나가 필요해. 1,200 크레딧에 암호화 비컨을 주지."
+navy.drama.sab.2,"오늘 밤 레이스의 탄약 보급함이 정박해 있을 때 외곽 고리의 해군 보급창을 칠 거예요. 총기 하나, 탄약 하나, 그리고 방어구나 문 파쇄용 성형작약 하나가 필요해요. 1,200 크레딧에 암호화 비컨을 드릴게요."
 navy.drama.sab.c_pass,지금은 위험하니 거절한다
 navy.drama.sab.c_snitch,"레이스에게 제보해 매복하게 한다(의심도 -25 · 현상금 +1,000 크레딧 · 혁명군 평판 -4)"
 navy.drama.sab.c_supply,"전투 장비를 건넨다(총기 1개 + 탄약 1개 + 방어구/폭약 1개 → 1,200 크레딧 + 비컨 + 대비도 4)"
 navy.drama.sab.n_snitch,"함대에 제보했습니다. 의심도 -25, 현상금 +1,000 크레딧!"
 navy.drama.sab.n_supply,"혁명군의 공격을 지원했습니다. +1,200 크레딧, 암호화 비컨, 대비도 +4!"
-navy.drama.sab.pass,순찰이 빡빡하니 서두르진 말자. 장비가 준비되면 얘기해.
-navy.drama.sab.snitch_ok,"알았어, 강요할 생각 없어. (그녀가 모퉁이를 돌자 레이스의 주파수로 신호를 보낸다. 현상금이 입금된다.)"
-navy.drama.sab.supply_ok,"노리쇠랑 탄창에 이상 없어. 여기 1,200 크레딧과 비컨이야. 오늘 밤 폭죽 소리 잘 들어 둬."
+navy.drama.sab.pass,순찰이 삼엄하니 서두르지 말아요. 장비가 준비되면 얘기해요.
+navy.drama.sab.snitch_ok,알겠어요. 강요할 생각은 없어요. (그녀가 모퉁이를 돌자 레이스의 주파수로 신호를 보낸다. 현상금이 입금된다.)
+navy.drama.sab.supply_ok,"노리쇠랑 탄창에 이상 없네요. 여기 1,200 크레딧과 비컨이에요. 오늘 밤 폭죽 소리 잘 들어 두세요."
 navy.dur.drag_tip,{0} 수리: {1}%({2}) → {3}%({4}) [+{5}%]
 navy.dur.log_wear,· 장비 마모: {0} 내구도가 {1}%({2})(으)로 떨어졌습니다.
 navy.dur.repaired,{0} 수리 완료: {1}% → {2}%({3}).
@@ -3760,7 +3612,7 @@ navy.exp.healed,의료용품 1개를 사용했습니다. {0}의 체력이 {1}/{2
 navy.exp.no_med,가게에 쓸 수 있는 의료용품이 없습니다.
 navy.hire.already,이미 고용했습니다.
 navy.hire.defected,전향한 당신과의 계약을 거부합니다.
-navy.hire.need_license,고용하려면 정식 해군 계약업자 허가증이 필요합니다.
+navy.hire.need_license,고용하려면 해군 계약업자 정식 허가증이 필요합니다.
 navy.hire.ok,{0}을(를) {1} 크레딧에 고용했습니다. 개인 장비함이 준비됐습니다.
 navy.liaison.box_tip,한센이 대원들의 장비함 {0}개를 카운터에 올려놓았습니다. 장비함에 적힌 이름을 확인하고 두 번 눌러 여세요.
 navy.liaison.fail,"사장님, {0} 분대가 작전 도중 후퇴했습니다. 대원들은 모두 돌아왔고 장비함도 가져왔습니다. 전투 보고서에서 피해 상황을 확인해 주세요."
@@ -3798,7 +3650,7 @@ navy.member.corpo_lena.role,상층 구역 출입 허가를 받은 기업 연합�
 navy.member.loader_bo.name,부두 하역인 보
 navy.member.loader_bo.role,거친 일에도 끄떡없는 건장한 하역인이다. 작전에 나갈 때마다 회수품을 찾기 위해 한 차례 더 수색한다.
 navy.member.marine.name,퇴역 해병 호크
-navy.member.marine.role,화력과 방호력이 뛰어난 퇴역 중장 해병이다. 호위함 잔해나 심우주 보급함처럼 까다로운 작전에 적합하다.
+navy.member.marine.role,화력과 방호력이 뛰어난 퇴역 중장갑 해병이다. 호위함 잔해나 심우주 보급함처럼 까다로운 작전에 적합하다.
 navy.member.merc_kyle.name,블랙스타 용병 카일
 navy.member.merc_kyle.role,상층 구역 출신의 최정예 민간 군사 계약업자다. 화력과 방호력이 뛰어나고 회수품 수색을 한 차례 더 한다. 상층 구역의 고급 계약에 적합하다.
 navy.member.salvager.name,인양 전문가 천
@@ -3828,7 +3680,7 @@ navy.merc.chp_siege_col.desc,아이언 워리어의 후계 전투단. 혁명군�
 navy.merc.chp_siege_col.name,공성종대
 navy.merc.chp_supernova.desc,울트라마르의 후계 전투단. 적함 승선 작전에 능하다. (상층)
 navy.merc.chp_supernova.name,초신성 전투단
-navy.merc.chp_undercurrent.desc,"알파 혁명군단의 후계 전투단. 상층 침투국의 임무를 직접 수행하는 소수 정예로, 판단력이 뛰어나다. (혁명군)"
+navy.merc.chp_undercurrent.desc,"알파 혁명군단의 후계 전투단. 상층 구역에서 잠입국의 임무를 직접 수행하는 소수 정예로, 판단력이 뛰어나다. (혁명군)"
 navy.merc.chp_undercurrent.name,암류
 navy.merc.chp_white_temp.desc,"공화국의 주먹의 후계 전투단. 혁명군과 가장 자주 격돌하며 공화국에 대한 충성심이 각별하다. (공화국, 상층)"
 navy.merc.chp_white_temp.name,화이트 템플러
@@ -3840,7 +3692,7 @@ navy.merc.cmp_chainsaw.desc,그레이 스카 산하의 길드지만 그 지휘�
 navy.merc.cmp_chainsaw.name,전기톱 길드
 navy.merc.cmp_dock_tax.desc,해군 해병대의 최하위 파견대. 하층 구역에서 선박에 올라 검문하고 금제품을 압수한다. (중립)
 navy.merc.cmp_dock_tax.name,부두 세관 검문대
-navy.merc.cmp_echo.desc,"암류의 최하위 조직. 혁명군 침투국에서 일상적인 도청, 간단한 잠입, 신분증 위조를 맡는다. (하층, 혁명군)"
+navy.merc.cmp_echo.desc,"암류의 최하위 조직. 혁명군 잠입국에서 일상적인 도청, 간단한 잠입, 신분증 위조를 맡는다. (하층, 혁명군)"
 navy.merc.cmp_echo.name,메아리 공작조
 navy.merc.cmp_guillotine.desc,"제1 대연대의 수뇌부 제거 분대로 혁명군에 없어서는 안 될 전력이다. 사상률은 높지만, 상급 전투단의 분견대 못지않게 많은 물자를 가져온다. (혁명군)"
 navy.merc.cmp_guillotine.name,단두대 분대
@@ -3880,7 +3732,7 @@ navy.merc.err_legion_needs_empty,1급 군단은 분대 슬롯을 모두 차지�
 navy.merc.err_level,이 용병단과 계약하려면 계약업자 등급이 {0} 이상이어야 합니다.
 navy.merc.filter_all,모든 부대
 navy.merc.indep_refund,용병단 계약이 취소되었습니다. 선급금 {0} 크레딧을 돌려받았습니다.
-navy.merc.leg_alpha.desc,혁명군 소속 군단으로 침투와 첩보전에 특화되어 있다. 상층 구역의 침투국을 세운 것도 바로 알파 혁명군단이다. (혁명군)
+navy.merc.leg_alpha.desc,혁명군 소속 군단으로 침투와 첩보전에 특화되어 있다. 상층 구역의 잠입국을 세운 것도 바로 알파 혁명군단이다. (혁명군)
 navy.merc.leg_alpha.name,알파 혁명군단
 navy.merc.leg_grey_scars.desc,하층 구역에서 가장 규모가 큰 베테랑 용병단. 경량 기관단총과 방검복을 갖추고 상층 구역의 군사 거점을 자주 습격한다. (하층)
 navy.merc.leg_grey_scars.name,그레이 스카
@@ -3956,40 +3808,40 @@ navy.radio.vault_crack.res_a,분대에 금고를 열라고 명령했습니다. �
 navy.radio.vault_crack.res_b,즉시 철수하라고 명령했습니다. 분대가 안전하게 빠져나왔습니다(성공률 +6%).
 navy.radio.vault_crack.title,봉인된 장교 금고 발견
 navy.readiness.dividend_msg,블랙스타 월요일 배당금(대비도 {0} × 100): +{1} 크레딧.
-navy.rebel.beacon_ok,"이 주파수 도약이면 순찰망 두 겹은 빠져나가겠어. {0} 크레딧, 대비도 +{1}."
-navy.rebel.bye_cover,뒷골목으로 갈게. 장부 숫자 깔끔하게 맞춰 둬. 영감은 꼭 확인하거든.
-navy.rebel.bye_defected,다음 주에 봐. 공개 주파수는 쓰지 마.
+navy.rebel.beacon_ok,"이 주파수 도약이면 순찰망 두 겹은 빠져나가겠어요. {0} 크레딧, 대비도 +{1}."
+navy.rebel.bye_cover,뒷골목으로 갈게요. 장부 숫자는 깔끔하게 맞춰 두세요. 그 영감은 꼭 확인하거든요.
+navy.rebel.bye_defected,다음 주에 봬요. 공개 주파수는 쓰지 마세요.
 navy.rebel.c_beacon,[카탸에게 비컨을 건넨다({0} 크레딧 + 대비도)]
 navy.rebel.c_deliver,[납품: {0}]
 navy.rebel.c_intel,[‘{0}’을 넘긴다({1} 크레딧)]
 navy.rebel.c_sabotage,[레이스의 보급품을 카탸에게 돌린다: {0}(지원금 {1})]
 navy.rebel.called,신호를 보냈습니다. 카탸가 내일 들릅니다.
-navy.rebel.close,좋아. 미납분은 이제 없어.
-navy.rebel.got,수량은 맞아. {0} 크레딧 보냈어.
-navy.rebel.grand_done.1,어젯밤 제3보급창이 함락됐어. 레이스가 남은 호위함들을 상층 내부 선착장으로 물렸지. 공개 무전으로 퇴각을 명령하는 걸 들었어.
-navy.rebel.grand_done.2,"3년 전 외곽 고리의 의약품을 빼돌리는 데 서명하면서, 자기 허가증으로 들어온 소총이 자기를 향하리라곤 생각 못 했겠지."
-navy.rebel.grand_done.3,"도와줘서 고마워, 사장. 네 가게라면 블랙스타 연락망은 언제든 열려 있어. 아직 끝나진 않았어. 다음 주 같은 시간에 봐."
+navy.rebel.close,좋아요. 미납분은 이제 없어요.
+navy.rebel.got,수량은 맞아요. {0} 크레딧 보냈어요.
+navy.rebel.grand_done.1,어젯밤 제3보급창이 함락됐어요. 레이스가 남은 호위함들을 상층 내부 선착장으로 물렸죠. 공개 무전으로 퇴각을 명령하는 걸 들었어요.
+navy.rebel.grand_done.2,"3년 전 외곽 고리의 의약품을 빼돌리는 데 서명하면서, 자기 허가증으로 들어온 소총이 자기를 향하리라곤 생각 못 했겠죠."
+navy.rebel.grand_done.3,"도와주셔서 고마워요, 사장님. 사장님 가게라면 블랙스타 연락망은 언제든 열려 있어요. 아직 끝나진 않았어요. 다음 주 같은 시간에 봬요."
 navy.rebel.grand_epilogue_notify,"제3보급창 봉쇄를 돌파했습니다. 혁명군 평판 +8, 대비도 +5."
-navy.rebel.grand_new,하나 더. 공세가 얼마 안 남았어. 이게 대규모 주문이야.
-navy.rebel.intel_ok,받았어. {0} 크레딧이야.
-navy.rebel.intro.1,카탸야. 3년 전에 때려치우기 전까진 레이스 장부를 봤어.
-navy.rebel.intro.2,그 영감은 장부 숫자가 잘 떨어지는지만 확인해. 보급품을 내게 돌려주면 외곽 고리에서 잃어버린 걸로 명세서를 깔끔하게 써 줄게. 정보와 비컨도 받아.
-navy.rebel.menu,"주문, 정보, 아니면 비컨? (카운터에 놓인 물건부터 가져간다.)"
-navy.rebel.menu_more,또 있어?
+navy.rebel.grand_new,하나 더요. 공세가 얼마 안 남았어요. 이번엔 대규모 주문이에요.
+navy.rebel.intel_ok,받았어요. {0} 크레딧이에요.
+navy.rebel.intro.1,카탸예요. 3년 전에 때려치우기 전까진 레이스 장부를 봤어요.
+navy.rebel.intro.2,그 영감은 장부 숫자가 잘 떨어지는지만 확인해요. 보급품을 제게 돌려주시면 외곽 고리에서 잃어버린 걸로 명세서를 깔끔하게 써 드릴게요. 정보와 비컨도 받아요.
+navy.rebel.menu,"주문, 정보, 아니면 비컨인가요? (카운터에 놓인 물건부터 가져갑니다.)"
+navy.rebel.menu_more,또 있나요?
 navy.rebel.name,카탸
-navy.rebel.new_intro,다음 주 전시 주문 {0}건이야.
-navy.rebel.sabotaged,"오늘 밤 빼내서 외곽 고리에서 습격당해 잃어버렸다고 올릴게. 지원금 {0} 크레딧, 대비도 +{1}. 레이스 앞에서는 몸 낮춰(의심도 +{2})."
-navy.rebel.takeover.1,레이스 허가증을 태웠다며. 내가 계급장을 뜯어 버렸을 때보다 깔끔하네.
-navy.rebel.takeover.2,"이제 매주 주문은 내가 맡을게. 조건은 같고, 명분은 더 낫지."
-navy.rebel.takeover_forced.1,레이스가 허가증을 회수했어? 늘 그 수법이지. 누가 빼돌리는지 못 잡으면 아예 보급을 끊어 버려.
-navy.rebel.takeover_forced.2,걱정 마. 이제 내가 매주 주문을 보낼게. 당장 쓸 수 있게 창고에 철갑탄 두 상자와 비컨을 뒀어.
-navy.rebel.takeover_voluntary.1,레이스 허가증을 태웠다며. 내가 계급장을 뜯어 버렸을 때보다 깔끔하네.
-navy.rebel.takeover_voluntary.2,이제 매주 주문은 내가 맡을게. 보수는 해군보다 못하지 않아. 시작할 때 쓰라고 뒷방에 소총용 철갑탄 두 상자와 비컨을 두고 왔어.
-navy.rebel.v_cover,순찰대가 방금 지나갔어. 빨리 얘기하자. 오늘 빼돌릴 물건 있어?
-navy.rebel.v_defected,카탸야. 벌써 주말이네. 지난주 물량부터 확인하자.
-navy.rebel.v_snitched,"레이스의 포함이 우리보다 10분 먼저 보급창에 도착했어. 누가 제보했는지 알아. 당장은 거래를 계속하겠지만 사장, 두 번은 없어."
+navy.rebel.new_intro,다음 주 전시 주문 {0}건이에요.
+navy.rebel.sabotaged,"오늘 밤 물자를 빼내고 외곽 고리에서 습격당해 전부 잃어버렸다고 처리할게요. 지원금 {0} 크레딧, 대비도 +{1}. 레이스 앞에서는 몸을 사려요(의심도 +{2})."
+navy.rebel.takeover.1,레이스 허가증을 태웠다면서요. 제가 계급장을 뜯어 버렸을 때보다 깔끔하네요.
+navy.rebel.takeover.2,"이제 매주 주문은 제가 맡을게요. 조건은 같지만, 명분은 더 낫죠."
+navy.rebel.takeover_forced.1,레이스가 허가증을 회수했어요? 늘 그 수법이죠. 누가 빼돌리는지 못 잡으면 아예 보급을 끊어 버려요.
+navy.rebel.takeover_forced.2,걱정 마세요. 이제 제가 매주 주문을 보낼게요. 당장 쓸 수 있게 창고에 철갑탄 두 상자와 비컨을 뒀어요.
+navy.rebel.takeover_voluntary.1,레이스 허가증을 태웠다면서요. 제가 계급장을 뜯어 버렸을 때보다 깔끔하네요.
+navy.rebel.takeover_voluntary.2,이제 매주 주문은 제가 맡을게요. 보수는 해군보다 못하지 않아요. 시작할 때 쓰시라고 뒷방에 소총용 철갑탄 두 상자와 비컨을 두고 왔어요.
+navy.rebel.v_cover,순찰대가 방금 지나갔어요. 빨리 얘기하죠. 오늘 빼돌릴 물건 있나요?
+navy.rebel.v_defected,카탸예요. 벌써 주말이네요. 지난주 물량부터 확인하죠.
+navy.rebel.v_snitched,"레이스의 포함이 저희보다 10분 먼저 보급창에 도착했어요. 누가 제보했는지 알아요. 당장은 거래를 계속하겠지만, 사장님, 두 번은 없어요."
 navy.rebel.welcome_gift_notify,"카탸가 창고에 초기 보급품을 남겼습니다. 7.62 텅스텐 철갑탄 ×2, 암호화 비컨 ×1."
-navy.return.box_tip,장비함을 카운터에 놓았습니다. 닫기 전에 회수품을 저장 공간으로 옮기세요. 다음 원정에 쓸 주 장비는 장비함에 두세요.
+navy.return.box_tip,장비함을 카운터에 놓았습니다. 대원을 돌려보내기 전에 회수품을 저장 공간으로 옮기세요. 다음 원정에 쓸 주 장비는 장비함에 두세요.
 navy.return.fail,밖이 너무 위험했어. 주 장비는 챙겨서 철수했지만 회수품은 버려야 했어. 이틀쯤 쉬어야겠어.
 navy.return.ok,"일 끝났어, 사장. 장비함에 다 넣어 뒀으니 확인해 봐."
 navy.return.ok_injured,몇 발 맞았지만 회수품은 멀쩡해. 장비함은 카운터에 뒀어. 남는 붕대 있어?
@@ -4002,7 +3854,7 @@ navy.reyes.audit.defect_bye,"그래, 아주 좋군. 그 선택을 후회하게 �
 navy.reyes.audit.fined,믿을 수 없군. 벌금 {0} 크레딧을 차감했어. 감사관들이 자넬 지켜볼 걸세.
 navy.reyes.beacon_ask,"암호화 군용 비컨인가? 함대 회수부에서 찾던 물건이군. 현금인가, 청탁인가?"
 navy.reyes.c_beacon,[암호화 군용 비컨을 넘긴다]
-navy.route.beacon_vault.desc,"일회용 비밀 은닉처. 비컨 1개를 사용하며 의심도는 오르지 않습니다. 빨간색 등급 회수품, 희귀 모듈, 밀봉 상자를 반드시 얻습니다."
+navy.route.beacon_vault.desc,"일회용 비밀 은닉처. 비컨 1개를 사용하며 의심도는 오르지 않습니다. 빨간색 등급 회수품, 희귀 모듈, 상자 키카드를 반드시 얻습니다."
 navy.route.beacon_vault.name,암호화 비컨: 봉인 금고
 navy.route.btn_refresh,작전 구역 새로고침({0} 크레딧)
 navy.route.btn_refresh_free,작전 구역 새로고침(오늘 무료)
@@ -4028,11 +3880,11 @@ navy.route.neu_trade.desc,"중위험 중립 작전. 자유항의 미등록 화�
 navy.route.neu_trade.name,자유항 미등록 화물 호송
 navy.route.off_buffer.desc,"중위험 공식 작전. 군용 식량, 개인 응급처치 키트, 탄약, 방탄판, 회로와 정보를 회수합니다."
 navy.route.off_buffer.name,외곽 고리 교전 완충지대
-navy.route.off_frigate.desc,"고위험 잔해 수색. 고급 모듈, 총기, 열화상 조준경, 밀봉 상자, 키카드와 암호화 비컨을 회수합니다."
+navy.route.off_frigate.desc,"고위험 잔해 수색. 고급 모듈, 총기, 열화상 조준경, 상자 키카드와 암호화 비컨을 회수합니다."
 navy.route.off_frigate.name,퇴역 호위함 잔해
 navy.route.off_scrap.desc,"저위험 공식 인양 작전. 전자 부품, 재료, 기본 의약품과 식량, 소형 무기를 회수합니다."
 navy.route.off_scrap.name,근궤도 고철장
-navy.route.off_supply.desc,"극위험 2단계 작전. 레일건 소총, 군용 고에너지 전력 셀, 초과학 부품, 귀족 밀봉 상자와 공화국 특수 무기 상자를 회수합니다."
+navy.route.off_supply.desc,"극위험 2단계 작전. 레일건 소총, 군용 고에너지 전력 셀, 초과학 부품, 귀족 상자 및 군수품 상자 키카드를 회수합니다."
 navy.route.off_supply.name,실종된 함대 보급함
 navy.route.raid.expert_warning,경계선 돌파 숙련: 위험도 +5% · 의심도 +5
 navy.route.raid.expert_warning_nosusp,경계선 돌파 숙련: 위험도 +5%
@@ -4040,7 +3892,7 @@ navy.route.raid.squad_warning,무허가 습격: 위험도 +15% · 의심도 +8
 navy.route.raid.squad_warning_nosusp,무허가 습격: 위험도 +15%
 navy.route.raid.warning,경계선 돌파: 위험도 +15% · 의심도 +10
 navy.route.raid.warning_nosusp,경계선 돌파: 위험도 +15%
-navy.route.reb_armory.desc,"고위험 습격 작전. 해군 보급창을 습격해 기관단총, 산탄총, 공화국 특수 무기 상자, 특수 탄약과 비컨을 회수합니다."
+navy.route.reb_armory.desc,"고위험 습격 작전. 해군 보급창을 습격해 기관단총, 산탄총, 무기 상자 키카드, 특수 탄약과 비컨을 회수합니다."
 navy.route.reb_armory.name,봉인 무기고 습격
 navy.route.reb_blockade.desc,극위험 봉기 작전. 주둔군의 보급망을 마비시켜 최고급 빨간색 등급 장비를 노획하고 혁명군 대비도를 크게 높입니다.
 navy.route.reb_blockade.name,주둔군 보급선 차단
@@ -4103,7 +3955,7 @@ navy.spec.cyber,[원정 · 사이버웨어 칸] {0}
 navy.spec.gun,[구경: {0}] 맞는 탄약을 장전해야 화력을 온전히 발휘합니다.
 navy.spec.gun_stats,[원정 · {0} 사용] {1}(탄약 필요)
 navy.spec.helmet,[원정 · 헬멧 칸] {0}
-navy.spec.melee_stats,[원정 · 근접 무기 / 탄약 없음] {0}
+navy.spec.melee_stats,[원정 · 근접 무기 / 탄약 불필요] {0}
 navy.spec.re_base,[재장전 재료] 탄피 또는 주괴와 함께 탄약 재장전기에 넣으면 파란색·보라색 등급 탄약을 만듭니다.
 navy.spec.re_casings,[황동 탄피] 탄약 재장전기에 넣어 새 탄약을 만드세요.
 navy.spec.re_gold,[철갑탄 심] 탄약 재장전기에 넣으면 금색 등급 철갑탄을 만듭니다. 9mm와 12게이지는 최상급 보라색 탄약을 만듭니다.
@@ -4157,7 +4009,7 @@ navy.term.day_n,{0}일차
 navy.term.diag_beacons,비컨
 navy.term.diag_exempt,장비함 검사 면제
 navy.term.diag_intel,해군 정보
-navy.term.diag_tip,장비함을 열면 단말기가 잠시 숨겨져 가게에서 바로 장비를 넣을 수 있습니다. 돌아오려면 허가증을 누르세요.
+navy.term.diag_tip,장비함을 열어도 단말기가 화면 위쪽에 고정되어 열려 있습니다. 아래의 창고에서 장비를 바로 끌어다 넣으면 능력치가 실시간으로 갱신됩니다.
 navy.term.diag_title,단말기 진단
 navy.term.diag_visit,다음 방문
 navy.term.dispatch_eta_note,수당 없음 · {0}일차 귀환
@@ -4318,8 +4170,8 @@ ul_event_op_worker_strike_desc,상층 구역에 물자를 공급하는 물류 �
 ul_kai_launder_desc,카이의 회계 담당자들이 불법 거래 기록을 덮어 줍니다. 비용은 기본 {0} 크레딧에 현재 총 범죄 금액의 {1}%를 더한 액수입니다. 범죄 항목별 금액을 즉시 {2}%씩 지우고 수사 진행도를 절반으로 낮춥니다. 재사용 대기 시간: {3}일.\n현재 범죄 금액: {4}(세탁 후 약 {5}) · 수사 진행도: {6}/100
 ul_kai_launder_desc_clean,카이의 회계 담당자들이 불법 거래 기록을 덮어 줍니다. 비용은 기본 {0} 크레딧에 현재 총 범죄 금액의 {1}%를 더한 액수입니다. 범죄 항목별 금액을 즉시 {2}%씩 지우고 수사 진행도를 절반으로 낮춥니다. 재사용 대기 시간: {3}일.\n현재 장부는 깨끗합니다(범죄 금액 0 · 수사 진행도 0/100). 세탁할 필요가 없습니다.
 ul_kai_launder_title,카이의 비밀 장부 세탁
-ul_kai_navy_route_desc,"카이가 무장 원정 네트워크를 모두 해금합니다. 하청 원정 허가증, 군용 탄약 재장전기, 탄약 재장전기 사용 설명서와 해군 제식 군수 보안함을 지급하고, 모든 대원과 36개 항로, 용병단과 고액 무기 구매자를 해금합니다(레예스/카티야 이야기는 여전히 해군 계약업자 전용입니다)."
-ul_kai_navy_route_title,외주 원정 허가증
+ul_kai_navy_route_desc,"카이가 무장 원정 네트워크를 모두 해금합니다. 하청 원정 허가증, 군용 탄약 재장전기, 탄약 재장전기 사용 설명서와 해군 제식 군수 보안함을 지급하고, 모든 대원과 36개 항로, 용병단과 고액 무기 구매자를 해금합니다(레이스/카탸 이야기는 여전히 해군 계약업자 전용입니다)."
+ul_kai_navy_route_title,하청 원정 허가증
 ul_kai_upper_fixer_desc,야간 해결사를 카이의 상층 구역 팀으로 교체합니다. 매일 밤 범죄 항목별 금액이 {0}% + {1}만큼 줄어 상층 구역의 고가 밀수품 수사 위험을 억제할 수 있습니다. 야간 비용은 기본 {2} 크레딧에 그날 밤 지운 범죄 금액의 {3}%를 더해 계산합니다.
 ul_kai_upper_fixer_title,카이의 상층 구역 해결사
 crate.card.crafted_name,{0} (제작품)
@@ -4349,8 +4201,8 @@ crate.trait.owner_goods,추적당한 빨간색 등급 물품 1개 넘기기
 crate.trait.owner_name,재벌 가문 회수 담당자
 crate.trait.owner_pay,600 크레딧 지불
 crate.trait.owner_refuse,거절
-crate.trait.scan_heat,열기가 남은 장물이 감지되었습니다.
-crate.trait.scan_no_heat,열기가 남은 장물이 감지되지 않았습니다.
+crate.trait.scan_heat,추적 위험이 높은 장물이 감지되었습니다.
+crate.trait.scan_no_heat,추적 위험이 높은 장물이 감지되지 않았습니다.
 crate.trait.scan_no_red,빨간색 등급 물품이 감지되지 않았습니다.
 crate.trait.scan_red,빨간색 등급 물품이 감지되었습니다.
 crate.trait.worn_card,{0} (마모된 복제본)
@@ -4360,8 +4212,8 @@ item_ul_navy_armor_locker_name,해군 특수작전용 중장비 보안함
 item_ul_navy_armory_case_desc,"공화국 해군 계약업자 전용 총기 보안함입니다(10×7, 70칸). 무기, 방어구, 헬멧만 보관할 수 있습니다. 군의 특례로 경찰 검사가 면제되며, 보안함에 든 물자는 군수 주문에 바로 납품할 수 있습니다."
 item_ul_navy_armory_case_flavor,"짙은 남색의 난연성 소총 케이스. 단단한 외피 안에는 고밀도 완충재가 깔려 있고, 모서리에는 해군 보급부의 검사 면제 봉인이 붙어 있다."
 item_ul_navy_armory_case_name,해군 제식 군수 보안함
-item_ul_navy_heavy_case_desc,"함대 단계 계약업자 전용 중장갑 무기 보안 캐비닛입니다(16×9, 144칸). 무기, 방어구, 헬멧만 보관할 수 있습니다. 군의 특례로 경찰 검사가 면제되며, 캐비닛에 든 물자는 군수 주문에 바로 납품할 수 있습니다."
-item_ul_navy_heavy_case_flavor,함대 무기고에서 떼어 낸 이중 잠금 장갑 캐비닛. 생체 인식 봉인이 달려 있고 차폐 성능이 뛰어나 치안부 스캐너조차 내부의 금속을 감지하지 못한다.
+item_ul_navy_heavy_case_desc,"2단계 함대 계약업자 전용 중장갑 무기 보안 캐비닛입니다(16×9, 144칸). 무기, 방어구, 헬멧만 보관할 수 있습니다. 군의 특례로 경찰 검사가 면제되며, 캐비닛에 든 물자는 군수 주문에 바로 납품할 수 있습니다."
+item_ul_navy_heavy_case_flavor,함대 무기고에서 떼어 낸 이중 잠금 장갑 캐비닛. 생체 인식 봉인이 달려 있고 차폐 성능이 뛰어나 보안대 스캐너조차 내부의 금속을 감지하지 못한다.
 item_ul_navy_heavy_case_name,함대 전략 무기 보안 캐비닛
 mach_log_output_full,{0}: 배출 칸과 창고가 가득 찼습니다. 다음 배출을 위해 공간을 비워 주세요.
 mach_status_output_pending,배출 대기
@@ -4377,7 +4229,7 @@ navy.trait.buyout_button,"{0} 독점 계약 ({1} 크레딧, 다른 용병단 영
 navy.trait.buyout_confirm,"한 번 더 눌러 {0} 측과의 영구 독점 계약을 확정하세요 ({1} 크레딧 차감, 다른 용병단 비활성화)."
 navy.trait.buyout_done,"{0} 측과 독점 계약을 맺었습니다 ({1} 크레딧 지불). 앞으로 선급금은 0 크레딧, 용병단 회수품 몫은 0%입니다!"
 navy.trait.buyout_voided,해군과 결별하여 {0} 측과 맺은 독점 계약이 무효가 되었습니다. 계약 가능한 다른 용병단을 선택할 수 있습니다.
-navy.trait.deadline_penalty,14일 연속 납품하지 않아 보급부가 보증금을 차감했습니다. 의심도 +20.
+navy.trait.deadline_penalty,14일 연속 납품하지 않아 보급부가 보증금에서 {0} 크레딧을 차감했습니다. 의심도 +20.
 navy.trait.exclusive_only,독점 계약 중에는 다른 용병단을 출동시킬 수 없습니다.
 navy.trait.outsourcing_disabled,군 계약에 따라 용병단을 파견할 수 없습니다.
 navy.trait.refresh_used,오늘은 이미 갱신했습니다
@@ -4427,7 +4279,7 @@ trait.ul_trait_crate_p13.desc,정품 키카드(제작품 제외)를 분해해 �
 trait.ul_trait_crate_p13.name,키카드 역설계
 trait.ul_trait_crate_p14.desc,특수 상자와 상층 구역 공 키카드를 기본 가격에 살 수 있습니다. 200 크레딧을 미리 내면 다음 주에 받을 특수 상자의 종류를 지정할 수 있습니다.
 trait.ul_trait_crate_p14.name,군수관의 뒷거래
-trait.ul_trait_crate_p17.desc,정상적으로 개봉한 상자를 3개 비울 때마다 잠금장치 부품 1세트를 회수합니다. 판매하거나 개인 거래소에서 교환에 쓸 수 있습니다.
+trait.ul_trait_crate_p17.desc,정상적으로 개봉한 상자를 3개 비울 때마다 잠금장치 부품 1세트를 회수합니다. 판매하거나 개인 교환소에서 교환에 쓸 수 있습니다.
 trait.ul_trait_crate_p17.name,빈 상자 부품 회수
 trait.ul_trait_crate_p19.desc,선물용 멜론을 진열하면 미확인 상자에서 최악의 결과가 나올 확률이 낮아지고 대박이 날 확률이 높아집니다. 최대 2개까지 효과가 적용됩니다. 상자를 개봉한 날에는 사치품을 전문으로 사들이는 손님도 찾아옵니다.
 trait.ul_trait_crate_p19.name,행운의 멜론
@@ -4485,7 +4337,7 @@ trait.ul_trait_navy_p14.desc,레이스의 불시 감사 전날 밤에 미리 제
 trait.ul_trait_navy_p14.name,불시 감사 사전 제보
 trait.ul_trait_navy_p17.desc,원정에 실패하면 대원들이 출발할 때 챙긴 장비를 우선 회수합니다.
 trait.ul_trait_navy_p17.name,긴급 의료 후송
-trait.ul_trait_navy_p18.desc,"해군 계약업자는 70칸짜리 군수 보안함을 받고 시작하며, 계약업자 등급 2와 4에서 상위 보안함을 미리 지급받습니다. 원정 권한을 얻으면 보안함에 군용 탄약, 전력 셀, 전술 부속품도 보관할 수 있습니다."
+trait.ul_trait_navy_p18.desc,"해군 계약업자는 70칸짜리 군수 보안함을 받고 시작하며, 계약업자 등급 2와 4에서 상위 보안함을 미리 지급받습니다. 원정 권한을 얻으면 보안함에 군용 탄약, 전력 셀, 전술 부속품도 보관할 수 있습니다(탄약이 아닌 군수품은 제외)."
 trait.ul_trait_navy_p18.name,군수 보안함 확장 특례
 trait.ul_trait_navy_p19.desc,매주 물품 한 종류의 긴급 주문이 한 건 더 들어옵니다. 기한은 48시간입니다. 제때 납품하면 추가 수익을 얻고 다음 계약업자 등급에 더 빨리 도달합니다. 기한을 넘겨도 불이익은 없습니다.
 trait.ul_trait_navy_p19.name,보급 장교의 긴급 주문
@@ -4495,7 +4347,7 @@ trait.ul_trait_navy_u03.desc,보급 요청의 추가 수익이 절반으로 줄�
 trait.ul_trait_navy_u03.name,독립 무기상
 trait.ul_trait_navy_u04.desc,용병 계약금이 줄어드는 대신 원정에 성공하면 용병단이 전리품을 1개 더 우선적으로 가져갑니다.
 trait.ul_trait_navy_u04.name,전리품으로 치르는 품삯
-trait.ul_trait_navy_u05.desc,매일 나오는 기본 항로 4개가 모두 고위험 또는 극위험으로 표시됩니다. 항로 해금 조건은 그대로 적용됩니다.
+trait.ul_trait_navy_u05.desc,"매일 나오는 기본 항로 4개가 모두 고위험 또는 극위험으로 정해지며, 일일 기본 항로의 등급 제한을 무시합니다."
 trait.ul_trait_navy_u05.name,위험한 항로에 거는 도박꾼
 trait.ul_trait_navy_u09.desc,계약금의 5배를 지불해 용병단 한 곳과 전속 계약을 맺습니다. 이후 원정에서는 계약금을 내지 않으며 전리품도 나눠 주지 않습니다. 다른 용병단과는 다시 계약할 수 없습니다.
 trait.ul_trait_navy_u09.name,용병단 전속 계약
@@ -4525,7 +4377,7 @@ trait.ul_trait_organ_p05.desc,해부 기계의 야간 전력 소모가 20% 감�
 trait.ul_trait_organ_p05.name,절전 작업대
 trait.ul_trait_organ_p06.desc,출력한 장기가 처음에 파손 상태로 판정되면 50% 확률로 손상 상태로 바뀝니다.
 trait.ul_trait_organ_p06.name,품질 재검사
-trait.ul_trait_organ_u01.desc,"한 번 해부할 때 자연 장기를 최대 2개 얻는 대신, 장기가 온전할 확률이 20%p 높아집니다."
+trait.ul_trait_organ_u01.desc,"한 번 해부할 때 기본 산출량이 자연 장기 최대 2개로 제한되지만(모듈 보너스 제외), 장기가 온전할 확률이 20%p 높아집니다."
 trait.ul_trait_organ_u01.name,양보다 질
 trait.ul_trait_organ_u02.desc,"출력한 폐와 신장이 온전할 확률이 15%p 높아지는 대신, 심장을 출력하는 데 하룻밤이 더 걸립니다."
 trait.ul_trait_organ_u02.name,장기 출력 전문가
@@ -4581,7 +4433,7 @@ trait.ul_iron_bones.name,강철 같은 뼈
 trait.ul_iron_bones.desc,재활용장이나 교전 구역을 수색할 때 부상을 입지 않습니다.
 trait.ul_night_warden.name,밤의 파수꾼
 wanted.lafleur.escape_1,보안대? 웃기지 마. 날 잡는 건 평생 불가능할걸.
-wanted.lafleur.escape_notify,라플뢰르가 도망쳤습니다! 잠입국 평판 -10(최저 -60).
+wanted.lafleur.escape_notify,라플뢰르가 도망쳤습니다! 잠입국 평판 -30(최저 -60). 이후로는 모습을 드러내지 않습니다.
 wanted.lou.rep_3,송금했습니다. 협조해 주셔서 감사합니다.
 wanted.leroy.extra_rep,가짜 르루아를 신고해 경찰 평판 +{0}을 추가로 얻었습니다!
 item_ul_chem_solvent_name,밀봉 결정화 용매
@@ -4595,7 +4447,7 @@ item_ul_chem_stabilizer_flavor,"응축 촉매 정제를 얻을 수 있으며, �
 item_ul_condense_catalyst_name,응축 촉매 정제
 item_ul_condense_catalyst_flavor,기존 정제와 같습니다. 반응기에서 코어와 함께 사용하세요.
 item_ul_pure_precursor_name,정제 결정 코어
-item_ul_pure_precursor_flavor,고급 원석을 만들거나 심층 재처리에 사용합니다.
+item_ul_pure_precursor_flavor,고급 콜드 크리스탈을 만들거나 심층 재처리에 사용합니다.
 item_ul_carbon_filter_name,활성탄 필터
 item_ul_carbon_filter_flavor,카트리지 하나로 전원을 켠 상태에서 5박 동안 사용할 수 있습니다.
 trait_tabs.ice,제빙업자
@@ -4623,7 +4475,7 @@ trait.ul_trait_perfume_p08.desc,"모든 시그니처 레시피를 완성하려�
 trait.ul_trait_perfume_p09.name,매혹적인 밀수품
 trait.ul_trait_perfume_p09.desc,"사람들이 진정으로 갈망하는 금지된 향을 선호합니다. 불법 향수가 남기는 범죄 증거가 40% 줄어들고, 중독자 관련 후폭풍 발생 확률이 절반이 됩니다."
 trait.ul_trait_perfume_p10.name,잠시 멈춰 장미 향을
-trait.ul_trait_perfume_p10.desc,"늘 말하듯, 서두르지 않고 살아갑니다. 향수 의뢰는 일부 향조만 맞아도 최소 x2.00 배율로 정산됩니다."
+trait.ul_trait_perfume_p10.desc,"늘 ""천천히 하라""고 말하며 자신도 그렇게 살아갑니다. 복제 의뢰에서 향조를 틀려도 0.85배 감액을 받지 않으며, 일반 의뢰에서 선택 향조가 빠졌을 때는 최소 +120c를 보장합니다."
 trait.ul_trait_perfume_u01.name,브레이킹 배드
 trait.ul_trait_perfume_u01.desc,"호사스럽게 사는 상층 구역 사람들이 진짜 원하는 것을 압니다. 고급 선물 상자 구매자가 더는 방문하지 않지만, 재방문 중독자 상한이 6명이 되고 불법 향수 주문 보수가 +35% 증가합니다."
 trait.ul_trait_perfume_u02.name,진한 엑스트레
@@ -4634,7 +4486,7 @@ item_ul_scent_extractor_name,만능 향기 추출기
 item_ul_scent_extractor_desc,"8x8 투입 공간. 야간 증류 전용(10P, 최대 순도 100%). 기본 수율이 5ml 이상이어야 하며 빈 용기나 다 쓴 물건은 받지 않습니다. 같은 향조의 에센스를 재증류할 수 있습니다. 범용, 수경재배, 화학 모듈을 지원합니다."
 item_ul_scent_extractor_flavor,녹슨 렌치와 오래된 파이프에서도 깨끗한 향을 짜내는 구리 코일 진공 증류기입니다.
 item_ul_scent_extractor_note_name,향기 추출기 사용 안내
-item_ul_scent_extractor_note_flavor,"8x8 투입 공간. 야간 증류 전용(10P, 최대 순도 100%). 원료의 기본 수율이 5ml 이상이어야 하며 빈 병과 다 쓴 물건은 받지 않습니다.\n에센스를 받으려면 반드시 배출 칸에 빈 눈금 실린더/병을 놓아야 합니다(용기는 자동 생성되지 않습니다). 에센스는 기본 게임의 액체입니다(용질 비율 = 순도). 자유롭게 붓거나 화학 스캐너로 검사하거나 증발기로 농축할 수 있습니다.\n모듈(범용/수경재배/화학, 2단계 확장 가능): 효율은 전력 소비 감소, 성능은 +15%당 원료 수율 +1ml, 품질은 순도 최대 +25%. 25일째부터 아델이 주간용 고속 추출기를 판매합니다."
+item_ul_scent_extractor_note_flavor,"8x8 투입 공간. 야간 증류 전용(10P, 최대 순도 100%). 원료의 기본 수율이 5ml 이상이어야 하며 빈 병과 다 쓴 물건은 받지 않습니다.\n에센스를 받으려면 반드시 배출 칸에 빈 눈금 실린더/병을 놓아야 합니다(용기는 자동 생성되지 않습니다). 에센스는 기본 게임의 액체입니다(용질 비율 = 순도). 자유롭게 붓거나 화학 스캐너로 검사하거나 증발기로 농축할 수 있습니다.\n모듈(범용/수경재배/화학, 2단계 확장 가능): 효율은 전력 소비 감소, 성능은 모든 원료의 수율을 성능 수치의 백분율만큼 증가, 품질은 순도 최대 +25%. 25일째부터 아델이 주간용 고속 추출기를 판매합니다."
 mach_scent_mode_quick,고속 추출
 mach_scent_mode_night,야간 추출
 mach_scent_btn_quick,고속 추출(6P)
@@ -4685,21 +4537,21 @@ item_ul_herb_iris_name,오리스 뿌리
 item_ul_herb_iris_flavor,차갑고 비단결 같은 꽃 향의 뿌리입니다. 고급 패션 살롱에서 사용합니다.
 item_ul_seed_oud_name,블랙 우드 묘목 씨앗
 item_ul_seed_oud_flavor,희귀한 수지성 목재 품종입니다. 단 1그램이 흔한 허브 여러 상자보다 비쌉니다.
-item_ul_herb_oud_name,블랙 우드 목재
+item_ul_herb_oud_name,검은 침향목
 item_ul_herb_oud_flavor,향유가 번들거리는 조밀하고 짙은 심재입니다.
 item_ul_seed_saffron_name,사프란 구경
 item_ul_seed_saffron_flavor,꽃 한 송이당 진홍색 암술머리가 단 세 가닥뿐입니다. 비싼 값에는 이유가 있습니다.
 item_ul_herb_saffron_name,사프란 실
 item_ul_herb_saffron_flavor,짙은 붉은색 실입니다. 꿀처럼 달고 매콤한 향에 금속 향이 살짝 섞여 있습니다.
 item_ul_seed_datura_name,블루 다투라 씨앗
-item_ul_seed_datura_flavor,[밀수품] 보안대가 엄격히 금지하는 환각성 가지과 식물입니다.
+item_ul_seed_datura_flavor,[밀수품] 경찰이 엄격히 금지하는 환각성 가지과 식물입니다.
 item_ul_herb_datura_name,블루 다투라 꽃봉오리
 item_ul_herb_datura_flavor,[밀수품] 짙은 보라색 꽃봉오리입니다. 생으로 향을 들이마시면 시야가 흐려집니다.
 item_ul_seed_ghost_orchid_name,유령난 포자
 item_ul_seed_ghost_orchid_flavor,[밀수품] 특정 향에 화학적 의존을 일으키는 암시장 식물입니다.
 item_ul_herb_ghost_orchid_name,유령난 꽃
 item_ul_herb_ghost_orchid_flavor,[밀수품] 창백하고 반투명한 꽃입니다. 차갑고 중독적인 달콤함을 풍깁니다.
-mach_scent_status_mod, · 모듈 +{0}%
+mach_scent_status_mod, · 모듈 품질 +{0}%
 item_ul_spice_terrarium_name,항온 향료 테라리움
 item_ul_spice_terrarium_desc,매일 밤 전력 12와 깨끗한 물 100ml로 향료 식물 4그루를 동시에 기릅니다. 깨끗한 물병을 끌어 놓거나 물 주기 버튼을 사용하세요. 범용 및 수경재배 모듈을 지원합니다.
 item_ul_spice_terrarium_flavor,보라색 생장등이 비추는 유리 돔 테라리움입니다. 향기로운 화단 네 곳이 나란히 꽃을 피웁니다.
@@ -4723,14 +4575,14 @@ item_ul_extrait_blender_desc,"향조당 10ml로 엑스트레를 조향합니다.
 item_ul_extrait_blender_flavor,무광 황동으로 묶은 수정 혼합 실린더 세 개입니다. 상층 구역의 최상류 가문만이 이 기계에 들어갈 재료를 감당할 수 있습니다.
 mach_scent_multi_name,{0} 에센스({2}병에 총 {1}ml)
 perfguide.item_name,조향사 안내서
-perfguide.item_desc,"4x4 향료 테라리움, 추출량 ml 표, 5/10/25ml 병, 향료 12종, 향수 사용 효과와 고급 엑스트레를 설명하는 그림 안내서입니다."
+perfguide.item_desc,"4x4 향료 테라리움, 추출량 ml 표, 13가지 향조의 물품 추출 안내, 향료 12종, 향수 사용 효과와 고급 엑스트레를 설명하는 그림 안내서입니다."
 perfguide.header,상층 구역 조향 실무 안내서
 perfguide.p1.title,네 단계 순환
 perfguide.p1.cap1,1. 재배(x4)
 perfguide.p1.cap2,2. 추출
 perfguide.p1.cap3,3. 조향
 perfguide.p1.cap4,4. 사용과 판매
-perfguide.p1.body,"가게에 들어오는 거의 모든 물건에는 증류할 만한 향이 있습니다.\n\n1. 재배: 4x4 향료 테라리움에 향료 씨앗을 최대 4개 심으세요. 직접 물을 주고 밤사이 12P를 공급합니다.\n2. 추출: 향기 추출기에 잡동사니, 식품, 금속, 약품이나 신선한 허브를 넣어 5/10/25ml 에센스를 만드세요.\n3. 조향: 조향 키트(또는 고급 엑스트레 조향기)를 열어 탑, 미들, 베이스 노트를 즉석에서 섞으세요.\n4. 수익: 몸에 뿌려 즉시 효과를 얻거나, 맞춤 주문을 완수하거나, 최종 단계의 대량 계약에 납품하세요."
+perfguide.p1.body,"가게에 들어오는 거의 모든 물건에는 증류할 만한 향이 있습니다.\n\n1. 재배: 4x4 향료 테라리움에 향료 씨앗을 최대 4개 심으세요. 직접 물을 주고 밤사이 12P를 공급합니다.\n2. 추출: 배출 슬롯에 빈 눈금 실린더나 병을 놓고 향기 추출기에 잡동사니, 식품, 금속, 약품이나 신선한 허브를 넣으세요.\n3. 조향: 조향 키트(또는 고급 엑스트레 조향기)를 열어 탑, 미들, 베이스 노트를 즉석에서 섞으세요.\n4. 수익: 몸에 뿌려 즉시 효과를 얻거나, 맞춤 주문을 완수하거나, 최종 단계의 대량 계약에 납품하세요."
 perfguide.p2.title,핵심 장비 네 가지
 perfguide.eq.terrarium,4x4 · 식물 4그루를 기릅니다. 매일 밤 전력 12와 깨끗한 물 100ml를 사용합니다. 물병을 끌어 놓거나 물 주기를 누르세요. 범용 및 수경재배 모듈을 지원합니다.
 perfguide.eq.extractor,"3x3 · 8x8 투입 공간, 야간 전용(10P, 최대 100%). 모듈을 지원합니다. 25일째부터 아델에게 고속 추출기를 살 수 있습니다(6P로 즉시 최대 순도 추출)."
@@ -4740,7 +4592,7 @@ perfguide.p3.title,시약병과 ml 수율
 perfguide.p3.b5,"5ml(1x2, 1x)"
 perfguide.p3.b10,"10ml(1x3, 2x)"
 perfguide.p3.b25,"25ml(2x3, 5x)"
-perfguide.p3.body,"실제 수율대로 병에 담으며 병당 최대 25ml입니다. 오 드 투알레트는 향조당 5ml, 엑스트레는 10ml를 사용합니다.\n같은 향조의 원료는 전량, 다른 향조는 4분의 1만 추출됩니다. 원료의 기본 수율은 5ml 이상이어야 합니다.\n같은 향조의 에센스를 재증류하면 부피를 유지하면서 정제할 수 있습니다.\n\n일반적인 수율\n• 기본 허브 5ml, 희귀 허브 8ml\n• 소형, 중형, 대형 혈액 팩은 각각 3, 5, 10ml\n• 온전한 장기 10ml, 손상된 장기 5ml\n• 일반 주스 3ml, 시가 상자 8ml\n\n상태에 따른 순도\n• 냉장 +15%, 신선 +4%, 부패 −14%\n• 사용 횟수 가득 +18%, 절반 −12%, 소량 −16%\n• 새 도구 +10%, 나쁜 상태 −26%"
+perfguide.p3.body,"에센스는 배출 칸에 놓은 눈금 실린더, 물병 또는 점적기에 바로 담깁니다. 오 드 투알레트는 향조당 5ml, 엑스트레는 10ml를 사용합니다.\n같은 향조의 원료는 전량, 다른 향조는 4분의 1만 추출됩니다. 한 번에 추출할 원료의 총수율은 최소 5ml여야 합니다.\n같은 향조의 에센스를 재증류하면 용질의 양은 유지하면서 부피가 약 10% 줄어 농축됩니다.\n\n일반적인 수율\n• 기본 허브 5ml, 희귀 허브 8ml\n• 소형, 중형, 대형 혈액 팩은 각각 3, 5, 10ml\n• 일반 주스 3ml, 시가 상자 8ml\n\n상태에 따른 순도\n• 냉장 +15%, 신선 +4%, 부패 −14%\n• 사용 횟수 가득 +18%, 절반 −12%, 소량 −16%\n• 새 도구 +10%, 나쁜 상태 −26%"
 perfguide.p4.title,테라리움 작물 도감(I)
 perfguide.crop.rose,꽃 · 2박 x3\n개당 5ml\n기본 미들 노트
 perfguide.crop.cedar,나무 · 2박 x3\n개당 5ml\n종일 지속되는 베이스
@@ -4758,8 +4610,8 @@ perfguide.crop.datura,환각 · 3박 x2\n8ml · 불법\n어두운 황홀경
 perfguide.crop.ghost_orchid,중독 · 4박 x2\n8ml · 불법\n불법 향의 중독성 핵심
 perfguide.p5.foot,"블루 다투라와 유령난은 밀수품입니다.\n성능은 1박을 줄이고, 품질은 수확량을 1 늘릴 수 있습니다."
 perfguide.p6.title,매일 향수 사용과 향조 13종의 효과
-perfguide.p6.rule,"향수 사용 효과는 HUD에 표시됩니다. 엑스트레는 고객 수 제한을 1명 늘립니다.\n기본 3명 / 불법 4명 / 꽃 또는 향신료 5명\n나무는 온종일, 수지는 밤까지 지속됩니다."
-perfguide.p6.body,• 감귤은 흥정 성공률을 높입니다. 수지와 함께 쓰면 경상을 예방하고 밤사이 회복을 도울 수 있습니다.\n• 구르망은 구매자 예산과 식품 또는 생활용품 판매가를 높입니다.\n• 금속은 매입 시 환급을 제공합니다. 꽃은 모든 판매가를 높입니다.\n• 연기는 사치품과 음료 판매가를 높이며 장물을 숨길 수 있습니다.\n• 오존은 사치품 판매가를 높이며 장물 냄새를 감출 수 있습니다.\n• 청결은 상층 구역이나 경찰 평판을 올릴 수 있습니다.\n• 의료는 의료품 판매가를 높이고 위험한 검문을 한 번 진정시킬 수 있습니다. 수지 베이스는 야간 중상을 완화할 수 있습니다.\n• 나무는 예산을 늘립니다. 수지는 분사 횟수를 2회 늘리고 취침 시 증거를 줄입니다.\n• 향신료는 일반 구매자의 취향을 넓히고 판매 보너스를 줄 수 있습니다.\n• 불법 향수는 수입을 늘릴 수 있지만 경찰의 주의도 끕니다.
+perfguide.p6.rule,"향수 사용 효과는 HUD에 표시되며, 지속 시간은 베이스 노트에 따라 달라집니다. 엑스트레는 고객 수 제한을 1명 늘립니다.\n기본 3명 / 불법 향 베이스 4명 / 꽃 또는 향신료 5명\n나무는 온종일, 수지는 밤까지 지속됩니다."
+perfguide.p6.body,• 시트러스는 흥정 성공률을 높입니다. 수지향과 함께 쓰면 경상을 예방하고 밤사이 회복을 도울 수 있습니다.\n• 구르망은 구매자 예산과 식품 또는 생활용품 판매가를 높입니다.\n• 금속향은 매입 시 환급을 제공합니다. 플로럴은 모든 판매가를 높입니다.\n• 스모크는 사치품과 음료 판매가를 높이며 장물을 숨길 수 있습니다.\n• 오존은 사치품 판매가를 높이며 장물 냄새를 감출 수 있습니다.\n• 비누향은 상층 구역이나 경찰 평판을 올릴 수 있습니다.\n• 소독약향은 의료품·화학 제품 판매가를 높이고 위험한 검문을 한 번 진정시킬 수 있습니다. 수지향 베이스는 야간 중상을 완화할 수 있습니다.\n• 우디는 예산을 늘립니다. 수지향은 분사 횟수를 2회 늘리고 취침 시 증거를 줄입니다.\n• 스파이스는 일반 구매자의 취향을 넓히고 판매 보너스를 줄 수 있습니다.\n• 불법 향수는 수입을 늘릴 수 있지만 경찰의 주의도 끕니다.
 perfguide.p7.title,"레시피, 주문과 최종 단계"
 perfguide.p7.cap1,합법 살롱 상자
 perfguide.p7.cap2,엑스트레 업그레이드
@@ -4793,9 +4645,9 @@ mach_scent_status_premium, · 고급 +12%
 item_ul_perfume_sample_name,수수께끼의 향 샘플
 item_ul_perfume_sample_desc,고객이 남긴 향수병입니다. 화학 스캐너를 사용하면 향조 두 가지를 알아낼 수 있습니다.
 item_ul_perfume_sample_flavor,바닥에 몇 방울만 남아 있습니다.
-nova.name,노바 박사(백색 탑)
+nova.name,노바 박사(화이트 타워)
 nova.a.1,저기... 여기가 특수 표본을 사는 가게인가요?
-nova.a.2,저는 백색 탑 병원의 노바예요.
+nova.a.2,저는 화이트 타워 병원의 노바예요.
 nova.a.3,오늘 제가 당번이라 폐기 예정인 장기를 {0}개 가져왔어요.
 nova.a.4,"아, 훔친 건 아니에요! 그냥... 반출 확인서를 깜빡했어요."
 nova.a.5,전부 30% 할인해 드릴 테니 한꺼번에 받아 주시면 안 될까요? 하나씩은 계산을 못 하겠어요.
@@ -4813,7 +4665,7 @@ item_ul_ceramic_plate_new_flavor,군수품 상자에서 막 꺼낸 새 탄화붕
 organ_tip_fresh_full,신선도: {0}/{1}일(가치 100%)
 organ_tip_fresh_decay,신선도: {0}/{1}일(신선도 가치 {2}%)
 organ_tip_fresh_rotten,신선도: 부패(가치 5%)
-perfume.route.unlocked,"조향 허가가 활성화되었습니다. 향초 재배함, 향료 추출기, 조향 키트, 조향사 안내서와 씨앗이 포함됩니다."
+perfume.route.unlocked,"조향 허가가 활성화되었습니다. 향료 테라리움, 향기 추출기, 조향 키트, 조향사 안내서와 씨앗이 포함됩니다."
 perfume.note.citrus,시트러스
 perfume.note.gourmand,구르망
 perfume.note.metallic,금속향
@@ -4831,8 +4683,8 @@ perfume.effect.citrus,"흥정 성공률이 높아집니다. 베이스 노트가 
 perfume.effect.gourmand,사용 효과: 구매자 예산과 식품·생활용품 판매가 증가
 perfume.effect.metallic,사용 효과: 판매자에게 물품을 살 때 구매 대금 일부 환급
 perfume.effect.smoke,"사용 효과: 사치품·주류 판매가 증가, 구매자가 장물을 알아보기 어려워짐"
-perfume.effect.ozone,"사용 효과: 사치품 판매가 증가, 보안대 수색 시 가게의 냄새를 가림"
-perfume.effect.clean,사용 효과: 합법 거래 시 상층 구역·보안대 평판 추가 획득
+perfume.effect.ozone,"사용 효과: 사치품 판매가 증가, 경찰 수색 시 가게의 냄새를 가림"
+perfume.effect.clean,사용 효과: 합법 거래 시 확률적으로 상층 구역·경찰 평판 추가 획득
 perfume.effect.clinical,의료품과 화학제품 판매가가 높아집니다. 하루 한 번 위험한 수색을 무마합니다. 베이스 노트가 수지향이면 야간 외출 시 중상을 완화할 수 있습니다.
 perfume.effect.addictive,[금지 향] 사용 효과: 구매 대금 일부 환급. 판매한 금지 향수는 손님을 중독시켜 재구매하게 함
 perfume.effect.hallucinogen,"이 금지 향은 판매가를 높이고, 장물을 알아보기 어렵게 하며, 일반 구매자가 고려하는 품목을 늘립니다. 수색 중 의심을 살 수 있습니다."
@@ -4840,10 +4692,10 @@ perfume.effect.floral,사용 효과: 모든 물품의 판매가 대폭 증가
 perfume.effect.wood,"사용 효과: 구매자 예산 증가, 하루 종일 지속"
 perfume.effect.resin,"사용 효과: 밤새 지속, 분사 횟수 +2, 범죄 증거 감소"
 perfume.effect.spice,"일반 구매자가 더 다양한 품목을 고려하며, 판매 시 추가 수입을 얻을 수 있습니다."
-perfume.seed.desc,향초 재배함용 씨앗 ({0}) · {1}박 · 수확량 {2}.
-perfume.herb.desc,향초 재배함 수확물 ({0}). 같은 향의 에센스를 얻을 수 있습니다.
+perfume.seed.desc,향료 테라리움용 씨앗 ({0}) · {1}박 · 수확량 {2}.
+perfume.herb.desc,향료 테라리움 수확물 ({0}). 같은 향의 에센스를 얻을 수 있습니다.
 perfume.essence.name_fmt,{0} 에센스 ({1}/{2}ml · {3}%)
-perfume.essence.desc_fmt,{0} · 잔량 {1}/{2}ml · 순도 {3}%\n슬롯당 사용량: EDT 5ml / 엑스트레 10ml.\n{4}\n같은 향의 다른 에센스에 끌어다 놓으면 부어서 합칠 수 있습니다. 향료 추출기에서 재증류하면 순도를 높일 수 있습니다.
+perfume.essence.desc_fmt,{0} · 잔량 {1}/{2}ml · 순도 {3}%\n슬롯당 사용량: EDT 5ml / 엑스트레 10ml.\n{4}\n같은 향의 다른 에센스에 끌어다 놓으면 부어서 합칠 수 있습니다. 향기 추출기에서 재증류하면 순도를 높일 수 있습니다.
 perfume.essence.flavor,갓 응축한 향기로운 에센스가 담긴 눈금 있는 붕규산 유리 시약병.
 perfume.custom.default_name,맞춤 향수
 perfume.custom.default_dark,금지 향수
@@ -4893,7 +4745,7 @@ perfume.ui.tab_blend,조향대
 perfume.ui.tab_codex,도감 ({0}/{1})
 perfume.ui.btn_close,닫기
 perfume.ui.stock_title,에센스 재고
-perfume.ui.stock_empty,가게에 에센스가 없습니다.\n먼저 만능 향료 추출기에서 물품을 추출하세요.
+perfume.ui.stock_empty,가게에 에센스가 없습니다.\n먼저 만능 향기 추출기에서 물품을 추출하세요.
 perfume.ui.ess_row,{0} · {1}/{2}ml · {3}%{4}
 perfume.ui.slots_title,3종 노트 슬롯
 perfume.ui.slots_hint,"탑: 첫 효과 강화 (+20%) · 하트: 핵심 판매가/환급 강화 (x1.20, 순도 반영 비중 최대) · 베이스: 지속 시간·야간 효과 결정. 병입 시 빈 향수병 1개를 소모합니다."
@@ -4945,7 +4797,7 @@ perfume.order.rain.1,일주일 내내 선실에 갇혀 있었어요.
 perfume.order.rain.2,시트러스에 깨끗한 비누향을 조금 넣어 주세요.
 perfume.order.cigar.1,오늘 밤 올드 클럽에서 거래가 있어요.
 perfume.order.cigar.2,시가 연기에 나무 향이요. 달콤한 건 빼 주세요.
-perfume.order.tower.1,저는 백탑에서 자문 일을 해요.
+perfume.order.tower.1,저는 화이트 타워에서 자문 일을 해요.
 perfume.order.tower.2,차가운 소독약 같은 향에 흰 꽃 향을 넣어 주세요.
 perfume.order.salon.1,밴더린 부인이 차를 마시러 오라고 했어요.
 perfume.order.salon.2,크림 페이스트리에 생화를 곁들인 듯한 향이요.
@@ -4981,20 +4833,20 @@ perfume.addict.gouge_lost,폭리를 당한 단골은 영영 자취를 감췄습�
 perfume.addict.rehab_done,비누향을 맡으니 좀 낫네요. 돈 받으세요.
 perfume.addict.bye,좋아요... 다른 데로 가 볼게요...
 perfume.wear.hud,사용 중: {0} · {1}% · {2}
-perfume.wear.clinical_calm,상쾌한 소독약향이 수색 보안대원을 진정시켰습니다. 그는 수첩을 집어넣고 떠났습니다.
-perfume.wear.ozone_mask,무균의 오존 향이 가게의 냄새를 가렸습니다. 보안대원은 대충 둘러보고 넘어갔습니다.
-perfume.wear.halluc_suspicion,수색 보안대원이 환각성 향수 냄새를 맡고 기록했습니다 (증거 +8).
+perfume.wear.clinical_calm,상쾌한 소독약향이 수색하던 경찰관을 진정시켰습니다. 그는 수첩을 집어넣고 떠났습니다.
+perfume.wear.ozone_mask,무균의 오존 향이 가게의 냄새를 가렸습니다. 경찰관은 대충 둘러보고 넘어갔습니다.
+perfume.wear.halluc_suspicion,수색 경찰관이 환각성 향수 냄새를 맡고 기록했습니다 (증거 +8).
 perfume.wear.wound_saved,상쾌한 향 덕분에 정신을 똑바로 차려 경상을 피했습니다.
 perfume.wear.wound_downgraded,소독약향이 마음을 가라앉혀 주었습니다. 중상을 입을 뻔했지만 경상으로 그쳤습니다.
 perfume.recipe.rust_rose.passive,"대표 향수 지속 효과: 사용 시 사치품 판매가 +12%; 상층 구역 손님에게 판매 시 +18%, 밴더린 호감도 +1"
 perfume.recipe.upper_morning.passive,대표 향수 지속 효과: 사용 시 모든 물품 판매가 +8%; 합법 거래 시 평판 획득 확률 증가
-perfume.recipe.smoke_jazz.passive,대표 향수 지속 효과: 사용 시 사치품·주류 판매가 +14%; 암시장/보안대에 판매 시 +20%
+perfume.recipe.smoke_jazz.passive,대표 향수 지속 효과: 사용 시 사치품·담배·주류 판매가 +14%; 암시장/경찰에 판매 시 +20%
 perfume.recipe.sterile_tower.passive,대표 향수 지속 효과: 사용 시 의료품·화학제품 판매가 +16%; 상층 구역 손님에게 판매 시 +18%
 perfume.recipe.crimson_mass.passive,"대표 향수 지속 효과: 사용 시 판매가 +15%; 판매 시 반드시 중독자 발생, 암시장 판매가 +24%"
 perfume.recipe.gilded_honey.passive,"대표 향수 지속 효과: 사용 시 구매자 예산 추가 +12%, 사치품 판매가 +10%"
 perfume.recipe.rain_ruins.passive,"대표 향수 지속 효과: 사용 시 재료·도구 판매가 +15%, 구매 대금 환급 +6%"
 perfume.recipe.blood_nun.passive,"대표 향수 지속 효과: 사용 시 판매가 +12%, 밤사이 범죄 증거 추가 -6"
-perfume.recipe.midnight_cigar.passive,대표 향수 지속 효과: 사용 시 사치품·보안대 거래 판매가 +14%; 보안대/상층 구역 손님에게 판매 시 +18%
+perfume.recipe.midnight_cigar.passive,대표 향수 지속 효과: 사용 시 사치품·경찰 거래 판매가 +14%; 경찰/상층 구역 손님에게 판매 시 +18%
 perfume.recipe.daydream.passive,"대표 향수 사용 시 모든 판매가 +8%, 흥정 성공률 +6%p."
 perfume.recipe.cold_front.passive,"대표 향수 사용 시 모든 판매가 +8%, 수색 무마·냄새 은폐 확률 +20%p, 흥정 성공률 +6%p."
 perfume.recipe.paradise_lost.passive,대표 향수 지속 효과: 사용 시 고위험 판매가 +20%; 판매 시 반드시 재방문 중독자 발생
@@ -5008,18 +4860,18 @@ perfume.order.c_blend_ready,다 만들었어요. 한번 보세요
 perfume.order.c_blend_reopen,잠깐만요. 조향대를 다시 열게요
 perfume.addict.c_barter,밀봉된 향수 한 병을 주고 {0}와 {1}c 받기
 perfume.addict.bartered,여기요. 금지 향수 주세요.
-perfume.addict.heavy_heat,중증 중독자가 걷잡을 수 없이 망가져 갑니다. 가족과 보안대가 눈치채기 시작한 듯합니다...
+perfume.addict.heavy_heat,중증 중독자가 걷잡을 수 없이 망가져 갑니다. 가족과 경찰이 눈치채기 시작한 듯합니다...
 perfume.family.name,불안한 가족
 perfume.family.1,제 형제가 집에 있던 시계를 전부 전당포에 넘겼어요.
-perfume.family.2,금지 향수를 한 병이라도 더 팔면 보안대에 신고할 거예요.
+perfume.family.2,금지 향수를 한 병이라도 더 팔면 경찰에 신고할 거예요.
 perfume.family.ask,똑바로 대답해요. 이 일을 어떻게 끝낼 거예요?
 perfume.family.c_hush,입막음 돈 {0}c를 주고 다시는 팔지 않기
 perfume.family.hushed,돈은 받을게요. 또 이 가게에 들어오는 걸 보기만 해요. 그땐 말로 안 끝나요.
 perfume.family.c_rehab,깨끗한 비누향의 {0} 선물하기 (평판 +2)
 perfume.family.rehabed,집에 가져가 볼게요. 제발 그 금지 향수는 그만 팔아요.
 perfume.family.c_refuse,자기가 산 걸 어쩌라고요. 내 알 바 아니니 나가요.
-perfume.family.refused,그렇게 뻔뻔하게 나오시겠다? 보안대가 찾아오면 어디 그렇게 말해 봐요!
-perfume.family.reported,가족이 화를 내며 곧장 보안대에 신고했습니다. 가게에 대한 수사 열기가 급상승했습니다!
+perfume.family.refused,그렇게 뻔뻔하게 나오시겠다? 경찰이 찾아오면 어디 그렇게 말해 봐요!
+perfume.family.reported,가족이 화를 내며 곧장 경찰에 신고했습니다. 가게에 대한 수사 열기가 급상승했습니다!
 perfume.salon.name,고급 선물 세트 구매자
 perfume.salon.lv3_1,주말에 쓸 고급 선물 세트가 필요해요. 세 병짜리로요.
 perfume.salon.paid_1,가게를 사셨다면서요? 고급 선물 세트 하나 준비해 주세요.
@@ -5052,14 +4904,14 @@ perfume.syndicate.c_deliver,밀봉된 금지 향수 3병 납품 (대표 향수 {
 perfume.syndicate.c_blend_now,잠깐만요. 모자란 건 여기서 만들게요
 perfume.syndicate.c_pass,지금은 단속이 심해서 안 되겠어요
 perfume.syndicate.done,돈 세어 보세요. 물건은 가져갈게요.
-perfume.syndicate.done_notify,"지하 독점 대량 거래 완료! {0}c 획득, 암시장 평판 증가 (보안대 수사 열기 상승)."
+perfume.syndicate.done_notify,"지하 독점 대량 거래 완료! {0}c 획득, 암시장 평판 증가 (경찰 수사 열기 상승)."
 perfume.syndicate.bye,알겠어요. 물건 다 준비되면 찾아오세요.
 perfume.extrait.prefix,엑스트레 · {0}
 perfume.extrait.tag,★ 엑스트레 · 순도 +10% · 분사 횟수 +{0} · 가치 x{1}
 perfume.ui.mode_edt,EDT (5ml)
 perfume.ui.mode_extrait,엑스트레 ({0}ml)
 perfume.ui.mode_extrait_lock,엑스트레 (조향기 필요)
-perfume.ui.extrait_need_machine,오트 엑스트레 조향기가 필요합니다 (명성 Lv.2부터 또는 가게 매입 후 밀러 박사가 판매).
+perfume.ui.extrait_need_machine,고급 엑스트레 조향기가 필요합니다 (명성 Lv.2부터 또는 가게 매입 후 밀러 박사가 판매).
 perfume.ui.slots_hint_extrait,"엑스트레 모드: 슬롯당 {0}ml (총 {1}ml), 순도 +10%, 분사 횟수 +{2}, 가치 x{3}. 빈 병 1개를 소모합니다."
 perfume.ui.btn_bottle_extrait,엑스트레 병입 ({0}ml + 병 1개)
 perfume.ui.need_ml, (≥{0}ml 필요)
@@ -5097,9 +4949,9 @@ perfume.tip.note.citrus_night,"흥정 성공률 +{0}%; 확률적으로 야간 �
 perfume.tip.note.gourmand,구매자 예산 +{0}%; 식품·생활용품 판매가 +{1}%
 perfume.tip.note.metallic,물품 구매 시 지불한 금액의 {0}% 환급
 perfume.tip.note.smoke,사치품·주류 판매가 +{0}%; 장물 발각 확률 -{1}%
-perfume.tip.note.ozone,"사치품 판매가 +{0}%; 보안대 급습 완화, {1}% 확률로 냄새 은폐"
-perfume.tip.note.clean,합법 거래 시 {0}% 확률로 상층 구역/보안대 평판 +1
-perfume.tip.note.clinical,의료품·화학제품 판매가 +{0}%; 하루 한 번 {1}% 확률로 보안대 급습 무마
+perfume.tip.note.ozone,"사치품 판매가 +{0}%; 경찰 급습 완화, {1}% 확률로 냄새 은폐"
+perfume.tip.note.clean,합법 거래 시 {0}% 확률로 상층 구역/경찰 평판 +1
+perfume.tip.note.clinical,의료품·화학제품 판매가 +{0}%; 하루 한 번 {1}% 확률로 경찰 급습 무마
 perfume.tip.note.clinical_night,의료품·화학제품 판매가 +{0}%; 급습 무마 확률 {1}%; 야간 경상 방지·중상을 경상으로 완화
 perfume.tip.note.addictive,[금지 향] 구매 대금 {0}% 환급; 구매자가 중독되어 재구매하러 방문
 perfume.tip.note.hallucinogen,[금지 향] 모든 판매가 +{0}%; 구매자가 품목 제한 무시; 장물 발각 확률 -{1}%
@@ -5149,7 +5001,7 @@ perfume.dark_supplier.3,이번 씨앗은 등급이 안 좋게 나왔어요. 원�
 perfume.dark_supplier.4,목소리 좀 낮추세요. 살 거면 빨리 고르고요.
 perfume.dark_supplier.alt.1,크리스틴이에요. 잊은 건 아니죠?
 perfume.dark_supplier.alt.2,정말 못 해 먹겠네요. 또 이 시간까지 야근이라니. 빨리 보고 마음에 드는 건 가져가세요.
-perfume.dark_supplier.bought,다음에도 이렇게 꾸물거리면 다시는 안 와요.
+perfume.dark_supplier.bought,꾸물거리기는.
 perfume.dark_supplier.bye,느려 터져서는...... 다음에 또 지나가다 들를게요.
 perfume.slot.0,탑
 perfume.slot.1,하트
@@ -5188,7 +5040,7 @@ perfume.replica.clue.metallic,오래된 격벽 같은 차가운 녹슨 쇠 냄�
 perfume.replica.clue.smoke,끝에는 오래된 시가와 탄 나무 같은 연기 냄새가 남아요.
 perfume.replica.clue.ozone,폭풍이 오기 전 공기처럼 서늘하고 전기가 도는 듯해요.
 perfume.replica.clue.clean,말린 리넨에 남은 새 비누 향처럼 아주 깨끗해요.
-perfume.replica.clue.clinical,백탑 진료소에서 맡을 법한 날카롭고 서늘한 소독약 향이에요.
+perfume.replica.clue.clinical,화이트 타워 진료소에서 맡을 법한 날카롭고 서늘한 소독약 향이에요.
 perfume.replica.clue.floral,안쪽에 부드러운 생화 향이 숨어 있어요.
 perfume.replica.clue.wood,오래된 목재와 마른 시더우드 향이 묵직하게 깔려 있어요.
 perfume.replica.clue.resin,향과 나무 수지처럼 진하고 따뜻해요.
@@ -5205,7 +5057,7 @@ perfume.col.done,기록했어요. 돈이랑 씨앗 한 봉지 받으세요.
 perfume.col.bye,알았어요. 다음에 올 때 새 향으로 가져오세요.
 perfume.col.codex_done,✓ 크리스틴의 표본에 등록됨
 perfume.col.milestone_notify,크리스틴의 표본 수집 {0}/{1} 달성! 연구실 보너스: {2}c!
-perfume.salon.announce.1,6일 뒤에 비공개 살롱을 열어요. 향수를 공급해 주셨으면 해요.
+perfume.salon.announce.1,{0}일 뒤에 비공개 살롱을 열어요. 향수를 공급해 주셨으면 해요.
 perfume.salon.announce.2,"다음 주제는 ""{0}""예요. {1} 또는 {2}를 넣고, {3}는 빼 주세요. 미리 준비해 두세요."
 perfume.salon.single_1,큰 살롱을 열기 전에 향수 한 병으로 먼저 솜씨를 볼게요.
 perfume.salon.theme_remind_single,"주제 ""{0}"": {1} 또는 {2}를 넣은 밀봉된 향수 1병을 계산대에 놓으세요. {3}는 빼 주세요."
@@ -5225,13 +5077,13 @@ perfume.salon.theme.cold,차가운 강철
 perfume.salon.theme.classic,고전 살롱
 perfume.salon.theme.botanical,향신료와 나무 향
 perfume.salon.theme.pure,한낮의 산들바람
-perfume.family.reported_raid,"가족이 보안대에 신고했습니다! 표적 급습이 임박했습니다. 소독약향 무마 불가, 오존 효과 절반!"
-perfume.wear.raid_no_calm,급습 수색 보안대원은 소독약향에 속지 않았습니다!
+perfume.family.reported_raid,"가족이 경찰에 신고했습니다! 표적 급습이 임박했습니다. 소독약향 무마 불가, 오존 효과 절반!"
+perfume.wear.raid_no_calm,급습 수색 경찰관은 소독약향에 속지 않았습니다!
 navy.p2.notify_outsource,원정 등급이 6(함대급)에 도달했습니다. 모든 고위험 경로와 3단계 군수 보안함이 해금되었습니다.
 navy.menu.c_next,[다음 페이지]
 navy.menu.c_first,[첫 페이지로]
-navy.rebel.buyer.1,외곽 구역에 약품이 부족해. 얼마나 있지? 무기도 사겠어.
-navy.rebel.buyer.2,총과 약품부터 보여 줘. 배를 타야 해서 시간이 없어.
+navy.rebel.buyer.1,외곽 구역에 약품이 부족해요. 얼마나 있나요? 무기도 살게요.
+navy.rebel.buyer.2,"사장님, 총과 약품부터 보여 주세요. 배를 타야 해서 시간이 없어요."
 navy.clerk.files,자료는 여기 있어요. 골라 보세요.
 navy.clerk.c_buy_file,"[{0} 하나 구매 ({1}c, {2}개 남음)]"
 navy.clerk.c_buy_all,[자료 {0}개 전부 구매 ({1}c)]
@@ -5396,15 +5248,15 @@ act2.name.seraphina,세라피나
 act2.guild.merchant.name,길드 상인
 act2.guild.merchant.markup,길드 추가 지급 +10%
 act2.guild.merchant.1,"가게 진열창에서 길드 증서를 봤어요, 사장님. 고급품을 몇 개 가져왔고, 밀수품이 아닌 물건은 10% 더 쳐서 살게요."
-act2.bruce12.1,"사장, 요즘 장사는 어때?"
-act2.bruce12.2,재활용장에 들렀더니 혁명군이 닫았던 지하 경매장이 다시 문을 연다는 소문이 있더군.
+act2.bruce12.1,"사장님, 요즘 장사는 어때요?"
+act2.bruce12.2,재활용장에 들렀더니 혁명군 때문에 문을 닫았던 지하 경매장이 다시 문을 연다는 소문이 있더라고요.
 act2.bruce12.p1,경매장이라고?
-act2.bruce12.3,"그래, 칠대 가문 중 아직 남은 란체 가문이 운영하지."
-act2.bruce12.4,다른 한 곳은 밴더린 가문이야.
-act2.bruce12.5,밴더린 늙은이들은 고급품을 다루길 좋아하고.
-act2.bruce12.6,란체 사람들은 고리대금업과 카지노 운영을 좋아해.
-act2.bruce12.7,그러니 그쪽 경매장엔 웬만한 사람은 다 들어갈 수 있지.
-act2.bruce12.8,가서 싼 물건을 찾아봐. 큰돈 벌면 나도 잊지 말고.
+act2.bruce12.3,"네, 아직 남아 있는 칠대 가문 중 하나인 란체 가문이 운영해요."
+act2.bruce12.4,다른 한 곳은 밴더린 가문이에요.
+act2.bruce12.5,밴더린 늙은이들은 사치품을 다루길 좋아하죠.
+act2.bruce12.6,란체 사람들은 고리대금업과 카지노 운영을 좋아해요.
+act2.bruce12.7,그러니 그쪽 경매장엔 웬만한 사람은 다 들어갈 수 있어요.
+act2.bruce12.8,가서 싼 물건을 찾아보세요. 큰돈 벌면 저도 잊지 마시고요.
 act2.katya1.1,"안녕하세요, 혁명군의 카탸예요."
 act2.katya1.2,라플뢰르가 최근 들러서 사장님이 우리에게 필요한 보급품을 판다고 하더군요.
 act2.katya1.3,공화국이 금지한 물건이 있나요?
@@ -5453,7 +5305,7 @@ act2.oscar4.6,나중에 찾으러 올 테니 팔 생각은 꿈도 꾸지 마!
 act2.seraphina1.1,헬리오스 이사 세라피나예요. 오로라가 사장님을 추천했어요.
 act2.seraphina1.2,제가 그 애의 어머니예요.
 act2.seraphina1.3,사장님 실력을 확인하고 싶군요. 이곳 상층 구역에서는 후원이 중요하니까요.
-act2.seraphina1.4,직원에게 향수를 가져다주라고 할게요.
+act2.seraphina1.4,내일 직원에게 향수를 가져다주라고 할게요.
 act2.seraphina1.5,사흘 안에 전부 팔면 사장님을 고려해 보죠.
 act2.seraphina1.p1,"이 향수, 웨이트의 창고에서 나온 건가요?"
 act2.seraphina1.6,우선 맡은 일을 하세요. 다음에 궁금한 걸 알려 드리죠.
@@ -5482,14 +5334,14 @@ act2.arthur4.b4,"젠장, 누군가 널 이용하는 것 같아."
 act2.arthur4.b5,누굴 믿을지 조심해.
 act2.arthur4.b6,모두가 웨이트처럼 마음씨 좋은 건 아니니까.
 act2.arthur4.b7,다음에 담배 사러 올게. 그럼.
-act2.bruce28.1,"사장, 장사는 어때?"
-act2.bruce28.2,웨이트 영감 창고가 급습당했다며. 안됐네.
-act2.bruce28.3,밀수품 다루는 사람은 많은데 하필 그 사람이 걸리다니.
-act2.bruce28.4,란체 지하 경매장엔 가 봤어?
-act2.bruce28.5,내 물건 하나를 거기에 저당 잡혔어.
-act2.bruce28.6,네가 대신 사다 주면……
-act2.bruce28.7,섭섭지 않게 보답할게.
-act2.bruce28.8,"또 보자, 사장."
+act2.bruce28.1,"사장님, 요즘 장사는 어때요?"
+act2.bruce28.2,웨이트 영감 창고가 급습당했다면서요. 안됐네요.
+act2.bruce28.3,밀수품 다루는 사람은 많은데 하필 그 사람이 걸리다니요.
+act2.bruce28.4,란체 지하 경매장에는 가 보셨어요?
+act2.bruce28.5,몇 년 전에 제 물건 하나를 거기에 저당 잡혔어요. 아직 언제 경매에 나오는지도 못 알아냈죠.
+act2.bruce28.6,"어떤 경매품으로 등록됐는지, 어느 경매장에 나오는지 알아내면 부탁하러 올게요."
+act2.bruce28.7,그때 저 대신 되사 주신다면 꼭 보답할게요.
+act2.bruce28.8,"또 봐요, 사장님."
 act2.reyes2.paid.1,공화국 해군 군수총감 레이스다.
 act2.reyes2.paid.2,필요한 물자 목록이다. 며칠 뒤에 수거하러 오지.
 act2.reyes2.paid.3,요즘 누군가 몰래 날 조사하고 있더군.
@@ -5675,9 +5527,695 @@ navy.log.kia_gear_saved,생존 분대원이 {0}의 장비를 회수했습니다 
 navy.log.kia_gear_lost,전멸: {0}의 기본 장비가 현장에 유실되었습니다.
 navy.kia.notify,"[전사] 대원 {0}이(가) ""{1}"" 임무 중 전사했습니다!"
 navy.nlog.return_wipe,"원정 참사: ""{1}""에서 {0} 분대 전멸 — 생존자 없음!"
-trait.ul_night_warden.desc,"교전 지역에서 순찰대에 발각되거나 약탈, 시체 운반, 현장 채혈 등으로 세력 평판이 떨어질 때마다 50% 확률로 평판이 줄어들지 않습니다."
+trait.ul_night_warden.desc,"교전 구역에서 순찰대에 발각되거나 약탈, 시체 운반, 현장 채혈 등으로 세력 평판이 떨어질 때마다 50% 확률로 평판이 줄어들지 않습니다."
 wanted.lafleur.escape_2,"잠입국은 오늘 당신이 그 버튼을 누른 걸 기억할 겁니다, 가게 주인."
-wanted.odin.reported_notify,"오딘을 신고했습니다! 혁명군과 잠입국이 가게를 거래 금지 명단에 올렸으며, 장물 판매 범죄 증거가 +100% 증가합니다!"
+wanted.odin.reported_notify,오딘을 신고했습니다! 앞으로 30일 동안 장물 판매로 쌓이는 범죄 증거가 +100% 증가합니다!
 wanted.lou.rep_1,"가게 주인, 방금 보안대에서 신고에 관한 통보가 왔습니다. 루는 공화국의 기밀 수배 대상입니다."
 wanted.lou.rep_2,"상층 구역 기밀 현상금법에 따라 현상금 중 {0} 크레딧은 공화국 재무부에서 환수하고, 시민 협조 수당으로 {1} 크레딧만 지급합니다."
 wanted.lou.rep_notify,공화국 직원이 루의 현상금에서 {0} 크레딧을 몰수하여 {1} 크레딧만 남았습니다.
+crate.open.outside,밀봉 상자를 열려면 먼저 가게로 돌아가세요.
+crate.open.need_write_blank,{0} 부족(공 키카드는 먼저 칩과 함께 키카드 기록기나 암호 디시퀀서에 넣어 기록해야 합니다).
+crate.open.wrong_card,키카드 등급이 맞지 않습니다. 이 상자를 열려면 {0} 또는 범용 키카드가 필요합니다.
+crate.open.vanilla_card,기본 게임 키카드로는 상층 구역 상자를 열 수 없습니다. {0} 또는 범용 키카드가 필요합니다.
+printer_log_done_multi,3D 장기 프린터가 밤사이 {0} {1}개를 출력했습니다.
+porder.delivered_police,"주문 납품 완료: 추가 {0} 크레딧, 상층 구역 평판 +{1}, 경찰 평판 +{2}."
+phosp.rep_police,", 경찰 +{0}"
+phosp.rep_council,", 공화국 +{0}"
+wanted.odin.rep_1,"가게 주인, 방금 경찰에서 통보가 왔습니다. 어제 당신이 신고한 오딘은 공화국의 주요 기밀 수배 대상입니다."
+wanted.odin.rep_2,"상층 구역 기밀 현상금법에 따라 현상금 중 {0} 크레딧은 공화국 재무부에서 회수하며, {1} 크레딧은 사장님 몫으로 남깁니다."
+wanted.odin.rep_3,해당 금액은 회수했습니다. 협조해 주셔서 감사합니다.
+wanted.odin.rep_notify,공화국 직원이 오딘의 현상금 중 {0} 크레딧을 몰수하고 {1} 크레딧을 남겼습니다.
+mach_scent_status_mod_perf, · 모듈 성능+{0}%
+mach_scent_status_mod_both, · 모듈 성능 +{0}%/품질 +{1}%
+perfguide.p8.title,물품별 추출 향조 안내(I)
+perfguide.p8.body,"아래의 추출 가능한 물품을 추출기에 넣으면 해당 향조의 에센스를 얻습니다:\n\n• 플로럴: 테라리움 재배 재료만 가능(장미, 튜베로즈, 붓꽃).\n• 우디: 테라리움 재배 재료(삼나무, 파촐리, 침향)와 진.\n• 수지향: 테라리움 재배 재료만 가능(몰약, 안식향).\n• 스파이스: 테라리움 재배 재료만 가능(베르가모트, 사프란).\n• 시트러스: 뉴트리프루트, 가공 주스, 오렌지 주스, 샐러드 볼, 선물용 멜론.\n• 구르망: 식품과 음료(빵, 파스타, 소고기 스튜, 치킨 파이/샌드위치, 원두, 케이크, 아이스크림, 꿀, 초콜릿, 전투식량, 비스킷, 소시지, 면류, 치즈, 우유, 핫소스, 레드 비어, 탄산음료, 에너지 음료 등).\n• 스모크: 담배와 시가(바이올렛 클라우드, 애저 멘솔, 골든 리프, 크림슨, 소버린, 시가 튜브, 시가 통, 시더/처칠 시가, 시가 상자)."
+perfguide.p9.title,물품별 추출 향조 안내(II)
+perfguide.p9.body,"• 오존: 고품질 이상의 물(50ml 이상, 예: 정수된 물/샘물/순수한 물), 바다 소금 민트 리큐어, 진 토닉, 샴페인, 토닉 워터.\n• 금속향: 알루미늄/구리/자석 재료, 황동 탄피, 티타늄 주괴, 방풍 라이터, 금도금 나침반, 금속 너트, 쇠지렛대, 손도끼, 식칼/전투용 칼, 파이프 무기, 도박꾼의 동전.\n• 비누향: 샴푸, 드라이 샴푸, 치약, 구강청결제, 꽃잎 비누, 세탁 세제, 화장솜/면 물티슈, 밀랍 양초/포장지, Earth/Romance 향수.\n• 소독약향: 살균 스프레이/티슈, 지혈 젤, 거즈, 진통 패치, 소독용 알코올, 연고, 스멜링 솔트, 외용 붕대.\n• 중독성 향(불법 향수 · 밀수품): 유령난, 혈액 팩(소형/중형/대형/기본 게임), Samurai 향수.\n• 환각성 향(불법 향수 · 밀수품): 블루 다투라, 드림 캡/나이트메어 캡과 드림 더스트, 신경활성 향수.\n\n주의: 총기, 탄약, 기계, 컨테이너, 씨앗, 다 쓴 물품, 순도가 낮은 물은 추출할 수 없습니다. 같은 향조의 에센스는 다시 증류해 농축할 수 있습니다."
+luxury.vit.reserve_3,"{0}, {1}, {2}은(는) 예약됐어. 다음에 와서 가치의 {3}%를 쳐 주고 다시 사 갈게."
+organ.route.pending_delivery,가게 창고가 가득 차 카이의 해부 장비를 모두 내리지 못했습니다. 공간을 비우면 내일 아침 나머지를 배송합니다.
+blood.no_room,소지품과 바닥에 혈액 팩을 놓을 자리가 없습니다. 먼저 공간을 비우세요.
+crate.route.writer_pending,가게가 가득 차 키카드 기록기를 내리지 못했습니다. 자리를 비우면 내일 아침에 배송됩니다.
+navy.outsource.pending_delivery,가게에 공간이 부족해 해군 외주 장비를 놓을 수 없습니다. 자리를 비우면 내일 아침 나머지를 배달합니다.
+navy.term.busy_visitor,해군 방문객이 카운터에 있습니다. 응대를 마친 뒤 장부나 해군 단말기를 이용하세요.
+navy.nlog.return_defected_evac,"원정 대원 해산: {0}이(가) ""{1}""에서 돌아온 뒤 명단에서 빠졌습니다. 장비와 전리품 {2}개는 창고로 돌려보냈습니다."
+navy.rebel.sabotaged_clean,"오늘 밤 물자를 빼내고 외곽 고리에서 습격당해 전부 잃어버렸다고 처리할게요. 지원금 {0} 크레딧, 대비도 +{1}. 이번엔 뒤탈 없이 깔끔하게 끝냈어요."
+ammo_press_status_ready_nights,대기: {0} ×{1} 생산 ({2}박)
+navy.armory_case.expanded_tip,"원정 권한 활성화: 군용 탄약, 전력 셀, 전술 장비도 보관 가능"
+perfume.replica.hidden_row_rose,"숨은 향조({0}) 일치 여부: 납품 후 공개 (일치 시 +{1}c, ‘잠시 멈춰 장미 향을’ 특성으로 불일치 감점 없음)"
+scenario.challenger.title,도전자
+scenario.challenger.desc,당신은 자신을 증명하기 위해 다른 무엇도 필요하지 않습니다. 유일무이한 군주이니까요.
+scenario.challenger.with1,없음.
+scenario.challenger.tag,극한 도전 모드
+challenger.perk_instruction,부정 특성 선택
+diff.challenger_qu.title,1단계
+diff.challenger_qu.sub,도전자 · 시련 I
+diff.challenger_ren.title,2단계
+diff.challenger_ren.sub,도전자 · 시련 II
+diff.challenger_shen.title,3단계
+diff.challenger_shen.sub,도전자 · 시련 III
+diff_note_challenger_start,"임대료 x{0}, 시작 현금 0"
+trait.ul_trait_challenger_c01.name,Mr.K
+trait.ul_trait_challenger_c01.desc,다른 도전자 부정적 특성 35개를 한꺼번에 모두 얻습니다.
+trait.ul_trait_challenger_c02.name,유령 공포증
+trait.ul_trait_challenger_c02.desc,밤에 외출할 수 있는 횟수가 주 1회로 제한됩니다.
+trait.ul_trait_challenger_c03.name,호랑이 같은 배짱
+trait.ul_trait_challenger_c03.desc,"범죄 증거가 50% 더 남으며, 카이 와일드의 기록 삭제 서비스를 이용할 수 없습니다."
+trait.ul_trait_challenger_c04.name,공공의 적
+trait.ul_trait_challenger_c04.desc,모든 세력의 초기 평판이 -50이 됩니다.
+trait.ul_trait_challenger_c05.name,9칸 금고
+trait.ul_trait_challenger_c05.desc,"모든 컨테이너 보관 공간(보관함, 밀수 공간, 냉장고 등)이 3x3(9칸)으로 줄어듭니다. 가게의 주 보관 공간은 그대로입니다."
+trait.ul_trait_challenger_c06.name,시각 장애
+trait.ul_trait_challenger_c06.desc,"거래에 항상 12% 불이익을 받습니다(판매가 -12%, 매입가 +12%)."
+trait.ul_trait_challenger_c07.name,중독 애호가
+trait.ul_trait_challenger_c07.desc,"센티널 붕괴증, 니코틴 중독, 알코올 중독을 앓는 상태로 시작하며, 셋 다 영구적으로 치료할 수 없습니다(4일 동안 주사를 맞지 않으면 떠돌이 암시장 의사가 이뮤니백스를 팔러 찾아옵니다)."
+trait.ul_trait_challenger_c08.name,고독한 늑대
+trait.ul_trait_challenger_c08.desc,"와일드/카이 네트워크의 위기 모면 및 뒤처리 서비스(납부 유예, 정보원, 해결사, 기록 삭제 등)를 전부 이용할 수 없습니다. 나머지 네트워크 업그레이드 비용은 x1.5가 됩니다."
+trait.ul_trait_challenger_c09.name,집중 감시 대상
+trait.ul_trait_challenger_c09.desc,"밀수 공간과 포스터 뒤에 물건을 숨겨도 소용없습니다. 검문 빈도가 두 배로 늘어나고, 검문할 때마다 물건을 2개 더 압수합니다."
+trait.ul_trait_challenger_c10.name,자동화 금지
+trait.ul_trait_challenger_c10.desc,"기계에 모듈을 설치할 수 없고 모듈 보너스도 적용되지 않으며, 터보 부스터를 사용할 수 없습니다."
+trait.ul_trait_challenger_c11.name,무정한 낙엽
+trait.ul_trait_challenger_c11.desc,하루 손님 수 상한이 5명으로 고정됩니다.
+trait.ul_trait_challenger_c12.name,공간 관리의 달인
+trait.ul_trait_challenger_c12.desc,가게의 주 보관 공간이 8x8로 줄어듭니다.
+trait.ul_trait_challenger_c13.name,전기 소년
+trait.ul_trait_challenger_c13.desc,기본 전기 요금이 세 배(x3)가 되며 전류 변환기를 사용할 수 없습니다.
+trait.ul_trait_challenger_c14.name,배신자
+trait.ul_trait_challenger_c14.desc,암시장 손님이 가게에 오지 않습니다.
+trait.ul_trait_challenger_c15.name,사지 장애
+trait.ul_trait_challenger_c15.desc,부상 확률과 심각도가 두 배가 됩니다. 의료품으로 치료할 수 없고 잠을 자야만 회복됩니다.
+trait.ul_trait_challenger_c16.name,표적이 된 가게
+trait.ul_trait_challenger_c16.desc,"3일 밤마다 자고 나면 일반 물품 1개를 무작위로 잃습니다(저가 물품 우선, 보험 가입 시 35% 확률로 방지)."
+trait.ul_trait_challenger_c17.name,악취 나는 가게!
+trait.ul_trait_challenger_c17.desc,물건을 팔러 오는 손님이 물품을 2개 적게 가져옵니다(최소 1개).
+trait.ul_trait_challenger_c18.name,게으름뱅이
+trait.ul_trait_challenger_c18.desc,매주 주말 이틀은 강제로 휴업합니다. 임대료와 일일 상태 감소는 그대로 적용됩니다.
+trait.ul_trait_challenger_c19.name,미움받는 세입자
+trait.ul_trait_challenger_c19.desc,주간 임대료 인상률이 두 배가 됩니다.
+trait.ul_trait_challenger_c20.name,낭비벽
+trait.ul_trait_challenger_c20.desc,"매일 아침 보유 현금 중 2,000c를 초과한 금액의 3%가 사라집니다(하루 최대 400c)."
+trait.ul_trait_challenger_c21.name,찾아온 빚쟁이
+trait.ul_trait_challenger_c21.desc,"임대료 납부 때마다 점점 늘어나는 빚 이자를 추가로 냅니다(200c부터 시작, 매주 +150c, 최대 1,000c). 못 낸 금액은 밀린 임대료에 합산되며, 가게를 매입하면 더는 청구되지 않습니다."
+trait.ul_trait_challenger_c22.name,가난을 부르는 자
+trait.ul_trait_challenger_c22.desc,물건을 사러 오는 모든 손님의 예산이 30% 줄어듭니다.
+trait.ul_trait_challenger_c23.name,기계 파괴자
+trait.ul_trait_challenger_c23.desc,기계마다 매일 밤 20% 확률로 고장 나 하룻밤 가동을 멈춥니다. 전력은 평소처럼 소모됩니다.
+trait.ul_trait_challenger_c24.name,지독한 구두쇠
+trait.ul_trait_challenger_c24.desc,"공급업자, 의사, 고정 판매상의 물품 가격이 모두 25% 오릅니다."
+trait.ul_trait_challenger_c25.name,불운한 사람
+trait.ul_trait_challenger_c25.desc,상자 개봉과 수색에서 희귀 물품을 얻을 확률이 크게 줄어듭니다(행운 -5).
+trait.ul_trait_challenger_c26.name,전화 불통
+trait.ul_trait_challenger_c26.desc,전화가 영구적으로 끊겨 어떤 연락처에도 전화를 걸 수 없습니다.
+trait.ul_trait_challenger_c27.name,광고 전단으로 뒤덮인 쇼윈도
+trait.ul_trait_challenger_c27.desc,진열장의 손님 유인 효과와 가격 인상 보너스가 모두 사라집니다.
+trait.ul_trait_challenger_c28.name,흥정 불가
+trait.ul_trait_challenger_c28.desc,흥정을 할 수 없습니다. 상대의 첫 제안을 받아들이거나 손님을 돌려보내야 합니다.
+trait.ul_trait_challenger_c29.name,불면증
+trait.ul_trait_challenger_c29.desc,잠을 자도 기력이 절반만 회복되어 훨씬 빨리 피로해집니다.
+trait.ul_trait_challenger_c30.name,중과세
+trait.ul_trait_challenger_c30.desc,매일 아침 전날 늘어난 순현금이 있을 경우 그 금액의 15%를 영업세로 납부합니다.
+trait.ul_trait_challenger_c31.name,덜렁이
+trait.ul_trait_challenger_c31.desc,손님에게 물건을 살 때마다 15% 확률로 물건을 떨어뜨려 가치가 영구적으로 30% 감소합니다.
+trait.ul_trait_challenger_c32.name,빠른 부패
+trait.ul_trait_challenger_c32.desc,"음식, 장기, 시신의 신선도가 두 배 빠르게 떨어집니다."
+trait.ul_trait_challenger_c33.name,보지 않고 감정하기
+trait.ul_trait_challenger_c33.desc,물품 툴팁에 예상 가치와 기본 가치가 표시되지 않습니다. 기억에 의존해 감정해야 합니다.
+trait.ul_trait_challenger_c34.name,최우선 수배 대상
+trait.ul_trait_challenger_c34.desc,오그 위기가 4일째로 앞당겨지고 출현 빈도가 두 배로 늘어납니다(산탄총은 지급되지만 식별 안내서는 지급되지 않습니다).
+trait.ul_trait_challenger_c35.name,사교 기피
+trait.ul_trait_challenger_c35.desc,"상층 구역 사교계에서 배제되어 살롱, 만찬, 지하 경매에 참석할 수 없습니다."
+trait.ul_trait_challenger_c36.name,도둑을 부르는 체질
+trait.ul_trait_challenger_c36.desc,매일 손님 대기열에 도둑 1명이 추가로 숨어듭니다.
+challenger.log.heavy_tax,중과세: 영업세 15%가 차감됐습니다(-{0}c).
+challenger.log.moonlight,낭비벽: 한도를 넘긴 현금 중 {0}c가 밤사이 사라졌습니다.
+challenger.log.marked_shop,"표적이 된 가게: 밤사이 가게에서 ""{0}""이(가) 사라졌습니다."
+challenger.log.marked_insured,표적이 된 가게: 어젯밤 누군가 침입을 시도했지만 가게 보안 보험으로 막아 냈습니다.
+challenger.log.machine_jam,"기계 파괴자: 밤사이 ""{0}""이(가) 고장 났습니다."
+challenger.log.high_wanted,고위험 수배자: 오그 사태가 일찍 발생하고 출현율이 두 배가 됩니다. 호신용 산탄총을 지급했습니다(식별 안내서 없음)!
+challenger.notify.slacker,게으름뱅이: 주말 휴업일이라 오늘은 일반 손님이 오지 않습니다.
+challenger.notify.ghost_phobia,유령 공포증: 이번 주 야간 외출 횟수를 모두 사용했습니다. 무서워서 더는 밖으로 나갈 수 없습니다.
+challenger.notify.lone_wolf,고독한 늑대: 위기 수습 및 해결사 인맥 서비스를 이용할 수 없습니다.
+challenger.notify.bold_as_tiger,호랑이 같은 배짱: 증거 인멸 서비스를 영구적으로 이용할 수 없습니다.
+challenger.notify.crippled_no_cure,사지 장애: 약으로 부상을 치료할 수 없습니다. 잠을 자야 회복됩니다.
+challenger.notify.debt_interest,찾아온 빚쟁이: 채무 이자 {0}c가 추가로 차감되었습니다!
+challenger.notify.debt_interest_defer,"찾아온 채권자: 빚 이자 {0}c를 납부했으며, 남은 {1}c는 체납 임대료에 합산됩니다!"
+challenger.sentinel_vendor.name,떠돌이 암시장 의사
+challenger.notify.phone_dead,전화 정지: 전화를 걸 수 없습니다.
+challenger.notify.butter_fingers,"덜렁이: ""{0}""을(를) 떨어뜨려 가치가 영구적으로 30% 감소했습니다!"
+challenger.notify.antisocial,비사교적: 상층 구역 사교계와 지하 경매장에 출입할 수 없습니다.
+challenger.blind_box_val,"추정가: ???, 기본 가치: ???"
+perfume.wear.sale_bonus_notify,향수 사용 추가 수익 +{0}c
+perfume.wear.spice_crit_amount,향신료향 효과 대성공! 향수 사용 추가 수익 +{0}c
+perfume.wear.rebate_notify,향수 효과로 매입 대금 환급 +{0}c
+scenario.auctioneer.title,개인 경매 주관자
+scenario.auctioneer.desc,"낮에는 찾아오는 손님들에게서 개별 물품을 구하고, 밤사이 경매품 준비대에서 포장하거나 세트 경매품으로 묶으세요. 저녁에는 상층 구역 수집가들을 위한 개인 경매를 여세요."
+scenario.auctioneer.with1,경매품 준비대 + 4칸 사전 전시대 + 상아 경매 망치
+scenario.auctioneer.with2,완충된 에너지 크레딧 + 벨벳 포장 상자 2개 + 첫 순서용 경매품 2개 + 안내서
+scenario.auctioneer.with3,개인 경매장 야간 장소(다음 날 손님 감소 없음) + 밴더린 평판 5
+scenario.auctioneer.tag,상층 구역 · 개인 경매장
+trait_tabs.auctioneer,경매 주관자
+ul_kai_auctioneer_route_title,개인 위탁 경매 이용권
+ul_kai_auctioneer_route_desc,개인 경매 위탁장을 받습니다. 매주 최대 2개(개당 500c 이상)를 위탁해 다음 날 아침 감정가의 135%-155%에 판매하고 수수료 15%를 냅니다(밀수품은 판매액의 55%를 범죄 금액으로 기록).
+trait.ul_trait_auctioneer_p01.name,표정 없는 바람잡이들
+trait.ul_trait_auctioneer_p01.desc,"마르코의 바람잡이 입찰로 오르는 의심이 30% 줄어들고, 경매마다 첫 바람잡이 입찰은 에너지를 소모하지 않습니다."
+trait.ul_trait_auctioneer_p02.name,포장의 달인
+trait.ul_trait_auctioneer_p02.desc,경매품 준비대에서 진품 포장이나 세트 구성을 할 때 성능 모듈과 별개로 35% 확률로 벨벳 포장 상자나 맞춤 세트 상자를 소모하지 않습니다. 준비를 마친 경매품을 판매하면 평판을 1 더 얻습니다.
+trait.ul_trait_auctioneer_p03.name,세트 수집가
+trait.ul_trait_auctioneer_p03.desc,세트 경매품의 합산 보너스가 8% 추가됩니다. 전체 최대 한도는 그대로 적용됩니다.
+trait.ul_trait_auctioneer_p04.name,사교계 소식통
+trait.ul_trait_auctioneer_p04.desc,"마르코의 경매당 무료 손님 조사가 2회에서 3회로 늘어나고, 추가 유료 조사 비용이 250c에서 150c로 줄어듭니다(유료 조사는 경매당 1회 제한)."
+trait.ul_trait_auctioneer_p05.name,앙숙 중매인
+trait.ul_trait_auctioneer_p05.desc,도발 성공 시 입찰가 상승 폭이 +15%에서 +20%로 늘어납니다(상한 적용). 경쟁자의 자금 부족을 잘못 판단해도 열기가 떨어지지 않습니다.
+trait.ul_trait_auctioneer_p06.name,명문가의 보증
+trait.ul_trait_auctioneer_p06.desc,위탁 경매품 수수료가 영구적으로 +5% 증가합니다. 명문가 집사가 희귀 세트 구성품을 감정가의 85%에 제안할 수 있습니다.
+trait.ul_trait_auctioneer_p07.name,신속한 경매 준비
+trait.ul_trait_auctioneer_p07.desc,개인 경매장의 일반 재개장 대기시간이 3일에서 2일로 줄어듭니다.
+trait.ul_trait_auctioneer_u01.name,정직한 경매장
+trait.ul_trait_auctioneer_u01.desc,"가짜 골동품 제작과 금지품 경매장을 영구적으로 이용할 수 없습니다. 합법 경매의 상한 적용 전 가격 +8%, 대관료 -20%, 절대 가격 상한 195%가 적용됩니다."
+trait.ul_trait_auctioneer_u02.name,밀봉 입찰 경매장
+trait.ul_trait_auctioneer_u02.desc,빠른 단판 밀봉 입찰 모드로 전환합니다(바람잡이와 도발 비활성화). 최저 낙찰가를 최고 입찰가의 90%~100%로 정하면 정밀 입찰 보너스 +10%를 받습니다. 더 높게 정하면 유찰됩니다.
+trait.ul_trait_auctioneer_u03.name,매입 거물
+trait.ul_trait_auctioneer_u03.desc,"경매 주기마다 Lv.1~4 위탁 경매품 1개를 가치의 75%에 현금으로 직접 매입할 수 있습니다(세트 경매품 구성 불가). 금지품 경매장의 가격 상한이 195%로 늘어나지만, 기본 대관료가 25% 증가합니다."
+item_ul_curation_bench_name,경매품 준비대
+item_ul_curation_bench_desc,"매일 밤 10P를 소모해 진품 포장, 2~3개짜리 세트 경매품 구성,\n가짜 골동품 제작을 합니다. 터보 가속은 적용되지 않습니다."
+item_ul_curation_bench_flavor,호두나무 상판에 에메랄드빛 벨벳 받침과 황동 확대경 조명을 갖췄다.\n가게의 잡다한 물건을 경매장의 주인공으로 만든다.
+item_ul_curation_bench_note_name,경매품 준비대 사용 안내
+item_ul_curation_bench_note_flavor,"투입 칸에는 경매품을, 소모품 칸에는 상자나 케이스, 위조 키트를 넣으세요.\n위탁품의 진품 포장은 상자를 소모하지 않습니다. 세트 경매품에는 직접 소유한 물품만 넣을 수 있습니다.\n효율은 전력 소비를 줄이고, 품질은 허점을 줄이며, 성능은 소모품을 아껴 줍니다."
+item_ul_auction_showcase_name,4칸 사전 전시대
+item_ul_auction_showcase_desc,"2x2 배치의 경매용 사전 전시대입니다. 칸마다 경매품 1개씩 최대 4개를 넣으며,\n배치 순서대로 경매에 나옵니다. 안에 넣은 밀수품도 경찰 검문 대상입니다."
+item_ul_auction_showcase_flavor,"에메랄드빛 벨벳 받침대 네 개입니다. 분위기를 띄울 첫 경매품과 마지막을 장식할
+경매품의 순서를 신중히 정하세요."
+item_ul_auction_gavel_name,상아 경매 망치
+item_ul_auction_gavel_desc,"클릭하면 주간 준비 창이 열립니다. 진열대를 확인하고 주제를 고르거나,\n마르코에게 손님 조사를 맡기고 소모품을 구매하며 세트 경매품 목록을 살펴볼 수 있습니다."
+item_ul_auction_gavel_flavor,"경매 망치를 두드리기도 전에, 낮 동안의 준비로 입찰 경쟁의 승부는 이미 정해진다."
+item_ul_auction_set_lot_name,세트 경매품 상자
+item_ul_auction_set_lot_desc,물품 2~3개를 봉인한 수집용 세트 경매품입니다. 우클릭하면 모든 구성품을 꺼내 가게로 돌려놓습니다.
+item_ul_auction_set_lot_flavor,에메랄드빛 리본과 황동 봉인. 수집가는 하나의 완성된 이야기에 기꺼이 큰돈을 낸다.
+item_ul_curation_box_name,벨벳 포장 상자
+item_ul_curation_box_desc,"진품 포장에 쓰는 경매품 준비대 소모품(80c). 개인 경매 판매가 +12%,
+상태에 따른 감가 무효, 판매 시 평판 +1."
+item_ul_curation_box_flavor,에메랄드색 벨벳을 깔면 먼지 쌓인 가보도 박물관 소장품처럼 보인다.
+item_ul_set_case_name,맞춤 세트 상자
+item_ul_set_case_desc,경매품 준비대에서 쓰는 소모품(120c). 직접 소유한 물품 2~3개를 묶어\n높은 추가 가격을 받는 세트 경매품으로 포장합니다.
+item_ul_set_case_flavor,물품 모양대로 홈을 파고 벨벳을 댄 호두나무 받침. 빈틈없이 꼭 맞는다.
+item_ul_forge_kit_name,가짜 골동품 제작 키트
+item_ul_forge_kit_desc,"낮은 등급의 밀수 소모품(120c, Lv.2 이상). 가짜 골동품 제작 시 가치 +20%\n(허영심 강한 구매자 상대 시 +28%). 위조가 들통날 위험이 있습니다."
+item_ul_forge_kit_flavor,"낡아 보이게 만드는 산성 용액, 위조 봉인 도장, 그리고 반쪽짜리 가짜 밴더린 초대장."
+item_ul_side_consign_letter_name,개인 경매 위탁장
+item_ul_side_consign_letter_desc,누르면 경매 위탁 창이 열립니다. 매주 500c 이상 물품을 최대 2개 맡길 수 있습니다.\n다음 날 아침에 가치의 135%~155%에서 수수료 15%를 뺀 금액으로 정산합니다.
+item_ul_side_consign_letter_flavor,카이 와일드의 개인 경매 위탁 통행증. 흥정 없이도 부피 큰 고가 재고를 처분할 수 있다.
+aucguide.item_name,개인 경매 안내서
+aucguide.item_desc,"초보 경매 주관자를 위한 알기 쉬운 4쪽 안내서입니다. 경매 개최, 경매품 포장과 세트 구성, 입찰 유도, VIP와 란체 가문 대응법을 설명합니다."
+aucguide.header,개인 경매 주관자 · 빠른 안내
+aucguide.p1.title,1. 경매 여는 방법
+aucguide.p1.body,"며칠마다 저녁에 개인 경매를 열어 주 수입을 얻습니다.\n\n1. 매입과 위탁: 낮에 좋은 물품을 사 두세요. 2~3일마다 위탁자가 물품을 7일 기한으로 맡깁니다. 선지출은 없고 판매 시 수수료를 받습니다.\n2. 밤사이 준비: 경매품 준비대에 물품과 상자를 넣으세요(전력 10). 하룻밤이 지나면 포장하거나 고가의 세트로 묶을 수 있습니다.\n3. 경매 망치로 계획: 상아 경매 망치를 눌러 주제를 정하고, 손님을 초대하고, 마르코에게 손님의 자금을 조사시키고, 소모품을 사세요.\n4. 전시와 개장: 4칸 사전 전시대에 경매품 1~4개를 놓고 야간 지도에서 [개인 경매장]을 방문하세요. 이곳에서 경매를 열어도 다음 날 손님은 줄지 않습니다!"
+aucguide.p2.title,2. 경매품의 가치를 높이는 법
+aucguide.p2.body,"왼쪽에 물품, 가운데에 상자를 넣고 모드를 고른 뒤 전원을 연결하고 잠자리에 드세요:\n\n• 진품 포장 (가장 안전): 합법 물품 1개 + 벨벳 포장 상자 1개 (위탁품은 상자 불필요). 판매가 +12%, 상태에 따른 감가 무효, 평판 +1.\n• 세트 경매품 (최고 수익): 직접 소유한 물품 2~3개 + 맞춤 세트 상자 1개로 +25%~35%! 물품의 가치가 비슷할수록 유리합니다. 언제든 우클릭해서 손실 없이 포장을 풀 수 있습니다.\n• 가짜 골동품 제작 (Lv.2 이상, 고위험): 직접 소유한 물품 1개 + 위조 키트로 +20%~28%. 다만 눈썰미 좋은 손님에게 들키면 해당 경매품의 출품이 취소되고 평판이 떨어집니다.\n\n모듈도 도움이 됩니다. 효율은 전력을 아끼고, 품질은 결함 위험을 낮추며, 성능은 확률에 따라 상자 소모를 막아 줍니다."
+aucguide.p3.title,3. 경매장에서 입찰가 올리기
+aucguide.p3.body,"진열장 1번부터 4번 순서로 경매에 올립니다. 1번 칸에는 팔기 쉬운 물품을 놓아 분위기를 띄우면 뒤의 주요 경매품을 더 비싸게 팔 수 있습니다!\n\n밤새 쓸 수 있는 에너지는 총 4이며, 경매품마다 손님들이 기다리는 한도는 5차례입니다:\n• 분위기 띄우기 (1E): 열기를 올리고 체면을 중시하는 손님이 더 높은 값을 부르게 합니다.\n• 바람잡이 입찰 (1E): 마르코가 가짜 입찰로 진짜 구매자의 호가를 올립니다. 의심이 100에 이르면 들통나니 주의하세요!\n• 도발 (1E): 앙숙인 집단끼리 경쟁하게 해 입찰가를 크게 올립니다. 상대에게 돈이 없으면 역효과가 납니다.\n• 낙찰 (0E): 거래를 확정합니다! Lv.3부터 마지막 경매품에는 높은 값을 부르는 직통 전화가 올 수 있습니다."
+aucguide.p4.title,4. VIP 단골과 란체 가문
+aucguide.p4.body,"[VIP 단골]\n만족한 구매자는 신뢰가 오릅니다(최대 별 3개).\n별 3개 VIP는 현금과 모든 취향이 계속 공개되고, 자리를 미리 확보해 초대할 수 있으며, 보수가 좋은 세트 경매품을 주문합니다!\n\n[란체 가문: 15일차 또는 Lv.2]\n란체의 집사가 두 가지 길을 제시합니다.\n• 지점 가입: 순이익의 15%를 내는 대신 매주 금고 독점 위탁품을 받고, 금지품 경매장의 수색 위험과 적대감을 줄입니다. 적대감은 0이 됩니다.\n• 독립: 이익을 100% 챙깁니다! 적대감이 높으면 입장료 인상, 표적 입찰, 경매장 방해 공작이 발생합니다. 가게를 매입하고 방해 공작을 3회 물리치면 휴전을 이끌어 내고 세기의 가을 경매를 해금합니다!"
+mach_curation_mode_white,진품 포장
+mach_curation_mode_set,세트 경매품 구성
+mach_curation_mode_forge,가짜 골동품 제작(Lv.2 이상)
+mach_curation_label_in,경매품 투입
+mach_curation_label_sup,소모품
+mach_curation_label_ctrl,경매품 준비 방식
+mach_curation_empty,투입 칸에 경매품을 놓으세요
+mach_curation_one_only,이 모드에서는 물품을 1개만 놓으세요
+mach_curation_err_contraband,진품 포장에는 금지품을 넣을 수 없습니다
+mach_curation_err_conflict,이미 양립할 수 없는 준비 처리가 적용된 물품입니다
+mach_curation_already,이미 진품 포장됨
+mach_curation_need_box,벨벳 포장 상자 필요
+mach_curation_ready_white,준비 완료: 야간 진품 포장
+mach_curation_ready_white_free,준비 완료: 위탁품 무료 포장
+mach_curation_err_set_consign,세트 경매품에 위탁품이나 직접 매입한 위탁품을 넣을 수 없습니다
+mach_curation_need_case,맞춤 세트 상자 필요
+mach_curation_ready_set,"준비 완료: {0}(+{1}%, 기본 감정가 {2}c)"
+mach_curation_err_u01,정직한 경매장에서는 가짜 골동품 제작 금지
+mach_curation_err_lv2,평판 Lv.2에 해금
+mach_curation_err_forge_consign,위탁품은 가짜 골동품으로 만들 수 없습니다
+mach_curation_need_forge,가짜 골동품 제작 도구 필요
+mach_curation_ready_forge,준비 완료: 야간 가짜 골동품 제작(허점 {0})
+mach_curation_log_white,경매품 준비대에서 [{0}]의 진품 포장을 마쳤습니다.
+mach_curation_log_white_saved,경매품 준비대에서 [{0}]의 포장을 마치고 벨벳 포장 상자 1개를 아꼈습니다!
+mach_curation_log_set,경매품 준비대에서 [{0}] 세트 경매품을 포장했습니다(+{1}%).
+mach_curation_log_set_saved,경매품 준비대에서 [{0}] 세트를 포장했습니다(+{1}%). 맞춤 세트 상자는 소모하지 않았습니다!
+mach_curation_log_forge,경매품 준비대에서 [{0}]을(를) 가짜 골동품으로 만들었습니다(숨은 결함 {1}).
+auc.showcase.slot_0,전시대 1 · 첫 경매품
+auc.showcase.slot_1,전시대 2 · 중반의 주요 경매품
+auc.showcase.slot_2,진열대 3 · 대표 경매품
+auc.showcase.slot_3,전시대 4 · Lv.4 추가 경매
+auc.theme.0,진귀품 경매
+auc.theme.1,명문가의 만찬
+auc.theme.2,무기 및 기술 전시 경매(Lv.2)
+auc.theme.3,금지품 경매장(Lv.3 불법)
+auc.theme.4,세기의 가을 왕관 경매(Lv.5)
+auc.patron.none,후원자 없음
+auc.patron.vanderlin,밴더린 후원 (+3)
+auc.patron.helios,헬리오스 후원 (+3)
+auc.patron.police,경찰 자선 만찬 (+3)
+auc.patron.rev,혁명군 모금 행사 (+3)
+auc.set.naval_relic.name,옛 함대 장교의 유품 상자
+auc.set.naval_relic.rule,"3개: 무기 + 탄약/도구/방어구 + 술/담배 (무기상, 귀족, 밴더린)"
+auc.set.vanity_case.name,상류층 화장품 상자
+auc.set.vanity_case.rule,"2개: 향수/생활용품 + 사치품/희귀품/다른 향수 (사교계, 밴더린, 신흥 부유층)"
+auc.set.gala_cellar.name,만찬용 명주 모음
+auc.set.gala_cellar.rule,"3개: 주류 + 담배/시가 + 식품/사치품(귀족, 밴더린, 사교계 명사 선호)"
+auc.set.field_surgery.name,야전 외과 응급 키트
+auc.set.field_surgery.rule,"3개: 의료품 2개 + 의료 도구/화학 제품/혈액 팩(혁명군, 진료소 선호)"
+auc.set.proto_eng.name,첨단 공학 시제품 상자
+auc.set.proto_eng.rule,"3개: 모듈 / 정제 재료 / 전자·첨단 기술 부품(헬리오스, 무기상 선호)"
+auc.set.era_specimen.name,타임캡슐 표본
+auc.set.era_specimen.rule,"3개: 사치품 / 희귀품 / 예술품 3개(감정사, 밴더린, 귀족 선호)"
+auc.set.black_banquet.name,금단의 암흑 만찬
+auc.set.black_banquet.rule,"3개(Lv.3 이상): 서로 다른 분류의 금지품 3개(금지품 경매장 전용, 범죄 금액 55% 기록)"
+auc.set.century_crown.name,세기의 왕관 걸작
+auc.set.century_crown.rule,"3개(Lv.5 이상, 가게 매입 후): 서로 다른 분류 3개, 총가치 >=2400c, 개당 >=500c"
+auc.set.box_title,[세트] {0}
+auc.set.box_desc,{0} · 기본 가치 V0 {1}c · 세트 보너스 +{2}% (우클릭으로 개봉)
+auc.set.panel_contents,밀봉 세트 구성품
+auc.set.unbox_ok,세트 경매품을 개봉했습니다. 모든 구성품이 가게로 돌아왔습니다.
+auc.set.unbox_full,가게에 공간이 부족해 세트 경매품을 개봉할 수 없습니다.
+auc.set.crippled_disassembled,구성품이 훼손된 세트 경매품을 자동으로 해체했습니다. 남은 물품은 가게로 돌아왔습니다.
+auc.set.err_count,세트 경매품에는 물품 2~3개가 필요합니다
+auc.set.err_aux_min,각 구성품의 가치는 {0}c 이상이어야 합니다
+auc.set.err_total_min,묶음의 총 감정가는 {0}c 이상이어야 합니다
+auc.set.err_mismatch,현재 물품에 맞는 세트 경매품 조합이 없습니다
+auc.circle.vanderlin,밴더린
+auc.circle.helios,헬리오스
+auc.circle.socialite,사교계
+auc.circle.noble,전통 귀족
+auc.circle.arms,무기상
+auc.circle.rebel,혁명군
+auc.circle.clinic,진료소
+auc.circle.nouveau,신흥 부자
+auc.circle.appraiser,감정사
+auc.pref.weapon,무기
+auc.pref.arms_gear,전술 장비/탄약
+auc.pref.medical,의료품
+auc.pref.tech,기술 장비/모듈
+auc.pref.perfume,향수
+auc.pref.luxury,사치품/희귀품
+auc.pref.alcohol,주류
+auc.pref.tobacco,시가/담배
+auc.pref.food,고급 음식
+auc.pref.chem,화학제품
+auc.pref.misc,진귀한 수집품
+auc.guest.g_van_henri.name,앙리 밴더린
+auc.guest.g_van_claire.name,클레어 부인
+auc.guest.g_van_julian.name,줄리언 경
+auc.guest.g_hel_vance.name,밴스 이사
+auc.guest.g_hel_lin.name,린 박사
+auc.guest.g_hel_serena.name,세레나 저우
+auc.guest.g_soc_celeste.name,셀레스트 양
+auc.guest.g_soc_vivian.name,비비안
+auc.guest.g_soc_margot.name,마르고 부인
+auc.guest.g_nob_arthur.name,아서 경
+auc.guest.g_nob_edmund.name,에드먼드 남작
+auc.guest.g_nob_beatrix.name,베아트릭스 공작부인
+auc.guest.g_arm_kane.name,케인 대령
+auc.guest.g_arm_voss.name,무기상 보스
+auc.guest.g_arm_rik.name,릭 하사
+auc.guest.g_reb_vera.name,베라
+auc.guest.g_reb_tomas.name,토마스
+auc.guest.g_reb_nadia.name,나디아
+auc.guest.g_cli_mira.name,미라 원장
+auc.guest.g_cli_gideon.name,후원자 기디언
+auc.guest.g_nou_bruno.name,브루노
+auc.guest.g_nou_dante.name,단테
+auc.guest.g_app_silas.name,감정사 사일러스
+auc.guest.g_app_elena.name,전문가 엘레나
+auc.tip.consign,"위탁 경매품 (소매 판매/사용 불가, 순자산 제외 · 기한 {0}일 남음)"
+auc.tip.buyout,직접 매입한 경매품(세트 경매품에 넣을 수 없음)
+auc.tip.curated,진품 포장(개인 경매장 +12% · 상태 감가 없음 · 평판 +1)
+auc.tip.forged,가짜 골동품(+20% / 허영심 강한 손님 상대 +28% · 허점 {0})
+auc.tip.set_lot,세트 경매품: {0} (실효 보너스 +{1}% · 우클릭으로 개봉)
+auc.tip.unsold,유찰 표시(다음 경매 상한 -15%; 경매를 마치거나 다시 포장하면 제거)
+auc.tip.blind_bag,"밀봉 미확인 상품 모드(수수료 +60c, 해당 물품 V0의 80%-135%)"
+auc.badge.consign,위탁품
+auc.badge.self,자기 소유
+auc.badge.curated,진품 포장 +12%
+auc.badge.set,세트 +{0}%
+auc.badge.forged,위조({0})
+auc.badge.unsold,유찰 -15%
+auc.badge.blind,밀봉 미확인 상품
+auc.badge.plain,미포장 (밤사이 포장하거나 세트로 묶으세요)
+auc.ui.prep_title,개인 경매장 · 주간 준비대
+auc.ui.lv_rep,Lv.{0} · 평판 {1}/100
+auc.ui.cash_pill,현금 {0}c
+auc.ui.cd_wait,재사용까지 {0}일
+auc.ui.cd_ready,오늘 밤 개장 가능
+auc.ui.btn_close,닫기
+auc.ui.tab_lots,경매품 및 주제
+auc.ui.tab_guests,손님 및 정보
+auc.ui.tab_marco,마르코와 란체
+auc.ui.tab_codex,세트 경매품 도감
+auc.ui.theme_pick,오늘 밤 경매 주제를 선택하세요(대관료 {0}c · 진열대 최대 {1}개):
+auc.ui.patron_ready,"Lv.4 후원자 명의 경매 (판매 시 해당 세력 평판 +3, 해당 세력 손님 자금 +20%):"
+auc.ui.patron_lock,Lv.4(평판 75)에 도달하면 4번 전시대와 세력 후원 특별 경매 명명권이 해금됩니다.
+auc.ui.slot_lv4_lock,(Lv.4에 해금)
+auc.ui.slot_empty,빈 전시대입니다. 가게의 4칸 사전 전시대에 경매품을 놓으세요.
+auc.ui.lot_val,기본 가치 V0: {0}c
+auc.ui.btn_blind_on,밀봉 미확인 상품으로 전환 (+{0}c)
+auc.ui.btn_blind_off,밀봉 미확인 상품 모드 해제
+auc.ui.go_night_ready,준비 완료! 폐점 후 야간 지도에서 [개인 경매장]에 들어가 경매를 시작하세요(다음 날 손님 감소 없음).
+auc.ui.go_night_block,경매를 시작할 수 없습니다: {0} (야간 지도에서 [개인 경매장]으로 가야 경매를 진행할 수 있습니다)
+auc.ui.marco_probe_bar,착석: {0}/{1}명 · 마르코의 남은 조사: 무료 {2}회 / 유료 {3}회({4}c)
+auc.ui.guest_probed,실제 예산: {0}c · 선호: {1} / 숨은 선호: {2}\n경쟁 집단: {3} · 허영심 {4} · 안목 {5}
+auc.ui.guest_hidden,공개 취향: {0} · 허영심 {1} · 안목 {2}\n(현금과 숨은 취향은 알 수 없음. 마르코에게 조사를 맡기거나 신뢰를 3까지 올리세요)
+auc.ui.btn_seat,손님 착석
+auc.ui.btn_unseat,착석 ✓
+auc.ui.btn_probe_free,무료 사전 조사
+auc.ui.btn_probe_paid,조사 {0}c
+auc.marco.title,경매 보조 · 마르코
+auc.marco.greeting,"""사장님, 낮에 경매품이랑 손님, 상자를 다 준비해 두면 돼요. 오늘 밤 개인 경매장에서 눈짓만 주세요. 제가 바로 분위기를 띄워 드릴게요!"""
+auc.shop.box_desc,"진품 포장에 사용합니다(가격 +12%, 상태에 따른 감가 없음, 평판 +1). 위탁품은 상자를 소모하지 않습니다."
+auc.shop.case_desc,자기 소유 물품 2~3개를 세트 경매품으로 묶는 경매품 준비대 전용 상자입니다. 보너스는 최대 +35%입니다.
+auc.shop.forge_desc,낮은 등급의 밀수품. 가짜 골동품 제작으로 가치 +20%(허영심 강한 구매자 상대 시 +28%). 위조가 들통날 수 있습니다.
+auc.shop.forge_locked,Lv.2에 해금 (정직한 경매장에서는 영구 금지).
+auc.shop.btn_buy,구입({0}c)
+auc.shop.bought,마르코에게 [{0}]을(를) 샀습니다(-{1}c).
+auc.shop.full,가게 보관 공간이 가득 찼습니다. 먼저 자리를 비우세요.
+auc.ui.lance_title,란체 가문과의 관계
+auc.ui.lance_none,아직 접촉하지 않았습니다. {0}일째 또는 평판 Lv.2 달성 시 란체 집사가 방문합니다.
+auc.ui.lance_sub,"[란체 지점 · {0}등급]\n매 경매 순이익의 {1}%를 상납합니다. 란체 금고 독점 위탁품 공급, 단속 위험 -60%, 적대 행위 면제."
+auc.ui.lance_indep,[독립 왕관] 수수료 0%!\n적대감: {0}/100 (60 이상이면 란체가 보복)\n물리친 방해 공작: {1}/{2} (가게 매입 후 3회 승리하면 휴전)
+auc.ui.lance_truce,[휴전 성립]\n란체 가문이 독립 왕관의 지위를 인정합니다. 보복이 중단되고 세기의 가을 경매가 열립니다!
+auc.ui.vip_title,VIP 수집가 (신뢰 Lv.3)
+auc.ui.vip_none,아직 없음(진품을 판매해 신뢰를 3까지 쌓으세요)
+auc.ui.vip_list,현재 VIP: {0}
+auc.ui.vip_wanted_none,진행 중인 VIP 구매 요청: 없음
+auc.ui.vip_wanted_active,"VIP 맞춤 요청: {0}이(가) [{1}]을(를) 구합니다(판매 시 보너스 +12%, 평판 +2)!"
+auc.ui.codex_intro,범용 세트 경매품 8종 (구성품의 가치가 비슷할수록 세트 보너스를 더 받습니다):
+auc.loc.title,개인 경매장
+auc.loc.desc,호두나무 벽과 에메랄드색 커튼에 따스한 조명이 비칩니다.\n등급: Lv.{0} (평판 {1}/100) · 다음 날 손님 감소 불이익이 면제됩니다.
+auc.loc.ready,오늘 밤: {0} (장소 대여료 {1}c) · 수집가들이 자리에 앉고 있습니다.
+auc.loc.btn_open_floor,경매 시작
+auc.loc.btn_resume,진행 중인 경매로 돌아가기
+auc.live.progress,경매품 {0}/{1}
+auc.live.heat,열기 {0} (+{1}%)
+auc.live.susp,의심도 {0}/100
+auc.live.energy,에너지 {0}/{1}
+auc.live.patience,인내심 {0}/{1}
+auc.live.btn_done,경매장 나가기
+auc.live.btn_abort,조기 종료
+auc.live.lot_tag,경매품 #{0} · {1}
+auc.live.lot_meta,기본 감정가 V0: {0}c · 사전 상한 {1}% · 실시간 상한 {2}% (최대 상한 {3}%)
+auc.live.cur_bid,현재 입찰가: {0}c
+auc.live.holder_guest,최고 입찰자: {0}
+auc.live.holder_marco,최고 입찰자: 마르코 (바람잡이—지금 낙찰하면 유찰!)
+auc.live.holder_none,아직 입찰 없음
+auc.live.seats_title,착석한 수집가
+auc.live.cash_known,남은 현금: {0}c
+auc.live.cash_unknown,남은 현금: ???
+auc.live.act_hype,분위기 띄우기(1E · 열기 +15)
+auc.live.act_shill,바람잡이 입찰({0} · 상한 +15%)
+auc.live.act_provoke,도발(1E · 경쟁자 +{0}%)
+auc.live.act_hammer,낙찰! (0E · 즉시 판매)
+auc.live.act_unsold,유찰 처리 (0E)
+auc.live.free,소모 없음
+auc.live.sealed_reserve,비공개 최저 낙찰가: {0}% ({1}c)
+auc.live.btn_sealed_go,지금 밀봉 입찰 개봉
+auc.bark.bid,"""{0}c!"""
+auc.bark.provoked,"""얕보지 마—{0}c!"""
+auc.ev.inspector.title,돌발 상황: 잠입 수사관의 불시 방문!
+auc.ev.inspector.desc,마르코가 목소리를 낮춰 보고합니다. 뒷줄에 잠복 경찰이 숨어들어 오늘 밤의 밀수품 목록을 살피고 있습니다.
+auc.ev.tipoff.title,란체의 방해 공작: 밀고와 급습!
+auc.ev.tipoff.desc,란체 가문이 경찰에 밀고해 문밖에 잠복 경찰이 대기 중입니다. 잘 해결하면 방해 공작 격퇴 1회로 기록됩니다!
+auc.ev.mole.title,란체의 방해 공작: 잠입한 먹튀꾼!
+auc.ev.mole.desc,마르코가 란체의 바람잡이를 발견했습니다. 터무니없이 높은 가격을 부른 뒤 대금을 내지 않아 경매장의 평판을 망칠 작정입니다!
+auc.ev.assassin.title,란체의 방해 공작: 감정사 자객 등장!
+auc.ev.assassin.desc,란체 가문이 눈썰미 좋은 감정사를 고용했습니다(위조 적발 확률 배율 x1.5). 오늘 밤 진품을 문제없이 팔면 역으로 평판 +3을 얻습니다!
+auc.ev.opt_pay,경비에게 {0}c를 주고 내보내기
+auc.ev.opt_pull,가장 비싼 밀수품 출품 철회
+auc.ev.opt_push,끝까지 강행(범죄 증거 +200)
+auc.ev.mole_opt_verify,자금 확인 후 잠입자 내보내기(평판 +3)
+auc.ev.mole_opt_ignore,무시한다(열기 -10)
+auc.ev.assassin_opt_ok,어디 해 보라지. 경매를 시작한다!
+auc.ev.inspector_paid,경비가 {0}c로 잠복 수사관을 조용히 돌려보냈습니다.
+auc.ev.inspector_pulled,[{0}]을(를) 급히 출품 취소하고 창고로 돌려보냈습니다. 잠복 경찰은 아무것도 찾지 못했습니다.
+auc.ev.inspector_push,감시를 무릅쓰고 금지품 경매장 경매를 강행했습니다(범죄 증거 +200).
+auc.ev.mole_caught,보증금 확인으로 란체의 잠입자를 밝혀내 경매장에서 쫓아냈습니다!
+auc.ev.mole_ignored,잠입자가 야유를 보내 경매장 분위기를 망쳤습니다(열기 -10).
+auc.ev.assassin_warn,란체 감정사가 맨 앞줄에 앉아 위조품이 있는지 날카롭게 살핍니다.
+auc.ev.assassin_beaten,흠잡을 데 없는 진품들에 란체 감정사가 망신을 당했습니다!
+auc.ev.sabotage_win,란체의 방해를 막아냈습니다! (평판 +3 · 승리 {0}/{1})
+auc.hotline.title,마지막 순간의 전화: 장외 암호화 입찰!
+auc.hotline.desc,장외 거물이 전화로 [{0}]에 {1}c를 제시했습니다(현장 입찰가 {2}c보다 높은 금액)!\n수락하면 이익이 늘지만 {3}의 신뢰가 1 감소합니다. 거절하면 {3}의 신뢰가 1 증가합니다.
+auc.hotline.opt_accept,전화 입찰을 수락한다({0}c)
+auc.hotline.opt_decline,현장 손님 {0}에게 판매(신뢰 +1)
+auc.hotline.buyer,암호화 직통 전화 구매자
+auc.summary.title,개인 경매장 정산
+auc.summary.lot_sold,✓ [{0}] -> {1} · 낙찰가 {2}c · 수령액 {3}c
+auc.summary.lot_unsold,"x [{0}] 유찰(가게로 반환, 다음 경매에서 미판매 감점 -15%)"
+auc.summary.lot_busted,! [{0}] 위조가 현장에서 들통나 출품이 철회됐습니다(평판 -6)
+auc.summary.totals,총 낙찰액: {0}c · 대관료: -{1}c · 란체 몫: -{2}c\n순이익: {3}c · 평판 변동: {4:+#;-#;0}(현재 {5}/100)
+auc.summary.btn_close,수금하고 종료
+auc.log.open,[{0}] 경매 시작! 경매품 {1}개 (장소 대여료 {2}c).
+auc.log.lot_start,경매품 #{0} [{1}] 출품(V0 {2}c · 사전 상한 {3}%).
+auc.log.forged_bust,"들통났습니다! [{0}]의 위조가 드러나 출품 취소, 평판 -6(판정 확률 {1}%)!"
+auc.log.blind_bag,밀봉 미확인 상품 [{0}]이 호기심을 끌었습니다. 감정가의 {1}% → {2}c!
+auc.log.hype_ok,분위기를 띄워 열기가 {0}까지 오르자 입찰가가 {1}c로 뛰었습니다!
+auc.log.hype_flat,열기가 {0}까지 올랐지만 실속파 손님들은 입찰가를 그대로 유지했습니다.
+auc.log.shill_countered,마르코가 바람을 잡자 진짜 구매자가 {0}c로 더 높게 입찰했습니다! (의심 {1}/100)
+auc.log.shill_hanging,마르코가 {0}c를 불렀지만 아직 따라오는 입찰자가 없습니다…… (의심도 {1}/100)
+auc.log.shill_bust,"의심도가 100에 도달했습니다! 마르코의 바람잡이 행각이 들통나 [{0}] 출품 취소, 평판 -6. 마르코는 경매 2회 동안 몸을 사립니다!"
+auc.log.provoke_ok,도발 성공! {0} 측이 {1}c를 불렀습니다!
+auc.log.provoke_miss,경쟁자의 돈이 바닥나 입찰을 잇지 못했습니다. 분위기가 싸늘해집니다(열기 {0}).
+auc.log.provoke_miss_safe,상대가 입찰하지 않았지만 매끄럽게 수습해 열기가 떨어지지 않았습니다.
+auc.log.sealed_snipe,정확히 맞혔습니다! 최저 낙찰가를 최고 밀봉 입찰가 구간에 맞춰 +10% → {0}c!
+auc.log.sealed_fail,최저 낙찰가 {0}c가 최고 밀봉 입찰가 {1}c보다 높아 유찰되었습니다.
+auc.log.hotline_ring,따르릉! 외부 암호화 전용선으로 {0}c 입찰이 들어왔습니다!
+auc.log.hotline_decline,전화 입찰을 거절하자 참석한 수집가가 만족하며 고개를 끄덕입니다(신뢰 +1).
+auc.log.sold,낙찰! [{0}]을(를) {1}에게 {2}c에 판매했습니다(가게 수익 {3}c).
+auc.log.unsold,[{0}] 유찰 (평판 -1).
+auc.log.shill_default,마르코가 [{0}]을(를) 떠안게 됐습니다! 유찰 및 위약금 {1}c 부과.
+auc.log.vip_wanted_done,"VIP 요청 물품을 납품했습니다! 평판 +2, 신뢰 +1!"
+auc.log.finish,"경매 완료: +{0}c 입금, 평판 {1:+#;-#;0}."
+auc.err.inactive,개인 경매 주관자 모드가 활성화되지 않았습니다.
+auc.err.cooldown,경매장이 재개장 대기 중입니다({0}일 남음).
+auc.err.no_cash,현금이 부족합니다({0}c 필요).
+auc.err.no_lots,4칸 사전 전시대가 비어 있습니다. 경매품 1~4개를 먼저 놓으세요.
+auc.err.lot_too_cheap,[{0}]의 감정가가 이 등급의 최소 금액({1}c)에 미치지 못합니다.
+auc.err.need_black_hall,[{0}]에 금지품이나 위조 흔적이 있습니다. Lv.3 금지품 경매장으로 전환하세요.
+auc.probe.already,마르코가 이미 이 손님을 조사했습니다.
+auc.probe.done_free,마르코가 무료로 [{0}]의 사정을 알아냈습니다!
+auc.probe.done_paid,{1}c를 써서 [{0}]의 자금과 숨은 취향을 알아냈습니다.
+auc.probe.limit,이번 경매에서는 마르코에게 더 조사시킬 수 없습니다.
+auc.deliver.returned,개인 경매장 보관소의 경매품 {0}개를 창고로 안전하게 돌려보냈습니다.
+auc.vip.wanted_notify,VIP 맞춤 의뢰: {0}이(가) [{1}]을(를) 찾고 있습니다!
+auc.side.unlocked,개인 위탁 경매 이용권을 얻었습니다! 가게로 위탁장을 보냈습니다.
+auc.side.title,카이 와일드 · 개인 위탁 경매
+auc.side.quota,주간 한도: {0}/{1}
+auc.side.desc,소유한 물품 중 {0}c 이상인 물품을 위탁합니다. 다음 날 아침 감정가의 135%-155%에 판매하고 수수료 {1}%를 공제합니다(밀수품은 판매액의 55%를 범죄 금액으로 기록).
+auc.side.empty,가게에 위탁 가능한 자기 소유 물품이 없습니다(개당 {0}c 이상 필요).
+auc.side.btn_submit,경매 위탁
+auc.side.err_locked,개인 위탁 경매 경로를 아직 해금하지 않았습니다.
+auc.side.err_limit,이번 주 한도({0}개)에 도달했습니다. 다음 주에 다시 이용하세요.
+auc.side.err_item,개당 {0}c 이상인 자기 소유 물품만 가능합니다. 용기는 제외됩니다.
+auc.side.submitted,[{0}](기본 가치 V0 {1}c)을(를) 위탁했습니다. 내일 아침에 정산합니다.
+auc.side.settled,"개인 위탁 경매 정산 완료: 물품 {0}개 판매, 순수입 +{1}c!"
+auc.npc.butler.name,명문가 집사
+auc.npc.estate.name,유산 청산 담당자
+auc.npc.gray.name,회색지대 중개인
+auc.npc.lance.name,란체 경매 관리인
+auc.consign.received,"위탁 경매품 {0}개를 받았습니다(기한 7일, 선지출 없음)."
+auc.consign.received_gray,회색지대 밀수품 위탁 {0}건을 받았습니다(Lv.3 금지품 경매장에서만 출품 가능. 경찰 단속 주의).
+auc.consign.expired,위탁 경매품 {0}개가 7일 기한을 넘겨 소유자에게 반환되었습니다(평판 -{1}).
+auc.consign.buyout_done,{0}c에 물품을 매입하여 직접 소유하게 됐습니다!
+auc.consign.p06_bought,명문가의 보증으로 [{0}]을(를) 정가의 85%에 구매했습니다(-{1}c).
+auc.butler.intro,"개인 경매장을 여셨다고 들었습니다. 주인어른께서 {0}을(를) 맡기고 싶어 하십니다. 총 감정가는 약 {1}c입니다. 위탁 기간은 7일, 수수료는 정해진 대로 드리겠습니다."
+auc.butler.greet,"물건을 또 정리해 가져왔습니다. {0}, 감정가는 약 {1}c입니다. 늘 하던 대로 7일간 맡기고 싶은데, 경매 목록에 올려 주시겠습니까?"
+auc.butler.opt_accept,맡겨 주세요. 포장해서 경매에 올리겠습니다.
+auc.butler.accepted,좋습니다. 7일 안에 팔아 주십시오. 가문의 체면에 먹칠하지 마시고요.
+auc.butler.opt_buyout,"[직접 매입] [{0}]은(는) 현금 {1}c에 직접 사고, 나머지는 위탁받겠습니다."
+auc.butler.buyout_ok,"현금으로 바로 주시겠다니, 저야 좋습니다."
+auc.butler.opt_p06_buy,[명문가의 보증] 전부 맡겠습니다. 그리고 [{0}]도 {1}c에 사겠습니다.
+auc.butler.p06_ok,명문가의 지인이시니 정가의 85%에 드리겠습니다.
+auc.butler.opt_decline,이번 주 경매 일정은 다 찼어요. 다음에 부탁드릴게요.
+auc.butler.declined,알겠습니다. 다른 곳에 알아보겠습니다.
+auc.estate.greet,방금 정리한 유산 중에서 {0}을(를) 추렸습니다. 감정가는 약 {1}c입니다. 경매로 처분해 주십시오. 기한은 7일입니다.
+auc.estate.opt_accept,전부 맡을게요. 뒤쪽 창고에 넣어 주세요.
+auc.estate.accepted,목록에 서명했습니다. 상속인들이 오래 기다리지 않게 해 주십시오.
+auc.estate.buyout_ok,현금으로 매입해 주시니 장부 정리가 수월하군요. 나머지는 위탁으로 처리하겠습니다.
+auc.estate.declined,그럼 다른 날 다시 오겠습니다.
+auc.gray.greet,"금지품 경매장을 연다면서요? {0}, 추정가 {1}c짜리를 가져왔어요. 전부 위험한 밀수품이라 경찰이 눈에 불을 켜고 찾아요. 맡을 생각 있어요?"
+auc.gray.opt_accept,여기 두세요. 금지품 경매장에서 처분하겠습니다.
+auc.gray.accepted,배짱 좋네요. 사복 경찰한테 털리지만 마세요.
+auc.gray.declined,지금은 너무 위험한 거래군요.
+auc.lance.fork_1,그 작은 개인 경매장이 요즘 우리 란체 가문의 단골들을 꽤 빼앗아 가는군요.
+auc.lance.fork_2,선택지는 두 가지입니다. 란체의 지점 간판을 달고 경매마다 순이익의 15%를 내십시오. 그러면 금고의 독점 물량을 풀고 경찰 단속도 막아 드리죠. 아니면 독립을 고집하며 우리와 정면으로 겨뤄 보시든가요.
+auc.lance.opt_join,[지점 가입] 수익의 15%면 좋습니다. 란체 금고 물건을 보내 주세요.
+auc.lance.join_ok,현명한 선택입니다. 첫 금고 위탁품은 이미 창고에 넣어 뒀습니다.
+auc.lance.joined_notify,란체 지점에 가입했습니다(1단계)! 주간 금고 위탁품과 수색 보호가 적용됩니다.
+auc.lance.opt_indep,[독립 왕관] 제 경매는 제가 결정합니다. 수수료는 못 드립니다.
+auc.lance.indep_ok,배짱이 있군요. 란체가 맞서도 버틸 수 있을지 두고 보겠습니다.
+auc.lance.indep_notify,"독립 왕관을 선택했습니다! 수수료는 0%, 란체 적대도는 35가 됐습니다."
+auc.lance.sub_greet,지점 {0}등급 정기 방문입니다. 금고 위탁품 하나와 세트 경매품에 보탤 [{1}]도 가져왔습니다. {2}c에 드리죠.
+auc.lance.opt_sub_take,금고 위탁품을 받겠습니다.
+auc.lance.sub_take_ok,늘 그렇듯 좋은 거래였습니다. 다음 주에 뵙죠.
+auc.lance.sub_received,란체 금고 위탁품을 받았습니다(지점 {0}등급).
+auc.lance.opt_sub_buy,위탁품을 받고 [{0}]도 {1}c에 구매한다.
+auc.lance.sub_buy_ok,지점에만 드리는 가격입니다. 세트 경매품으로 묶으면 아주 좋을 겁니다.
+auc.lance.sub_bought,란체 금고 독점 공급품 [{0}]을(를) 구입했습니다(-{1}c).
+auc.lance.opt_break,[계약 파기] 위약금 {0}c를 내고 독립! (되돌릴 수 없음)
+auc.lance.break_ok,위약금은 받았습니다. 이제 란체 가문도 봐주지 않을 겁니다.
+auc.lance.broken_notify,계약을 파기하고 독립했습니다! 란체 적대도가 50이 됐습니다.
+auc.lance.hostile_greet,"아직도 기세가 등등하군요. 적대도는 {0}/100, 방해 공작 격퇴는 {1}/{2}회입니다. 돈을 내고 잠시 조용히 지내시겠습니까, 아니면 계속 맞서시겠습니까?"
+auc.lance.opt_cool,차 한 잔 하시죠. {0}c 드리겠습니다 (적대도 -20).
+auc.lance.cool_ok,현명한 판단입니다. 당분간은 잠잠해질 겁니다.
+auc.lance.cooled,란체 가문의 적대도가 20 감소했습니다.
+auc.lance.opt_defy,"말은 됐고, 어디 한번 해 보세요."
+auc.lance.defy_ok,좋습니다. 경매장에서 보시죠.
+auc.lance.truce_1,"가게도 사들이고 우리가 쓴 수를 전부 막아 내셨군요… 사장님, 란체 가문이 졌습니다."
+auc.lance.truce_2,오늘부로 화해하고 휴전합니다. 지하 경매장도 보복을 모두 거둘 겁니다. 앞으로 상층 구역 왕관 경매에서는 대등한 관계입니다.
+auc.lance.truce_notify,"란체 가문과 휴전했습니다! 적대감 0, 평판 +5. 세기의 가을 경매를 이용할 수 있습니다!"
+auc.lance.peace_greet,이제 대등한 동업자로 뵙는군요. 란체 금고에 가을 경매의 대미를 장식할 세기급 경매품이 있습니다. 관심 있으십니까?
+auc.lance.opt_peace_take,대표 경매품이라면 언제든 환영이죠. 맡겨 주세요.
+auc.lance.peace_ok,오늘 밤 최고 낙찰가를 새로 쓰시길 바랍니다.
+auc.estate.opt_decline,이번 물량은 사양할게요. 다음에 이야기하죠.
+auc.gray.opt_decline,너무 위험해요. 이건 안 맡을게요.
+item_ul_seeded_nutrifruit_name,씨앗이 든 거대 뉴트리프루트
+item_ul_seeded_nutrifruit_flavor,헬레나가 맡긴 씨앗 있는 거대 뉴트리프루트입니다. 팔거나 버릴 수 없습니다.
+act2.name.helena,헬레나
+act3.name.mira,미라
+act2.helena24.1,"안녕하세요, 사장님. 혹시 생필품과 먹을 것 좀 있나요?"
+act2.helena24.2,며칠 동안 집을 비워야 할 것 같아요.
+act2.helena24.3,딸아이가 걱정돼서요. 단 걸 좋아하거든요.
+act2.helena24.4,"그 애한테는 늘 부족함 없이 해 줬는데, 이제는 형편이 예전 같지 않네요……"
+act2.helena24.5,남은 예산이 이게 전부예요. 좀 더 싼 건 없나요?
+act2.helena24.c_cash,300 크레딧을 주고 다른 곳에서 사라고 한다.
+act2.helena24.c_goods,음식과 생활용품을 내놓고 돈은 받지 않는다.
+act2.helena24.a1,어떻게 감사드려야 할지 모르겠어요. 이제 그 애 걱정을 조금 덜겠네요.
+act2.helena24.a2,"고마워요, 사장님. 인연이 닿으면 또 뵈어요."
+act2.helena24.b1,(조용히 흐느낀다)
+act2.helena24.b2,하아… 힘드네요.
+act2.helena24.b3,상층 구역에서 사장님 같은 좋은 분을 만나기는 정말 어려워요.
+act2.helena24.b4,사실 사장님이 두 번째예요. W라고 들어 보셨어요? 그분도 참 좋은 분이세요. 좋은 어르신이죠.
+act2.helena24.b5,"하아… 저는 우리 정거장을 사랑하는데, 저를 사랑해 줄 사람은 누가 있을까요?"
+act3.mira32.1,"아, 안녕하세요…… 혹시 세라믹 방탄판이 여러 장 들어온 걸 보셨나요?"
+act3.mira32.2,멀쩡한 거요… 시중에 파는 금이 간 것 말고요.
+act3.mira32.c1_show,찾는 게 이 물건들이야?
+act3.mira32.c1_deny,본 적 없어.
+act3.mira32.b1,네…… 알겠어요. 방해해서 죄송해요.
+act3.mira32.b2,안녕히 계세요.
+act3.mira32.a1,"네, 바로 이거예요!"
+act3.mira32.ap1,이 방어구 보급품은 왜 찾는 거야?
+act3.mira32.a2,원래 저희 물건이니까요!
+act3.mira32.ap2,친구가 맡아 달라고 한 건데. 어떻게 너희 물건이라는 거야? 너희는 누구야?
+act3.mira32.a3,......
+act3.mira32.a4,며칠이나 찾아다녔어요! 제발 돌려주세요. 정말 중요한 물건이에요!
+act3.mira32.ap3,옷차림을 보니 상층 구역 사람은 아닌데. 하층 구역에서 왔어?
+act3.mira32.a5,(고개를 끄덕인다)
+act3.mira32.ap4,그런데 사실은 혁명군 소속이지?
+act3.mira32.a6,경보기는 누르지 마세요! 제발 부탁이에요!
+act3.mira32.a7,다른 정거장에서 큰돈을 들여 들여온 보급품이에요.
+act3.mira32.a8,그런데 무슨 이유에선지 물자가 전부 압수됐어요.
+act3.mira32.a9,저희가 한발 늦게 도착해서 물자가 어디로 갔는지 아무도 몰랐어요.
+act3.mira32.a10,이게 없으면 임무에 나가는 사람들이 다……
+act3.mira32.a11,살아 돌아오기 힘들 거예요.
+act3.mira32.a12,제발요……
+act3.mira32.c2_give,알겠어. 가져가.
+act3.mira32.c2_wait,생각 좀 해 볼게. 이틀 뒤에 다시 와.
+act3.mira32.give1,정말 고마워요! 꼭 다시 와서 보답할게요!
+act3.mira32.give2,다시 한번 감사드려요!
+act3.mira32.wait1,알겠어요. 신중히 생각해 주세요.
+act3.mira32.wait2,이틀 뒤예요. 약속하신 거예요. 꼭 올게요.
+act3.mira32.arrest.1,"괜찮아요, 괜찮아요."
+act3.mira32.arrest.2,이런 일은 각오하고 있었어요.
+act3.katya33.a1,"안녕하세요, 사장님."
+act3.katya33.a2,오늘은 사장님을 뵈러 일부러 왔어요.
+act3.katya33.a3,미라는 무사히 돌아왔어요.
+act3.katya33.a4,"몇 장씩 나르느라 꼬박 하루 낮밤이 걸렸지만, 방탄판 서른 장을 전부 되찾아 왔어요."
+act3.katya33.ap1,정말 필사적이었네요. 보기보다 힘도 훨씬 세고요. 그 방탄판을 다 나를 수 있을 줄은 몰랐어요.
+act3.katya33.a5,(잠깐 웃었다가 이내 웃음을 거둔다)
+act3.katya33.a6,혁명군에서 직접 만든 임플란트가 있으니 큰 문제는 없을 거예요.
+act3.katya33.a7,다만 등이 심하게 붉어지고 부었어요.
+act3.katya33.a8,"소식을 듣고 찾아가 봤더니, 꼭 저랑 같이 사장님을 만나러 오겠다고 하더라고요."
+act3.katya33.a9,그래도 라플뢰르는 쉬라고 명령했어요.
+act3.katya33.ap2,무사하다니 다행이에요.
+act3.katya33.a10,해군에서 탈영한 뒤로 잠입국에 몸담은 지도 벌써 3년이 됐네요.
+act3.katya33.a11,돈이나 약을 기부하는 사람들은 봤어요. 나중에 자기 목숨 하나 건지려고 보험을 드는 거죠.
+act3.katya33.a12,하지만 수만 크레딧을 대가 없이 내주는 사람은 처음 봤어요.
+act3.katya33.a13,"오늘은 시간이 없네요. 우선 이 5,000c를 받으세요. 나중에 더 보답할게요."
+act3.katya33.a14,"다음에 봬요, 사장님."
+act3.katya33.b1,"안녕하세요, 사장님."
+act3.katya33.b2,또 저예요.
+act3.katya33.b3,미라가 돌아와서 방탄판 거래가 성사되지 않았다고 하더군요.
+act3.katya33.b4,"못 찾은 건지, 아니면 돌려주지 않으신 건지 물어봤어요."
+act3.katya33.b5,한참 생각하더니 모르겠다는 말만 하더라고요.
+act3.katya33.b6,그래서 제가 직접 여쭤보러 왔어요.
+act3.katya33.b7,마침 그 물건이 사장님 손에 있다니 정말 운이 좋네요.
+act3.katya33.b8,친구 부탁으로 맡아 두신 거라고 하더군요.
+act3.katya33.b9,하지만 정말 저희 물건이에요. 미라가 거짓말한 게 아니에요. 저희에겐 그 방탄판이 절실히 필요해요.
+act3.katya33.b10,그럼 거래를 하는 건 어때요?
+act3.katya33.b11,"18,000 크레딧이에요. 지금 바로 드릴 수 있어요."
+act3.katya33.c_deal,거래한다
+act3.katya33.c_refuse,거절한다
+act3.katya33.deal,"좋아요. 다음에 봬요, 사장님. 이제야 마음이 놓이네요."
+act3.katya33.ref1,알겠어요. 조금만 더 생각해 보세요.
+act3.katya33.ref2,내일 미라를 다시 보낼게요.
+act3.katya33.ref3,"부탁드려요, 사장님."
+act3.oscar33.1,친구야!!!!!!
+act3.oscar33.2,나 왔어! 보고 싶었어?
+act3.oscar33.3,"요즘 정말 죽을 맛이었어. 란체 가문 놈들이 매일 날 막아서는데, 꼭 죽여 버리려는 것 같더라."
+act3.oscar33.4,그래도 내가 도망 하나는 빠르잖아.
+act3.oscar33.5,"참, 지난번에 맡긴 물건은 어디 있어?"
+act3.oscar33.6,하얀 방탄판 서른 장. 똑똑히 기억해.
+act3.oscar33.c_other,남한테 줬어.
+act3.oscar33.c_sold,팔았어.
+act3.oscar33.c_keep,여기 다 있어.
+act3.oscar33.a1,……뭐?
+act3.oscar33.a2,뭐라고 했어?
+act3.oscar33.a3,"친구야, 그 농담은 재미없어."
+act3.oscar33.a4,정말 남한테 줬다고?
+act3.oscar33.a5,온전한 세라믹 방탄판이 서른 장이나 됐다고!
+act3.oscar33.a6,압류된 물건을 손에 넣으려고 내가 무슨 수를 썼는지 알아?
+act3.oscar33.a7,란체 가문에 진 빚은 그 물건으로 갚으려고 했단 말이야.
+act3.oscar33.a8,망했어.
+act3.oscar33.a9,진짜 망했어.
+act3.oscar33.b1,팔았다고?
+act3.oscar33.b2,……얼마에 팔았는데?
+act3.oscar33.b3,"그거 사느라 30,000 크레딧이나 들었어. 얼마에 팔았는데?"
+act3.oscar33.b4,돈은?
+act3.oscar33.b5,"친구, 그런 눈으로 보지 마."
+act3.oscar33.b6,지금 정말 돈이 급해.
+act3.oscar33.b7,친구야.
+act3.oscar33.b8,뭐라고 말 좀 해 봐.
+act3.oscar33.b9,아무 말도 안 하니까 무섭잖아.
+act3.oscar33.bp1,......
+act3.oscar33.b10,"아무튼, 아직 날 친구라고 생각한다면……"
+act3.oscar33.b11,란체 가문에서 빚 받으러 오면 꼭 도와줘야 해.
+act3.oscar33.c1,있구나. 있어서 다행이야.
+act3.oscar33.c2,처음 봤을 때부터 넌 믿을 만한 사람이라고 생각했어.
+act3.oscar33.c3,"여기 보관료 3,000c야."
+act3.oscar33.c4,봤지? 나도 규칙은 지키는 사람이야.
+act3.oscar33.c5,지난번 상자에도 손 안 댔잖아. 그래서 이번 방탄판은 더 안심하고 맡겼지.
+act3.oscar33.c6,"정말이지, 친구……"
+act3.oscar33.c7,이 방탄판으로 란체 가문에 진 빚을 좀 갚으려고 했어.
+act3.oscar33.c8,그 집에 진 빚이 너무 많아.
+act3.oscar33.c9,"친구야, 가끔은 정말 내가 너였으면 좋겠어."
+act3.oscar33.c10,"작은 가게를 꾸리면서, 누구한테도 빚 안 지고."
+act3.mira34.1,"죄, 죄송해요."
+act3.mira34.2,동트기 전부터 와 있었어요.
+act3.mira34.3,안녕하세요.
+act3.mira34.4,모레 분대 하나가 임무에 나가요.
+act3.mira34.5,방탄판이 없으면 다들 망가진 방어구를 입고 싸워야 해요.
+act3.mira34.6,깨진 방탄판은 총알을 막지 못해요.
+act3.mira34.7,제가 봤어요. 가슴에 커다랗고 시뻘건 구멍이 뚫려요.
+act3.mira34.c_give,가져가. 내가 줬다는 말은 아무한테도 하지 마.
+act3.mira34.c_no,안 돼.
+act3.mira34.a1,뭐라고 하셨어요?
+act3.mira34.ap1,가져가. 내가 줬다는 말은 아무한테도 하지 마.
+act3.mira34.a2,저…… 말 안 할게요.
+act3.mira34.ap2,(그녀가 가방 끈을 잡아당기지만 가방은 꿈쩍도 하지 않는다)
+act3.mira34.ap3,(그녀가 다시 힘을 줘 짐을 들어 등에 짊어진다)
+act3.mira34.a3,(무릎이 떨린다)
+act3.mira34.a4,"감사해요. 안녕히 계세요, 사장님. 다시 올게요."
+act3.mira34.b1,네.
+act3.mira34.b2,알겠어요.
+act3.mira34.b3,"사장님, 이렇게 오래 귀찮게 해 드려서 죄송해요…… 젠장, 그래도 안 되는 건가……"
+act3.mira34.b4,(흐느낀다)
+act3.mira34.b5,그래도…… 사장님이 공범이 되지는 않으셨으면 진심으로 바라요.
+act3.mira34.b6,"안녕히 계세요, 사장님."

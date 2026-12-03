@@ -15,7 +15,7 @@
   <yexiaoyang.ui.brewing.place_bottles>병 놓기</yexiaoyang.ui.brewing.place_bottles>
   <yexiaoyang.ui.brewing.pour_water>물 따르기</yexiaoyang.ui.brewing.pour_water>
   <yexiaoyang.ui.brewing.ready_take_manually>완료 — 직접 꺼내세요</yexiaoyang.ui.brewing.ready_take_manually>
-  <yexiaoyang.ui.brewing.remaining_nights>{days}일 밤 남음</yexiaoyang.ui.brewing.remaining_nights>
+  <yexiaoyang.ui.brewing.remaining_nights>남은 밤: {days}</yexiaoyang.ui.brewing.remaining_nights>
   <yexiaoyang.ui.brewing.room_unavailable>방 이용 불가: {count}개</yexiaoyang.ui.brewing.room_unavailable>
   <yexiaoyang.ui.brewing.select_water>물 선택</yexiaoyang.ui.brewing.select_water>
   <yexiaoyang.ui.brewing.select_water_container>물통 선택</yexiaoyang.ui.brewing.select_water_container>
@@ -31,8 +31,8 @@
   <yexiaoyang.ui.manual.fermentation.body>술병에 물 750mL를 채운 뒤 양조 재료와 효모를 넣고 병 안에서 발효를 시작하세요. 이 방에서는 발효 기간이 {daysSaved}일 줄어들며 최소 1일이 걸립니다. 술의 품질 점수는 {qualityBonus} 오릅니다. 완성된 병은 꺼내서 숙성기에 넣을 수 있습니다.</yexiaoyang.ui.manual.fermentation.body>
   <yexiaoyang.ui.manual.fermentation.shortcuts_1>기초 단계: 병을 놓고 재료와 물을 넣은 다음 직접 발효를 시작하세요.</yexiaoyang.ui.manual.fermentation.shortcuts_1>
   <yexiaoyang.ui.manual.fermentation.shortcuts_2>단축 조작: 병 놓기, 과일 넣기. 과일 넣기는 병마다 블룸베리 2개가 되도록 채웁니다. 방의 원료부터 쓰고, 부족하면 소지품에서 가져옵니다.</yexiaoyang.ui.manual.fermentation.shortcuts_2>
-  <yexiaoyang.ui.manual.fermentation.shortcuts_3>조작: 병 놓기, 과일과 효모 넣기, 일괄 발효, 완성된 술 회수. 일괄 발효는 병마다 블룸베리 2개와 일반 효모 1개를 넣고 물이 충분한 병의 발효를 시작합니다. 이 방의 원료 보관함에서 먼저 꺼내고, 부족하면 소지품에서 가져옵니다. 회수한 술은 소지품에 들어가며, 자리가 없으면 원래 슬롯에 남습니다.</yexiaoyang.ui.manual.fermentation.shortcuts_3>
-  <yexiaoyang.ui.manual.fermentation.shortcuts_4>조작: 병 놓기, 과일과 효모 넣기, 일괄 발효, 완성된 술 회수, 물 선택 및 따르기. 선택한 물통을 써서 병마다 750mL까지 채웁니다. 일괄 발효는 블룸베리 2개와 일반 효모 1개를 병마다 넣고 발효를 시작합니다. 이 방의 원료 보관함에서 먼저 꺼내고, 부족하면 소지품에서 가져옵니다. 회수한 술은 소지품에 들어가며, 자리가 없으면 원래 슬롯에 남습니다.</yexiaoyang.ui.manual.fermentation.shortcuts_4>
+  <yexiaoyang.ui.manual.fermentation.shortcuts_3>조작: 병 놓기, 과일과 효모 넣기, 일괄 발효, 완성된 술 회수. 일괄 발효는 병마다 블룸베리 2개와 일반 효모 1개가 되도록 채우고 물이 충분한 병의 발효를 시작합니다. 이 방의 원료 보관함에서 먼저 꺼내고, 부족하면 소지품에서 가져옵니다. 회수한 술은 소지품에 들어가며, 자리가 없으면 원래 슬롯에 남습니다.</yexiaoyang.ui.manual.fermentation.shortcuts_3>
+  <yexiaoyang.ui.manual.fermentation.shortcuts_4>조작: 병 놓기, 과일과 효모 넣기, 일괄 발효, 완성된 술 회수, 물 선택 및 따르기. 선택한 물통을 써서 병마다 750mL까지 채웁니다. 일괄 발효는 병마다 블룸베리 2개와 일반 효모 1개가 되도록 채우고 발효를 시작합니다. 이 방의 원료 보관함에서 먼저 꺼내고, 부족하면 소지품에서 가져옵니다. 회수한 술은 소지품에 들어가며, 자리가 없으면 원래 슬롯에 남습니다.</yexiaoyang.ui.manual.fermentation.shortcuts_4>
   <yexiaoyang.ui.manual.fermentation.title>발효 안내서</yexiaoyang.ui.manual.fermentation.title>
   <yexiaoyang.ui.night.brewing_summary>{roomName}: 숙성기 {worked}대가 작업을 마쳤습니다. 비용: {fee}크레딧.</yexiaoyang.ui.night.brewing_summary>
   <yexiaoyang.ui.night.brewing_summary_pending>{roomName}: 숙성기 {worked}대가 작업을 마쳤습니다. 비용: {fee}크레딧. 회수 대기 중인 생산품: {pending}개.</yexiaoyang.ui.night.brewing_summary_pending>
