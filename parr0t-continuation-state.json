@@ -1,6 +1,6 @@
 {
   "artifacts": {
-    "CONTINUATION.md": "d0b4eb2a4f3e024c04cc653fed911bc4603c752b90c18c245ccf376e0dae50e1",
+    "CONTINUATION.md": "26fb3ae7c2d13dc83bdb7ce1720d379d4f24b8969ae6e2c06da4c53f2d51f03a",
     "KOREAN-LOCALIZATION.md": "c5e22ce2d41773f22ff1d6d610c2be2b09c25d01abe8dca651bb752625e341ce",
     "ProbablyStolenKo.Localization.dll": "5e2c7e13786ce3c8451312f3f27a7cb546fe2e9a01ec69c42683c4557c5aef7d",
     "README.md": "bbd3ed3916f978d7434e663120b63320c21b9098a3da6445e7e0832d716b720a",
@@ -71,7 +71,7 @@
     "base_release_version": "1.0.54",
     "date": "2026-12-03",
     "game_initialized": false,
-    "installed": true,
+    "installed": false,
     "offline_native_proof": {
       "all_target_activation_verified": false,
       "game_harmony_version": "2.4.2.0",
@@ -191,7 +191,7 @@
       "version": "1.0.54",
       "web_verification_fallback_used": false
     },
-    "published": false,
+    "published": true,
     "released_root_dll_unchanged": true,
     "review_contract": "localization_review.chemistry_1111_20261203",
     "smokers_localization_policy": {
@@ -244,33 +244,44 @@
     "source_guard_note": "42 current installed source identities reviewed. Perks 0.9.804 has a preserved-binary code-only delta with byte-identical EN/ZH/KO catalogs and unchanged translation consumers. It is explicitly rebound only in release 1.0.55.",
     "source_guard_pending": [],
     "source_guard_verified": 42,
-    "status": "release_verified_ready_for_publication",
+    "status": "published_native_install_verified",
     "steam_initialized": true,
     "test_install": {
       "dll_sha256": "5e2c7e13786ce3c8451312f3f27a7cb546fe2e9a01ec69c42683c4557c5aef7d",
       "exact_package_verified": true,
       "game_relative_path": "Mods/ProbablyTranslated-Test",
       "game_started_by_assistant": false,
+      "installed": false,
       "official_scanner_capabilities": 0,
       "official_scanner_deprecated_capabilities": 0,
       "official_scanner_hard_flags": 0,
       "official_scanner_pending": 0,
       "package_digest": "d50d8664c178cdac4681db76b03a0dcf0fc3823ceb5c8d10b3d9a4c41395de83",
+      "removed_by_explicit_user_request": true,
       "smokers_images": 0,
       "staged_files": 169,
       "version": "1.0.55"
     },
     "workshop_publication": {
       "automatic_retry_performed": false,
+      "downloaded_files_identical_to_staged_package": true,
       "game_branch_max": "public",
       "game_branch_min": "public",
-      "local_test_package_retained": true,
+      "installed_files": 169,
+      "installed_version": "1.0.55",
+      "local_test_package_retained": false,
       "locale_readback": "skipped-content-only",
-      "native_install_exact_verified": false,
-      "native_public_identity_verified": false,
+      "native_download_callback_success": true,
+      "native_install_exact_verified": true,
+      "native_processes_shutdown_confirmed": true,
+      "native_public_identity_verified": true,
       "published_file_id": 3838981739,
-      "steamcmd_upload_committed": false,
+      "steamcmd_upload_committed": true,
+      "steamcmd_vdf_branch_fields_proven_effective": false,
+      "supported_snapshots_after": 7,
+      "supported_snapshots_before": 6,
       "version": "1.0.55",
+      "version_connection_corrected_by": "Owner saved public compatibility for the latest 1.0.55 entry in the official Change Notes UI",
       "web_verification_fallback_used": false
     }
   },
@@ -665,7 +676,7 @@
     "commit": "5cc62680c02156b8487de6b306714b0064a260b4"
   },
   "release": {
-    "commit": "f272b8d7c1ecb49a3fdcc6caa8b48f05d226ae28",
+    "commit": "6704fffc0d2799f834b172ff66b21abeb6f6d82a",
     "game_version": "0.46D",
     "version": "1.0.55"
   },

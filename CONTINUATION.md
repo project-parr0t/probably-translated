@@ -6,9 +6,9 @@
 
 `parr0t-release-checkpoint.json` retains release ID `local-r30` for SDK compatibility, but its source inventory now includes the directly reviewed 2026-11-18 target identities. The tracked runtime JSON and CSV files remain authoritative for runtime composition; the checkpoint supplies deterministic source/target fingerprints and must be updated together with those payloads rather than used to reconstruct them.
 
-## 1.0.55 public-branch publication repair
+## 1.0.55 public-branch version selection
 
-The resumed native 1.0.54 query verified the public item, but one successful native download still returned the old 167-path-different installation. The fresh native version query returned only six `public`/`public` snapshots. SteamCMD supports the VDF fields `game_branch_min` and `game_branch_max`; both must be `public` for the supported public game release. The 1.0.55 package changes the release manifest so the branch requirement accompanies an actual content update. Translation values and the compiled default-permission DLL are unchanged. No game branch is switched and no Workshop cache is rewritten manually.
+The client log explicitly changed this item from the latest server content to an `author snapshot`. The installed manifest `2494446745688002414` contains version 1.0.22, while the latest uploaded manifest is `7955083380085917966`. The last of six registered `public`/`public` snapshots still selected the older manifest, so a successful download returned the older version. Adding `game_branch_min` and `game_branch_max` to the 1.0.55 SteamCMD VDF did not register the latest snapshot and is not a verified fix. The owner subsequently saved public compatibility on the latest 1.0.55 change-history entry; a fresh native query then returned seven supported snapshots. No game branch was switched and no Workshop cache was manually rewritten.
 
 The independently inspected Perks 0.9.804 code-only delta is now eligible for its own new-release source pin; its EN/ZH/KO files and translation consumers are unchanged. Do not rewrite the already published 1.0.54 package or its preserved source snapshot.
 
@@ -360,7 +360,7 @@ python path/to/parr0t/scripts/sync_steam_workshop_metadata.py `
   --approve-steam-api-sha256 <reviewed-lowercase-sha256>
 ```
 
-For the current public game release, include `"game_branch_min" "public"` and `"game_branch_max" "public"` in the SteamCMD VDF. Omitting them can leave subscribers on an older branch-specific snapshot despite a successful upload. Use the native supported-version query and exact installed-file comparison as proof; never switch the user's game branch or edit Workshop cache files to force a match. Valve documents the upload-time version requirement in [Steam Workshop Item Versioning](https://partner.steamgames.com/doc/features/workshop/itemversioning).
+For a branch-versioned Workshop item, ensure that the latest content is actually registered for the supported game branch. The owner can edit the latest entry's supported game versions on the official Change Notes page. Merely adding `game_branch_min`/`game_branch_max` to a SteamCMD VDF was insufficient in the observed 1.0.55 upload; do not present that as a verified publishing contract. Require native supported-version readback and an exact installed-file comparison. Never switch the user's game branch or rewrite Workshop cache files to manufacture a match. See Valve's [Steam Workshop Item Versioning](https://partner.steamgames.com/doc/features/workshop/itemversioning).
 
 ### Workshop verification
 
