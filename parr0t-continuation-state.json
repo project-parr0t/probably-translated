@@ -1,6 +1,6 @@
 {
   "artifacts": {
-    "CONTINUATION.md": "fb3eaa14fb48b60c7d269c8ee2cbc54559bfd2af416334f63219c33e8193238b",
+    "CONTINUATION.md": "07e7571da1e182b7b9f2b2c3309f2b1fdc7796be025618b23503a9d59dce1730",
     "KOREAN-LOCALIZATION.md": "c5e22ce2d41773f22ff1d6d610c2be2b09c25d01abe8dca651bb752625e341ce",
     "ProbablyStolenKo.Localization.dll": "5e2c7e13786ce3c8451312f3f27a7cb546fe2e9a01ec69c42683c4557c5aef7d",
     "README.md": "bbd3ed3916f978d7434e663120b63320c21b9098a3da6445e7e0832d716b720a",
@@ -99,6 +99,22 @@
       "smokers_native_methods": 32,
       "smokers_native_occurrences": 328
     },
+    "post_publication_source_drift": {
+      "affected_translation_routes": 0,
+      "bound_release_source_sha256": "5367819335d0a08d0c0d2df279507cf4fb01e5cfae74426b75d492dacc7a10e6",
+      "current_installed_source_sha256": "07984c3515fee450c890e0d52be0c98bf240c7a16799edeedd0815df3783f194",
+      "live_root_guard_passed": false,
+      "location_deltas": 25,
+      "native_csv_byte_hashes_unchanged": true,
+      "note": "The post-publication live root is newer than the signed package; keep its released source pin immutable. Do not claim live-root continuation guard success.",
+      "published_package_rebound": false,
+      "release_source_snapshot_guard_passed_before_publication": true,
+      "reviewed_delta_sha256": "242b1b6739ba745531cb1fea085f518acd32596b9ea4c559833df47bd8b9e44f",
+      "source_count_deltas": 15,
+      "target": "traits_probably_fun",
+      "translation_payload_changes_required": 0,
+      "version": "0.9.804"
+    },
     "previous_pass": {
       "base_release_version": "1.0.51",
       "claims_added": 116,
@@ -172,7 +188,7 @@
       "verification_limit": "The client-managed copy still differs from the staged package after one successful native download callback. No further request or unverified fallback was attempted.",
       "web_verification_fallback_used": false
     },
-    "published": false,
+    "published": true,
     "released_root_dll_unchanged": false,
     "review_contract": "localization_review.chemistry_1111_20261203",
     "smokers_localization_policy": {
@@ -222,10 +238,12 @@
       "tooltip_consumer": "GameItemElement.GetTooltipBasic -> GameItem.GetDisplayName(false)"
     },
     "source_guard_absent_optional": 2,
-    "source_guard_note": "Current chemistry 1.11.1 and Upper Levels 0.9.34.2 have preserved-binary source/location deltas. Prior corpus context-required decisions remain unapproved; this chemistry delta has no unresolved decision.",
-    "source_guard_pending": [],
+    "source_guard_note": "Release-source snapshot: 42 reviewed installed identities and two optional absences. Live-root guard later rejected a newer Perks 0.9.804 binary; its code-only delta and unchanged locale hashes are recorded separately without rebinding the published package.",
+    "source_guard_pending": [
+      "traits_probably_fun"
+    ],
     "source_guard_verified": 42,
-    "status": "release_verified_ready_for_publication",
+    "status": "published_native_verification_pending_offline",
     "steam_initialized": true,
     "test_install": {
       "dll_sha256": "5e2c7e13786ce3c8451312f3f27a7cb546fe2e9a01ec69c42683c4557c5aef7d",
@@ -240,6 +258,22 @@
       "smokers_images": 0,
       "staged_files": 169,
       "version": "1.0.54"
+    },
+    "workshop_publication": {
+      "app_id": 4348910,
+      "automatic_retry_performed": false,
+      "local_test_package_retained": true,
+      "locale_readback": "skipped-content-only",
+      "native_download_requests": 0,
+      "native_install_exact_verified": false,
+      "native_processes_shutdown_confirmed": true,
+      "native_public_identity_verified": false,
+      "published_file_id": 3838981739,
+      "release_commit": "f272b8d7c1ecb49a3fdcc6caa8b48f05d226ae28",
+      "steamcmd_upload_committed": true,
+      "verification_limit": "Steam client is offline or unauthenticated. Native verifier stopped during initialization, before an item query or download; reconnect the expected desktop account before resuming only the outstanding checks.",
+      "version": "1.0.54",
+      "web_verification_fallback_used": false
     }
   },
   "localization_review": {
@@ -628,12 +662,12 @@
   "parr0t": {
     "branch": "sdk-unity-2021.3",
     "checkpoint_release_id": "local-r30",
-    "checkpoint_scope": "Release 1.0.53 integrates the preceding full-text review and the complete current Upper Levels 0.9.34.2 native-key, binary-delta, route and book-source review. Runtime payloads and regenerated bindings define active coverage. The earlier corpus pass's 303 context-required decisions are not blanket-approved; the current Upper Levels pass has no unresolved decision.",
+    "checkpoint_scope": "Release 1.0.54 includes the preceding full-text and current Upper Levels review plus the preserved-binary chemistry 1.11.1 delta. The added chemistry review has no unresolved decision; the earlier corpus pass's 303 context-required decisions are not blanket-approved.",
     "checkpoint_target_count": 42505,
     "commit": "5cc62680c02156b8487de6b306714b0064a260b4"
   },
   "release": {
-    "commit": "6ff09da8a9f505db8b7e4e9ad53d85190e1dffeb",
+    "commit": "f272b8d7c1ecb49a3fdcc6caa8b48f05d226ae28",
     "game_version": "0.46D",
     "version": "1.0.54"
   },
