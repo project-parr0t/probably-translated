@@ -1,27 +1,36 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
-  <yexiaoyang.trait.assimilation_effect.description>리본으로 감싼 날카로운 뼈 날개가 한 쌍 있습니다.</yexiaoyang.trait.assimilation_effect.description>
-  <yexiaoyang.trait.assimilation_effect.effect>근접 화력 ×1.5 (비무장 공격 포함)</yexiaoyang.trait.assimilation_effect.effect>
-  <yexiaoyang.trait.assimilation_effect.label>동화</yexiaoyang.trait.assimilation_effect.label>
-  <yexiaoyang.trait.devastation_leap.description>뼈 날개로 도약해 착지와 동시에 적을 내리칩니다.</yexiaoyang.trait.devastation_leap.description>
-  <yexiaoyang.trait.devastation_leap.effect>30 AP를 소모해 6칸 이내에 있는 적 옆의 빈칸으로 도약합니다. 대상 하나에게 자신의 근접 화력만큼 기본 피해를 줍니다. 재사용 대기시간: 2턴.</yexiaoyang.trait.devastation_leap.effect>
-  <yexiaoyang.trait.devastation_leap.label>파괴의 도약</yexiaoyang.trait.devastation_leap.label>
-  <yexiaoyang.trait.experimental_reagent.description>새 배합이 실전에서 어떤 효과를 낼지 늘 궁금해합니다.</yexiaoyang.trait.experimental_reagent.description>
-  <yexiaoyang.trait.experimental_reagent.effect>20 AP를 소모해 6칸 이내에 약병을 던집니다. 착탄 지점과 인접 칸에 영향을 줍니다. 아군은 체력 회복, 화력 증가, 다음 턴 첫 행동의 AP 소모량 반감 중 하나를 얻습니다. 적은 피해를 입거나, 다음 턴 시작 시 AP가 절반으로 줄거나, 화력이 감소합니다. 효과는 대상마다 무작위로 정해집니다. 턴당 1회.</yexiaoyang.trait.experimental_reagent.effect>
-  <yexiaoyang.trait.experimental_reagent.label>실험용 시약</yexiaoyang.trait.experimental_reagent.label>
-  <yexiaoyang.trait.frost_blade.description>어디를 가든 그 육중한 칼을 가지고 다닙니다.</yexiaoyang.trait.frost_blade.description>
-  <yexiaoyang.trait.frost_blade.effect>모집 시 서리칼을 한 자루 가지고 합류합니다.</yexiaoyang.trait.frost_blade.effect>
-  <yexiaoyang.trait.frost_blade.label>서리칼</yexiaoyang.trait.frost_blade.label>
-  <yexiaoyang.trait.krampus_adjudicator.description>전투만큼이나 준법 감사에도 능숙합니다. 와튼 경영대학원 박사라도 이 사람 앞에서는 법의 허점을 숨길 수 없습니다.</yexiaoyang.trait.krampus_adjudicator.description>
-  <yexiaoyang.trait.krampus_adjudicator.effect>거래 임무에 배치하면 판매 수익이 10% 늘고 구매가가 10% 낮아집니다. 이 병사가 참여하는 절도 임무는 반드시 성공합니다.</yexiaoyang.trait.krampus_adjudicator.effect>
-  <yexiaoyang.trait.krampus_adjudicator.label>크람푸스 준법감독국 심판관</yexiaoyang.trait.krampus_adjudicator.label>
+  <yexiaoyang.trait.psionic_shift.label>사이오닉 이동</yexiaoyang.trait.psionic_shift.label>
   <yexiaoyang.trait.psionic_shift.description>사이오닉으로 몸을 띄워 발이 바닥에 거의 닿지 않습니다.</yexiaoyang.trait.psionic_shift.description>
   <yexiaoyang.trait.psionic_shift.effect>공중에 떠서 이동하며, 이동 시 AP를 평소의 절반만 소모합니다.</yexiaoyang.trait.psionic_shift.effect>
-  <yexiaoyang.trait.psionic_shift.label>사이오닉 이동</yexiaoyang.trait.psionic_shift.label>
+  <yexiaoyang.trait.assimilation_effect.label>동화</yexiaoyang.trait.assimilation_effect.label>
+  <yexiaoyang.trait.assimilation_effect.description>리본으로 감싼 날카로운 뼈 날개가 한 쌍 있습니다.</yexiaoyang.trait.assimilation_effect.description>
+  <yexiaoyang.trait.assimilation_effect.effect>근접 화력 ×1.5 (비무장 공격 포함)</yexiaoyang.trait.assimilation_effect.effect>
+  <yexiaoyang.trait.devastation_leap.label>파괴의 도약</yexiaoyang.trait.devastation_leap.label>
+  <yexiaoyang.trait.devastation_leap.description>뼈 날개로 도약해 착지와 동시에 적을 내리칩니다.</yexiaoyang.trait.devastation_leap.description>
+  <yexiaoyang.trait.devastation_leap.effect>30 AP를 소모해 6칸 이내에 있는 적 옆의 빈칸으로 도약합니다. 대상 하나에게 자신의 근접 화력만큼 기본 피해를 줍니다. 재사용 대기시간: 2턴.</yexiaoyang.trait.devastation_leap.effect>
+  <yexiaoyang.trait.purity_upgrade.label>순도 향상</yexiaoyang.trait.purity_upgrade.label>
   <yexiaoyang.trait.purity_upgrade.description>만들거나 정제한 약에서는 모두 견과류 냄새가 납니다.</yexiaoyang.trait.purity_upgrade.description>
   <yexiaoyang.trait.purity_upgrade.effect>임무를 마치면 소지한 약품 중 개량할 수 있는 것을 무작위로 최대 3개 개량합니다. 가짜 이뮤니백스는 진품이 되고, 드림 더스트는 순도가 높아지며, 일반 혈액 팩은 푸른 혈액 팩으로 바뀝니다.</yexiaoyang.trait.purity_upgrade.effect>
-  <yexiaoyang.trait.purity_upgrade.label>순도 향상</yexiaoyang.trait.purity_upgrade.label>
+  <yexiaoyang.trait.experimental_reagent.label>실험용 시약</yexiaoyang.trait.experimental_reagent.label>
+  <yexiaoyang.trait.experimental_reagent.description>새 배합이 실전에서 어떤 효과를 낼지 늘 궁금해합니다.</yexiaoyang.trait.experimental_reagent.description>
+  <yexiaoyang.trait.experimental_reagent.effect>20 AP를 소모해 6칸 이내에 약병을 던집니다. 착탄 지점과 인접 칸에 영향을 줍니다. 아군은 체력 회복, 화력 증가, 다음 턴 첫 행동의 AP 소모량 반감 중 하나를 얻습니다. 적은 피해를 입거나, 다음 턴 시작 시 AP가 절반으로 줄거나, 화력이 감소합니다. 효과는 대상마다 무작위로 정해집니다. 턴당 1회.</yexiaoyang.trait.experimental_reagent.effect>
+  <yexiaoyang.trait.squirrel_instinct.label>다람쥐 본능</yexiaoyang.trait.squirrel_instinct.label>
   <yexiaoyang.trait.squirrel_instinct.description>쓸 만한 병이 보이면 어떻게든 챙겨 둘 자리를 마련합니다.</yexiaoyang.trait.squirrel_instinct.description>
   <yexiaoyang.trait.squirrel_instinct.effect>임무를 마치면 25% 확률로 무작위 화학품 또는 약품을 1개 얻습니다.</yexiaoyang.trait.squirrel_instinct.effect>
-  <yexiaoyang.trait.squirrel_instinct.label>다람쥐 본능</yexiaoyang.trait.squirrel_instinct.label>
+  <yexiaoyang.trait.frost_blade.label>서리칼</yexiaoyang.trait.frost_blade.label>
+  <yexiaoyang.trait.frost_blade.description>어디를 가든 그 육중한 칼을 가지고 다닙니다.</yexiaoyang.trait.frost_blade.description>
+  <yexiaoyang.trait.frost_blade.effect>모집 시 서리칼을 한 자루 가지고 합류합니다.</yexiaoyang.trait.frost_blade.effect>
+  <yexiaoyang.trait.krampus_adjudicator.label>크람푸스 준법감독국 심판관</yexiaoyang.trait.krampus_adjudicator.label>
+  <yexiaoyang.trait.krampus_adjudicator.description>전투만큼이나 준법 감사에도 능숙합니다. 와튼 경영대학원 박사라도 이 사람 앞에서는 법의 허점을 숨길 수 없습니다.</yexiaoyang.trait.krampus_adjudicator.description>
+  <yexiaoyang.trait.krampus_adjudicator.effect>거래 임무에 배치하면 판매 수익이 10% 늘고 구매가가 10% 낮아집니다. 이 병사가 참여하는 절도 임무는 반드시 성공합니다.</yexiaoyang.trait.krampus_adjudicator.effect>
+  <yexiaoyang.trait.hengyan_guard.label>수호 보호막</yexiaoyang.trait.hengyan_guard.label>
+  <yexiaoyang.trait.hengyan_guard.description>아르타니스는 아둔의 창에서 아군에게 보호막을 투사합니다.</yexiaoyang.trait.hengyan_guard.description>
+  <yexiaoyang.trait.hengyan_guard.effect>아르타니스가 전장에 살아 있는 동안 아군이 쓰러질 만큼 큰 피해를 처음 받으면 HP가 1 남고 자신의 다음 턴이 시작될 때까지 무적이 됩니다. 이 효과는 아군마다 전투당 한 번만 발동합니다.</yexiaoyang.trait.hengyan_guard.effect>
+  <yexiaoyang.trait.hengyan_redeploy.label>신속한 심판</yexiaoyang.trait.hengyan_redeploy.label>
+  <yexiaoyang.trait.hengyan_redeploy.description>전사 한 명 한 명의 목숨은 소중하지만, 재배치 팀이 맡을 수 있는 인원은 한정되어 있습니다.</yexiaoyang.trait.hengyan_redeploy.description>
+  <yexiaoyang.trait.hengyan_redeploy.effect>먼저 쓰러진 아군 두 명은 HP가 30%인 상태로 전장 맨 왼쪽에 재배치됩니다. 두 아군 모두 수호 보호막을 다시 발동할 수 있습니다.</yexiaoyang.trait.hengyan_redeploy.effect>
+  <yexiaoyang.trait.hengyan_last_stand.label>댈람의 영광</yexiaoyang.trait.hengyan_last_stand.label>
+  <yexiaoyang.trait.hengyan_last_stand.description>백성이 위험에 처하면 신관이 직접 전투에 뛰어듭니다.</yexiaoyang.trait.hengyan_last_stand.description>
+  <yexiaoyang.trait.hengyan_last_stand.effect>아르타니스를 제외한 아군 중 절반을 넘는 인원이 전투 가능하면 아르타니스의 AP 소모량은 두 배가 되고 화력은 절반으로 줄어듭니다. 전투 가능한 아군이 절반 이하로 줄면 AP 소모량과 화력이 정상으로 돌아오고, 아르타니스의 HP와 가하는 피해가 각각 150%로 증가합니다.</yexiaoyang.trait.hengyan_last_stand.effect>
 </LanguageData>

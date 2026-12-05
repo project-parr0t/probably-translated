@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.character.middle.alarm.name.left>대테러 기동대 메크 X-01</yexiaoyang.character.middle.alarm.name.left>
+  <yexiaoyang.character.middle.alarm.name.right>대테러 기동대 메크 X-02</yexiaoyang.character.middle.alarm.name.right>
   <yexiaoyang.character.middle.alarm.01>대통령의 비상 버튼 작동 감지……</yexiaoyang.character.middle.alarm.01>
   <yexiaoyang.character.middle.alarm.02>경보 확인 중……</yexiaoyang.character.middle.alarm.02>
   <yexiaoyang.character.middle.alarm.03>경보 확인 완료……</yexiaoyang.character.middle.alarm.03>
@@ -26,6 +28,4 @@
   <yexiaoyang.character.middle.alarm.24>좋아요 눌러 주면 좀 더 빨리 끝낼지도 몰라!</yexiaoyang.character.middle.alarm.24>
   <yexiaoyang.character.middle.alarm.25>[장전음]</yexiaoyang.character.middle.alarm.25>
   <yexiaoyang.character.middle.alarm.26>난 간다!</yexiaoyang.character.middle.alarm.26>
-  <yexiaoyang.character.middle.alarm.name.left>대테러 기동대 메크 X-01</yexiaoyang.character.middle.alarm.name.left>
-  <yexiaoyang.character.middle.alarm.name.right>대테러 기동대 메크 X-02</yexiaoyang.character.middle.alarm.name.right>
 </LanguageData>

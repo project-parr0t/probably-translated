@@ -13,7 +13,7 @@ using UnityEngine.Events;
 
 namespace ProbablyStolenKo
 {
-    // Bound source: InteriorExpansion 32ecf651635f54e8aa2fc59fcabe9d657bd6c325c01f0b11e5656c991bcd79b3.
+    // Bound source: InteriorExpansion 1.18.1, 53d93039162e9b44f8645e21a0e64cbc7629a604f49356a6c0c85b0ebf8e3f9c.
     // A projected string has the ORIGINAL contents. Its reference carries an owned render recipe;
     // only TMP display sinks evaluate it. Save data, generated-name sets, client identities,
     // battle journals, notification colors and UI IDs consequently retain the original bytes.
@@ -1087,16 +1087,16 @@ namespace ProbablyStolenKo
             "Yexiaoyang.InteriorExpansion.DistrictService|CreateTacticalTest",
             "Yexiaoyang.InteriorExpansion.DistrictService|EnsureBattleHydrated",
             "Yexiaoyang.InteriorExpansion.DistrictService|GrantExperience",
-            "Yexiaoyang.InteriorExpansion.DistrictService+<>c|<ReportReturn>b__200_0",
-            "Yexiaoyang.InteriorExpansion.DistrictService+<>c|<StartBattle>b__62_4",
+            "Yexiaoyang.InteriorExpansion.DistrictService+<>c|<ReportReturn>b__222_0",
+            "Yexiaoyang.InteriorExpansion.DistrictService+<>c|<StartBattle>b__74_4",
             "Yexiaoyang.InteriorExpansion.DistrictUI|AddAssignmentTooltip",
             "Yexiaoyang.InteriorExpansion.FactoryFirstVisit|Queue",
             "Yexiaoyang.InteriorExpansion.MechCombat|EquipGuard",
             "Yexiaoyang.InteriorExpansion.RoomPanels|DrawChief",
             "Yexiaoyang.InteriorExpansion.RoomPanels|DrawRankRow",
             "Yexiaoyang.InteriorExpansion.RoomPanels|ShowDistrictAssignment",
-            "Yexiaoyang.InteriorExpansion.RoomPanels+<>c|<ShowRankPicker>b__69_5",
-            "Yexiaoyang.InteriorExpansion.RoomPanels+<>c__DisplayClass69_0|<ShowRankPicker>g__Filter|3",
+            "Yexiaoyang.InteriorExpansion.RoomPanels+<>c|<ShowRankPicker>b__68_5",
+            "Yexiaoyang.InteriorExpansion.RoomPanels+<>c__DisplayClass68_0|<ShowRankPicker>g__Filter|3",
             "Yexiaoyang.InteriorExpansion.SoldierMissionTraits|Blocked",
             "Yexiaoyang.InteriorExpansion.SoldierProgression|Describe",
             "Yexiaoyang.InteriorExpansion.SoldierService|ApplyNuonuoAction",
@@ -1114,7 +1114,6 @@ namespace ProbablyStolenKo
         private static readonly string[] CompositionReaders =
         {
             "Yexiaoyang.InteriorExpansion.SoldierTraitStrip|Tooltip",
-            "Yexiaoyang.InteriorExpansion.DistrictUI+<>c__DisplayClass47_0|<AddAssignmentTooltip>b__0",
             "Yexiaoyang.InteriorExpansion.CommandNightReports|Add",
             "Yexiaoyang.InteriorExpansion.DistrictBattleResultPresentation|Lines",
             "Yexiaoyang.InteriorExpansion.DistrictBattleView|EquipmentStrip",
@@ -1132,8 +1131,8 @@ namespace ProbablyStolenKo
             "Yexiaoyang.InteriorExpansion.DistrictService|Format",
             "Yexiaoyang.InteriorExpansion.DistrictService|GrantExperience",
             "Yexiaoyang.InteriorExpansion.DistrictService|ReportReturn",
-            "Yexiaoyang.InteriorExpansion.DistrictService+<>c|<ReportReturn>b__200_0",
-            "Yexiaoyang.InteriorExpansion.DistrictService+<>c|<StartBattle>b__62_4",
+            "Yexiaoyang.InteriorExpansion.DistrictService+<>c|<ReportReturn>b__222_0",
+            "Yexiaoyang.InteriorExpansion.DistrictService+<>c|<StartBattle>b__74_4",
             "Yexiaoyang.InteriorExpansion.DistrictUI|AddAssignmentTooltip",
             "Yexiaoyang.InteriorExpansion.DistrictUI|F",
             "Yexiaoyang.InteriorExpansion.FactoryFirstVisit|IntroductionLines",
@@ -1143,8 +1142,8 @@ namespace ProbablyStolenKo
             "Yexiaoyang.InteriorExpansion.RoomPanels|DrawChief",
             "Yexiaoyang.InteriorExpansion.RoomPanels|DrawRankRow",
             "Yexiaoyang.InteriorExpansion.RoomPanels|ShowDistrictAssignment",
-            "Yexiaoyang.InteriorExpansion.RoomPanels+<>c|<ShowRankPicker>b__69_5",
-            "Yexiaoyang.InteriorExpansion.RoomPanels+<>c__DisplayClass69_0|<ShowRankPicker>g__Filter|3",
+            "Yexiaoyang.InteriorExpansion.RoomPanels+<>c|<ShowRankPicker>b__68_5",
+            "Yexiaoyang.InteriorExpansion.RoomPanels+<>c__DisplayClass68_0|<ShowRankPicker>g__Filter|3",
             "Yexiaoyang.InteriorExpansion.SoldierMissionTraits|Blocked",
             "Yexiaoyang.InteriorExpansion.SoldierProgression|Describe",
             "Yexiaoyang.InteriorExpansion.SoldierService|ApplyNuonuoAction",
@@ -1158,8 +1157,8 @@ namespace ProbablyStolenKo
             "Yexiaoyang.InteriorExpansion.TacticalBattleBriefing|BuildTeam",
             "Yexiaoyang.InteriorExpansion.TacticalBattleBriefing|Format",
             "Yexiaoyang.InteriorExpansion.TacticalBattleJournal|Name",
-            "Yexiaoyang.InteriorExpansion.TacticalBattleView|<BuildPersonalSkillButton>b__109_2",
-            "Yexiaoyang.InteriorExpansion.TacticalBattleView|<BuildSupportSkillButton>b__111_2",
+            "Yexiaoyang.InteriorExpansion.TacticalBattleView|<BuildPersonalSkillButton>b__128_2",
+            "Yexiaoyang.InteriorExpansion.TacticalBattleView|<BuildSupportSkillButton>b__130_2",
             "Yexiaoyang.InteriorExpansion.TacticalBattleView|BattleUnitName",
             "Yexiaoyang.InteriorExpansion.TacticalBattleView|Format",
             "Yexiaoyang.InteriorExpansion.TacticalBattleView|Impact",

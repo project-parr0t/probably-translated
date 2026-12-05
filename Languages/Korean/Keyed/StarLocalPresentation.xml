@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.star.map.local_stat_days>예상 소요 시간</yexiaoyang.star.map.local_stat_days>
+  <yexiaoyang.star.map.local_stat_difficulty>난이도</yexiaoyang.star.map.local_stat_difficulty>
+  <yexiaoyang.star.map.local_stat_staff>승무원</yexiaoyang.star.map.local_stat_staff>
+  <yexiaoyang.star.map.local_stat_crew>배정 인원 {workers}명 · 최소 필요 인원 {required}명</yexiaoyang.star.map.local_stat_crew>
+  <yexiaoyang.star.map.local_stat_success>성공 확률</yexiaoyang.star.map.local_stat_success>
+  <yexiaoyang.star.map.local_stat_reward>보상</yexiaoyang.star.map.local_stat_reward>
+  <yexiaoyang.star.map.local_stat_fire>화력</yexiaoyang.star.map.local_stat_fire>
+  <yexiaoyang.star.map.local_stat_survival>생존 능력</yexiaoyang.star.map.local_stat_survival>
+  <yexiaoyang.star.map.local_stat_threshold>{value} / 권장 {required}</yexiaoyang.star.map.local_stat_threshold>
+  <yexiaoyang.star.map.local_team_select>현지 인원 선택</yexiaoyang.star.map.local_team_select>
+  <yexiaoyang.star.map.local_team_counts>현지 인원 {local}명 · 선택 인원 {selected}명</yexiaoyang.star.map.local_team_counts>
+  <yexiaoyang.star.map.local_team_ready>준비 완료</yexiaoyang.star.map.local_team_ready>
+  <yexiaoyang.star.map.local_team_available>대기 중</yexiaoyang.star.map.local_team_available>
+  <yexiaoyang.star.map.local_team_ready_count>전투 인원 · {count}명</yexiaoyang.star.map.local_team_ready_count>
+  <yexiaoyang.star.map.local_team_assigned_count>배정 인원 · {count}명</yexiaoyang.star.map.local_team_assigned_count>
+  <yexiaoyang.star.map.local_team_stationed_count>잔류 인원 · {count}명</yexiaoyang.star.map.local_team_stationed_count>
+  <yexiaoyang.star.map.local_docked_ships>정박 중인 우주선</yexiaoyang.star.map.local_docked_ships>
+  <yexiaoyang.star.map.local_legend_available>배정 가능</yexiaoyang.star.map.local_legend_available>
+  <yexiaoyang.star.map.local_legend_busy>임무 수행 중</yexiaoyang.star.map.local_legend_busy>
+</LanguageData>

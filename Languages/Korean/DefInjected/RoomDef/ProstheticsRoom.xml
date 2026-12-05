@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
-  <yexiaoyang.ProstheticsRoom.description>사이버네틱 의수를 조립할 수 있는 작업실을 건설합니다.</yexiaoyang.ProstheticsRoom.description>
   <yexiaoyang.ProstheticsRoom.label>사이버네틱 의수 작업실</yexiaoyang.ProstheticsRoom.label>
+  <yexiaoyang.ProstheticsRoom.description>사이버네틱 의수를 조립할 수 있는 작업실을 건설합니다.</yexiaoyang.ProstheticsRoom.description>
   <yexiaoyang.ProstheticsRoom.lockedDescription>사이버네틱 의수를 조립할 수 있는 작업실을 건설합니다.</yexiaoyang.ProstheticsRoom.lockedDescription>
   <yexiaoyang.ProstheticsRoom.serviceDescription>의수와 배낭 제작에 전력을 공급합니다. 전원을 끄면 야간 생산이 중단됩니다.</yexiaoyang.ProstheticsRoom.serviceDescription>
 </LanguageData>

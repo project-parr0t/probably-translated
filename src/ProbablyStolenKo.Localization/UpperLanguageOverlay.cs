@@ -103,7 +103,7 @@ namespace ProbablyStolenKo
         {
             var bytes = ModHelper.ReadModFileBytes(TargetModId, "UpperLevels.dll");
             if (bytes == null) return false;
-            const string expected = "61f12224f5ba134ecadc6bde41b9524c71c48079b63485407ef0ed6e11e206d9";
+            const string expected = "b7b0be41c099d03e9a97da4cb81417abb1a3797ff9fd4d918ca2285352d0d597";
             const string hex = "0123456789abcdef";
             using (var hash = SHA256.Create())
             {
@@ -990,7 +990,7 @@ namespace ProbablyStolenKo
                 new LabelRule("Page 6", "페이지 6"),
                 new LabelRule("Page 7", "페이지 7"),
             }),
-            new BookRule("ul_perfume_guide", "f09fcb2d1ecd1f34225973be7b3f81bd6fce64db2e3ee7460575f75f7f6484b4", new LabelRule("调香师手册", "조향사 안내서"), new[]
+            new BookRule("ul_perfume_guide", "f28027b519d9d9fb541310b8d5baad308b8ba05a1acf33e66c97653df70be036", new LabelRule("调香师手册", "조향사 안내서"), new[]
             {
                 new LabelRule("Page 1", "페이지 1"),
                 new LabelRule("Page 2", "페이지 2"),
@@ -1001,6 +1001,7 @@ namespace ProbablyStolenKo
                 new LabelRule("Page 7", "페이지 7"),
                 new LabelRule("Page 8", "페이지 8"),
                 new LabelRule("Page 9", "페이지 9"),
+                new LabelRule("Page 10", "페이지 10"),
             }),
             new BookRule("ul_readme", "1ce2df54e7d0e00118dd45df9c1e810f82de3662e14f27cef3a8973b592b5f97", null, new[]
             {

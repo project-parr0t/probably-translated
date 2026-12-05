@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
-  <yexiaoyang.DistrictBuilding.mid_gantry.description>동체와 사지 부품이 함께 쓰는 생산 작업대를 하나 추가합니다.</yexiaoyang.DistrictBuilding.mid_gantry.description>
-  <yexiaoyang.DistrictBuilding.mid_gantry.label>보조 조립대</yexiaoyang.DistrictBuilding.mid_gantry.label>
-  <yexiaoyang.DistrictBuilding.mid_gantry2.description>공용 작업대가 3개로 늘어납니다.</yexiaoyang.DistrictBuilding.mid_gantry2.description>
-  <yexiaoyang.DistrictBuilding.mid_gantry2.label>세 번째 조립대</yexiaoyang.DistrictBuilding.mid_gantry2.label>
-  <yexiaoyang.DistrictBuilding.mid_gantry3.description>공용 작업대가 4개로 늘어납니다.</yexiaoyang.DistrictBuilding.mid_gantry3.description>
-  <yexiaoyang.DistrictBuilding.mid_gantry3.label>네 번째 조립대</yexiaoyang.DistrictBuilding.mid_gantry3.label>
-  <yexiaoyang.DistrictBuilding.mid_gateworks.description>기존 방어 시설입니다. 방어 화력이 900 증가하고 포위 공격을 2일 더 버틸 수 있습니다.</yexiaoyang.DistrictBuilding.mid_gateworks.description>
   <yexiaoyang.DistrictBuilding.mid_gateworks.label>요새 방폭문</yexiaoyang.DistrictBuilding.mid_gateworks.label>
-  <yexiaoyang.DistrictBuilding.mid_jigs.description>하루 생산 진행량이 50% 증가합니다.</yexiaoyang.DistrictBuilding.mid_jigs.description>
+  <yexiaoyang.DistrictBuilding.mid_gateworks.description>기존 방어 시설입니다. 방어 화력이 900 증가하고 포위 공격을 2일 더 버틸 수 있습니다.</yexiaoyang.DistrictBuilding.mid_gateworks.description>
+  <yexiaoyang.DistrictBuilding.mid_gantry.label>보조 조립대</yexiaoyang.DistrictBuilding.mid_gantry.label>
+  <yexiaoyang.DistrictBuilding.mid_gantry.description>동체와 사지 부품이 함께 쓰는 생산 작업대를 하나 추가합니다.</yexiaoyang.DistrictBuilding.mid_gantry.description>
+  <yexiaoyang.DistrictBuilding.mid_gantry2.label>세 번째 조립대</yexiaoyang.DistrictBuilding.mid_gantry2.label>
+  <yexiaoyang.DistrictBuilding.mid_gantry2.description>공용 작업대가 3개로 늘어납니다.</yexiaoyang.DistrictBuilding.mid_gantry2.description>
+  <yexiaoyang.DistrictBuilding.mid_gantry3.label>네 번째 조립대</yexiaoyang.DistrictBuilding.mid_gantry3.label>
+  <yexiaoyang.DistrictBuilding.mid_gantry3.description>공용 작업대가 4개로 늘어납니다.</yexiaoyang.DistrictBuilding.mid_gantry3.description>
   <yexiaoyang.DistrictBuilding.mid_jigs.label>유압 고정 장치</yexiaoyang.DistrictBuilding.mid_jigs.label>
-  <yexiaoyang.DistrictBuilding.mid_jigs2.description>하루 생산 진행량이 100% 증가합니다.</yexiaoyang.DistrictBuilding.mid_jigs2.description>
+  <yexiaoyang.DistrictBuilding.mid_jigs.description>하루 생산 진행량이 50% 증가합니다.</yexiaoyang.DistrictBuilding.mid_jigs.description>
   <yexiaoyang.DistrictBuilding.mid_jigs2.label>자동 리벳 조립 라인</yexiaoyang.DistrictBuilding.mid_jigs2.label>
-  <yexiaoyang.DistrictBuilding.mid_temper.description>새로 생산을 시작하는 동체와 사지 부품에 1등급 출고 보정이 적용됩니다.</yexiaoyang.DistrictBuilding.mid_temper.description>
+  <yexiaoyang.DistrictBuilding.mid_jigs2.description>하루 생산 진행량이 100% 증가합니다.</yexiaoyang.DistrictBuilding.mid_jigs2.description>
   <yexiaoyang.DistrictBuilding.mid_temper.label>장갑 열처리로</yexiaoyang.DistrictBuilding.mid_temper.label>
-  <yexiaoyang.DistrictBuilding.mid_temper2.description>새로 생산을 시작하는 동체와 사지 부품에 2등급 출고 보정이 적용됩니다.</yexiaoyang.DistrictBuilding.mid_temper2.description>
+  <yexiaoyang.DistrictBuilding.mid_temper.description>새로 생산을 시작하는 동체와 사지 부품에 1등급 출고 보정이 적용됩니다.</yexiaoyang.DistrictBuilding.mid_temper.description>
   <yexiaoyang.DistrictBuilding.mid_temper2.label>복합 장갑 열처리로</yexiaoyang.DistrictBuilding.mid_temper2.label>
+  <yexiaoyang.DistrictBuilding.mid_temper2.description>새로 생산을 시작하는 동체와 사지 부품에 2등급 출고 보정이 적용됩니다.</yexiaoyang.DistrictBuilding.mid_temper2.description>
   <yexiaoyang.DistrictBuilding.mid_training_center.label>연합 방위 훈련소</yexiaoyang.DistrictBuilding.mid_training_center.label>
   <yexiaoyang.DistrictBuilding.mid_training_center.description>각 전초기지에 순환 배치할 인력을 훈련합니다. 최대 모집 인원이 3명 늘어나고, 지역 번영도가 매일 6 오릅니다.</yexiaoyang.DistrictBuilding.mid_training_center.description>
   <yexiaoyang.DistrictBuilding.mid_myco_works.label>균사 단백질 공장</yexiaoyang.DistrictBuilding.mid_myco_works.label>

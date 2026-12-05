@@ -1,34 +1,34 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
-  <yexiaoyang.soldier.equipment.hand_hint>의수 작업실에서 의수를 만들거나, 손님이 가져온 의수를 감정한 뒤 감정가에 20%를 더해 매입하세요.</yexiaoyang.soldier.equipment.hand_hint>
   <yexiaoyang.soldier.equipment.slot.0>배낭</yexiaoyang.soldier.equipment.slot.0>
   <yexiaoyang.soldier.equipment.slot.1>사이버네틱 의수 1</yexiaoyang.soldier.equipment.slot.1>
   <yexiaoyang.soldier.equipment.slot.2>사이버네틱 의수 2</yexiaoyang.soldier.equipment.slot.2>
+  <yexiaoyang.soldier.equipment.hand_hint>의수 작업실에서 의수를 만들거나, 손님이 가져온 의수를 감정한 뒤 감정가에 20%를 더해 매입하세요.</yexiaoyang.soldier.equipment.hand_hint>
+  <yexiaoyang.soldier.hand.material>{part} · 화력 +{firepower} · 생존력 +{survival}</yexiaoyang.soldier.hand.material>
+  <yexiaoyang.soldier.hand.interface>{part} · 화력 +{value}</yexiaoyang.soldier.hand.interface>
   <yexiaoyang.soldier.hand.armor>장갑 · 생존력 +{value}</yexiaoyang.soldier.hand.armor>
   <yexiaoyang.soldier.hand.blade>칼날 · 근접 화력 +{value}</yexiaoyang.soldier.hand.blade>
   <yexiaoyang.soldier.hand.condition>{part} · 보너스 {value}% 유지</yexiaoyang.soldier.hand.condition>
-  <yexiaoyang.soldier.hand.deluxe>디럭스 세트 · 장착 시 병사의 총 생존력 ×1.5 · 판매가 +200크레딧</yexiaoyang.soldier.hand.deluxe>
-  <yexiaoyang.soldier.hand.inspect.equip>병사 장착 가능</yexiaoyang.soldier.hand.inspect.equip>
-  <yexiaoyang.soldier.hand.inspect.purchase>매입 가능</yexiaoyang.soldier.hand.inspect.purchase>
-  <yexiaoyang.soldier.hand.interface>{part} · 화력 +{value}</yexiaoyang.soldier.hand.interface>
-  <yexiaoyang.soldier.hand.material>{part} · 화력 +{firepower} · 생존력 +{survival}</yexiaoyang.soldier.hand.material>
-  <yexiaoyang.soldier.hand.part.aluminum_alloy>알루미늄 합금</yexiaoyang.soldier.hand.part.aluminum_alloy>
-  <yexiaoyang.soldier.hand.part.carbon_composite>탄소 복합재</yexiaoyang.soldier.hand.part.carbon_composite>
-  <yexiaoyang.soldier.hand.part.damage>손상</yexiaoyang.soldier.hand.part.damage>
-  <yexiaoyang.soldier.hand.part.emg>EMG</yexiaoyang.soldier.hand.part.emg>
-  <yexiaoyang.soldier.hand.part.emg_plus>EMG+</yexiaoyang.soldier.hand.part.emg_plus>
-  <yexiaoyang.soldier.hand.part.gold_plated>금도금</yexiaoyang.soldier.hand.part.gold_plated>
-  <yexiaoyang.soldier.hand.part.neural>신경 인터페이스</yexiaoyang.soldier.hand.part.neural>
-  <yexiaoyang.soldier.hand.part.none>최상</yexiaoyang.soldier.hand.part.none>
-  <yexiaoyang.soldier.hand.part.unspecified>미지정 인터페이스</yexiaoyang.soldier.hand.part.unspecified>
-  <yexiaoyang.soldier.hand.part.wear>마모</yexiaoyang.soldier.hand.part.wear>
-  <yexiaoyang.soldier.hand.purchase.button>{price}크레딧에 매입</yexiaoyang.soldier.hand.purchase.button>
-  <yexiaoyang.soldier.hand.purchase.buy>매입</yexiaoyang.soldier.hand.purchase.buy>
-  <yexiaoyang.soldier.hand.purchase.premium_feature>매입 할증</yexiaoyang.soldier.hand.purchase.premium_feature>
-  <yexiaoyang.soldier.hand.purchase.queued>의수를 감정받으려는 손님이 대기열 맨 앞에 있습니다.</yexiaoyang.soldier.hand.purchase.queued>
-  <yexiaoyang.soldier.hand.purchase.quote>{name}: {price}크레딧에 매입할까요?</yexiaoyang.soldier.hand.purchase.quote>
   <yexiaoyang.soldier.hand.tactical>전술형 세트 · 장착 시 병사의 총 화력 ×1.5</yexiaoyang.soldier.hand.tactical>
+  <yexiaoyang.soldier.hand.deluxe>디럭스 세트 · 장착 시 병사의 총 생존력 ×1.5 · 판매가 +200크레딧</yexiaoyang.soldier.hand.deluxe>
   <yexiaoyang.soldier.hand.total_firepower>의수 화력 +{value} (근접 +{melee})</yexiaoyang.soldier.hand.total_firepower>
   <yexiaoyang.soldier.hand.total_survival>의수 생존력 +{value}</yexiaoyang.soldier.hand.total_survival>
+  <yexiaoyang.soldier.hand.part.aluminum_alloy>알루미늄 합금</yexiaoyang.soldier.hand.part.aluminum_alloy>
+  <yexiaoyang.soldier.hand.part.carbon_composite>탄소 복합재</yexiaoyang.soldier.hand.part.carbon_composite>
+  <yexiaoyang.soldier.hand.part.gold_plated>금도금</yexiaoyang.soldier.hand.part.gold_plated>
+  <yexiaoyang.soldier.hand.part.emg>EMG</yexiaoyang.soldier.hand.part.emg>
+  <yexiaoyang.soldier.hand.part.emg_plus>EMG+</yexiaoyang.soldier.hand.part.emg_plus>
+  <yexiaoyang.soldier.hand.part.neural>신경 인터페이스</yexiaoyang.soldier.hand.part.neural>
+  <yexiaoyang.soldier.hand.part.unspecified>미지정 인터페이스</yexiaoyang.soldier.hand.part.unspecified>
+  <yexiaoyang.soldier.hand.part.none>최상</yexiaoyang.soldier.hand.part.none>
+  <yexiaoyang.soldier.hand.part.wear>마모</yexiaoyang.soldier.hand.part.wear>
+  <yexiaoyang.soldier.hand.part.damage>손상</yexiaoyang.soldier.hand.part.damage>
+  <yexiaoyang.soldier.hand.purchase.button>{price}크레딧에 매입</yexiaoyang.soldier.hand.purchase.button>
+  <yexiaoyang.soldier.hand.purchase.quote>{name}: {price}크레딧에 매입할까요?</yexiaoyang.soldier.hand.purchase.quote>
+  <yexiaoyang.soldier.hand.purchase.buy>매입</yexiaoyang.soldier.hand.purchase.buy>
+  <yexiaoyang.soldier.hand.purchase.queued>의수를 감정받으려는 손님이 대기열 맨 앞에 있습니다.</yexiaoyang.soldier.hand.purchase.queued>
   <yexiaoyang.ui.console.hand_appraisal_help>의수를 가져오는 기본 감정 손님을 대기열에 추가합니다.</yexiaoyang.ui.console.hand_appraisal_help>
+  <yexiaoyang.soldier.hand.inspect.purchase>매입 가능</yexiaoyang.soldier.hand.inspect.purchase>
+  <yexiaoyang.soldier.hand.inspect.equip>병사 장착 가능</yexiaoyang.soldier.hand.inspect.equip>
+  <yexiaoyang.soldier.hand.purchase.premium_feature>매입 할증</yexiaoyang.soldier.hand.purchase.premium_feature>
 </LanguageData>

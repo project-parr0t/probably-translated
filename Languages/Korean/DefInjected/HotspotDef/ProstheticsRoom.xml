@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
-  <yexiaoyang.ProstheticsRoom.Basic.Assembly.label>의수 조립 작업대</yexiaoyang.ProstheticsRoom.Basic.Assembly.label>
-  <yexiaoyang.ProstheticsRoom.Basic.Backpacks.label>배낭 제작 작업대</yexiaoyang.ProstheticsRoom.Basic.Backpacks.label>
   <yexiaoyang.ProstheticsRoom.Basic.Cabinet.label>보관함</yexiaoyang.ProstheticsRoom.Basic.Cabinet.label>
   <yexiaoyang.ProstheticsRoom.Basic.Manufacture.label>의수 부품 제작 작업대</yexiaoyang.ProstheticsRoom.Basic.Manufacture.label>
+  <yexiaoyang.ProstheticsRoom.Basic.Assembly.label>의수 조립 작업대</yexiaoyang.ProstheticsRoom.Basic.Assembly.label>
+  <yexiaoyang.ProstheticsRoom.Basic.Backpacks.label>배낭 제작 작업대</yexiaoyang.ProstheticsRoom.Basic.Backpacks.label>
 </LanguageData>

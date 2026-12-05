@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.mechshop.durability_note>메크에 자재를 실으면 기체 내구도가 증가합니다. 메크가 파괴되면 전투에서 이겨도 실어 둔 자재를 모두 잃습니다.</yexiaoyang.mechshop.durability_note>
   <yexiaoyang.mechshop.cargo_durability.base>기본 내구도: {value} ({cells}칸 × 내구도 {perCell})</yexiaoyang.mechshop.cargo_durability.base>
+  <yexiaoyang.mechshop.cargo_durability.value>가치 배율: {percent}% (10크레딧당 +1%)</yexiaoyang.mechshop.cargo_durability.value>
   <yexiaoyang.mechshop.cargo_durability.junk>태그 배율: {percent}% (고물은 내구도 25% 적용)</yexiaoyang.mechshop.cargo_durability.junk>
   <yexiaoyang.mechshop.cargo_durability.total>최종 기체 내구도: +{value} ({base} × {factor})</yexiaoyang.mechshop.cargo_durability.total>
-  <yexiaoyang.mechshop.cargo_durability.value>가치 배율: {percent}% (10크레딧당 +1%)</yexiaoyang.mechshop.cargo_durability.value>
-  <yexiaoyang.mechshop.durability_note>메크에 자재를 실으면 기체 내구도가 증가합니다. 메크가 파괴되면 전투에서 이겨도 실어 둔 자재를 모두 잃습니다.</yexiaoyang.mechshop.durability_note>
-  <yexiaoyang.mechshop.selection_vitals>내구도 {hp}   화력 {power}</yexiaoyang.mechshop.selection_vitals>
   <yexiaoyang.supply082.material>자재 자동 적재</yexiaoyang.supply082.material>
+  <yexiaoyang.mechshop.selection_vitals>내구도 {hp}   화력 {power}</yexiaoyang.mechshop.selection_vitals>
 </LanguageData>

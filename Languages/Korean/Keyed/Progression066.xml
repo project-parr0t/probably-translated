@@ -51,8 +51,6 @@
   <yexiaoyang.progression.rank.8.description>세력의 버팀목입니다. 풍부한 경험과 침착한 대처로 신뢰를 쌓았고, 화력과 생존력이 두루 뛰어납니다.</yexiaoyang.progression.rank.8.description>
   <yexiaoyang.progression.rank.9.description>정거장의 여러 구역에 걸친 작전을 지휘합니다.</yexiaoyang.progression.rank.9.description>
   <yexiaoyang.progression.career.origin>이전 직업: {career}</yexiaoyang.progression.career.origin>
-  <yexiaoyang.progression.mech_level>조립 레벨</yexiaoyang.progression.mech_level>
-  <yexiaoyang.progression.mech_locked>공격이나 방어 임무에 배정하려면 메크 제조 공장에서 조립을 마치세요.</yexiaoyang.progression.mech_locked>
   <yexiaoyang.progression.rank.10>대령</yexiaoyang.progression.rank.10>
   <yexiaoyang.progression.rank.10.description>정거장의 여러 구역에 걸친 작전을 지휘합니다.</yexiaoyang.progression.rank.10.description>
   <yexiaoyang.progression.rank.11>준장</yexiaoyang.progression.rank.11>
@@ -65,9 +63,11 @@
   <yexiaoyang.progression.rank.14.description>정거장의 여러 구역에 걸친 작전을 지휘합니다.</yexiaoyang.progression.rank.14.description>
   <yexiaoyang.progression.rank.15>정거장 원수</yexiaoyang.progression.rank.15>
   <yexiaoyang.progression.rank.15.description>정거장의 여러 구역에 걸친 작전을 지휘합니다.</yexiaoyang.progression.rank.15.description>
-  <yexiaoyang.soldier.profession.mech.description>조립을 마친 메크는 습격, 점령, 주둔, 방어 임무를 수행할 수 있습니다. 본체와 팔다리 네 개에 따라 메크의 레벨이 결정됩니다.</yexiaoyang.soldier.profession.mech.description>
   <yexiaoyang.soldier.profession.mech.name>전투 메크</yexiaoyang.soldier.profession.mech.name>
-  <yexiaoyang.soldier.profession.mech.punch>메크 주먹질</yexiaoyang.soldier.profession.mech.punch>
   <yexiaoyang.soldier.profession.mech.skill>불사조 급강하</yexiaoyang.soldier.profession.mech.skill>
+  <yexiaoyang.soldier.profession.mech.description>조립을 마친 메크는 습격, 점령, 주둔, 방어 임무를 수행할 수 있습니다. 본체와 팔다리 네 개에 따라 메크의 레벨이 결정됩니다.</yexiaoyang.soldier.profession.mech.description>
   <yexiaoyang.tactical.profession.skill_mech>35 AP를 소모해 8칸 이내의 빈칸으로 도약합니다. 착지 지점에 인접한 모든 적에게 기본 근접 화력의 75%만큼 피해를 줍니다. 재사용 대기시간: 3턴.</yexiaoyang.tactical.profession.skill_mech>
+  <yexiaoyang.progression.mech_level>조립 레벨</yexiaoyang.progression.mech_level>
+  <yexiaoyang.progression.mech_locked>공격이나 방어 임무에 배정하려면 메크 제조 공장에서 조립을 마치세요.</yexiaoyang.progression.mech_locked>
+  <yexiaoyang.soldier.profession.mech.punch>메크 주먹질</yexiaoyang.soldier.profession.mech.punch>
 </LanguageData>

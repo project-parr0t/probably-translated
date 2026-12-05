@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.ui.console.command_flag_help>가게의 기본 배낭에 지휘 깃발 하나를 넣습니다.</yexiaoyang.ui.console.command_flag_help>
+  <yexiaoyang.command_flag.briefing>대통령님, 오늘 방문객 선별은 완료됐습니다.
+중요 인사는 한 명도 없었고, 일반 고객은 모두 돌려보냈습니다.
+이제 개인적인 일을 보셔도 됩니다.</yexiaoyang.command_flag.briefing>
+</LanguageData>

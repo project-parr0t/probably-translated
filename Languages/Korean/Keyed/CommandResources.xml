@@ -16,7 +16,16 @@
   <yexiaoyang.command.resources.no_recipes>해당 물품을 변환하면 인출할 수 있습니다.</yexiaoyang.command.resources.no_recipes>
   <yexiaoyang.command.resources.no_space>자원이나 보관 공간이 부족합니다.</yexiaoyang.command.resources.no_space>
   <yexiaoyang.command.resources.converted>자원 포인트 {points}점을 얻었습니다.</yexiaoyang.command.resources.converted>
-  <yexiaoyang.command.resources.bulk_result>물품 묶음 {count}개를 변환했습니다.</yexiaoyang.command.resources.bulk_result>
-  <yexiaoyang.command.resources.extracted>물품 {count}개를 인출했습니다.</yexiaoyang.command.resources.extracted>
   <yexiaoyang.command.resources.calories_carried>다음 식량 포인트로 이월된 열량: {calories} kcal</yexiaoyang.command.resources.calories_carried>
+  <yexiaoyang.command.resources.bulk_result>물품 묶음 {count}개를 변환했습니다.</yexiaoyang.command.resources.bulk_result>
+  <yexiaoyang.command.resources.bulk_food>식량</yexiaoyang.command.resources.bulk_food>
+  <yexiaoyang.command.resources.bulk_material>재료</yexiaoyang.command.resources.bulk_material>
+  <yexiaoyang.command.resources.bulk_confirm>방 안에 있는 {kind} 전부를 전환할까요? 개별 물품만 전환하려면 해당 물품을 투입 칸에 끌어다 놓으세요.
+
+전환 시 받을 포인트: {points}</yexiaoyang.command.resources.bulk_confirm>
+  <yexiaoyang.command.resources.bulk_confirm_yes>전환</yexiaoyang.command.resources.bulk_confirm_yes>
+  <yexiaoyang.command.resources.bulk_quote_changed>전환할 수 있는 물품이 달라졌어요. 다시 확인하세요.</yexiaoyang.command.resources.bulk_quote_changed>
+  <yexiaoyang.command.resources.bulk_quote_unavailable>지금은 이번 전환으로 받을 포인트를 계산할 수 없어요.</yexiaoyang.command.resources.bulk_quote_unavailable>
+  <yexiaoyang.command.resources.bulk_convert_failed>일괄 전환이 중단됐어요. 남은 물품과 자원 포인트를 확인하세요.</yexiaoyang.command.resources.bulk_convert_failed>
+  <yexiaoyang.command.resources.extracted>물품 {count}개를 인출했습니다.</yexiaoyang.command.resources.extracted>
 </LanguageData>

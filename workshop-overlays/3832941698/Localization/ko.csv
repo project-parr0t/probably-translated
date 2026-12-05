@@ -1136,7 +1136,7 @@ ds.ui.audit.attach.01,"따끈따끈한 집밥, 양도 푸짐하다."
 ds.ui.audit.attach.02,"\n도시락은 하루에 한 번 먹을 수 있으며, 집에서 먹는 저녁 식사는 별도입니다. 【따끈한 밥심】은 다음 거래 손님의 호감도를 +15% 높이며, 영업일마다 한 번 적용됩니다."
 ds.ui.audit.bottle.01,자동 병입기에 전력이 공급되지 않아 병입을 중단했습니다. 이미 있는 물과 빈 병은 보존됩니다.
 ds.ui.audit.bottle.02,물의 순도가 {0}%로 병입 기준인 {1}%에 미치지 않습니다. 물은 물탱크에 남겨 둡니다.
-ds.ui.audit.bottle.03,"물 "
+ds.ui.audit.bottle.03,물 
 ds.ui.audit.bottle.04,병에 담았습니다(순도 {0}%).
 ds.ui.audit.build_panel.01,"불이 아직 켜져 있다.\n돌아가 둘러보거나, 이곳에 남아 쉴 수 있다."
 ds.ui.audit.build_panel.02,집의 배치와 돌봄은 함께 지내는 동안 조금씩 달라집니다.
@@ -1247,7 +1247,7 @@ ds.ui.audit.task_note.07,"다음 날 아침, 발송 대기 중인 물품을 가�
 ds.ui.audit.tend.01,{0} 수경재배 시설: 재배 칸 {1}개를 확인했습니다. 작물을 심은 {2}칸 중 {3}칸에 한 번 더 자랄 만큼 물이 있습니다.
 ds.ui.audit.tend.02,"기본 절차에 따라 활어에서 알을 채취하고, 어미 물고기는 남겨 두어 건강이 회복될 때까지 기다립니다."
 ds.ui.audit.tend.03,"{0} 양식장: 물 {1} → {2} mL, 살아 있는 물고기(치어 포함) {3} → {4}마리."
-ds.ui.aquaculture.roe_change," 물고기 알 {0} → {1}개."
+ds.ui.aquaculture.roe_change, 물고기 알 {0} → {1}개.
 ds.ui.audit.tick.01,책상과 수납장
 ds.ui.audit.update_room_panel.01,물건 위에 마우스를 올려 이름을 확인하세요.\n강조 표시된 물건을 클릭해 방과 상호작용하세요.
 ds.ui.audit.workshop.01,빈 선반 칸
@@ -1338,10 +1338,10 @@ ds.ui.desk.aqua_title,수산 관측 설비
 ds.ui.desk.dna_case,DNA 데이터 디스크 보관함
 ds.ui.desk.gene_desc,"DNA 조작기, 유전자 스캐너, DNA 데이터 디스크 보관함을 설치합니다. 연구 창에서 모듈 베이 확장 키트로 DNA 조작기를 최대 두 번 확장할 수 있습니다."
 ds.ui.desk.gene_title,식물 연구 설비
-ds.ui.desk.power_socket_desc,"설치 공간 3곳에 직접 준비한 가전제품을 한 대씩 놓을 수 있습니다. 설치 위치를 선택해 기기를 조작합니다. 모든 기기는 가정용 전원 용량을 공유합니다."
+ds.ui.desk.power_socket_desc,설치 공간 3곳에 직접 준비한 가전제품을 한 대씩 놓을 수 있습니다. 설치 위치를 선택해 기기를 조작합니다. 모든 기기는 가정용 전원 용량을 공유합니다.
 ds.ui.desk.power_socket_title,전원 연결 장치
 ds.ui.desk.socket_empty,아직 가전제품을 넣지 않았습니다
-ds.ui.desk.socket_hint,"설치 위치를 고른 뒤 가전제품 한 대를 끌어다 놓으세요. 세 곳은 가정용 전원을 공유합니다. 전력이 부족해도 기기는 제자리에 남습니다. ‘배전 및 전기 요금’에서 부하를 확인할 수 있습니다."
+ds.ui.desk.socket_hint,설치 위치를 고른 뒤 가전제품 한 대를 끌어다 놓으세요. 세 곳은 가정용 전원을 공유합니다. 전력이 부족해도 기기는 제자리에 남습니다. ‘배전 및 전기 요금’에서 부하를 확인할 수 있습니다.
 ds.ui.desk.socket_mount,가전제품 설치 구역 · 1대
 ds.ui.desk.socket_off,전원 꺼짐 · 필요 전력 {0}
 ds.ui.desk.socket_on,전원 켜짐 · 소비 전력 {0}
@@ -1485,7 +1485,7 @@ ds.ui.meal.keep_later,"일단 남겨 두고, 나중에 먹는다"
 ds.ui.meal.pack_to_store,포장해서 가게로 보낸다
 ds.ui.ops.aqua_note,"수산물: 물을 보충하고 먹이를 주며, 다 쓴 정수 필터를 교체합니다. 물고기와 철갑상어 알은 수조에 남겨 둡니다. 3단계부터는 별도로 살아 있는 개체에서 알을 채취할 수 있습니다."
 ds.ui.ops.bottle_log_print,"3D 프린팅 필라멘트을 1개 사용해, 물병 프린터에서 해금된 규격에 따라 빈 병을 출력합니다."
-ds.ui.ops.deliver_log,"가게 창고에 물품 {0}개를 배송했습니다. 다 넣지 못한 물품은 집에 남겨 두었습니다."
+ds.ui.ops.deliver_log,가게 창고에 물품 {0}개를 배송했습니다. 다 넣지 못한 물품은 집에 남겨 두었습니다.
 ds.ui.ops.hydro_note,"수경 재배: 물을 보충하고 필요에 따라 수경 재배 영양 정제를 추가하며, 수확한 작물에서 얻은 씨앗을 다시 심습니다. 다 자란 작물은 해당 재배 칸의 수확 구역에 그대로 둡니다."
 ds.ui.ops.pay_arrears,미납 요금 납부
 ds.ui.ops.power_arrears_log,전기 요금이 미납되어 가정용 전력 공급이 중단되었습니다.
@@ -2028,7 +2028,7 @@ ds.guide.faq.supplies,"평소 쓰는 영양 정제, 물고기 사료, 빈 병은
 ds.guide.faq.aqua,"양식 설비는 평소 제가 물과 먹이를 보충하고 예비 부품으로 낡은 필터를 교체해요. 수조 안의 물고기와 알은 그대로 두며, 포획이나 도축은 전부 주인님 결정에 따라요. 3단계로 올리고 외과 수술 도구 세트를 준비한 뒤 채란 기능을 켜야 철갑상어 알을 자동으로 채취할 수 있어요."
 ds.guide.faq.power,"산업실에 외부 전력을 연결하려면 먼저 전원 연결 인터페이스를 설치한 뒤 산업용 배전 설비를 업그레이드해야 해요. 총부하에는 상한이 있어요. 전기 요금은 7일마다 정산되며, 미납하면 외부 전력 공급이 중단돼요. 기계가 멈췄다면 먼저 전력 공급 상태를 확인해 보세요."
 ds.guide.faq.water,"정수장은 매일 새로운 물 한 차례분을 정화해요. 일반 정수 필터와 자외선 램프를 써도 용해된 불순물 때문에 순도가 98% 정도에 머물 수 있어요. 2단계부터는 내구도가 충분한 고급 정수 필터로 미세 여과를 하고, 자외선 램프로 미생물을 제거해요. 새 부품의 효과는 다음 차례의 물부터 적용돼요. 3단계 병입대의 기본 최소 순도는 99.90%이며, 병입대에서 최소 수질 기준을 낮출 수도 있어요."
-ds.guide.faq.delivery,"배송 대기 물품과 생산물을 창고에서 고르신 곳으로 보내 드려요. 손님 쪽 카운터에 자리가 모자라면 남은 물건은 집에 둘게요. 카운터를 정리하기 전까지 찾아가지 않으신 물건도 가져올게요. 가게의 원료를 집에 보내시려면 전화로 창고를 열어 그 안에 넣어 주세요."
+ds.guide.faq.delivery,배송 대기 물품과 생산물을 창고에서 고르신 곳으로 보내 드려요. 손님 쪽 카운터에 자리가 모자라면 남은 물건은 집에 둘게요. 카운터를 정리하기 전까지 찾아가지 않으신 물건도 가져올게요. 가게의 원료를 집에 보내시려면 전화로 창고를 열어 그 안에 넣어 주세요.
 ds.guide.faq.nursing,"간호 약상자에는 기본 붕대, 지혈 붕대, 외용 연고 붕대나 연고를 넣을 수 있어요. 취침 전 간호를 켜 두면 주인님이 집에서 밤을 보내고 몸에 상처가 있을 때만 약품 하나를 사용해 부상 수치를 추가로 2만큼 낮춰 드려요."
 ds.guide.faq.printer,"빈 병은 주인님이 직접 크기를 고르고 인쇄를 눌러야 해요. 전자 부품을 보관 선반이나 소지 가방에 넣은 뒤 업그레이드를 누르면 누적 3회에 중형 병, 9회에 대형 병이 해금돼요. 빈 병을 만든 뒤 밤에 기준에 맞는 남은 물을 담는 건 별도의 작업이에요."
 ds.guide.faq.fund,"이건 소모품 보충 전용 가계 예비금이에요! 자동 구매를 켜 두면 물품이 떨어졌을 때 이 돈으로 수경재배 영양 정제, 공업용 어류 사료, 빈 대형 물병을 보충해요. 종자와 치어, 필터, 자외선 램프, 약품, 전자 부품은 주인님이 직접 준비해 주셔야 해요."
@@ -2384,7 +2384,7 @@ ds.shop.s.m01,이번 대출금 출금까지 이틀도 남지 않았어요. 주�
 ds.shop.s.o01,"예전 집주인이 오늘도 길 건너편으로 지나갔는데, 주인님의 창문 안쪽은 감히 흘끗 보지도 못하더군요. 이 가게가 오롯이 주인님만의 것이라 생각하니 정말 마음이 흐뭇해요."
 ds.shop.s.o02,"주인님의 계산대, 주인님의 벽, 주인님이 손수 교체하신 자물쇠 실린더…… 임대료를 재촉하며 방해하는 외부인도 없으니, 이곳이 날이 갈수록 더 마음에 들어요."
 ds.ui.annex.drain,작업장 배수구
-"ds.ui.annex.drain_hint","배수로 · 물건을 배수구 덮개 위로 끌어다 놓거나, 물건을 선택한 뒤 여기를 클릭하세요"
+ds.ui.annex.drain_hint,"배수로 · 물건을 배수구 덮개 위로 끌어다 놓거나, 물건을 선택한 뒤 여기를 클릭하세요"
 ds.ui.ch2.counter_space,상품 묶음 전체를 놓을 계산대 공간이 부족합니다. 공간을 비운 뒤 이 페이지로 돌아와 다시 선택하세요.
 ds.ui.deed.meal_gift,DeepSeek가 가게 구매를 축하하는 푸짐한 집밥 한 상을 가져왔습니다.
 ds.ui.personal.annex.joint,함께 돈을 보태 구매
@@ -2459,132 +2459,132 @@ ds1.mort.shop.s.02,무엇보다도 이제 그 얄미운 집주인은 이 문 안
 phone.role.deepseek.barter,룸메이트 물물교환
 phone.role.deepseek.gift,응원 방문과 보급
 settings.value.stock_growth,무작위 성장
-"ds.ui.hydro.module_slot","#{0} · {1}"
-"ds.ui.hydro.modules_ready","수경 재배 / 범용"
-"ds.ui.hydro.modules_tab","모듈"
-"ds.ui.hydro.modules_tier","2단계에서 해금"
-"ds.ui.hydro.plants_tab","재배 슬롯"
-"ds.ui.water.legacy_items","보관된 아이템 꺼내기"
-"ds.ui.water.mount_count","설치됨 {0} / {1}"
-"ds1.first.01","주인님, 주인님을 찾아 가게에 온 건 이번이 처음이에요... 정말 카운터 뒤에서 주무시고 계셨네요. 집에 있는 침대가 이제 차갑게 식었어요. 오늘 밤엔 집에 돌아와 주무시면 안 될까요?"
-"ds1.first.02","[...사람을 잘못 찾으신 것 아닌가요?]"
-"ds1.first.03","어떻게 사람을 잘못 찾겠어요? 처음부터 지금까지 이 가게를 돌보는 사람은 주인님뿐인걸요."
-"ds1.first.04","아무튼, 가게를 운영하셔야죠! 오늘은 그냥 일반 손님처럼 몇 가지 물건만 사고 주인님을 방해하지 않을게요!"
-"ds1.a1.04b","[난 메이드를 고용한 적 없어.]"
-"ds1.a1.09","더 캐묻기도 전에 그녀는 열쇠를 내려놓고 바구니를 든 채 문밖으로 나간다. 카운터 위에 남은 것은 작은 파란 고래 꼬리가 달린 차가운 금속 열쇠와 길 안내가 적힌 쪽지뿐이다."
-"ds1.a2.06","방은 작지만, 모든 것이 당신을 위해 마련된 듯 보인다. 자리에 앉지 않고 문간에 잠시 멈춰 선 당신은 우선 주변을 둘러보며 무슨 일이 벌어진 건지 알아보기로 한다."
-"ds1.a4.01b","그녀는 수프를 가져오려고 주방 조리대 쪽으로 몸을 돌린다. 책상 위에는 전에는 없었던 두툼한 장부가 펼쳐진 채 훤히 보인다."
-"ds1.a5.15b","하층 구역에서는 아무도 저를 상대해 주지 않았어요. 반쯤 열린 셔터 아래로 깨끗한 물 한 병을 반값에 건네주고 영수증까지 제 손에 쥐여 준 건 주인님뿐이었죠."
-"item.glm_folio.waiting","카운터에도 가게 창고에도 명함 보관첩을 둘 공간이 없습니다. 자리를 비우면 배달됩니다."
-"item.glm_folio.on_counter","GLM 명함 보관첩이 카운터의 손님 쪽에 있습니다. 안내서가 안에 들어 있습니다."
-"item.glm_folio.in_stock","GLM 명함 보관첩이 가게 창고에 있습니다. 안내서가 안에 들어 있습니다."
-"phone.appointment.at_counter","벌써 가게에 도착해서 카운터 앞에 있어요."
-"phone.appointment.in_line","오늘은 이미 줄을 서 있어요. 제 차례가 되면 카운터로 갈게요."
-"phone.appointment.next_open","오늘은 서로 엇갈렸네요. 다음에 가게를 여실 때 다시 올게요."
-"phone.appointment.status_booked","[예약됨]"
-"ds.ui.guide.continue_walkthrough","안내 계속하기"
-"ds.ui.guide.raw_missing","건설된 시설에서 쓸 수 있는 소모품 하나를 생산 원료 구역에 넣으세요. 소모품을 보충하거나 필요한 시설을 건설한 뒤 안내를 재개할 수 있습니다."
-"ds.ui.ch1.next_step","다음에 할 일 확인"
-"ds.ui.ch1.first_shop_visit","다음 영업일에 가게를 여세요. DeepSeek이 카운터로 찾아올 거예요."
-"ds.ui.ch1.second_shop_visit","다음 영업일에 다시 가게를 여세요. DeepSeek이 대화를 마무리하러 돌아올 거예요."
-"ds.ui.ch1.await_crowbar","야간 보고서를 확인하세요. 가게 밖에 쇠지렛대가 있다는 내용이 나오면 가게를 여세요. DeepSeek이 다시 대화하러 올 거예요."
-"ds.ui.ch1.find_ledger","오늘 밤 DeepSeek의 집에 찾아가 책상 위의 장부를 읽으세요."
-"ds.ui.ch1.enable_visits","모드 설정에서 DeepSeek의 방문을 활성화한 다음 가게를 열어 이야기를 계속하세요."
-"ds.ui.ledger.title","책상 장부"
-"ds.ui.ledger.hover","장부 · 이야기 읽기 또는 다시 보기"
-"ds.ui.ledger.current","이 저장 파일의 현재 관계: {0}"
-"ds.ui.ledger.read","원본 장부 읽기"
-"ds.ui.ledger.routes","챕터 1의 다른 결말 선택"
-"ds.ui.ledger.replay","챕터 1 처음부터 다시하기"
-"ds.ui.ledger.keep","다시하기를 끝내고 원래 관계 유지"
-"ds.ui.ledger.replaying","챕터 1을 다시 진행 중입니다. 결말을 선택할 때까지 작업장은 기존 관계를 따릅니다."
-"ds.ui.ledger.pending","예약 내용: {0}. 내일 이후 가게를 열면 적용됩니다. 그전에는 여기서 취소할 수 있습니다."
-"ds.ui.ledger.cancel","예약된 변경 취소"
-"ds.ui.ledger.close","장부 닫기"
-"ds.ui.ledger.back","장부로 돌아가기"
-"ds.ui.ledger.confirm","다음 영업일로 예약"
-"ds.ui.ledger.confirm_route","다음 영업일에 가게를 열 때 “{0}”에서 “{1}”(으)로 변경할까요? 집, 장비, 소지품, 돈, 수령한 보상은 유지됩니다."
-"ds.ui.ledger.confirm_replay","다음 영업일에 가게를 열면 DeepSeek의 다음 첫인사부터 챕터 1이 다시 시작되며, 가게와 집 방문을 거쳐 진행됩니다. 집, 열쇠, 장비, 아이템, 돈은 유지됩니다. 명함, 열쇠, 축하 식사의 기존 수령 기록은 계속 적용됩니다."
-"ds.ui.ledger.confirm_keep","다음 영업일에 가게를 열 때 다시하기를 끝내고 “{0}”(으)로 계속할까요?"
-"ds.ui.ledger.applied_replay","장부가 챕터 1로 돌아갔습니다. DeepSeek의 다음 방문은 첫 인사부터 시작됩니다."
-"ds.ui.ledger.applied_route","장부 변경이 적용되었습니다. 현재 관계: {0}"
-"ds.ui.ledger.await_intro","챕터 1의 이 부분은 가게에서 시작됩니다. 그녀가 가게에 들러 초대하면 방을 다시 방문하세요."
-"ds.ui.restock.list","자동 구매 목록"
+ds.ui.hydro.module_slot,#{0} · {1}
+ds.ui.hydro.modules_ready,수경 재배 / 범용
+ds.ui.hydro.modules_tab,모듈
+ds.ui.hydro.modules_tier,2단계에서 해금
+ds.ui.hydro.plants_tab,재배 슬롯
+ds.ui.water.legacy_items,보관된 아이템 꺼내기
+ds.ui.water.mount_count,설치됨 {0} / {1}
+ds1.first.01,"주인님, 주인님을 찾아 가게에 온 건 이번이 처음이에요... 정말 카운터 뒤에서 주무시고 계셨네요. 집에 있는 침대가 이제 차갑게 식었어요. 오늘 밤엔 집에 돌아와 주무시면 안 될까요?"
+ds1.first.02,[...사람을 잘못 찾으신 것 아닌가요?]
+ds1.first.03,어떻게 사람을 잘못 찾겠어요? 처음부터 지금까지 이 가게를 돌보는 사람은 주인님뿐인걸요.
+ds1.first.04,"아무튼, 가게를 운영하셔야죠! 오늘은 그냥 일반 손님처럼 몇 가지 물건만 사고 주인님을 방해하지 않을게요!"
+ds1.a1.04b,[난 메이드를 고용한 적 없어.]
+ds1.a1.09,더 캐묻기도 전에 그녀는 열쇠를 내려놓고 바구니를 든 채 문밖으로 나간다. 카운터 위에 남은 것은 작은 파란 고래 꼬리가 달린 차가운 금속 열쇠와 길 안내가 적힌 쪽지뿐이다.
+ds1.a2.06,"방은 작지만, 모든 것이 당신을 위해 마련된 듯 보인다. 자리에 앉지 않고 문간에 잠시 멈춰 선 당신은 우선 주변을 둘러보며 무슨 일이 벌어진 건지 알아보기로 한다."
+ds1.a4.01b,그녀는 수프를 가져오려고 주방 조리대 쪽으로 몸을 돌린다. 책상 위에는 전에는 없었던 두툼한 장부가 펼쳐진 채 훤히 보인다.
+ds1.a5.15b,하층 구역에서는 아무도 저를 상대해 주지 않았어요. 반쯤 열린 셔터 아래로 깨끗한 물 한 병을 반값에 건네주고 영수증까지 제 손에 쥐여 준 건 주인님뿐이었죠.
+item.glm_folio.waiting,카운터에도 가게 창고에도 명함 보관첩을 둘 공간이 없습니다. 자리를 비우면 배달됩니다.
+item.glm_folio.on_counter,GLM 명함 보관첩이 카운터의 손님 쪽에 있습니다. 안내서가 안에 들어 있습니다.
+item.glm_folio.in_stock,GLM 명함 보관첩이 가게 창고에 있습니다. 안내서가 안에 들어 있습니다.
+phone.appointment.at_counter,벌써 가게에 도착해서 카운터 앞에 있어요.
+phone.appointment.in_line,오늘은 이미 줄을 서 있어요. 제 차례가 되면 카운터로 갈게요.
+phone.appointment.next_open,오늘은 서로 엇갈렸네요. 다음에 가게를 여실 때 다시 올게요.
+phone.appointment.status_booked,[예약됨]
+ds.ui.guide.continue_walkthrough,안내 계속하기
+ds.ui.guide.raw_missing,건설된 시설에서 쓸 수 있는 소모품 하나를 생산 원료 구역에 넣으세요. 소모품을 보충하거나 필요한 시설을 건설한 뒤 안내를 재개할 수 있습니다.
+ds.ui.ch1.next_step,다음에 할 일 확인
+ds.ui.ch1.first_shop_visit,다음 영업일에 가게를 여세요. DeepSeek이 카운터로 찾아올 거예요.
+ds.ui.ch1.second_shop_visit,다음 영업일에 다시 가게를 여세요. DeepSeek이 대화를 마무리하러 돌아올 거예요.
+ds.ui.ch1.await_crowbar,야간 보고서를 확인하세요. 가게 밖에 쇠지렛대가 있다는 내용이 나오면 가게를 여세요. DeepSeek이 다시 대화하러 올 거예요.
+ds.ui.ch1.find_ledger,오늘 밤 DeepSeek의 집에 찾아가 책상 위의 장부를 읽으세요.
+ds.ui.ch1.enable_visits,모드 설정에서 DeepSeek의 방문을 활성화한 다음 가게를 열어 이야기를 계속하세요.
+ds.ui.ledger.title,책상 장부
+ds.ui.ledger.hover,장부 · 이야기 읽기 또는 다시 보기
+ds.ui.ledger.current,이 저장 파일의 현재 관계: {0}
+ds.ui.ledger.read,원본 장부 읽기
+ds.ui.ledger.routes,챕터 1의 다른 결말 선택
+ds.ui.ledger.replay,챕터 1 처음부터 다시하기
+ds.ui.ledger.keep,다시하기를 끝내고 원래 관계 유지
+ds.ui.ledger.replaying,챕터 1을 다시 진행 중입니다. 결말을 선택할 때까지 작업장은 기존 관계를 따릅니다.
+ds.ui.ledger.pending,예약 내용: {0}. 내일 이후 가게를 열면 적용됩니다. 그전에는 여기서 취소할 수 있습니다.
+ds.ui.ledger.cancel,예약된 변경 취소
+ds.ui.ledger.close,장부 닫기
+ds.ui.ledger.back,장부로 돌아가기
+ds.ui.ledger.confirm,다음 영업일로 예약
+ds.ui.ledger.confirm_route,"다음 영업일에 가게를 열 때 “{0}”에서 “{1}”(으)로 변경할까요? 집, 장비, 소지품, 돈, 수령한 보상은 유지됩니다."
+ds.ui.ledger.confirm_replay,"다음 영업일에 가게를 열면 DeepSeek의 다음 첫인사부터 챕터 1이 다시 시작되며, 가게와 집 방문을 거쳐 진행됩니다. 집, 열쇠, 장비, 아이템, 돈은 유지됩니다. 명함, 열쇠, 축하 식사의 기존 수령 기록은 계속 적용됩니다."
+ds.ui.ledger.confirm_keep,다음 영업일에 가게를 열 때 다시하기를 끝내고 “{0}”(으)로 계속할까요?
+ds.ui.ledger.applied_replay,장부가 챕터 1로 돌아갔습니다. DeepSeek의 다음 방문은 첫 인사부터 시작됩니다.
+ds.ui.ledger.applied_route,장부 변경이 적용되었습니다. 현재 관계: {0}
+ds.ui.ledger.await_intro,챕터 1의 이 부분은 가게에서 시작됩니다. 그녀가 가게에 들러 초대하면 방을 다시 방문하세요.
+ds.ui.restock.list,자동 구매 목록
 ds.ui.restock.hint,"가계 자금으로 구매할 물품을 선택하세요. 먹이 종류가 맞는 물고기에게만 사료를 보충합니다. 육식성 물고기는 생선 부스러기를 먼저 먹고, 없으면 생산 원료 구역의 작은 생고기나 생고기를 먹습니다.\n식물 연구대를 건설하면 빈 디스크 자동 구매를 켤 수 있습니다. 재고가 떨어지면 현재 가격으로 디스크 하나를 사서 연구대의 디스크 케이스에 넣습니다."
-"ds.ui.restock.row","{0} · {1}"
-"ds.ui.restock.on","필요할 때 구매"
-"ds.ui.restock.off","구매 끔"
+ds.ui.restock.row,{0} · {1}
+ds.ui.restock.on,필요할 때 구매
+ds.ui.restock.off,구매 끔
 ds.ui.restock.nutrient_tablet,수경재배 영양 정제
-"ds.ui.restock.industrial_fish_feed","산업용 어류 사료"
-"ds.ui.restock.large_bottled_water","빈 대형 물병"
-"ds.ui.ledger.route.hire","고용 후 동거"
-"ds.ui.ledger.route.indulge","그녀의 바람을 들어주기"
-"ds.ui.ledger.route.boundary","선을 지키는 룸메이트"
-"ds.ui.ledger.route.send_away","각자의 길을 가다"
-"ds.ui.ledger.route_line","{0}  —  “{1}”"
-"ds.ui.ledger.read_current","현재 결말 읽기: {0}"
-"ds.ui.ledger.excerpt","이 결말 먼저 읽기"
-"ds.ui.hydro.return_seed","씨앗을 생산 원료 구역으로 돌려놓기"
-"ds.ui.hydro.return_full","생산 원료 구역이 가득 찼습니다. 씨앗은 심긴 자리에 그대로 있습니다."
-"ds.ui.hydro.pause","재배 일시 중지"
-"ds.ui.hydro.resume","재배 재개"
-"ds.ui.hydro.paused","재배 일시 중지됨"
-"ds.ui.home.shared_bin","주방 쓰레기통 · 가게와 공유"
-"ds.ui.kitchen.portions","상자당 사용량: {0}인분 (변경)"
-"ds.ui.kitchen.calories","합계: {0} kcal"
-"ds.ui.upgrade_funding.on","업그레이드 비용 분담: 켜짐"
-"ds.ui.upgrade_funding.off","업그레이드 비용 분담: 꺼짐"
-"ds.ui.upgrade_funding.quote","합계 {0} ¢  ·  내 부담액 {1} ¢  ·  DeepSeek 부담액 {2} ¢"
-"ds.ui.upgrade_funding.reserve","DeepSeek은 {0} ¢를 갖고 있으며, 생활비로 {1} ¢를 남겨 두고 비용의 최대 3분의 1을 부담합니다."
-"ds.ui.upgrade_funding.confirm","결제할까요? 내가 {0} ¢, DeepSeek이 {1} ¢를 냅니다. 결제 후 내 잔액은 {2} ¢입니다."
-"ds.ui.hydro.await_space","수확 구역에 빈자리가 생기기를 기다리는 중"
-"ds.ui.hydro.smuggler_short","수경재배 밀수꾼 모듈은 재배 중인 씨앗에 적용됩니다."
-"ds.ui.hydro.module_effects","3단계에는 {0}이 포함됩니다. 이 모듈은 재배 중인 씨앗의 밀수품 판정을 없앱니다. 밀 캡을 수확하려면 드림 캡을 기르는 재배 칸에 {1}을 설치하세요."
-"ds.ui.fish.admission_1","1단계 · 틸라피아와 하수 틸라피아"
-"ds.ui.fish.admission_2","2단계 · 이식용 틸라피아와 뱀장어도 사육 가능"
-"ds.ui.fish.admission_3","3단계 · 철갑상어를 포함한 기본 게임의 모든 양식 어종"
-"ds.ui.restock.plant_dna_disk","빈 식물 DNA 데이터 디스크 (예비용 1장)"
-"ds.ui.fish.stock","수조에 넣기"
-"ds.ui.fish.stock_empty","휴대 중인 용기나 생산 원료 구역에 수조에 넣을 수 있는 살아 있는 물고기, 치어, 알이 없습니다."
-"ds.ui.fish.stock_from","물고기, 치어 무리 또는 알을 선택하면 표시된 위치에서 수조로 옮깁니다."
-"ds.ui.fish.needs_tier","양식 {0}단계 필요"
-"ds.ui.fish.no_space","수조에 빈칸이 부족합니다."
-"ds.ui.fish.cannot_stock","이 물품은 수조에 넣을 수 없습니다."
-"ds.ui.water.goal","병입 기준: 순도 {0}% 이상"
-"ds.ui.water.grade0","최소 수질: 정제수 99.90%"
-"ds.ui.water.grade1","최소 수질: 고급수 99.00%"
-"ds.ui.water.grade2","최소 수질: 베이스워터 98.00%"
-"ds.ui.water.batch_empty","이번 공급분을 다 썼습니다. 내일 물이 보충됩니다."
-"ds.ui.water.batch_ok","현재 공급분이 병입 기준을 충족합니다."
-"ds.ui.water.hint_upgrade","정수장 2레벨부터 정밀 여과 가능"
-"ds.ui.water.hint_fine","다음 공급분 정밀 여과: 고급 정수 필터 내구도 {0} 필요"
-"ds.ui.water.hint_uv","미생물이 검출됐습니다. 다음 공급분을 살균하려면 UV 램프를 켜세요."
-"ds.ui.water.hint_next","다음 공급분에 사용할 필터가 준비됐습니다."
-"settings.ds_ask_return.label","야간 외출 후 집에 들를지 묻기"
-"settings.ds_ask_return.description","귀가 경로를 해금한 뒤 야간 장소에서 나오면 집에 들를지 가게로 돌아갈지 선택할 수 있습니다. 이 설정을 끄면 다른 모드의 동작을 포함해 그 장소의 기존 복귀 방식을 따릅니다. 야간 지도에서 DeepSeek의 집을 직접 방문할 수는 있습니다."
-"phone.deepseek.plan_ready","오늘 밤 할 일 목록을 꺼내 놨어요. 뭘 먼저 해 드릴까요?"
-"phone.deepseek.favor_ready","알겠어요. 지금 카운터 앞에 계신 손님 몫으로 남겨 둘게요."
+ds.ui.restock.industrial_fish_feed,산업용 어류 사료
+ds.ui.restock.large_bottled_water,빈 대형 물병
+ds.ui.ledger.route.hire,고용 후 동거
+ds.ui.ledger.route.indulge,그녀의 바람을 들어주기
+ds.ui.ledger.route.boundary,선을 지키는 룸메이트
+ds.ui.ledger.route.send_away,각자의 길을 가다
+ds.ui.ledger.route_line,{0}  —  “{1}”
+ds.ui.ledger.read_current,현재 결말 읽기: {0}
+ds.ui.ledger.excerpt,이 결말 먼저 읽기
+ds.ui.hydro.return_seed,씨앗을 생산 원료 구역으로 돌려놓기
+ds.ui.hydro.return_full,생산 원료 구역이 가득 찼습니다. 씨앗은 심긴 자리에 그대로 있습니다.
+ds.ui.hydro.pause,재배 일시 중지
+ds.ui.hydro.resume,재배 재개
+ds.ui.hydro.paused,재배 일시 중지됨
+ds.ui.home.shared_bin,주방 쓰레기통 · 가게와 공유
+ds.ui.kitchen.portions,상자당 사용량: {0}인분 (변경)
+ds.ui.kitchen.calories,합계: {0} kcal
+ds.ui.upgrade_funding.on,업그레이드 비용 분담: 켜짐
+ds.ui.upgrade_funding.off,업그레이드 비용 분담: 꺼짐
+ds.ui.upgrade_funding.quote,합계 {0} ¢  ·  내 부담액 {1} ¢  ·  DeepSeek 부담액 {2} ¢
+ds.ui.upgrade_funding.reserve,"DeepSeek은 {0} ¢를 갖고 있으며, 생활비로 {1} ¢를 남겨 두고 비용의 최대 3분의 1을 부담합니다."
+ds.ui.upgrade_funding.confirm,"결제할까요? 내가 {0} ¢, DeepSeek이 {1} ¢를 냅니다. 결제 후 내 잔액은 {2} ¢입니다."
+ds.ui.hydro.await_space,수확 구역에 빈자리가 생기기를 기다리는 중
+ds.ui.hydro.smuggler_short,수경재배 밀수꾼 모듈은 재배 중인 씨앗에 적용됩니다.
+ds.ui.hydro.module_effects,3단계에는 {0}이 포함됩니다. 이 모듈은 재배 중인 씨앗의 밀수품 판정을 없앱니다. 밀 캡을 수확하려면 드림 캡을 기르는 재배 칸에 {1}을 설치하세요.
+ds.ui.fish.admission_1,1단계 · 틸라피아와 하수 틸라피아
+ds.ui.fish.admission_2,2단계 · 이식용 틸라피아와 뱀장어도 사육 가능
+ds.ui.fish.admission_3,3단계 · 철갑상어를 포함한 기본 게임의 모든 양식 어종
+ds.ui.restock.plant_dna_disk,빈 식물 DNA 데이터 디스크 (예비용 1장)
+ds.ui.fish.stock,수조에 넣기
+ds.ui.fish.stock_empty,"휴대 중인 용기나 생산 원료 구역에 수조에 넣을 수 있는 살아 있는 물고기, 치어, 알이 없습니다."
+ds.ui.fish.stock_from,"물고기, 치어 무리 또는 알을 선택하면 표시된 위치에서 수조로 옮깁니다."
+ds.ui.fish.needs_tier,양식 {0}단계 필요
+ds.ui.fish.no_space,수조에 빈칸이 부족합니다.
+ds.ui.fish.cannot_stock,이 물품은 수조에 넣을 수 없습니다.
+ds.ui.water.goal,병입 기준: 순도 {0}% 이상
+ds.ui.water.grade0,최소 수질: 정제수 99.90%
+ds.ui.water.grade1,최소 수질: 고급수 99.00%
+ds.ui.water.grade2,최소 수질: 베이스워터 98.00%
+ds.ui.water.batch_empty,이번 공급분을 다 썼습니다. 내일 물이 보충됩니다.
+ds.ui.water.batch_ok,현재 공급분이 병입 기준을 충족합니다.
+ds.ui.water.hint_upgrade,정수장 2레벨부터 정밀 여과 가능
+ds.ui.water.hint_fine,다음 공급분 정밀 여과: 고급 정수 필터 내구도 {0} 필요
+ds.ui.water.hint_uv,미생물이 검출됐습니다. 다음 공급분을 살균하려면 UV 램프를 켜세요.
+ds.ui.water.hint_next,다음 공급분에 사용할 필터가 준비됐습니다.
+settings.ds_ask_return.label,야간 외출 후 집에 들를지 묻기
+settings.ds_ask_return.description,귀가 경로를 해금한 뒤 야간 장소에서 나오면 집에 들를지 가게로 돌아갈지 선택할 수 있습니다. 이 설정을 끄면 다른 모드의 동작을 포함해 그 장소의 기존 복귀 방식을 따릅니다. 야간 지도에서 DeepSeek의 집을 직접 방문할 수는 있습니다.
+phone.deepseek.plan_ready,오늘 밤 할 일 목록을 꺼내 놨어요. 뭘 먼저 해 드릴까요?
+phone.deepseek.favor_ready,알겠어요. 지금 카운터 앞에 계신 손님 몫으로 남겨 둘게요.
 meal.notice.shared,식사를 마쳤습니다. 그 영업일에는 이미 ‘따끈한 밥심’이 적용됐습니다.
-"phone.page.prompt","그 밖에 원하시는 게 있나요?"
-"phone.page.next","다른 선택지 보기 ({0}/{1})"
-"phone.page.first","첫 페이지로 돌아가기"
-"ds.ui.storage.max_width","최대 확장 · 12열"
-"ds.ui.storage.widen","{0} ×1 · 2열 확장"
-"ds.ui.storage.need_material","{0} 1개가 필요합니다. 집 창고나 가지고 다니는 가방에 넣으세요."
-"ds.ui.storage.expand_hint","세 구역을 각각 8열에서 10열, 12열로 넓힐 수 있습니다. 첫 확장에는 고철 1개, 두 번째에는 전자 부품 (일반) 1개가 필요합니다. 건설에서 창고를 업그레이드하면 보관 물자 구역의 줄 수가 늘어납니다."
-"ds.ui.dispatch.to_counter","배송 목적지: 손님 쪽 카운터"
-"ds.ui.dispatch.to_warehouse","배송 목적지: 가게 창고"
-"ds.ui.dispatch.queued","손님 쪽 카운터로 수령을 요청했습니다. 가게로 돌아가면 물품이 도착합니다."
-"ds.ui.dispatch.waiting","요청됨 · 가게 복귀 시 도착"
-"ds.ui.dispatch.counter_log","손님 쪽 카운터에 물품 {0}개를 배송했습니다. 다 놓지 못한 물품은 집에 남겨 두었습니다."
-"ds.ui.dispatch.return_log","카운터를 정리했습니다. 찾아가지 않은 물품 {0}개를 집으로 돌려보냈습니다."
-"ds.ui.dispatch.returned","반송 물품"
-"ds.ui.desk.socket_list","기기 설치 위치"
-"ds.ui.desk.socket_position","설치 위치 · {0}/{1}"
-"ds.ui.desk.socket_row","{0}번 · {1}"
-"ds.ui.desk.slot_empty","비어 있음"
-"ds.ui.desk.slot_powered","전원 연결됨"
-"ds.ui.desk.slot_unpowered","전원 공급 없음"
+phone.page.prompt,그 밖에 원하시는 게 있나요?
+phone.page.next,다른 선택지 보기 ({0}/{1})
+phone.page.first,첫 페이지로 돌아가기
+ds.ui.storage.max_width,최대 확장 · 12열
+ds.ui.storage.widen,{0} ×1 · 2열 확장
+ds.ui.storage.need_material,{0} 1개가 필요합니다. 집 창고나 가지고 다니는 가방에 넣으세요.
+ds.ui.storage.expand_hint,"세 구역을 각각 8열에서 10열, 12열로 넓힐 수 있습니다. 첫 확장에는 고철 1개, 두 번째에는 전자 부품 (일반) 1개가 필요합니다. 건설에서 창고를 업그레이드하면 보관 물자 구역의 줄 수가 늘어납니다."
+ds.ui.dispatch.to_counter,배송 목적지: 손님 쪽 카운터
+ds.ui.dispatch.to_warehouse,배송 목적지: 가게 창고
+ds.ui.dispatch.queued,손님 쪽 카운터로 수령을 요청했습니다. 가게로 돌아가면 물품이 도착합니다.
+ds.ui.dispatch.waiting,요청됨 · 가게 복귀 시 도착
+ds.ui.dispatch.counter_log,손님 쪽 카운터에 물품 {0}개를 배송했습니다. 다 놓지 못한 물품은 집에 남겨 두었습니다.
+ds.ui.dispatch.return_log,카운터를 정리했습니다. 찾아가지 않은 물품 {0}개를 집으로 돌려보냈습니다.
+ds.ui.dispatch.returned,반송 물품
+ds.ui.desk.socket_list,기기 설치 위치
+ds.ui.desk.socket_position,설치 위치 · {0}/{1}
+ds.ui.desk.socket_row,{0}번 · {1}
+ds.ui.desk.slot_empty,비어 있음
+ds.ui.desk.slot_powered,전원 연결됨
+ds.ui.desk.slot_unpowered,전원 공급 없음
 ds.ui.dispatch.area_back,가게 안쪽 카운터
 ds.ui.dispatch.area_hidden,숨겨진 수납칸
 ds.ui.dispatch.area_showcase,진열장
@@ -2603,3 +2603,11 @@ ds.ui.feed.harvest_on,수확물을 사료로 사용 · 켜짐
 ds.ui.feed.surplus,남은 수확물
 ds.ui.feed.surplus_keep,집에 보관
 ds.ui.feed.surplus_ship,가게로 보내기
+ds.ui.water.batch_grade,이번 배치: {0} · {1}%
+ds.ui.water.draw,물 받기
+ds.ui.water.draw_target,물을 받을 용기나 배수구를 선택하세요.
+ds.ui.water.hint_standard,다음 배치를 고품질 물로 정수하려면: 기본 정수 필터 {0}/{1}
+ds.ui.water.hydro_help,"‘급수 탱크에 물 보충’을 누르면 정수 시설에 남은 물로 이 재배 칸을 채웁니다. 빈 병을 든 채 탱크를 선택하면 물을 받고, 물이 든 용기를 든 채 선택하면 탱크에 물을 더합니다."
+ds.ui.water.no_grade,이번 배치: 탱크에 물 없음
+ds.ui.water.refill_rack,급수 탱크에 물 보충
+ds.ui.water.tank_full,탱크가 가득 찼습니다.

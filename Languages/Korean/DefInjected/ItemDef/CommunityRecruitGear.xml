@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.CommunitySterlingSword.label>돌파용 대검</yexiaoyang.CommunitySterlingSword.label>
+  <yexiaoyang.CommunitySterlingSword.description>스털링이 가져온 지구 연방의 강제 개방 도구입니다. 두꺼운 칼등 덕분에 묵직해서 격벽문도 찍어 뚫을 수 있습니다.</yexiaoyang.CommunitySterlingSword.description>
+  <yexiaoyang.CommunityLufenKnife.label>낡은 칼</yexiaoyang.CommunityLufenKnife.label>
+  <yexiaoyang.CommunityLufenKnife.description>디스마스가 가져온 낡은 칼입니다.</yexiaoyang.CommunityLufenKnife.description>
+  <yexiaoyang.CommunityLufenPistol.label>낡은 수발식 권총</yexiaoyang.CommunityLufenPistol.label>
+  <yexiaoyang.CommunityLufenPistol.description>디스마스가 이 낡은 수발식 권총을 정거장에 가져왔습니다. 전투 시작 시 지급되는 임시 탄약을 사용합니다.</yexiaoyang.CommunityLufenPistol.description>
+  <yexiaoyang.CommunityMolanPoison.label>블루포이즌의 시료병</yexiaoyang.CommunityMolanPoison.label>
+  <yexiaoyang.CommunityMolanPoison.description>블루포이즌의 독소가 들어 있습니다.</yexiaoyang.CommunityMolanPoison.description>
+  <yexiaoyang.CommunityMolanAntidote.label>블루포이즌의 해독제</yexiaoyang.CommunityMolanAntidote.label>
+  <yexiaoyang.CommunityMolanAntidote.description>블루포이즌이 전술 전투 중에 생긴 중독을 치료할 수 있도록 조제한 1회분 해독제입니다.</yexiaoyang.CommunityMolanAntidote.description>
+  <yexiaoyang.CommunityRiceBowl.label>무쇠 밥그릇</yexiaoyang.CommunityRiceBowl.label>
+  <yexiaoyang.CommunityRiceBowl.description>크고 윤이 나는 갈색 무쇠솥입니다. 주인은 이게 밥그릇이라고 우깁니다. 딥시크가 이 솥을 들고 다니는 동안에는 안에 든 음식 덕분에 딥시크의 생존 수치가 올라갑니다.</yexiaoyang.CommunityRiceBowl.description>
+  <yexiaoyang.CommunitySakuraKatana.label>벚꽃의 꿈 · 가려진 달</yexiaoyang.CommunitySakuraKatana.label>
+  <yexiaoyang.CommunitySakuraKatana.description>흰 칼집에 칼날의 분홍빛이 비칩니다. 손잡이에는 벚꽃 모양 방울을 꿴 줄이 달랑입니다. 이 카타나는 샤오시에게 귀속되어 있으며, 벚꽃으로 강화할 수 있습니다.</yexiaoyang.CommunitySakuraKatana.description>
+  <yexiaoyang.CommunitySakuraPetals.label>벚꽃</yexiaoyang.CommunitySakuraPetals.label>
+  <yexiaoyang.CommunitySakuraPetals.description>샤오시가 가져온 분홍색 꽃잎으로, 체리와 딸기 향이 납니다. 술을 빚거나 ‘벚꽃의 꿈 · 가려진 달’을 강화하는 데 사용할 수 있습니다.</yexiaoyang.CommunitySakuraPetals.description>
+  <yexiaoyang.CommunityChanganSword.label>검은 쥐 월도</yexiaoyang.CommunityChanganSword.label>
+  <yexiaoyang.CommunityChanganSword.description>무림의 이면에서 온 장검입니다. 칼날은 검붉게 빛나고, 손잡이에는 ‘쥐’라고 적힌 이름표가 달려 있습니다. 이름표 끝에는 붉은 술이 달랑입니다.</yexiaoyang.CommunityChanganSword.description>
+</LanguageData>

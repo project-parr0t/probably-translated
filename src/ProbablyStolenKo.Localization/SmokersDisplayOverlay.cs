@@ -9,7 +9,7 @@ using UnityEngine;
 
 namespace ProbablyStolenKo
 {
-    // Source: ProbablySmokers 0.5.15, 77b62184362b35cb5f309f4fb9ae19644a15a929a27151e3745f5a31655f23ea.
+    // Source: ProbablySmokers 0.6.6, 9dab24f0fccc7be19104b603c4e2f6eb9f804d2494f60c8c6ab63cbf67b2fb27.
     // Install only with the companion Loc.T exclusion list. Raw dialogue is retained until its typed display sink.
     internal sealed partial class SmokersDisplayOverlay
     {
@@ -28,6 +28,7 @@ namespace ProbablyStolenKo
         private readonly List<TextState> _texts = new List<TextState>();
         private readonly List<BookState> _books = new List<BookState>();
         private MethodBase _setText, _addChoice;
+        private string _tobaccoPlantOriginal;
         private bool _restoring;
 
         private static bool Korean => _active != null && !_active._restoring && LocHelper.GetCurrentLocaleCode() == "ko";
@@ -65,7 +66,7 @@ namespace ProbablyStolenKo
                 harmony.Patch(ModReflect.Target(T("Popup"), "ShowChoices", new[] { typeof(string), typeof(string[]), typeof(Action[]) }), prefix: new HarmonyMethod(typeof(SmokersDisplayOverlay), nameof(PopupChoices)));
                 P(T("Clients"), "Build", new[] { T("Core.ClientDefinition"), typeof(int) }, nameof(ClientBuilt));
                 P(T("Vendors"), "Build", new[] { T("Core.VendorDefinition"), typeof(int) }, nameof(ClientBuilt));
-                P(T("Officials"), "MakeClient", new[] { typeof(string), typeof(string), typeof(string), typeof(string), typeof(string[]), typeof(int), typeof(Action) }, nameof(ClientBuilt));
+                P(T("Officials"), "MakeClient", new[] { typeof(string), typeof(string), typeof(string), typeof(string), typeof(string[]), typeof(int), typeof(Action), typeof(Action) }, nameof(ClientBuilt));
                 P(T("Officials"), "MakeCollectorClient", new[] { typeof(int), typeof(string[]), typeof(Action), typeof(Action) }, nameof(ClientBuilt));
                 // Keep canonical customer/phone names intact: the mod also uses them as lookup keys.
                 P(T("Patch_ClientDisplayName"), "Postfix", new[] { typeof(string), typeof(string).MakeByRefType() }, nameof(ClientNameCached));
@@ -89,6 +90,7 @@ namespace ProbablyStolenKo
                 P(typeof(PaperUI), nameof(PaperUI.FromData), new[] { typeof(string), typeof(PaperBookData), typeof(string) }, nameof(BookCreated));
                 P(typeof(GameItem), "get_name", Type.EmptyTypes, nameof(BookItemName));
                 P(typeof(GameItem), "get_shortDescription", Type.EmptyTypes, nameof(BookItemDescription));
+                ApplyTobaccoPlantDisplay(Korean);
                 _harmony = harmony;
                 _locale = LocHelper.GetCurrentLocaleCode();
             }
@@ -217,11 +219,24 @@ namespace ProbablyStolenKo
             if (!Korean) return;
             if (__instance.identifierName == "ps_bureau_card") __result = "담배관리국 명함";
             else if (__instance.identifierName == "ps_lucky_card") __result = "담배 추첨 카드";
+            else if (__instance.identifierName == "ps_voss_letter") __result = "보스의 자필 편지";
+            else if (__instance.identifierName == "ps_voss_note_a4") __result = "보스의 쪽지";
+            else if (__instance.identifierName == "ps_tobacco_guide") __result = "담배상이 되는 법";
+            else if (__instance.identifierName == "ps_tobacco_notes") __result = "담배 재배 노트";
         }
         private static void BookItemDescription(GameItem __instance, ref string __result)
         {
-            if (Korean && __instance.identifierName == "ps_lucky_card")
+            if (!Korean) return;
+            if (__instance.identifierName == "ps_lucky_card")
                 __result = "행운의 담배 자판기에서 추첨에 쓰거나, 휴대용 행운의 담배 자판기의 일회용 열쇠로 쓸 수 있는 카드입니다.";
+            else if (__instance.identifierName == "ps_voss_letter")
+                __result = "은은한 향이 나는 손편지예요.";
+            else if (__instance.identifierName == "ps_voss_note_a4")
+                __result = "카운터에 놓인 쪽지예요. 보스의 서명이 있어요.";
+            else if (__instance.identifierName == "ps_tobacco_guide")
+                __result = "낱개 담배부터 담배 허가증까지 다루는 입문서입니다.";
+            else if (__instance.identifierName == "ps_tobacco_notes")
+                __result = "담배 농부가 담배를 키우고 마는 요령을 적어 둔 노트입니다.";
         }
 
         internal void Refresh(string locale)
@@ -232,16 +247,27 @@ namespace ProbablyStolenKo
         }
         private void RefreshDisplays(bool ko)
         {
+            ApplyTobaccoPlantDisplay(ko);
             _dialogues.Refresh(RefreshDialogue, ko);
             _choices.Refresh(RefreshChoice, ko);
             RefreshSharedDisplay(ko);
             for (var i = _texts.Count - 1; i >= 0; i--) if (!_texts[i].Apply(ko)) _texts.RemoveAt(i);
             for (var i = _books.Count - 1; i >= 0; i--) if (!_books[i].Apply(ko)) _books.RemoveAt(i);
         }
+        private void ApplyTobaccoPlantDisplay(bool ko)
+        {
+            if (!PlantRegistry.Contains("ps_tobacco_seed")) return;
+            var plant = PlantRegistry.Get("ps_tobacco_seed");
+            if (plant == null) return;
+            if (_tobaccoPlantOriginal == null) _tobaccoPlantOriginal = plant.displayName;
+            if (plant.displayName == _tobaccoPlantOriginal || plant.displayName == "담배")
+                plant.displayName = ko ? "담배" : _tobaccoPlantOriginal;
+        }
         internal void Restore()
         {
             _restoring = true;
             RefreshDisplays(false);
+            _tobaccoPlantOriginal = null;
             _harmony?.UnpatchAll(HarmonyId);
             _harmony = null;
             _sinkCounts.Clear();

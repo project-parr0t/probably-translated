@@ -12,14 +12,14 @@
   <yexiaoyang.tactical.journal.reaction>{actor}: {target}에게 기회 공격, 피해 {damage}.</yexiaoyang.tactical.journal.reaction>
   <yexiaoyang.tactical.journal.hit>{actor}: {target} 공격 · 무기 {weapon} (명중률 {chance}%). 명중! 피해 {damage}.</yexiaoyang.tactical.journal.hit>
   <yexiaoyang.tactical.journal.miss>{actor}: {target} 공격 · 무기 {weapon} (명중률 {chance}%). 빗나감! 피해 {damage}.</yexiaoyang.tactical.journal.miss>
+  <yexiaoyang.tactical.journal.hit_result>{actor}: {target} 공격 · 무기 {weapon}. 명중! 피해 {damage}.</yexiaoyang.tactical.journal.hit_result>
+  <yexiaoyang.tactical.journal.miss_result>{actor}: {target} 공격 · 무기 {weapon}. 빗나감! 피해 {damage}.</yexiaoyang.tactical.journal.miss_result>
   <yexiaoyang.tactical.journal.cover_hit> 탄환이 {target}에 맞아 엄폐물에 피해 {damage}.</yexiaoyang.tactical.journal.cover_hit>
   <yexiaoyang.tactical.journal.d20> 20면체 주사위 결과: {roll} ({threshold} 이하일 때 명중).</yexiaoyang.tactical.journal.d20>
+  <yexiaoyang.tactical.journal.d100> D100 결과 {roll} ({threshold} 이하면 명중).</yexiaoyang.tactical.journal.d100>
   <yexiaoyang.tactical.journal.faction>세력: {name}</yexiaoyang.tactical.journal.faction>
   <yexiaoyang.tactical.journal.faction_enemy>적군</yexiaoyang.tactical.journal.faction_enemy>
   <yexiaoyang.tactical.journal.faction_neutral>중립</yexiaoyang.tactical.journal.faction_neutral>
   <yexiaoyang.tactical.journal.end_turn>{actor}: 턴 종료.</yexiaoyang.tactical.journal.end_turn>
   <yexiaoyang.tactical.battle.forecast_hit_per_shot>탄환당 명중률</yexiaoyang.tactical.battle.forecast_hit_per_shot>
-  <yexiaoyang.tactical.journal.hit_result>{actor}: {target} 공격 · 무기 {weapon}. 명중! 피해 {damage}.</yexiaoyang.tactical.journal.hit_result>
-  <yexiaoyang.tactical.journal.miss_result>{actor}: {target} 공격 · 무기 {weapon}. 빗나감! 피해 {damage}.</yexiaoyang.tactical.journal.miss_result>
-  <yexiaoyang.tactical.journal.d100> D100 결과 {roll} ({threshold} 이하면 명중).</yexiaoyang.tactical.journal.d100>
 </LanguageData>

@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.rank_appointment.ui.title>계급 임명</yexiaoyang.rank_appointment.ui.title>
+  <yexiaoyang.rank_appointment.ui.search>이름으로 검색</yexiaoyang.rank_appointment.ui.search>
+  <yexiaoyang.rank_appointment.ui.no_results>조건에 맞는 병사가 없습니다.</yexiaoyang.rank_appointment.ui.no_results>
+  <yexiaoyang.rank_appointment.ui.revoke>임명 해제</yexiaoyang.rank_appointment.ui.revoke>
   <yexiaoyang.rank_appointment.ui.failed>임명 내용을 저장하지 못했습니다.</yexiaoyang.rank_appointment.ui.failed>
   <yexiaoyang.rank_appointment.ui.major_fire>화력 +300</yexiaoyang.rank_appointment.ui.major_fire>
   <yexiaoyang.rank_appointment.ui.major_survival>생존력 +500</yexiaoyang.rank_appointment.ui.major_survival>
-  <yexiaoyang.rank_appointment.ui.no_results>조건에 맞는 병사가 없습니다.</yexiaoyang.rank_appointment.ui.no_results>
-  <yexiaoyang.rank_appointment.ui.overall_heading>전체 효과</yexiaoyang.rank_appointment.ui.overall_heading>
   <yexiaoyang.rank_appointment.ui.personal_heading>개인 효과</yexiaoyang.rank_appointment.ui.personal_heading>
-  <yexiaoyang.rank_appointment.ui.revoke>임명 해제</yexiaoyang.rank_appointment.ui.revoke>
-  <yexiaoyang.rank_appointment.ui.search>이름으로 검색</yexiaoyang.rank_appointment.ui.search>
-  <yexiaoyang.rank_appointment.ui.title>계급 임명</yexiaoyang.rank_appointment.ui.title>
+  <yexiaoyang.rank_appointment.ui.overall_heading>전체 효과</yexiaoyang.rank_appointment.ui.overall_heading>
 </LanguageData>

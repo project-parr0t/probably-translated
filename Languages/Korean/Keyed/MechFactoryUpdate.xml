@@ -1,9 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.mechshop.body.4>전술 대응형 메크</yexiaoyang.mechshop.body.4>
-  <yexiaoyang.mechshop.case.description>흰색 외피 안쪽에 절연 패드가 덧대어져 있습니다. 걸쇠를 닫으면 칼날을 안전하게 운반할 수 있습니다.</yexiaoyang.mechshop.case.description>
-  <yexiaoyang.mechshop.case.name>메크 칼날 운반함</yexiaoyang.mechshop.case.name>
   <yexiaoyang.mechshop.grade.4>전술 대응형</yexiaoyang.mechshop.grade.4>
+  <yexiaoyang.mechshop.sword.name>메크용 단분자 검</yexiaoyang.mechshop.sword.name>
+  <yexiaoyang.mechshop.sword.description>메크용으로 제작된 거대한 광검입니다. 사람은 휘두를 수 없습니다… 팔 힘이 아주 세지 않다면요. 주머니가 아주 크거나요.</yexiaoyang.mechshop.sword.description>
+  <yexiaoyang.mechshop.case.name>메크 칼날 운반함</yexiaoyang.mechshop.case.name>
+  <yexiaoyang.mechshop.case.description>흰색 외피 안쪽에 절연 패드가 덧대어져 있습니다. 걸쇠를 닫으면 칼날을 안전하게 운반할 수 있습니다.</yexiaoyang.mechshop.case.description>
+  <yexiaoyang.mechshop.sword.locker>포장한 칼날을 메크 공장 보관함으로 배송했습니다.</yexiaoyang.mechshop.sword.locker>
+  <yexiaoyang.mechshop.sword.counter>공장 보관함이 가득 차 포장한 칼날을 계산대로 배송했습니다.</yexiaoyang.mechshop.sword.counter>
+  <yexiaoyang.mechshop.sword.pending>배송 대기 중</yexiaoyang.mechshop.sword.pending>
+  <yexiaoyang.mechshop.traits>기체 특성</yexiaoyang.mechshop.traits>
+  <yexiaoyang.mechshop.trait.fire>기본 화력 +{value}</yexiaoyang.mechshop.trait.fire>
+  <yexiaoyang.mechshop.trait.servo>돌입용 서보</yexiaoyang.mechshop.trait.servo>
+  <yexiaoyang.mechshop.trait.reactor>오버클럭 코어</yexiaoyang.mechshop.trait.reactor>
+  <yexiaoyang.mechshop.trait.plating>벌집형 장갑판</yexiaoyang.mechshop.trait.plating>
+  <yexiaoyang.mechshop.trait.flywheel>에너지 플라이휠</yexiaoyang.mechshop.trait.flywheel>
+  <yexiaoyang.mechshop.trait.gyro>돌격 자이로</yexiaoyang.mechshop.trait.gyro>
+  <yexiaoyang.mechshop.trait.capacitor>펄스 축전기</yexiaoyang.mechshop.trait.capacitor>
+  <yexiaoyang.mechshop.trait.bulkhead>장갑 장착대</yexiaoyang.mechshop.trait.bulkhead>
+  <yexiaoyang.mechshop.trait.reinforced>보강 요크</yexiaoyang.mechshop.trait.reinforced>
+  <yexiaoyang.mechshop.trait.feedback>힘 피드백 버스</yexiaoyang.mechshop.trait.feedback>
+  <yexiaoyang.mechshop.trait.redundancy>이중 유압 장치</yexiaoyang.mechshop.trait.redundancy>
   <yexiaoyang.mechshop.lore.1.arm>광산에서 쓰다 퇴역한 권양기입니다. 도장은 벗겨졌지만 하중 표지판은 아직 붙어 있습니다.</yexiaoyang.mechshop.lore.1.arm>
   <yexiaoyang.mechshop.lore.1.leg>발바닥에 아직 자갈이 박혀 있습니다. 새 밀봉재 덕에 아직도 걸을 수 있습니다.</yexiaoyang.mechshop.lore.1.leg>
   <yexiaoyang.mechshop.lore.2.arm>육군용 어깨 조립체입니다. 야전 정비공은 눈을 감고도 점검구를 찾을 수 있습니다.</yexiaoyang.mechshop.lore.2.arm>
@@ -12,26 +29,10 @@
   <yexiaoyang.mechshop.lore.3.leg>하중을 받치는 실린더 한 쌍이 골반 장갑을 지탱합니다. 조종사가 발걸음을 느끼기도 전에 바닥이 먼저 울립니다.</yexiaoyang.mechshop.lore.3.leg>
   <yexiaoyang.mechshop.lore.4.arm>칼날이 운반함에서 빠져나오는 순간 붉은 장갑판 아래의 손잡이 잠금장치가 작동합니다.</yexiaoyang.mechshop.lore.4.arm>
   <yexiaoyang.mechshop.lore.4.leg>부두 경찰은 발목 장갑판 안쪽에 도장을 찍습니다. 봉쇄령이 내려지면 붉은 기체들이 승선 통로를 장악합니다.</yexiaoyang.mechshop.lore.4.leg>
-  <yexiaoyang.mechshop.part.counter>{part}: 계산대에 배송했습니다.</yexiaoyang.mechshop.part.counter>
-  <yexiaoyang.mechshop.part.locker>{part}: 메크 공장 왼쪽 부품 보관함에 넣었습니다.</yexiaoyang.mechshop.part.locker>
-  <yexiaoyang.mechshop.part.waiting>{part}: 부품 보관함이나 계산대에 자리가 날 때까지 배송을 보류합니다.</yexiaoyang.mechshop.part.waiting>
-  <yexiaoyang.mechshop.sword.counter>공장 보관함이 가득 차 포장한 칼날을 계산대로 배송했습니다.</yexiaoyang.mechshop.sword.counter>
-  <yexiaoyang.mechshop.sword.description>메크용으로 제작된 거대한 광검입니다. 사람은 휘두를 수 없습니다… 팔 힘이 아주 세지 않다면요. 주머니가 아주 크거나요.</yexiaoyang.mechshop.sword.description>
-  <yexiaoyang.mechshop.sword.locker>포장한 칼날을 메크 공장 보관함으로 배송했습니다.</yexiaoyang.mechshop.sword.locker>
-  <yexiaoyang.mechshop.sword.name>메크용 단분자 검</yexiaoyang.mechshop.sword.name>
-  <yexiaoyang.mechshop.sword.pending>배송 대기 중</yexiaoyang.mechshop.sword.pending>
-  <yexiaoyang.mechshop.sword.quote>제작 기간  {days}일&#10;자재  {cost}  /  재고 {stock}</yexiaoyang.mechshop.sword.quote>
+  <yexiaoyang.mechshop.sword.quote>제작 기간  {days}일
+자재  {cost}  /  재고 {stock}</yexiaoyang.mechshop.sword.quote>
   <yexiaoyang.mechshop.sword.waiting>칼날을 포장했지만 보관함과 계산대가 모두 가득 찼습니다. 배송을 받으려면 4×2칸을 비우세요.</yexiaoyang.mechshop.sword.waiting>
-  <yexiaoyang.mechshop.trait.bulkhead>장갑 장착대</yexiaoyang.mechshop.trait.bulkhead>
-  <yexiaoyang.mechshop.trait.capacitor>펄스 축전기</yexiaoyang.mechshop.trait.capacitor>
-  <yexiaoyang.mechshop.trait.feedback>힘 피드백 버스</yexiaoyang.mechshop.trait.feedback>
-  <yexiaoyang.mechshop.trait.fire>기본 화력 +{value}</yexiaoyang.mechshop.trait.fire>
-  <yexiaoyang.mechshop.trait.flywheel>에너지 플라이휠</yexiaoyang.mechshop.trait.flywheel>
-  <yexiaoyang.mechshop.trait.gyro>돌격 자이로</yexiaoyang.mechshop.trait.gyro>
-  <yexiaoyang.mechshop.trait.plating>벌집형 장갑판</yexiaoyang.mechshop.trait.plating>
-  <yexiaoyang.mechshop.trait.reactor>오버클럭 코어</yexiaoyang.mechshop.trait.reactor>
-  <yexiaoyang.mechshop.trait.redundancy>이중 유압 장치</yexiaoyang.mechshop.trait.redundancy>
-  <yexiaoyang.mechshop.trait.reinforced>보강 요크</yexiaoyang.mechshop.trait.reinforced>
-  <yexiaoyang.mechshop.trait.servo>돌입용 서보</yexiaoyang.mechshop.trait.servo>
-  <yexiaoyang.mechshop.traits>기체 특성</yexiaoyang.mechshop.traits>
+  <yexiaoyang.mechshop.part.locker>{part}: 메크 공장 왼쪽 부품 보관함에 넣었습니다.</yexiaoyang.mechshop.part.locker>
+  <yexiaoyang.mechshop.part.counter>{part}: 계산대에 배송했습니다.</yexiaoyang.mechshop.part.counter>
+  <yexiaoyang.mechshop.part.waiting>{part}: 부품 보관함이나 계산대에 자리가 날 때까지 배송을 보류합니다.</yexiaoyang.mechshop.part.waiting>
 </LanguageData>

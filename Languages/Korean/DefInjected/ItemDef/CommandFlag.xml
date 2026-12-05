@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.CommandFlag.label>지휘기</yexiaoyang.CommandFlag.label>
+  <yexiaoyang.CommandFlag.description>영업을 시작하기 전에 상점 진열장에 지휘기를 놓으세요. 그러면 그날은 폐점 전에 꼭 만나야 하는 주요 방문객만 찾아옵니다. 이렇게 정해진 일정은 하루 종일 적용됩니다.</yexiaoyang.CommandFlag.description>
+</LanguageData>

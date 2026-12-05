@@ -13,23 +13,39 @@
   <yexiaoyang.soldier.profession.tank.name>중장병</yexiaoyang.soldier.profession.tank.name>
   <yexiaoyang.soldier.profession.tank.skill>충격 대비</yexiaoyang.soldier.profession.tank.skill>
   <yexiaoyang.soldier.profession.tank.master_name>숙련 중장병</yexiaoyang.soldier.profession.tank.master_name>
-  <yexiaoyang.soldier.profession.tank.summary>생존력 +200%&#10;피해 감소 +20%&#10;배낭 칸 수 −50%</yexiaoyang.soldier.profession.tank.summary>
+  <yexiaoyang.soldier.profession.tank.summary>생존력 +200%
+피해 감소 +20%
+배낭 칸 수 −50%</yexiaoyang.soldier.profession.tank.summary>
   <yexiaoyang.soldier.profession.tank.description>방호와 충격 흡수에 특화된 병과입니다. 중장갑과 휴대용 방패를 갖춰 최전선에 적합합니다.</yexiaoyang.soldier.profession.tank.description>
-  <yexiaoyang.soldier.profession.tank.effects>생존력 +200%&#10;피해 감소 +20%&#10;배낭 칸 수 −50% (올림)</yexiaoyang.soldier.profession.tank.effects>
-  <yexiaoyang.soldier.profession.tank.master_effects>생존력 +50%&#10;피해 감소 +30%</yexiaoyang.soldier.profession.tank.master_effects>
+  <yexiaoyang.soldier.profession.tank.effects>생존력 +200%
+피해 감소 +20%
+배낭 칸 수 −50% (올림)</yexiaoyang.soldier.profession.tank.effects>
+  <yexiaoyang.soldier.profession.tank.master_effects>생존력 +50%
+피해 감소 +30%</yexiaoyang.soldier.profession.tank.master_effects>
   <yexiaoyang.soldier.profession.sniper.name>명사수</yexiaoyang.soldier.profession.sniper.name>
   <yexiaoyang.soldier.profession.sniper.skill>사냥꾼의 시야</yexiaoyang.soldier.profession.sniper.skill>
   <yexiaoyang.soldier.profession.sniper.master_name>숙련 명사수</yexiaoyang.soldier.profession.sniper.master_name>
-  <yexiaoyang.soldier.profession.sniper.summary>배낭 칸 수 +20%&#10;화력 +20%&#10;사거리 +2칸&#10;명중률 +20%p</yexiaoyang.soldier.profession.sniper.summary>
+  <yexiaoyang.soldier.profession.sniper.summary>배낭 칸 수 +20%
+화력 +20%
+사거리 +2칸
+명중률 +20%p</yexiaoyang.soldier.profession.sniper.summary>
   <yexiaoyang.soldier.profession.sniper.description>장거리 정밀 공격에 특화된 병과입니다. 소총으로 주요 표적을 제압합니다.</yexiaoyang.soldier.profession.sniper.description>
-  <yexiaoyang.soldier.profession.sniper.effects>배낭 칸 수 +20%&#10;화력 +20%&#10;사거리 +2칸&#10;명중률 +20%p</yexiaoyang.soldier.profession.sniper.effects>
-  <yexiaoyang.soldier.profession.sniper.master_effects>화력 +30%&#10;명중률 +30%p</yexiaoyang.soldier.profession.sniper.master_effects>
+  <yexiaoyang.soldier.profession.sniper.effects>배낭 칸 수 +20%
+화력 +20%
+사거리 +2칸
+명중률 +20%p</yexiaoyang.soldier.profession.sniper.effects>
+  <yexiaoyang.soldier.profession.sniper.master_effects>화력 +30%
+명중률 +30%p</yexiaoyang.soldier.profession.sniper.master_effects>
   <yexiaoyang.soldier.profession.melee.name>격투병</yexiaoyang.soldier.profession.melee.name>
   <yexiaoyang.soldier.profession.melee.skill>기습</yexiaoyang.soldier.profession.melee.skill>
   <yexiaoyang.soldier.profession.melee.master_name>숙련 격투병</yexiaoyang.soldier.profession.melee.master_name>
-  <yexiaoyang.soldier.profession.melee.summary>배낭 칸 수 +20%&#10;생존력 +50%&#10;체력 흡수 +50%</yexiaoyang.soldier.profession.melee.summary>
+  <yexiaoyang.soldier.profession.melee.summary>배낭 칸 수 +20%
+생존력 +50%
+체력 흡수 +50%</yexiaoyang.soldier.profession.melee.summary>
   <yexiaoyang.soldier.profession.melee.description>적에게 바짝 다가가 싸우는 데 특화된 병과입니다. 난전에서 근접 무기를 씁니다.</yexiaoyang.soldier.profession.melee.description>
-  <yexiaoyang.soldier.profession.melee.effects>배낭 칸 수 +20%&#10;생존력 +50%&#10;체력 흡수: 적에게 준 피해의 50%만큼 체력을 회복합니다.</yexiaoyang.soldier.profession.melee.effects>
+  <yexiaoyang.soldier.profession.melee.effects>배낭 칸 수 +20%
+생존력 +50%
+체력 흡수: 적에게 준 피해의 50%만큼 체력을 회복합니다.</yexiaoyang.soldier.profession.melee.effects>
   <yexiaoyang.soldier.profession.melee.master_effects>생존력 +20%
 피해 감소 +10%
 행동력(AP) +20</yexiaoyang.soldier.profession.melee.master_effects>

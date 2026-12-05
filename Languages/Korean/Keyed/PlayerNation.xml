@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.nation.title>국가 수립</yexiaoyang.nation.title>
+  <yexiaoyang.nation.intro>세력의 영토가 넓어지고 따르는 사람도 점점 늘고 있습니다. 부하들은 하나같이 정식으로 나라를 세워 달라고 합니다. 세력의 이름을 다시 정해 주세요.</yexiaoyang.nation.intro>
+  <yexiaoyang.nation.name>이름</yexiaoyang.nation.name>
+  <yexiaoyang.nation.government>국명 뒤에 붙일 말</yexiaoyang.nation.government>
+  <yexiaoyang.nation.preview>정식 국명</yexiaoyang.nation.preview>
+  <yexiaoyang.nation.confirm>국가 수립</yexiaoyang.nation.confirm>
+  <yexiaoyang.nation.invalid_name>이름을 입력해 주세요. 이름에는 꺾쇠괄호나 줄 바꿈을 사용할 수 없습니다.</yexiaoyang.nation.invalid_name>
+  <yexiaoyang.nation.default_name>플레이어</yexiaoyang.nation.default_name>
+  <yexiaoyang.nation.unfounded>플레이어 세력</yexiaoyang.nation.unfounded>
+  <yexiaoyang.nation.full_name>{name} {suffix}</yexiaoyang.nation.full_name>
+  <yexiaoyang.nation.suffix.republic>공화국</yexiaoyang.nation.suffix.republic>
+  <yexiaoyang.nation.suffix.empire>제국</yexiaoyang.nation.suffix.empire>
+  <yexiaoyang.nation.suffix.kingdom>왕국</yexiaoyang.nation.suffix.kingdom>
+  <yexiaoyang.nation.suffix.duchy>공국</yexiaoyang.nation.suffix.duchy>
+  <yexiaoyang.nation.suffix.federation>연방</yexiaoyang.nation.suffix.federation>
+  <yexiaoyang.nation.suffix.high_council>최고 평의회</yexiaoyang.nation.suffix.high_council>
+  <yexiaoyang.nation.suffix.theocracy>신정 교국</yexiaoyang.nation.suffix.theocracy>
+  <yexiaoyang.nation.suffix.none>(없음)</yexiaoyang.nation.suffix.none>
+</LanguageData>

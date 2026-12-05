@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.ShipPart.1.engine.label>단일 터빈 추진기</yexiaoyang.ShipPart.1.engine.label>
+  <yexiaoyang.ShipPart.1.engine.description>행성 간 이동에 필요한 추진력을 제공합니다.</yexiaoyang.ShipPart.1.engine.description>
+  <yexiaoyang.ShipPart.1.cargo.label>골조형 승무원 구역</yexiaoyang.ShipPart.1.cargo.label>
+  <yexiaoyang.ShipPart.1.cargo.description>격벽과 결박용 레일의 배치에 따라 승무원이 쓸 수 있는 공간의 크기가 달라집니다.</yexiaoyang.ShipPart.1.cargo.description>
+  <yexiaoyang.ShipPart.1.shield.label>축전기 방어막</yexiaoyang.ShipPart.1.shield.label>
+  <yexiaoyang.ShipPart.1.shield.description>착륙 중 환경 위험으로부터 탐사대를 보호해 생존 가능성을 높입니다.</yexiaoyang.ShipPart.1.shield.description>
+  <yexiaoyang.ShipPart.2.engine.label>이중 반전 터빈 추진기</yexiaoyang.ShipPart.2.engine.label>
+  <yexiaoyang.ShipPart.2.engine.description>행성 간 이동에 필요한 추진력을 제공합니다.</yexiaoyang.ShipPart.2.engine.description>
+  <yexiaoyang.ShipPart.2.cargo.label>장갑 격벽 화물칸</yexiaoyang.ShipPart.2.cargo.label>
+  <yexiaoyang.ShipPart.2.cargo.description>승무원이 쓸 수 있는 면적은 격벽과 화물 고정용 레일의 배치에 따라 달라집니다.</yexiaoyang.ShipPart.2.cargo.description>
+  <yexiaoyang.ShipPart.2.shield.label>삼극 편향기</yexiaoyang.ShipPart.2.shield.label>
+  <yexiaoyang.ShipPart.2.shield.description>착륙 중 환경 위험으로부터 탐사대를 보호해 생존 가능성을 높입니다.</yexiaoyang.ShipPart.2.shield.description>
+  <yexiaoyang.ShipPart.3.engine.label>환형 플라즈마 추진기</yexiaoyang.ShipPart.3.engine.label>
+  <yexiaoyang.ShipPart.3.engine.description>행성 간 이동에 필요한 추진력을 제공합니다.</yexiaoyang.ShipPart.3.engine.description>
+  <yexiaoyang.ShipPart.3.cargo.label>쌍조식 탐사용 화물칸</yexiaoyang.ShipPart.3.cargo.label>
+  <yexiaoyang.ShipPart.3.cargo.description>승무원이 쓸 수 있는 면적은 격벽과 화물 고정용 레일의 배치에 따라 달라집니다.</yexiaoyang.ShipPart.3.cargo.description>
+  <yexiaoyang.ShipPart.3.shield.label>다층 위상 방어막</yexiaoyang.ShipPart.3.shield.label>
+  <yexiaoyang.ShipPart.3.shield.description>착륙 중 환경 위험으로부터 탐사대를 보호해 생존 가능성을 높입니다.</yexiaoyang.ShipPart.3.shield.description>
+  <yexiaoyang.ShipPart.4.engine.label>추력 편향식 핵융합 추진기</yexiaoyang.ShipPart.4.engine.label>
+  <yexiaoyang.ShipPart.4.engine.description>행성 간 이동에 필요한 추진력을 제공합니다.</yexiaoyang.ShipPart.4.engine.description>
+  <yexiaoyang.ShipPart.4.cargo.label>벌집형 탐사용 화물칸</yexiaoyang.ShipPart.4.cargo.label>
+  <yexiaoyang.ShipPart.4.cargo.description>승무원이 쓸 수 있는 면적은 격벽과 화물 고정용 레일의 배치에 따라 달라집니다.</yexiaoyang.ShipPart.4.cargo.description>
+  <yexiaoyang.ShipPart.4.shield.label>격자장 코어</yexiaoyang.ShipPart.4.shield.label>
+  <yexiaoyang.ShipPart.4.shield.description>착륙 중 환경 위험으로부터 탐사대를 보호해 생존 가능성을 높입니다.</yexiaoyang.ShipPart.4.shield.description>
+</LanguageData>

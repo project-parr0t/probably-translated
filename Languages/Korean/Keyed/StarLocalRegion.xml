@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.star.map.local_build>건설</yexiaoyang.star.map.local_build>
+  <yexiaoyang.star.map.local_build_note>현지에 주둔한 인원만 배정할 수 있습니다. 메카 1대는 작업자 2명으로 계산합니다. 매일 투입한 인력에 따라 작업량이 누적되고 건물이 한 동씩 완공됩니다. 공사 도중에도 작업자를 재배정할 수 있습니다. 대기권 돔은 작업자를 1명 추가할 때마다 공사 기간이 3일씩 줄어듭니다.</yexiaoyang.star.map.local_build_note>
+  <yexiaoyang.star.map.local_build_workforce>최대 생산량을 내려면 작업자 {workers}명이 필요합니다. 인원이 부족하면 생산량이 최대치의 50%로 줄어듭니다.</yexiaoyang.star.map.local_build_workforce>
+  <yexiaoyang.star.map.local_cancel>취소</yexiaoyang.star.map.local_cancel>
+  <yexiaoyang.star.map.local_change_builders>건설 인원 변경</yexiaoyang.star.map.local_change_builders>
+  <yexiaoyang.star.map.local_counts>정박한 우주선: {ships}척　·　주둔 병사: {crew}명</yexiaoyang.star.map.local_counts>
+  <yexiaoyang.star.map.local_crew>병사 보기</yexiaoyang.star.map.local_crew>
+  <yexiaoyang.star.map.local_crew_note>병사는 우주선을 타야 복귀할 수 있습니다. 이 지역의 업무는 이곳에 주둔한 병사만 맡을 수 있습니다. 업무를 맡지 않은 병사는 자동으로 지역 방어에 참여해 경험치를 얻습니다.</yexiaoyang.star.map.local_crew_note>
+  <yexiaoyang.star.map.local_open_dossier>두 번 클릭하면 지휘소 병사의 인사 기록이 열립니다</yexiaoyang.star.map.local_open_dossier>
+  <yexiaoyang.star.map.local_depart>출발</yexiaoyang.star.map.local_depart>
+  <yexiaoyang.star.map.local_eta_days_seconds>{days}일 후 {seconds}초간 비행</yexiaoyang.star.map.local_eta_days_seconds>
+  <yexiaoyang.star.map.local_grid>지역 격자</yexiaoyang.star.map.local_grid>
+  <yexiaoyang.star.map.local_manifest>적재 화물 목록</yexiaoyang.star.map.local_manifest>
+  <yexiaoyang.star.map.local_manifest_empty>이 우주선의 화물칸에는 물자가 없습니다.</yexiaoyang.star.map.local_manifest_empty>
+  <yexiaoyang.star.map.local_manifest_warehouse_note>우주선이 정거장에 돌아오면 싣고 온 화물은 조선소 오른쪽 위에 있는 우주선 화물 창고에 보관됩니다.</yexiaoyang.star.map.local_manifest_warehouse_note>
+  <yexiaoyang.star.map.local_missing_hold>이 우주선에는 아직 화물칸이 설치되어 있지 않습니다.</yexiaoyang.star.map.local_missing_hold>
+  <yexiaoyang.star.map.local_no_projects>이곳에는 건설 프로젝트가 없습니다.</yexiaoyang.star.map.local_no_projects>
+  <yexiaoyang.star.map.local_no_ships>현재 이곳에 정박한 우주선이 없습니다.</yexiaoyang.star.map.local_no_ships>
+  <yexiaoyang.star.map.local_pick_map>지도로 이동해 다른 목적지를 선택하세요</yexiaoyang.star.map.local_pick_map>
+  <yexiaoyang.star.map.local_project_active>건설 중</yexiaoyang.star.map.local_project_active>
+  <yexiaoyang.star.map.local_project_queued>공사 예정</yexiaoyang.star.map.local_project_queued>
+  <yexiaoyang.star.map.local_project_available>건설 가능</yexiaoyang.star.map.local_project_available>
+  <yexiaoyang.star.map.local_project_built>건설 완료</yexiaoyang.star.map.local_project_built>
+  <yexiaoyang.star.map.local_project_locked>잠김</yexiaoyang.star.map.local_project_locked>
+  <yexiaoyang.star.map.local_project_unneeded>거주 가능 지역에는 건설 불필요</yexiaoyang.star.map.local_project_unneeded>
+  <yexiaoyang.star.map.local_project_built_reason>이 시설은 완공되었습니다.</yexiaoyang.star.map.local_project_built_reason>
+  <yexiaoyang.star.map.local_project_queued_reason>공사 일정이 잡혔으며 현재 착공 대기 중입니다.</yexiaoyang.star.map.local_project_queued_reason>
+  <yexiaoyang.star.map.local_project_active_reason>공사가 시작되었습니다. 진행 상황을 확인하거나 작업 인원을 조정할 수 있습니다.</yexiaoyang.star.map.local_project_active_reason>
+  <yexiaoyang.star.map.local_project_requires_ownership>이 지역을 점령해야 건설을 시작할 수 있습니다.</yexiaoyang.star.map.local_project_requires_ownership>
+  <yexiaoyang.star.map.local_project_requires_building>{building} 완공이 먼저 필요합니다.</yexiaoyang.star.map.local_project_requires_building>
+  <yexiaoyang.star.map.local_project_requires_star>이 시설은 항성 지역에만 건설할 수 있습니다.</yexiaoyang.star.map.local_project_requires_star>
+  <yexiaoyang.star.map.local_project_requires_gas>이 시설은 거대 가스 행성 지역에만 건설할 수 있습니다.</yexiaoyang.star.map.local_project_requires_gas>
+  <yexiaoyang.star.map.local_project_habitable_reason>이곳은 자연환경이 거주에 적합합니다. 점령 후에는 바로 식민지를 세우고 추가 시설을 계획할 수 있습니다.</yexiaoyang.star.map.local_project_habitable_reason>
+  <yexiaoyang.star.map.local_project_capacity>이 지역에는 이 시설을 더 지을 수 없습니다. 건설 한도에 도달했습니다.</yexiaoyang.star.map.local_project_capacity>
+  <yexiaoyang.star.map.local_project_cost_limit>이번 공사 비용이 정산 한도를 초과합니다. 건설 수량을 줄이세요.</yexiaoyang.star.map.local_project_cost_limit>
+  <yexiaoyang.star.map.local_project_quantity_invalid>이번 건설 수량을 1개에서 {max}개 사이로 조정해 주세요.</yexiaoyang.star.map.local_project_quantity_invalid>
+  <yexiaoyang.star.map.local_project_quantity>건설 수량</yexiaoyang.star.map.local_project_quantity>
+  <yexiaoyang.star.map.local_project_batch_progress>이번 공사: {built}/{total}개 완공</yexiaoyang.star.map.local_project_batch_progress>
+  <yexiaoyang.star.map.local_project_days>남은 기간 {days}일　·　유효 작업자 {workers}명　·　진행도 {progress}%</yexiaoyang.star.map.local_project_days>
+  <yexiaoyang.star.map.local_project_paused>공사 일시 중지</yexiaoyang.star.map.local_project_paused>
+  <yexiaoyang.star.map.local_project_revised>작업 인원 변경 시 예상 기간 {days}일</yexiaoyang.star.map.local_project_revised>
+  <yexiaoyang.star.map.local_project_start_quote>예상 기간 {days}일　·　크레딧 {credits}　·　식량 {food}　·　자재 {materials}</yexiaoyang.star.map.local_project_start_quote>
+  <yexiaoyang.star.map.local_remaining_ap>추가로 필요한 AP: {ap}</yexiaoyang.star.map.local_remaining_ap>
+  <yexiaoyang.star.map.local_ship_attributes>우주선 능력치 보기</yexiaoyang.star.map.local_ship_attributes>
+  <yexiaoyang.star.map.local_ship_hold>화물칸 보기</yexiaoyang.star.map.local_ship_hold>
+  <yexiaoyang.star.map.local_ships>우주선 보기</yexiaoyang.star.map.local_ships>
+  <yexiaoyang.star.map.local_start_build>건설 시작</yexiaoyang.star.map.local_start_build>
+  <yexiaoyang.star.map.local_target_prompt>목적지를 선택하세요</yexiaoyang.star.map.local_target_prompt>
+  <yexiaoyang.star.map.local_to_station>정거장으로 돌아가기</yexiaoyang.star.map.local_to_station>
+  <yexiaoyang.star.map.local_transfer_route>출발지: {origin}
+목적지: {destination}</yexiaoyang.star.map.local_transfer_route>
+  <yexiaoyang.star.map.local_transfer_summary>예상 항해 시간 {eta}　·　탑승 인원 {crew}명
+경로에 필요한 AP: {required}　·　오늘 사용 가능한 AP: {available}</yexiaoyang.star.map.local_transfer_summary>
+  <yexiaoyang.star.map.local_transfer_title>출발 확인</yexiaoyang.star.map.local_transfer_title>
+  <yexiaoyang.star.map.local_worker_aboard>탑승 중　·　{ship}</yexiaoyang.star.map.local_worker_aboard>
+  <yexiaoyang.star.map.local_worker_building>건설 중　{job}</yexiaoyang.star.map.local_worker_building>
+  <yexiaoyang.star.map.local_worker_garrison>주둔 중</yexiaoyang.star.map.local_worker_garrison>
+  <yexiaoyang.star.map.local_workers_count>현지 건설 인력 선택　·　{count}명 선택됨</yexiaoyang.star.map.local_workers_count>
+  <yexiaoyang.star.map.local_workers_empty>배정할 수 있는 현지 건설 인력이 없습니다.</yexiaoyang.star.map.local_workers_empty>
+  <yexiaoyang.star.map.local_fly_to_planet>행성으로 비행</yexiaoyang.star.map.local_fly_to_planet>
+  <yexiaoyang.star.map.local_flight_description>정거장에 있는 우주선을 선택한 뒤 아래 편성표에서 해당 지역으로 수송할 인원을 탑승시키세요.</yexiaoyang.star.map.local_flight_description>
+  <yexiaoyang.star.map.local_flight_note>수송선은 목적지에 도착하면 그곳에 정박합니다. 병사를 하선시킨 뒤 탐사, 채광, 점령 또는 약탈에 배정할 수 있습니다.</yexiaoyang.star.map.local_flight_note>
+  <yexiaoyang.star.map.local_flight_eta>이동 시간: {eta}　·　탑승 인원: {crew}명　·　경로 비용: {cost} AP　·　오늘 사용 가능: {available} AP</yexiaoyang.star.map.local_flight_eta>
+  <yexiaoyang.star.map.local_landing_requirements>착륙 난이도 {difficulty}　·　생존 능력 {current} / {required}　·　{tier}등급 이상 우주선</yexiaoyang.star.map.local_landing_requirements>
+  <yexiaoyang.star.map.local_survey>탐험</yexiaoyang.star.map.local_survey>
+  <yexiaoyang.star.map.local_occupy>점령</yexiaoyang.star.map.local_occupy>
+  <yexiaoyang.star.map.local_raid>약탈</yexiaoyang.star.map.local_raid>
+  <yexiaoyang.star.map.local_capture_hostile>하선한 현지 병사들에게 적 거점 공격을 명령합니다. 승리하면 해당 지역을 점령합니다.</yexiaoyang.star.map.local_capture_hostile>
+  <yexiaoyang.star.map.local_capture_vacant>하선한 현지 인원을 배정해 해당 지역의 지배권을 확보합니다.</yexiaoyang.star.map.local_capture_vacant>
+  <yexiaoyang.star.map.local_raid_desc>하선한 현지 병력을 보내 적 전초기지를 습격하고 비축 물자를 빼앗습니다.</yexiaoyang.star.map.local_raid_desc>
+  <yexiaoyang.star.map.local_no_work_crew>현재 이곳에 주둔한 인원이 없습니다. 먼저 우주선에 인원을 태워 행성으로 보내세요.</yexiaoyang.star.map.local_no_work_crew>
+  <yexiaoyang.star.map.local_work_all_aboard>현지 병력이 모두 아직 정박 중인 우주선의 화물칸에 있습니다. 먼저 「우주선 보기」에서 병력을 현지 타일로 끌어다 놓으세요.</yexiaoyang.star.map.local_work_all_aboard>
+  <yexiaoyang.star.map.local_work_unload>탑승 인원을 현지 작전에 배정하려면 먼저 화물칸에서 현지 칸으로 이동시키세요.</yexiaoyang.star.map.local_work_unload>
+  <yexiaoyang.star.map.local_work_days>{days}일</yexiaoyang.star.map.local_work_days>
+  <yexiaoyang.star.map.local_work_immediate>즉시</yexiaoyang.star.map.local_work_immediate>
+  <yexiaoyang.star.map.local_work_open_combat>즉시 전투 가능 · 교전 대기</yexiaoyang.star.map.local_work_open_combat>
+  <yexiaoyang.star.map.local_work_preview>예상 소요 시간 {duration}　·　난이도 {difficulty}　·　인원 {workers}명, 최소 {required}명 필요　·　성공률 {success}　·　보상 {reward}%</yexiaoyang.star.map.local_work_preview>
+  <yexiaoyang.star.map.local_wreck_recovery_preview>예상 소요 시간 {duration}　·　난이도 {difficulty}　·　인원 {workers}명, 최소 {required}명 필요　·　성공률 {success}</yexiaoyang.star.map.local_wreck_recovery_preview>
+  <yexiaoyang.star.map.local_work_battle_ready>현지 병력이 배치를 마치고 전투에 들어갈 준비를 마쳤습니다.</yexiaoyang.star.map.local_work_battle_ready>
+  <yexiaoyang.star.map.local_work_in_progress>작업이 진행 중입니다. 완료까지 약 {days}일 남았습니다.</yexiaoyang.star.map.local_work_in_progress>
+  <yexiaoyang.star.map.local_work_start>작전 시작</yexiaoyang.star.map.local_work_start>
+  <yexiaoyang.star.map.local_work_boarded_short>탑승 완료, 하선 대기 중</yexiaoyang.star.map.local_work_boarded_short>
+  <yexiaoyang.star.map.local_work_mech_unready>메크 정비 필요</yexiaoyang.star.map.local_work_mech_unready>
+  <yexiaoyang.star.map.local_work_card_stats>화력 {fire}　·　생존력 {survival}</yexiaoyang.star.map.local_work_card_stats>
+  <yexiaoyang.star.map.local_worker_doing>임무 수행 중　{job}</yexiaoyang.star.map.local_worker_doing>
+  <yexiaoyang.star.map.local_worker_battle>전투 대기　{job}</yexiaoyang.star.map.local_worker_battle>
+  <yexiaoyang.star.map.local_explore_description>하선한 현지 인원을 보내 해당 지역에서 아직 발견되지 않은 광물 매장지와 기타 관심 지점을 찾습니다.</yexiaoyang.star.map.local_explore_description>
+  <yexiaoyang.star.map.local_explore_quota>오늘 발견: {today}/{limit}곳　·　현재 팀 발견 한도: {possible}곳　·　조사 대기: {known}곳</yexiaoyang.star.map.local_explore_quota>
+  <yexiaoyang.star.map.local_site_thresholds>화력 {fire} / 권장 {needFire}　·　생존력 {survival} / 권장 {needSurvival}</yexiaoyang.star.map.local_site_thresholds>
+  <yexiaoyang.star.map.local_collection_crew_note>채광량은 작업자 10명까지 인원에 비례해 늘어납니다. 10명을 넘어도 작업자를 추가하면 성공 확률을 높일 수 있습니다.</yexiaoyang.star.map.local_collection_crew_note>
+  <yexiaoyang.star.map.local_site_transport_note>회수한 물품은 현지 타일에 남습니다. 「우주선 보기」를 열어 우주선에 싣고 정거장으로 돌아가세요.</yexiaoyang.star.map.local_site_transport_note>
+  <yexiaoyang.star.map.local_wreck_recovery_name>연락이 끊긴 함선</yexiaoyang.star.map.local_wreck_recovery_name>
+  <yexiaoyang.star.map.local_wreck_recovery_description>연락이 끊긴 함선을 수색합니다. 함선을 찾으면 현지 정박지에서 인수합니다. 단독 회수에 성공하면 부품이 2~3개 빠진 I등급 선체를 얻습니다.</yexiaoyang.star.map.local_wreck_recovery_description>
+  <yexiaoyang.star.map.local_wreck_recovery_select>먼저 인원을 선택하세요. 회수에 성공했을 때의 선체 등급별 확률과 부품이 모두 갖춰져 있을 확률을 확인할 수 있습니다.</yexiaoyang.star.map.local_wreck_recovery_select>
+  <yexiaoyang.star.map.local_wreck_recovery_odds>회수 성공 시(최대 {maxCrew}명 반영)　·　선체 I등급 {tier1}% / II등급 {tier2}% / III등급 {tier3}% / IV등급 {tier4}%　·　부품 완비 {complete}%</yexiaoyang.star.map.local_wreck_recovery_odds>
+  <yexiaoyang.star.map.local_recovered_ship_note>회수한 우주선이 이곳에 정박합니다. 출발하기 전에 「우주선 보기」에서 빠진 부품을 장착하세요.</yexiaoyang.star.map.local_recovered_ship_note>
+  <yexiaoyang.star.map.local_freight_tag>출발 전 물자 선적 필수</yexiaoyang.star.map.local_freight_tag>
+  <yexiaoyang.star.map.local_work_effective_crew>유효 인력 {units}</yexiaoyang.star.map.local_work_effective_crew>
+  <yexiaoyang.star.map.local_work_combat_result>실전에서 결정</yexiaoyang.star.map.local_work_combat_result>
+</LanguageData>

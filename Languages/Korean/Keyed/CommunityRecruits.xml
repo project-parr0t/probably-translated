@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.hidden.command_one>선택한 숨겨진 인물을 지휘소 모집 명단에 즉시 추가합니다.</yexiaoyang.hidden.command_one>
+  <yexiaoyang.hidden.command_all>조건을 충족한 숨겨진 인물을 모두 지휘소 모집 명단에 추가합니다.</yexiaoyang.hidden.command_all>
+  <yexiaoyang.hidden.yexiaoyang.name>예샤오양</yexiaoyang.hidden.yexiaoyang.name>
+  <yexiaoyang.hidden.command_level_required>{name} 모집 명단 등록 조건: 지휘소 레벨 {level} 이상</yexiaoyang.hidden.command_level_required>
+  <yexiaoyang.hidden.community_result>후보 {added}명을 추가했습니다. {already}명은 이미 명단에 있거나 이전에 모집된 인물입니다. {locked}명을 등록하려면 지휘소 레벨을 더 높여야 합니다. {art}명은 초상화가 없습니다.</yexiaoyang.hidden.community_result>
+  <yexiaoyang.hidden.portrait_required>{name}의 초상화가 아직 설치되지 않았습니다.</yexiaoyang.hidden.portrait_required>
+  <yexiaoyang.hidden.hengyan.name>아르타니스</yexiaoyang.hidden.hengyan.name>
+  <yexiaoyang.hidden.hengyan.role>방패 수호자</yexiaoyang.hidden.hengyan.role>
+  <yexiaoyang.hidden.hengyan.bio>댈람 프로토스의 신관입니다. 기함에서 절대 내리지 않기로 유명하며, 병력을 집결시키는 걸 좋아합니다.
+——캐릭터 제공: 예샤오위</yexiaoyang.hidden.hengyan.bio>
+  <yexiaoyang.hidden.zhiling.name>비카라</yexiaoyang.hidden.zhiling.name>
+  <yexiaoyang.hidden.zhiling.role>주둔지 조정관</yexiaoyang.hidden.zhiling.role>
+  <yexiaoyang.hidden.zhiling.bio>비카라는 주둔 임무나 구호 활동을 할 때 주민들이 자리를 잡도록 돕습니다. 위험이 닥치면 정면 대결은 되도록 피합니다.</yexiaoyang.hidden.zhiling.bio>
+  <yexiaoyang.hidden.rongrong.name>투투성 룽룽</yexiaoyang.hidden.rongrong.name>
+  <yexiaoyang.hidden.rongrong.role>도롱뇽 여행자</yexiaoyang.hidden.rongrong.role>
+  <yexiaoyang.hidden.rongrong.bio>최근 투투성에서 왔다는 외계 생명체 무리가 정거장에 나타났습니다. 온몸이 점액으로 뒤덮인 룽룽은 하루 중 많은 시간을 식수와 정수 용품을 찾아다니며 보냅니다.</yexiaoyang.hidden.rongrong.bio>
+  <yexiaoyang.hidden.bigfish.name>뚱보물고기</yexiaoyang.hidden.bigfish.name>
+  <yexiaoyang.hidden.bigfish.role>밥 먹기 전문가</yexiaoyang.hidden.bigfish.role>
+  <yexiaoyang.hidden.bigfish.bio>뚱보물고기는 상층 구역 엔지니어의 집에서 일할 때 늘 배가 고팠다고 합니다. 여기서는 밥을 준다는 말을 듣자마자 지원하러 왔습니다. 먹성이 대단하고, 자기 말로는 고급 AI 모듈도 만들 줄 안다고 합니다.</yexiaoyang.hidden.bigfish.bio>
+  <yexiaoyang.hidden.xiaoxi.name>샤오시</yexiaoyang.hidden.xiaoxi.name>
+  <yexiaoyang.hidden.xiaoxi.role>벚꽃 칼날의 검사</yexiaoyang.hidden.xiaoxi.role>
+  <yexiaoyang.hidden.xiaoxi.bio>벚꽃과 딸기 향이 나는 여우입니다. ‘엄마’를 찾아 일본도를 들고 이 기묘한 정거장까지 왔습니다.</yexiaoyang.hidden.xiaoxi.bio>
+  <yexiaoyang.hidden.changan.name>쥐 장안</yexiaoyang.hidden.changan.name>
+  <yexiaoyang.hidden.changan.role>월도 사냥꾼</yexiaoyang.hidden.changan.role>
+  <yexiaoyang.hidden.changan.bio>내무림 출신의 쥐입니다. 곰도 닮고 토끼도 닮았는데, 어딘가 개를 닮은 구석도 있습니다. 아버지가 물려준 현서단월을 늘 지니고 다닙니다. 「강호에선 어디서 왔는지 묻지 않소. 이 장안은 다만 천하가 평안하기를 바랄 뿐이오.」</yexiaoyang.hidden.changan.bio>
+  <yexiaoyang.hidden.sterling.name>스털링 퀸</yexiaoyang.hidden.sterling.name>
+  <yexiaoyang.hidden.sterling.role>지구 연방 부사관</yexiaoyang.hidden.sterling.role>
+  <yexiaoyang.hidden.sterling.bio>스털링은 이 정거장에 주둔한 지구 연방 함대의 부사관입니다. 평소에는 돌파조를 이끌고 선봉에서 장애물을 제거합니다. 부수입을 벌 일거리를 찾으러 지휘소에 오면서 자신의 돌파용 대검도 챙겨 왔습니다.</yexiaoyang.hidden.sterling.bio>
+  <yexiaoyang.hidden.lufen.name>디스마스</yexiaoyang.hidden.lufen.name>
+  <yexiaoyang.hidden.lufen.role>근접 전투원</yexiaoyang.hidden.lufen.role>
+  <yexiaoyang.hidden.lufen.bio>디스마스는 근접전을 선호하며, 상황에 따라 권총과 칼을 능숙하게 바꿔 씁니다.</yexiaoyang.hidden.lufen.bio>
+  <yexiaoyang.hidden.molan.name>블루포이즌</yexiaoyang.hidden.molan.name>
+  <yexiaoyang.hidden.molan.role>약제사</yexiaoyang.hidden.molan.role>
+  <yexiaoyang.hidden.molan.bio>블루포이즌은 약제를 직접 조제하는 데 능숙합니다. 임무에서는 약제의 독성과 자신의 약물 내성을 모두 활용합니다.</yexiaoyang.hidden.molan.bio>
+  <yexiaoyang.hidden.yaoxing.name>야오싱싱</yexiaoyang.hidden.yaoxing.name>
+  <yexiaoyang.hidden.yaoxing.role>페르세우스자리 마법소녀</yexiaoyang.hidden.yaoxing.role>
+  <yexiaoyang.hidden.yaoxing.bio>페르세우스자리에서 온 마법소녀입니다. 전쟁이 끝난 뒤 뜻밖에 이 정거장에 오게 되었습니다. 말이 통하지 않아 마법을 쓰기 어려워진 탓에 지금은 용병으로 독자적으로 의뢰를 받아 일하며 별빛과 행운으로 동료들을 돕습니다.</yexiaoyang.hidden.yaoxing.bio>
+  <yexiaoyang.hidden.luying.name>리예푸</yexiaoyang.hidden.luying.name>
+  <yexiaoyang.hidden.luying.role>위상 전투원</yexiaoyang.hidden.luying.role>
+  <yexiaoyang.hidden.luying.bio>리예푸는 위상 이동으로 거리를 좁히고 적을 제자리에서 유인해 낸 뒤, 빈틈을 노려 공격합니다.</yexiaoyang.hidden.luying.bio>
+</LanguageData>

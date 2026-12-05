@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.ship_factory.title>우주선 제작소</yexiaoyang.ship_factory.title>
+  <yexiaoyang.ship_factory.assembly>우주선 조립</yexiaoyang.ship_factory.assembly>
+  <yexiaoyang.ship_factory.hull>선체 제작</yexiaoyang.ship_factory.hull>
+  <yexiaoyang.ship_factory.components>부품 제작</yexiaoyang.ship_factory.components>
+  <yexiaoyang.ship_factory.upgrade>공장 업그레이드</yexiaoyang.ship_factory.upgrade>
+  <yexiaoyang.ship_factory.tools>업그레이드용 공구함</yexiaoyang.ship_factory.tools>
+  <yexiaoyang.ship_factory.exit>상점으로 돌아가기</yexiaoyang.ship_factory.exit>
+  <yexiaoyang.ship_factory.freight_warehouse>우주선 화물 창고</yexiaoyang.ship_factory.freight_warehouse>
+  <yexiaoyang.ship_factory.freight_note>귀환한 우주선에서 내린 화물은 여기에 보관됩니다. 스크롤해 화물을 살펴보거나 원하는 물품을 배낭으로 끌어다 놓으세요.</yexiaoyang.ship_factory.freight_note>
+  <yexiaoyang.ship_factory.freight_waiting>하역할 화물이 {count}개 더 남아 있습니다. 창고에 자리를 비우면 하역이 재개됩니다.</yexiaoyang.ship_factory.freight_waiting>
+  <yexiaoyang.ship_factory.freight_unavailable>지금은 화물 창고를 열 수 없습니다.</yexiaoyang.ship_factory.freight_unavailable>
+  <yexiaoyang.ship_factory.hull.1>표준 수송선</yexiaoyang.ship_factory.hull.1>
+  <yexiaoyang.ship_factory.hull.2>중량물 수송선</yexiaoyang.ship_factory.hull.2>
+  <yexiaoyang.ship_factory.hull.3>심우주 장거리 항행선</yexiaoyang.ship_factory.hull.3>
+  <yexiaoyang.ship_factory.hull.4>항성 작업선</yexiaoyang.ship_factory.hull.4>
+  <yexiaoyang.ship_factory.slot.engine>엔진</yexiaoyang.ship_factory.slot.engine>
+  <yexiaoyang.ship_factory.slot.cargo>화물칸</yexiaoyang.ship_factory.slot.cargo>
+  <yexiaoyang.ship_factory.slot.shield>방어 역장</yexiaoyang.ship_factory.slot.shield>
+  <yexiaoyang.ship_factory.slot.fuel>플라즈마 연료 전지</yexiaoyang.ship_factory.slot.fuel>
+  <yexiaoyang.ship_factory.stat.engine>우주선 AP +{value}</yexiaoyang.ship_factory.stat.engine>
+  <yexiaoyang.ship_factory.stat.cargo>화물칸 {width}×{height} · {value}칸 사용 가능</yexiaoyang.ship_factory.stat.cargo>
+  <yexiaoyang.ship_factory.stat.shield>행성 착륙 생존력 ×{value}</yexiaoyang.ship_factory.stat.shield>
+  <yexiaoyang.ship_factory.stat.fuel>연료 전지 {tier}단계 · 우주선 AP +{value}</yexiaoyang.ship_factory.stat.fuel>
+  <yexiaoyang.ship_factory.unavailable>현재 이 작업을 수행할 수 없습니다.</yexiaoyang.ship_factory.unavailable>
+  <yexiaoyang.ship_factory.jobs_full>모든 생산 슬롯을 사용 중입니다.</yexiaoyang.ship_factory.jobs_full>
+  <yexiaoyang.ship_factory.insufficient>크레딧 또는 재료 포인트가 부족합니다.</yexiaoyang.ship_factory.insufficient>
+  <yexiaoyang.ship_factory.order_started>주문을 생산 대기열에 추가했습니다.</yexiaoyang.ship_factory.order_started>
+  <yexiaoyang.ship_factory.upgraded>공장 업그레이드 공사를 시작했습니다.</yexiaoyang.ship_factory.upgraded>
+  <yexiaoyang.ship_factory.bag_full>배낭에 공간이 부족합니다.</yexiaoyang.ship_factory.bag_full>
+  <yexiaoyang.ship_factory.claimed>부품을 배낭에 넣었습니다.</yexiaoyang.ship_factory.claimed>
+  <yexiaoyang.ship_factory.mount_hint>배낭에서 부품을 끌어다 놓으면 장착됩니다. 장착한 부품을 배낭으로 다시 끌어다 놓으면 분리됩니다.</yexiaoyang.ship_factory.mount_hint>
+  <yexiaoyang.ship_factory.ready>장비 장착 완료 · 출항 가능</yexiaoyang.ship_factory.ready>
+  <yexiaoyang.ship_factory.incomplete>우주선 부품 부족 · 조립 필요</yexiaoyang.ship_factory.incomplete>
+  <yexiaoyang.ship_factory.installed>부품을 장착했습니다.</yexiaoyang.ship_factory.installed>
+  <yexiaoyang.ship_factory.removed>부품을 분리해 여행용 보관 구역에 다시 넣었습니다.</yexiaoyang.ship_factory.removed>
+  <yexiaoyang.ship_factory.early_part>우주선 부품입니다. 지금도 판매할 수 있지만, 장착하려면 중층 구역 이야기를 더 진행해야 합니다.</yexiaoyang.ship_factory.early_part>
+  <yexiaoyang.ship_factory.capacity>생산 베이 {used}/{bays} · 작업 속도 {speed}%</yexiaoyang.ship_factory.capacity>
+  <yexiaoyang.ship_factory.ship_stats>우주선 AP {remaining}/{max} · 착륙 생존력 ×{shield}</yexiaoyang.ship_factory.ship_stats>
+  <yexiaoyang.ship_factory.empty_slot>비어 있음</yexiaoyang.ship_factory.empty_slot>
+  <yexiaoyang.ship_factory.remove>분리</yexiaoyang.ship_factory.remove>
+  <yexiaoyang.ship_factory.away>우주선이 정거장을 떠났습니다. 귀환하면 여기서 장착 부품을 교체할 수 있습니다.</yexiaoyang.ship_factory.away>
+  <yexiaoyang.ship_factory.choose_component>소지 중인 {slot} 선택</yexiaoyang.ship_factory.choose_component>
+  <yexiaoyang.ship_factory.bring_fuel>플라즈마 연료 셀을 장착하면 우주선의 일일 AP가 증가합니다. AP 증가량은 케이스 상태, 플라즈마 순도, 제조사에 따라 달라집니다.</yexiaoyang.ship_factory.bring_fuel>
+  <yexiaoyang.ship_factory.bring_component>맞는 부품을 가져오거나 오른쪽에서 제작이 끝난 주문품을 수령하세요.</yexiaoyang.ship_factory.bring_component>
+  <yexiaoyang.ship_factory.tier>{tier}단계</yexiaoyang.ship_factory.tier>
+  <yexiaoyang.ship_factory.hull_help>선체에 따라 외형과 수행할 수 있는 임무 등급이 달라집니다. 출항하려면 엔진, 화물칸, 보호막, 연료 탱크를 모두 장착해야 합니다.</yexiaoyang.ship_factory.hull_help>
+  <yexiaoyang.ship_factory.cost>{credits} 크레딧 · {materials} 재료 포인트 · {days}일</yexiaoyang.ship_factory.cost>
+  <yexiaoyang.ship_factory.manufacture>생산 대기열에 추가</yexiaoyang.ship_factory.manufacture>
+  <yexiaoyang.ship_factory.factory_level>제작소 {level}레벨</yexiaoyang.ship_factory.factory_level>
+  <yexiaoyang.ship_factory.upgrade_help>장비를 업그레이드하면 더 많은 주문을 동시에 처리할 수 있고 작업대별 일일 생산량도 늘어납니다.</yexiaoyang.ship_factory.upgrade_help>
+  <yexiaoyang.ship_factory.max_level>제조 공장이 최고 레벨에 도달했습니다.</yexiaoyang.ship_factory.max_level>
+  <yexiaoyang.ship_factory.upgrade_effect>업그레이드 후: 작업대 {bays}개 동시 가동 · 작업 효율 {speed}%</yexiaoyang.ship_factory.upgrade_effect>
+  <yexiaoyang.ship_factory.upgrade_cost>{credits} 크레딧 · {materials} 재료 포인트 · 공사 기간 {days}일</yexiaoyang.ship_factory.upgrade_cost>
+  <yexiaoyang.ship_factory.upgrade_remaining>업그레이드 공사 중 · 남은 기간 {days}일</yexiaoyang.ship_factory.upgrade_remaining>
+  <yexiaoyang.ship_factory.orders>생산 및 인도</yexiaoyang.ship_factory.orders>
+  <yexiaoyang.ship_factory.no_orders>생산 주문이 없습니다.</yexiaoyang.ship_factory.no_orders>
+  <yexiaoyang.ship_factory.job>{part} · {days}일 남음</yexiaoyang.ship_factory.job>
+  <yexiaoyang.ship_factory.claim>{part} 수령</yexiaoyang.ship_factory.claim>
+  <yexiaoyang.ship_factory.resume_to_save>저장하기 전에 상점으로 돌아가 일시 중지된 계산대 거래를 재개하세요.</yexiaoyang.ship_factory.resume_to_save>
+  <yexiaoyang.ship_factory.recipe_shield>보호막</yexiaoyang.ship_factory.recipe_shield>
+  <yexiaoyang.ship_factory.recipe_component>{kind} {tier}: {name}</yexiaoyang.ship_factory.recipe_component>
+  <yexiaoyang.ship_factory.tooltip.mech>메크용:</yexiaoyang.ship_factory.tooltip.mech>
+  <yexiaoyang.ship_factory.tooltip.ship>우주선:</yexiaoyang.ship_factory.tooltip.ship>
+  <yexiaoyang.ship_factory.tooltip.fuel>우주선 연료</yexiaoyang.ship_factory.tooltip.fuel>
+  <yexiaoyang.ship_factory.tooltip.fuel_locked>행성 간 항해에 필요한 우주선 연료예요. 지금은 쓸 수 없으니 우주선을 갖게 될 때까지 보관해 두세요.</yexiaoyang.ship_factory.tooltip.fuel_locked>
+  <yexiaoyang.ship_factory.tooltip.fuel_unlocked>우주선 제작소에서 우주선 내부에 장착하세요.</yexiaoyang.ship_factory.tooltip.fuel_unlocked>
+  <yexiaoyang.ship_factory.tooltip.shield_note>행성 착륙 생존력은 우주선의 행성 착륙 판정에만 적용되며, 전투에는 영향을 주지 않습니다.</yexiaoyang.ship_factory.tooltip.shield_note>
+  <yexiaoyang.ship_factory.route_ap>항로 이용 시 {cost} AP 소모</yexiaoyang.ship_factory.route_ap>
+</LanguageData>

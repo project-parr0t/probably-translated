@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.MechPart.pirate.2.left_arm.label>해적 개조 메크 왼팔 II</yexiaoyang.MechPart.pirate.2.left_arm.label>
+  <yexiaoyang.MechPart.pirate.2.left_arm.description>해적 메크에서 회수한 부품입니다. 조선소에서 거칠게 용접한 흔적이 겉면을 뒤덮고 있지만, 안쪽의 관절식 프레임은 온전합니다.</yexiaoyang.MechPart.pirate.2.left_arm.description>
+  <yexiaoyang.MechPart.pirate.2.right_arm.label>해적 개조 메크 오른팔 II</yexiaoyang.MechPart.pirate.2.right_arm.label>
+  <yexiaoyang.MechPart.pirate.2.right_arm.description>해적 메크에서 회수한 부품입니다. 조선소에서 거칠게 용접한 흔적이 겉면을 뒤덮고 있지만, 안쪽의 관절식 프레임은 온전합니다.</yexiaoyang.MechPart.pirate.2.right_arm.description>
+  <yexiaoyang.MechPart.pirate.2.left_leg.label>해적 개조 메크 왼쪽 다리 II</yexiaoyang.MechPart.pirate.2.left_leg.label>
+  <yexiaoyang.MechPart.pirate.2.left_leg.description>해적 메크에서 회수한 부품입니다. 조선소에서 거칠게 용접한 흔적이 겉면을 뒤덮고 있지만, 안쪽의 관절식 프레임은 온전합니다.</yexiaoyang.MechPart.pirate.2.left_leg.description>
+  <yexiaoyang.MechPart.pirate.2.right_leg.label>해적 개조 메크 오른쪽 다리 II</yexiaoyang.MechPart.pirate.2.right_leg.label>
+  <yexiaoyang.MechPart.pirate.2.right_leg.description>해적 메크에서 회수한 부품입니다. 조선소에서 거칠게 용접한 흔적이 겉면을 뒤덮고 있지만, 안쪽의 관절식 프레임은 온전합니다.</yexiaoyang.MechPart.pirate.2.right_leg.description>
+  <yexiaoyang.MechPart.pirate.3.left_arm.label>해적 개조 메크 왼팔 III</yexiaoyang.MechPart.pirate.3.left_arm.label>
+  <yexiaoyang.MechPart.pirate.3.left_arm.description>해적 메크에서 회수한 부품입니다. 조선소에서 거칠게 용접한 흔적이 겉면을 뒤덮고 있지만, 안쪽의 관절식 프레임은 온전합니다.</yexiaoyang.MechPart.pirate.3.left_arm.description>
+  <yexiaoyang.MechPart.pirate.3.right_arm.label>해적 개조 메크 오른팔 III</yexiaoyang.MechPart.pirate.3.right_arm.label>
+  <yexiaoyang.MechPart.pirate.3.right_arm.description>해적 메크에서 회수한 부품입니다. 조선소에서 거칠게 용접한 흔적이 겉면을 뒤덮고 있지만, 안쪽의 관절식 프레임은 온전합니다.</yexiaoyang.MechPart.pirate.3.right_arm.description>
+  <yexiaoyang.MechPart.pirate.3.left_leg.label>해적 개조 메크 왼쪽 다리 III</yexiaoyang.MechPart.pirate.3.left_leg.label>
+  <yexiaoyang.MechPart.pirate.3.left_leg.description>해적 메크에서 회수한 부품입니다. 조선소에서 거칠게 용접한 흔적이 겉면을 뒤덮고 있지만, 안쪽의 관절식 프레임은 온전합니다.</yexiaoyang.MechPart.pirate.3.left_leg.description>
+  <yexiaoyang.MechPart.pirate.3.right_leg.label>해적 개조 메크 오른쪽 다리 III</yexiaoyang.MechPart.pirate.3.right_leg.label>
+  <yexiaoyang.MechPart.pirate.3.right_leg.description>해적 메크에서 회수한 부품입니다. 조선소에서 거칠게 용접한 흔적이 겉면을 뒤덮고 있지만, 안쪽의 관절식 프레임은 온전합니다.</yexiaoyang.MechPart.pirate.3.right_leg.description>
+  <yexiaoyang.MechPart.rebel.2.left_arm.label>반란군 정비 메크 왼팔 II</yexiaoyang.MechPart.rebel.2.left_arm.label>
+  <yexiaoyang.MechPart.rebel.2.left_arm.description>반란군 메크에서 회수한 부품입니다. 제조 번호는 갈아낸 흔적만 남았지만 표준 장착부에는 여전히 들어맞습니다.</yexiaoyang.MechPart.rebel.2.left_arm.description>
+  <yexiaoyang.MechPart.rebel.2.right_arm.label>반란군 정비 메크 오른팔 II</yexiaoyang.MechPart.rebel.2.right_arm.label>
+  <yexiaoyang.MechPart.rebel.2.right_arm.description>반란군 메크에서 회수한 부품입니다. 제조 번호는 갈아서 지웠지만 표준 장착부에는 여전히 맞습니다.</yexiaoyang.MechPart.rebel.2.right_arm.description>
+  <yexiaoyang.MechPart.rebel.2.left_leg.label>반란군 정비 메크 왼쪽 다리 II</yexiaoyang.MechPart.rebel.2.left_leg.label>
+  <yexiaoyang.MechPart.rebel.2.left_leg.description>반란군 메크에서 회수한 부품입니다. 제조 번호는 갈아낸 흔적만 남았지만 표준 장착부에는 여전히 들어맞습니다.</yexiaoyang.MechPart.rebel.2.left_leg.description>
+  <yexiaoyang.MechPart.rebel.2.right_leg.label>반란군 정비 메크 오른쪽 다리 II</yexiaoyang.MechPart.rebel.2.right_leg.label>
+  <yexiaoyang.MechPart.rebel.2.right_leg.description>반란군 메크에서 회수한 부품입니다. 제조 번호는 갈아서 지웠지만 표준 장착부에는 여전히 맞습니다.</yexiaoyang.MechPart.rebel.2.right_leg.description>
+  <yexiaoyang.MechPart.rebel.3.left_arm.label>반란군 정비 메크 왼팔 III</yexiaoyang.MechPart.rebel.3.left_arm.label>
+  <yexiaoyang.MechPart.rebel.3.left_arm.description>반란군 메크에서 회수한 부품입니다. 제조 번호는 갈아서 지웠지만 표준 장착부에는 여전히 맞습니다.</yexiaoyang.MechPart.rebel.3.left_arm.description>
+  <yexiaoyang.MechPart.rebel.3.right_arm.label>반란군 정비 메크 오른팔 III</yexiaoyang.MechPart.rebel.3.right_arm.label>
+  <yexiaoyang.MechPart.rebel.3.right_arm.description>반란군 메크에서 회수한 부품입니다. 제조 번호는 갈아서 지웠지만 표준 장착부에는 여전히 맞습니다.</yexiaoyang.MechPart.rebel.3.right_arm.description>
+  <yexiaoyang.MechPart.rebel.3.left_leg.label>반란군 정비 메크 왼쪽 다리 III</yexiaoyang.MechPart.rebel.3.left_leg.label>
+  <yexiaoyang.MechPart.rebel.3.left_leg.description>반란군 메크에서 회수한 부품입니다. 제조 번호는 갈아서 지웠지만 표준 장착부에는 여전히 맞습니다.</yexiaoyang.MechPart.rebel.3.left_leg.description>
+  <yexiaoyang.MechPart.rebel.3.right_leg.label>반란군 정비 메크 오른쪽 다리 III</yexiaoyang.MechPart.rebel.3.right_leg.label>
+  <yexiaoyang.MechPart.rebel.3.right_leg.description>반란군 메크에서 회수한 부품입니다. 제조 번호는 갈아서 지웠지만 표준 장착부에는 여전히 맞습니다.</yexiaoyang.MechPart.rebel.3.right_leg.description>
+</LanguageData>

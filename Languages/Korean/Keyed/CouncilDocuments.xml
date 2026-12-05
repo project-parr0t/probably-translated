@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.council.papers.pardon.body>공화국 정거장 헌장 및 최고 의회의 결의에 따라 정거장장은 공화국의 이름으로 이 사면령을 발령합니다.
+
+수령인이 하층 구역과 중층 구역의 분쟁 중에 한 행위 가운데 발령일 현재 정거장의 관할에 속하는 행위에 대해서는 소추와 처분을 중단합니다. 이 사면령은 양측의 화평 합의를 증명하며 즉시 효력을 발휘합니다. 추후 열람할 수 있도록 이 사면령을 기록으로 보관합니다.</yexiaoyang.council.papers.pardon.body>
+  <yexiaoyang.council.papers.deed.body>우주 정거장 최고 의회의 결의에 따라 조선소와 그 공장 건물, 작업 공간, 창고 및 부속 시설의 소유권·사용권·관리권을 수령인에게 양도합니다.
+
+소유권 이전은 양측이 인계인수 절차를 마치는 즉시 효력을 발휘합니다. 조선소 측은 표준 수송선 한 척을 정비하여 함께 인도합니다. 본 증서는 정거장 등록부상 수령인의 소유권을 증명합니다. 등록 내역을 열람하려면 본 증서를 제시하시기 바랍니다.</yexiaoyang.council.papers.deed.body>
+  <yexiaoyang.council.papers.signature.speaker>최고 의회 의장</yexiaoyang.council.papers.signature.speaker>
+  <yexiaoyang.council.papers.manual.1.title>성도</yexiaoyang.council.papers.manual.1.title>
+  <yexiaoyang.council.papers.manual.1.body>지휘소 안에 있는 이 장치는 성도 콘솔입니다. 콘솔을 클릭하면 성도 화면이 열립니다. 이 화면에서 상호작용할 행성을 선택할 수 있습니다.</yexiaoyang.council.papers.manual.1.body>
+  <yexiaoyang.council.papers.manual.2.title>행성 간 탐사</yexiaoyang.council.papers.manual.2.title>
+  <yexiaoyang.council.papers.manual.2.body>다른 행성을 탐사하는 일은 구역을 점령하는 것과 다릅니다. 병사를 이동시키거나 귀중한 전리품을 회수해 운반할 때는 우주선을 이용하세요.
+자원은 무역로를 통해 공유됩니다.
+다른 행성에 주둔한 병사는 정거장 내 임무를 수행할 수 없습니다. 마찬가지로 각 행성의 임무는 그 행성에 주둔한 병사만 수행할 수 있습니다.
+어떤 임무에서든 기계병 한 기는 병사 두 명의 몫을 합니다.</yexiaoyang.council.papers.manual.2.body>
+  <yexiaoyang.council.papers.manual.3.title>화물칸 배치, 비행 및 착륙</yexiaoyang.council.papers.manual.3.title>
+  <yexiaoyang.council.papers.manual.3.body>화물칸이 좁아 병사를 한 번에 모두 수송할 수는 없습니다. 병사는 2×2칸, 기계병은 4×7칸을 차지하므로 공간에 맞춰 배치하세요.
+비행할 때마다 AP가 소모됩니다. 우주선마다 하루에 쓸 수 있는 AP가 정해져 있으며, 엔진 등급을 높이거나 품질이 더 좋은 플라즈마 연료 탱크를 장착하면 일일 AP가 늘어납니다.
+행성은 물론 거대 가스 행성이나 항성에 착륙할 때도 최소 착륙 생존도가 필요합니다. 탑승한 모든 병사와 기계병의 생존도를 합산한 뒤 우주선 방어막의 배율을 적용합니다. 이렇게 계산한 생존도가 착륙 기준에 못 미치면 착륙할 수 없습니다.</yexiaoyang.council.papers.manual.3.body>
+  <yexiaoyang.council.papers.manual.4.title>플라즈마 연료 탱크</yexiaoyang.council.papers.manual.4.title>
+  <yexiaoyang.council.papers.manual.4.body>플라즈마 연료 탱크는 제작이 매우 어려워 현재는 방문객에게서 매입하거나 감정을 의뢰한 손님의 물건을 구매하는 방법으로만 구할 수 있습니다.
+플라즈마 연료 탱크 상인은 3일마다 가게를 찾습니다. 가져오는 탱크의 수량과 품질은 매번 무작위로 정해집니다. 이 상인은 중요 방문객이므로 지휘 깃발을 내걸어도 찾아옵니다.</yexiaoyang.council.papers.manual.4.body>
+  <yexiaoyang.council.papers.manual.5.title>행성 탐사와 식민지 건설</yexiaoyang.council.papers.manual.5.title>
+  <yexiaoyang.council.papers.manual.5.body>대부분의 행성에서는 대기 돔과 생명 유지 시설을 먼저 지어야 다른 건물을 지을 수 있습니다. 화이트 베이는 사람이 살 수 있는 행성이어서 이런 시설 없이도 바로 다른 건물을 지을 수 있습니다.
+주거 모듈을 지으면 주민들이 이주해 와 크레딧을 납부합니다. 주민에게는 식량이, 건물의 일일 유지 관리에는 자재가 필요합니다. 처음에는 식량과 자재를 직접 공급해야 하지만, 생산 시설을 지으면 식민지는 차츰 흑자로 돌아섭니다.
+주거 모듈 하나에 주민 500명이 거주할 수 있습니다. 번영도가 높을수록 식민지에서 얻는 크레딧과 식량, 자재가 늘어납니다.</yexiaoyang.council.papers.manual.5.body>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.CouncilPardon.label>사면장</yexiaoyang.CouncilPardon.label>
+  <yexiaoyang.CouncilPardon.description>정거장 관리자가 발급한 공식 사면장입니다. 공화국 문장으로 봉인되어 있습니다. 두 번 클릭하면 읽을 수 있습니다.</yexiaoyang.CouncilPardon.description>
+  <yexiaoyang.CouncilShipyardDeed.label>조선소 소유권 증서</yexiaoyang.CouncilShipyardDeed.label>
+  <yexiaoyang.CouncilShipyardDeed.description>정거장 최고 평의회도 서명한 조선소 소유권 증서입니다. 두 번 클릭하면 읽을 수 있습니다.</yexiaoyang.CouncilShipyardDeed.description>
+  <yexiaoyang.StarExplorationManual.label>행성 탐사 및 건설 안내서</yexiaoyang.StarExplorationManual.label>
+  <yexiaoyang.StarExplorationManual.description>행성 간 비행과 식민지 건설에 관한 최고 평의회의 안내서입니다. 두 번 클릭하면 페이지를 넘길 수 있습니다.</yexiaoyang.StarExplorationManual.description>
+</LanguageData>

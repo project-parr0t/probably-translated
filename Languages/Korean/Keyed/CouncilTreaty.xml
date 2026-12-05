@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.council.treaty.marshal>마셜 의원</yexiaoyang.council.treaty.marshal>
+  <yexiaoyang.council.treaty.ye>예샤오양</yexiaoyang.council.treaty.ye>
+  <yexiaoyang.council.treaty.fuel_name>의회 연료 공급업자</yexiaoyang.council.treaty.fuel_name>
+  <yexiaoyang.council.treaty.fuel_arrival>대통령님, 플라즈마 연료 탱크를 몇 개 가져왔습니다. 필요하신 걸 직접 고르시면 됩니다.</yexiaoyang.council.treaty.fuel_arrival>
+  <yexiaoyang.council.treaty.fuel_done>이용해 주셔서 감사합니다. 사흘 후에 연료를 더 가져오겠습니다.</yexiaoyang.council.treaty.fuel_done>
+  <yexiaoyang.council.treaty.construction_locked>우주 정거장 최고 의회와의 평화 회담을 마쳐야 군사 지휘 기지를 건설할 수 있습니다.</yexiaoyang.council.treaty.construction_locked>
+  <yexiaoyang.council.treaty.construction_cost>{cost}크레딧 (무료, 의회 부담)</yexiaoyang.council.treaty.construction_cost>
+  <yexiaoyang.council.treaty.construction_confirm>{nextRoomName}(으)로 개조할까요?
+건설 비용: {cost}
+예상 공사 기간: {days}일</yexiaoyang.council.treaty.construction_confirm>
+  <yexiaoyang.council.treaty.line.1>대통령님, 불쑥 찾아와 죄송합니다.</yexiaoyang.council.treaty.line.1>
+  <yexiaoyang.council.treaty.line.2>이분은 우주 정거장 최고 의회 소속 마셜 의원이십니다.</yexiaoyang.council.treaty.line.2>
+  <yexiaoyang.council.treaty.line.3>그가 외교 제안을 해 왔습니다.</yexiaoyang.council.treaty.line.3>
+  <yexiaoyang.council.treaty.line.4>대통령님…… 어…… 그 호칭이 무슨 뜻인지 아십니까?</yexiaoyang.council.treaty.line.4>
+  <yexiaoyang.council.treaty.line.5>공화국은 여러 행성을 거느리고 있으며, 지상군 병력은 수천 명, 우주 함선은 수천 척에 이릅니다.</yexiaoyang.council.treaty.line.5>
+  <yexiaoyang.council.treaty.line.6>그래 봐야 여긴 작은 우주 정거장 하나일 뿐인데……</yexiaoyang.council.treaty.line.6>
+  <yexiaoyang.council.treaty.line.7>닥쳐! 네 앞에 계신 분은 중층 구역과 하층 구역의 실질적인 지배자시다!</yexiaoyang.council.treaty.line.7>
+  <yexiaoyang.council.treaty.line.8>예의를 갖춰! 안 그러면 널 바로 옆 에어록으로 내던져 버리겠어!</yexiaoyang.council.treaty.line.8>
+  <yexiaoyang.council.treaty.line.9>……저…… 죄송합니다. 그게…… 아닙니다.</yexiaoyang.council.treaty.line.9>
+  <yexiaoyang.council.treaty.line.10>그럼…… 대통령님.</yexiaoyang.council.treaty.line.10>
+  <yexiaoyang.council.treaty.line.11>정거장장님의 제안을 전하러 왔습니다. 아니……</yexiaoyang.council.treaty.line.11>
+  <yexiaoyang.council.treaty.line.12>정거장의 법적 통치자께서 하신 제안입니다.</yexiaoyang.council.treaty.line.12>
+  <yexiaoyang.council.treaty.line.13>대통령님께서 중층 구역과 하층 구역을 점령…… 아니, 이끌고 계신 건 이제 기정사실입니다.</yexiaoyang.council.treaty.line.13>
+  <yexiaoyang.council.treaty.line.14>게다가 방금 저희 대테러 기동대 소속 중무장 부대를 여럿 격파하셨습니다.</yexiaoyang.council.treaty.line.14>
+  <yexiaoyang.council.treaty.line.15>의회는 대통령님께 공개적으로 적대적인 태도를 취하고 싶지는 않습니다.</yexiaoyang.council.treaty.line.15>
+  <yexiaoyang.council.treaty.line.16>물론 그렇다고 의회가 힘이 없거나 대통령님을 두려워한다는 뜻은 아닙니다.</yexiaoyang.council.treaty.line.16>
+  <yexiaoyang.council.treaty.line.17>그저 지금은 대규모 내전을 원치 않을 뿐입니다.</yexiaoyang.council.treaty.line.17>
+  <yexiaoyang.council.treaty.line.18>그 정도로 격렬한 내전이 벌어지면 정거장 전체가 잿더미가 될지도 모릅니다.</yexiaoyang.council.treaty.line.18>
+  <yexiaoyang.council.treaty.line.19>그래서 저희는 평화 회담을 제안합니다.</yexiaoyang.council.treaty.line.19>
+  <yexiaoyang.council.treaty.line.20>정거장 밖에는 개척할 땅이 얼마든지 있습니다.</yexiaoyang.council.treaty.line.20>
+  <yexiaoyang.council.treaty.line.21>이 작은 정거장에만 얽매일 필요는 없습니다.</yexiaoyang.council.treaty.line.21>
+  <yexiaoyang.council.treaty.line.22>성의를 보이고자 다음 물품을 가져왔습니다.</yexiaoyang.council.treaty.line.22>
+  <yexiaoyang.council.treaty.line.23>지휘기와 사면장입니다.</yexiaoyang.council.treaty.line.23>
+  <yexiaoyang.council.treaty.line.24>대통령이시긴 하지만,</yexiaoyang.council.treaty.line.24>
+  <yexiaoyang.council.treaty.line.25>이 정거장의 영유권을 주장할 법적 근거는 여전히 공화국에 있습니다.</yexiaoyang.council.treaty.line.25>
+  <yexiaoyang.council.treaty.line.26>그리고 정거장장은 공화국이 임명한 실권자로서</yexiaoyang.council.treaty.line.26>
+  <yexiaoyang.council.treaty.line.27>사면장을 발급할 권한이 있습니다.</yexiaoyang.council.treaty.line.27>
+  <yexiaoyang.council.treaty.line.28>이것이 대통령님께 드리는 사면장입니다.</yexiaoyang.council.treaty.line.28>
+  <yexiaoyang.council.treaty.line.29>필요 없으시다는 건 알고 있습니다.</yexiaoyang.council.treaty.line.29>
+  <yexiaoyang.council.treaty.line.30>그래도 이 사면장은 공화국이 대통령님께 평화 협상을 제안했다는 증표이자, 앞으로 있을 협상의 토대입니다.</yexiaoyang.council.treaty.line.30>
+  <yexiaoyang.council.treaty.line.31>체면치레일 뿐이죠. 대통령님을 건드릴 수 없으니 사면할 수밖에 없는 겁니다.</yexiaoyang.council.treaty.line.31>
+  <yexiaoyang.council.treaty.line.32>아니, 꼭 그런 건……</yexiaoyang.council.treaty.line.32>
+  <yexiaoyang.council.treaty.line.33>됐습니다. 말씀하신 대로 하죠.</yexiaoyang.council.treaty.line.33>
+  <yexiaoyang.council.treaty.line.34>그리고 이건 정거장 조선소 부지의 소유권 증서입니다.</yexiaoyang.council.treaty.line.34>
+  <yexiaoyang.council.treaty.line.35>언제든 이륙할 준비가 된 우주선 한 척도</yexiaoyang.council.treaty.line.35>
+  <yexiaoyang.council.treaty.line.36>조선소와 함께 드리겠습니다.</yexiaoyang.council.treaty.line.36>
+  <yexiaoyang.council.treaty.line.37>대통령님의 지휘소는 아직 3급이더군요.</yexiaoyang.council.treaty.line.37>
+  <yexiaoyang.council.treaty.line.38>의회에서 곧 기술자들을 보내</yexiaoyang.council.treaty.line.38>
+  <yexiaoyang.council.treaty.line.39>4급 지휘소 건설을 지원하고 성도를 설치해 드리겠습니다.</yexiaoyang.council.treaty.line.39>
+  <yexiaoyang.council.treaty.line.40>이 성도를 이용하시면 정거장 밖의 다른 행성도 탐사하실 수 있습니다.</yexiaoyang.council.treaty.line.40>
+  <yexiaoyang.council.treaty.line.41>모두 무료입니다. 비용은 의회에서 부담하겠습니다.</yexiaoyang.council.treaty.line.41>
+  <yexiaoyang.council.treaty.line.42>평화 협상을 위한 성의의 표시입니다.</yexiaoyang.council.treaty.line.42>
+  <yexiaoyang.council.treaty.line.43>그 정도면 꽤 성의가 있네요.</yexiaoyang.council.treaty.line.43>
+  <yexiaoyang.council.treaty.line.44>오늘부로 상층 구역은 대통령님에 대한 적대 행위를 중단합니다.</yexiaoyang.council.treaty.line.44>
+  <yexiaoyang.council.treaty.line.45>저희가 부탁드릴 것은 하나뿐입니다. 정거장장의 권위를 지켜 주시고, </yexiaoyang.council.treaty.line.45>
+  <yexiaoyang.council.treaty.line.46>정거장 최고 의회의 통치를 지지해 주십시오.</yexiaoyang.council.treaty.line.46>
+  <yexiaoyang.council.treaty.line.47>겉으로만이라도 말입니다.</yexiaoyang.council.treaty.line.47>
+  <yexiaoyang.council.treaty.line.48>다른 행성에서 탐사와 건설을 할 때 참고하실 안내서도 함께 드리겠습니다.</yexiaoyang.council.treaty.line.48>
+  <yexiaoyang.council.treaty.line.49>이것도 받아 주십시오.</yexiaoyang.council.treaty.line.49>
+  <yexiaoyang.council.treaty.line.50>지휘 깃발에 대해서도 말씀드리겠습니다. 대통령님께서는 돌보실 일이 많으시지요.</yexiaoyang.council.treaty.line.50>
+  <yexiaoyang.council.treaty.line.51>왜 이 전당포에 그토록 애착을 갖고 계신지는 모르겠습니다만, </yexiaoyang.council.treaty.line.51>
+  <yexiaoyang.council.treaty.line.52>가끔은 대통령님께도 자유롭게 쓰실 시간이 필요하실 겁니다. 지휘 깃발을 걸어 두시면 </yexiaoyang.council.treaty.line.52>
+  <yexiaoyang.council.treaty.line.53>일반 손님은 더 이상 찾아오지 않으니 가게 문을 일찍 닫으실 수 있습니다.</yexiaoyang.council.treaty.line.53>
+  <yexiaoyang.council.treaty.line.54>대통령님, 한 가지 더 말씀드리겠습니다.</yexiaoyang.council.treaty.line.54>
+  <yexiaoyang.council.treaty.line.55>이제부터는 언제든 가게를 비우고 원하시는 일을 보셔도 됩니다.</yexiaoyang.council.treaty.line.55>
+  <yexiaoyang.council.treaty.line.56>저희가 대신 가게를 봐 드리겠습니다.</yexiaoyang.council.treaty.line.56>
+  <yexiaoyang.council.treaty.line.57>원하실 때 몇 번이고 다녀오셔도 됩니다. 다음 날 손님도 줄지 않을 겁니다.</yexiaoyang.council.treaty.line.57>
+  <yexiaoyang.council.treaty.line.58>그럼 이만 물러가도 되겠습니까…… 대통령님?</yexiaoyang.council.treaty.line.58>
+  <yexiaoyang.council.treaty.pressure.return.1>대통령님, 더 하실 말씀이 있으십니까?</yexiaoyang.council.treaty.pressure.return.1>
+  <yexiaoyang.council.treaty.pressure.alarm.1>대통령님의 신고를 받고 출동했습니다.</yexiaoyang.council.treaty.pressure.alarm.1>
+  <yexiaoyang.council.treaty.pressure.alarm.2>맙소사! 저건 대테러 기동대 메크들이잖아!</yexiaoyang.council.treaty.pressure.alarm.2>
+  <yexiaoyang.council.treaty.pressure.alarm.3>이게 무슨 뜻입니까?</yexiaoyang.council.treaty.pressure.alarm.3>
+  <yexiaoyang.council.treaty.pressure.alarm.4>보시다시피 대통령님께서는 제시하신 조건이 영 마음에 들지 않으신 모양입니다. ‘존경하는’ 의원님.</yexiaoyang.council.treaty.pressure.alarm.4>
+  <yexiaoyang.council.treaty.pressure.alarm.5>치명적 무력 사용은 승인됐습니다. 언제든 사용할 수 있습니다.</yexiaoyang.council.treaty.pressure.alarm.5>
+  <yexiaoyang.council.treaty.pressure.alarm.6>상층 구역 의원. 사살 표적 가치: 높음.</yexiaoyang.council.treaty.pressure.alarm.6>
+  <yexiaoyang.council.treaty.pressure.alarm.7>잠깐! 잠깐!</yexiaoyang.council.treaty.pressure.alarm.7>
+  <yexiaoyang.council.treaty.pressure.alarm.8>아직 더 있어요! 더 있다고요!</yexiaoyang.council.treaty.pressure.alarm.8>
+  <yexiaoyang.council.treaty.pressure.alarm.9>이건 재료 포인트 1만 점짜리 교환권이에요!</yexiaoyang.council.treaty.pressure.alarm.9>
+  <yexiaoyang.council.treaty.pressure.alarm.10>인정할게요. 이것도 의회가 평화 협상에서 제안한 조건이었어요. 저…… 전 이런 것까진 신경 쓰지 않으실 줄 알았어요.</yexiaoyang.council.treaty.pressure.alarm.10>
+  <yexiaoyang.council.treaty.pressure.alarm.11>하! 그럴 줄 알았지! 우리한테 또 뭘 숨겼다간 네 발톱을 찍어 버리겠어!</yexiaoyang.council.treaty.pressure.alarm.11>
+  <yexiaoyang.council.treaty.pressure.aim_reaction.1>맙소사! 산탄총이잖아! 쏘지 마세요!</yexiaoyang.council.treaty.pressure.aim_reaction.1>
+  <yexiaoyang.council.treaty.pressure.aim_after_alarm.1>알겠어요! 알겠어요! 인정할게요! 여기 식량 포인트 1만 점짜리 교환권도 있어요! 이것도 드릴게요!</yexiaoyang.council.treaty.pressure.aim_after_alarm.1>
+  <yexiaoyang.council.treaty.pressure.aim_first.1>잠깐! 잠깐! 식량 포인트 1만 점짜리 교환권도 있어요!</yexiaoyang.council.treaty.pressure.aim_first.1>
+  <yexiaoyang.council.treaty.pressure.aim_first.2>이것도 평화 협상 때 드리기로 한 거예요! 제가 욕심을 부렸어요!</yexiaoyang.council.treaty.pressure.aim_first.2>
+</LanguageData>

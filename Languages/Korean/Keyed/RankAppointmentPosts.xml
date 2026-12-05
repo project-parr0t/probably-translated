@@ -1,39 +1,40 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
-  <yexiaoyang.rank_appointment.benefit.daily_experience>모든 병사가 매일 경험치 100 획득</yexiaoyang.rank_appointment.benefit.daily_experience>
-  <yexiaoyang.rank_appointment.benefit.human_stats>병사 화력 및 생존력 ×1.2</yexiaoyang.rank_appointment.benefit.human_stats>
-  <yexiaoyang.rank_appointment.benefit.mech_stats>메크 화력 및 기체 내구도 ×1.5</yexiaoyang.rank_appointment.benefit.mech_stats>
-  <yexiaoyang.rank_appointment.benefit.produce_lower>크레딧, 식량, 자재 생산량 ×1.5</yexiaoyang.rank_appointment.benefit.produce_lower>
-  <yexiaoyang.rank_appointment.benefit.produce_middle>크레딧, 식량, 자재 생산량 ×1.5</yexiaoyang.rank_appointment.benefit.produce_middle>
-  <yexiaoyang.rank_appointment.benefit.recruit_lower>1–5레벨 병사 모집 비용 −30%</yexiaoyang.rank_appointment.benefit.recruit_lower>
-  <yexiaoyang.rank_appointment.benefit.recruit_middle>6–10레벨 병사 모집 비용 −30%</yexiaoyang.rank_appointment.benefit.recruit_middle>
-  <yexiaoyang.rank_appointment.benefit.recruit_upper>11–15레벨 병사 모집 비용 −30%</yexiaoyang.rank_appointment.benefit.recruit_upper>
+  <yexiaoyang.rank_appointment.rank.Chief>총사령관</yexiaoyang.rank_appointment.rank.Chief>
+  <yexiaoyang.rank_appointment.rank.General>대장</yexiaoyang.rank_appointment.rank.General>
+  <yexiaoyang.rank_appointment.rank.LieutenantGeneral>중장</yexiaoyang.rank_appointment.rank.LieutenantGeneral>
+  <yexiaoyang.rank_appointment.rank.MajorGeneral>소장</yexiaoyang.rank_appointment.rank.MajorGeneral>
+  <yexiaoyang.rank_appointment.post.chief>군관구 사령관</yexiaoyang.rank_appointment.post.chief>
+  <yexiaoyang.rank_appointment.post.general_lower>하층 구역 사령관</yexiaoyang.rank_appointment.post.general_lower>
+  <yexiaoyang.rank_appointment.post.general_middle>중층 구역 사령관</yexiaoyang.rank_appointment.post.general_middle>
+  <yexiaoyang.rank_appointment.post.general_upper>상층 구역 사령관</yexiaoyang.rank_appointment.post.general_upper>
+  <yexiaoyang.rank_appointment.post.governor_lower>하층 구역 총독</yexiaoyang.rank_appointment.post.governor_lower>
+  <yexiaoyang.rank_appointment.post.sergeant_lower>하층 구역 주임원사</yexiaoyang.rank_appointment.post.sergeant_lower>
+  <yexiaoyang.rank_appointment.post.governor_middle>중층 구역 총독</yexiaoyang.rank_appointment.post.governor_middle>
+  <yexiaoyang.rank_appointment.post.mech_supervisor>중층 구역 메크 감독관</yexiaoyang.rank_appointment.post.mech_supervisor>
+  <yexiaoyang.rank_appointment.post.governor_upper>상층 구역 총독</yexiaoyang.rank_appointment.post.governor_upper>
+  <yexiaoyang.rank_appointment.post.foreign_minister_upper>상층 구역 외무장관</yexiaoyang.rank_appointment.post.foreign_minister_upper>
+  <yexiaoyang.rank_appointment.post.MajorGeneral>{district} 소장 {number}</yexiaoyang.rank_appointment.post.MajorGeneral>
   <yexiaoyang.rank_appointment.district.lower>하층 구역</yexiaoyang.rank_appointment.district.lower>
   <yexiaoyang.rank_appointment.district.middle>중층 구역</yexiaoyang.rank_appointment.district.middle>
   <yexiaoyang.rank_appointment.district.upper>상층 구역</yexiaoyang.rank_appointment.district.upper>
   <yexiaoyang.rank_appointment.personal.Chief>화력 및 생존력 ×1.5</yexiaoyang.rank_appointment.personal.Chief>
   <yexiaoyang.rank_appointment.personal.General>화력 및 생존력 ×1.2</yexiaoyang.rank_appointment.personal.General>
-  <yexiaoyang.rank_appointment.personal.LieutenantGeneral>화력 +500&#10;생존력 +1,000</yexiaoyang.rank_appointment.personal.LieutenantGeneral>
+  <yexiaoyang.rank_appointment.personal.LieutenantGeneral>화력 +500
+생존력 +1,000</yexiaoyang.rank_appointment.personal.LieutenantGeneral>
   <yexiaoyang.rank_appointment.personal.MajorGeneral>임명된 병사의 화력 +300, 생존력 +500.</yexiaoyang.rank_appointment.personal.MajorGeneral>
-  <yexiaoyang.rank_appointment.post.MajorGeneral>{district} 소장 {number}</yexiaoyang.rank_appointment.post.MajorGeneral>
-  <yexiaoyang.rank_appointment.post.chief>군관구 사령관</yexiaoyang.rank_appointment.post.chief>
-  <yexiaoyang.rank_appointment.post.foreign_minister_upper>상층 구역 외무장관</yexiaoyang.rank_appointment.post.foreign_minister_upper>
-  <yexiaoyang.rank_appointment.post.general_lower>하층 구역 사령관</yexiaoyang.rank_appointment.post.general_lower>
-  <yexiaoyang.rank_appointment.post.general_middle>중층 구역 사령관</yexiaoyang.rank_appointment.post.general_middle>
-  <yexiaoyang.rank_appointment.post.general_upper>상층 구역 사령관</yexiaoyang.rank_appointment.post.general_upper>
-  <yexiaoyang.rank_appointment.post.governor_lower>하층 구역 총독</yexiaoyang.rank_appointment.post.governor_lower>
-  <yexiaoyang.rank_appointment.post.governor_middle>중층 구역 총독</yexiaoyang.rank_appointment.post.governor_middle>
-  <yexiaoyang.rank_appointment.post.governor_upper>상층 구역 총독</yexiaoyang.rank_appointment.post.governor_upper>
-  <yexiaoyang.rank_appointment.post.mech_supervisor>중층 구역 메크 감독관</yexiaoyang.rank_appointment.post.mech_supervisor>
-  <yexiaoyang.rank_appointment.post.sergeant_lower>하층 구역 주임원사</yexiaoyang.rank_appointment.post.sergeant_lower>
-  <yexiaoyang.rank_appointment.rank.Chief>총사령관</yexiaoyang.rank_appointment.rank.Chief>
-  <yexiaoyang.rank_appointment.rank.General>대장</yexiaoyang.rank_appointment.rank.General>
-  <yexiaoyang.rank_appointment.rank.LieutenantGeneral>중장</yexiaoyang.rank_appointment.rank.LieutenantGeneral>
-  <yexiaoyang.rank_appointment.rank.MajorGeneral>소장</yexiaoyang.rank_appointment.rank.MajorGeneral>
+  <yexiaoyang.rank_appointment.benefit.daily_experience>모든 병사가 매일 경험치 100 획득</yexiaoyang.rank_appointment.benefit.daily_experience>
+  <yexiaoyang.rank_appointment.benefit.recruit_lower>1–5레벨 병사 모집 비용 −30%</yexiaoyang.rank_appointment.benefit.recruit_lower>
+  <yexiaoyang.rank_appointment.benefit.recruit_middle>6–10레벨 병사 모집 비용 −30%</yexiaoyang.rank_appointment.benefit.recruit_middle>
+  <yexiaoyang.rank_appointment.benefit.recruit_upper>11–15레벨 병사 모집 비용 −30%</yexiaoyang.rank_appointment.benefit.recruit_upper>
+  <yexiaoyang.rank_appointment.benefit.produce_lower>크레딧, 식량, 자재 생산량 ×1.5</yexiaoyang.rank_appointment.benefit.produce_lower>
+  <yexiaoyang.rank_appointment.benefit.human_stats>병사 화력 및 생존력 ×1.2</yexiaoyang.rank_appointment.benefit.human_stats>
+  <yexiaoyang.rank_appointment.benefit.produce_middle>크레딧, 식량, 자재 생산량 ×1.5</yexiaoyang.rank_appointment.benefit.produce_middle>
+  <yexiaoyang.rank_appointment.benefit.mech_stats>메크 화력 및 기체 내구도 ×1.5</yexiaoyang.rank_appointment.benefit.mech_stats>
+  <yexiaoyang.rank_appointment.unlock.Initial>지휘소를 건설하면 잠금이 해제됩니다.</yexiaoyang.rank_appointment.unlock.Initial>
+  <yexiaoyang.rank_appointment.unlock.Security>하층 구역 보안대를 점령하면 잠금이 해제됩니다.</yexiaoyang.rank_appointment.unlock.Security>
+  <yexiaoyang.rank_appointment.unlock.LowerDistrict>하층 구역에서 보안대를 제외한 모든 거점을 점령하면 잠금이 해제됩니다.</yexiaoyang.rank_appointment.unlock.LowerDistrict>
+  <yexiaoyang.rank_appointment.unlock.Junkyard>폐품 처리장을 점령하면 잠금이 해제됩니다.</yexiaoyang.rank_appointment.unlock.Junkyard>
   <yexiaoyang.rank_appointment.unlock.Factory>중층 구역의 메크 제조 공장을 점령하면 잠금이 해제됩니다.</yexiaoyang.rank_appointment.unlock.Factory>
   <yexiaoyang.rank_appointment.unlock.Future>추후 업데이트에서 이용할 수 있습니다.</yexiaoyang.rank_appointment.unlock.Future>
-  <yexiaoyang.rank_appointment.unlock.Initial>지휘소를 건설하면 잠금이 해제됩니다.</yexiaoyang.rank_appointment.unlock.Initial>
-  <yexiaoyang.rank_appointment.unlock.Junkyard>폐품 처리장을 점령하면 잠금이 해제됩니다.</yexiaoyang.rank_appointment.unlock.Junkyard>
-  <yexiaoyang.rank_appointment.unlock.LowerDistrict>하층 구역에서 보안대를 제외한 모든 거점을 점령하면 잠금이 해제됩니다.</yexiaoyang.rank_appointment.unlock.LowerDistrict>
-  <yexiaoyang.rank_appointment.unlock.Security>하층 구역 보안대를 점령하면 잠금이 해제됩니다.</yexiaoyang.rank_appointment.unlock.Security>
 </LanguageData>

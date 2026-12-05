@@ -121,6 +121,12 @@
   <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.10.text>장비는 팔에 있는 칸만큼 실을 수 있어. 총이랑 구경에 맞는 탄약을 넣어 줘. 빈손이면 어쩌냐고? 주먹이 있잖아.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.10.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.11.text>‘불사조 급강하’ 보이지? 8칸 안에 있는 빈칸을 골라. 메크가 내려앉으면 바로 옆에 있던 적들이 괜히 가까이 섰다고 후회할걸.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.11.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.12.text>자, 꼬마 {fruitName}. 화물장에 가 봐. 나 집에 갈 때 탈 건 남겨 두고.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.briefing.12.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.loss.01.text>장관님, 나 승강기 타고 올라가려 했거든. 문이 열리자마자 안에 있던 사람이 통행증을 보여 달래. 우리 요새 어떻게 된 거야?</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.loss.01.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.loss.02.text>이젠 그쪽도 승강기 통로로 내려올 수 있어. 하층 구역에 있는 네 거점들이 다시 위험해진 거야.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.loss.02.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.loss.03.text>정거장 지도를 열고 중층 구역을 골라. 왼쪽 아래에 있는 승강기 요새부터 되찾아야 다른 거점도 공격할 수 있어.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.loss.03.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.loss.04.text>이번엔 문 지킬 사람을 남겨 둬. 다음에 너 보러 올 때 통행증까지 발급받고 싶진 않거든.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.loss.04.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.retaken.01.text>승강기 요새를 뺏긴 걸 두고 한바탕 잔소리할 준비까지 했는데, 와 보니 문 앞에 다시 우리 사람들이 있네.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.retaken.01.text>
+  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.retaken.02.text>빠르긴 하네. 승강기에 병력 좀 남겨 두고, 중층 구역 안쪽으로 계속 들어가자.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.retaken.02.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.01.text>쉽지 않은 싸움이었지?</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.01.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.02.text>원래 계층을 한 단계 올라간다는 게 그래.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.02.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.03.text>하층 구역에선 네가 뭘 하든,</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.03.text>
@@ -155,10 +161,4 @@
   <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.32.text>전부 메크로 바뀌었잖아. 인정할 건 인정해야지.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.32.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.33.text>하층 구역에 순식간에 질서가 잡혔더라니까!</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.33.text>
   <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.34.text>……그 버튼 누르기만 해 봐!</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.finale.34.text>
-  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.loss.01.text>장관님, 나 승강기 타고 올라가려 했거든. 문이 열리자마자 안에 있던 사람이 통행증을 보여 달래. 우리 요새 어떻게 된 거야?</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.loss.01.text>
-  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.loss.02.text>이젠 그쪽도 승강기 통로로 내려올 수 있어. 하층 구역에 있는 네 거점들이 다시 위험해진 거야.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.loss.02.text>
-  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.loss.03.text>정거장 지도를 열고 중층 구역을 골라. 왼쪽 아래에 있는 승강기 요새부터 되찾아야 다른 거점도 공격할 수 있어.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.loss.03.text>
-  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.loss.04.text>이번엔 문 지킬 사람을 남겨 둬. 다음에 너 보러 올 때 통행증까지 발급받고 싶진 않거든.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.loss.04.text>
-  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.retaken.01.text>승강기 요새를 뺏긴 걸 두고 한바탕 잔소리할 준비까지 했는데, 와 보니 문 앞에 다시 우리 사람들이 있네.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.retaken.01.text>
-  <yexiaoyang.YexiaoyangPawn.dialogueLines.middle.retaken.02.text>빠르긴 하네. 승강기에 병력 좀 남겨 두고, 중층 구역 안쪽으로 계속 들어가자.</yexiaoyang.YexiaoyangPawn.dialogueLines.middle.retaken.02.text>
 </LanguageData>

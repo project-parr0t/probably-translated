@@ -3,4 +3,6 @@
   <yexiaoyang.tactical.battle.flanked>협공당함</yexiaoyang.tactical.battle.flanked>
   <yexiaoyang.tactical.personal.field_shield>역장 방패</yexiaoyang.tactical.personal.field_shield>
   <yexiaoyang.tactical.personal.field_shield_detail>30 AP를 소모하고 현재 턴을 즉시 종료합니다. 자신의 다음 턴이 시작될 때까지 받는 피해가 50% 감소합니다. 재사용 대기시간: 2턴.</yexiaoyang.tactical.personal.field_shield_detail>
+  <yexiaoyang.tactical.personal.parade_cover>퍼레이드 깃발 엄폐</yexiaoyang.tactical.personal.parade_cover>
+  <yexiaoyang.tactical.personal.parade_cover_detail>자신의 다음 턴이 시작되기 전에 처음 맞는 공격으로는 피해를 받지 않습니다.</yexiaoyang.tactical.personal.parade_cover_detail>
 </LanguageData>

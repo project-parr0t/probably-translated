@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.tactical.poison.poison>독약 복용</yexiaoyang.tactical.poison.poison>
+  <yexiaoyang.tactical.poison.antidote>해독제 사용</yexiaoyang.tactical.poison.antidote>
+  <yexiaoyang.tactical.poison.poison_detail>AP 10과 독약 1병을 소모합니다. 복용하면 중독되지만, 독 내성 체질이면 중독되는 대신 생명력이 회복되고 화력이 증가합니다.</yexiaoyang.tactical.poison.poison_detail>
+  <yexiaoyang.tactical.poison.antidote_detail>AP 10과 해독제 1병을 소모해 자신 또는 선택한 인접 아군의 중독을 해제합니다.</yexiaoyang.tactical.poison.antidote_detail>
+  <yexiaoyang.tactical.poison.purity>순도: {purity}%</yexiaoyang.tactical.poison.purity>
+  <yexiaoyang.tactical.poison.status>중독: 앞으로 {turns}턴 동안 매 턴 시작 시 최대 생명력의 {loss}%를 잃습니다.</yexiaoyang.tactical.poison.status>
+  <yexiaoyang.tactical.poison.power>독 내성 체질: 화력 +{power}% ({turns}턴 남음)</yexiaoyang.tactical.poison.power>
+  <yexiaoyang.tactical.poison.brew>{name}이(가) 독약 {count}병과 해독제 {count}병을 제조했습니다. 순도는 {purity}%입니다.</yexiaoyang.tactical.poison.brew>
+</LanguageData>

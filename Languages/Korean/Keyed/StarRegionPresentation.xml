@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.star.map.region_ui_actions>행동</yexiaoyang.star.map.region_ui_actions>
+  <yexiaoyang.star.map.region_ui_difficulty>구역 난이도 {value}</yexiaoyang.star.map.region_ui_difficulty>
+  <yexiaoyang.star.map.region_ui_faction>세력 {value}</yexiaoyang.star.map.region_ui_faction>
+  <yexiaoyang.star.map.region_ui_docked>정박 {value}</yexiaoyang.star.map.region_ui_docked>
+  <yexiaoyang.star.map.region_ui_garrison>주둔군 {value}</yexiaoyang.star.map.region_ui_garrison>
+  <yexiaoyang.star.map.region_ui_enemy_ships>적 함선 {value}</yexiaoyang.star.map.region_ui_enemy_ships>
+  <yexiaoyang.star.map.region_ui_enemy_crew>적 승무원 {value}</yexiaoyang.star.map.region_ui_enemy_crew>
+  <yexiaoyang.star.map.region_ui_enemy_fire>화력 {value}</yexiaoyang.star.map.region_ui_enemy_fire>
+  <yexiaoyang.star.map.region_ui_enemy_survival>생존력 {value}</yexiaoyang.star.map.region_ui_enemy_survival>
+  <yexiaoyang.star.map.region_ui_enemy_rank>적 위협도 {value}/14</yexiaoyang.star.map.region_ui_enemy_rank>
+  <yexiaoyang.star.map.region_ui_population>인구 {value}</yexiaoyang.star.map.region_ui_population>
+  <yexiaoyang.star.map.region_ui_prosperity>번영도 {value}</yexiaoyang.star.map.region_ui_prosperity>
+  <yexiaoyang.star.map.region_ui_balance>일일 수지</yexiaoyang.star.map.region_ui_balance>
+  <yexiaoyang.star.map.region_ui_credits>크레딧 {value}</yexiaoyang.star.map.region_ui_credits>
+  <yexiaoyang.star.map.region_ui_food>식량 {value}</yexiaoyang.star.map.region_ui_food>
+  <yexiaoyang.star.map.region_ui_materials>재료 {value}</yexiaoyang.star.map.region_ui_materials>
+  <yexiaoyang.star.map.region_ui_workforce>가용 노동력 {value}</yexiaoyang.star.map.region_ui_workforce>
+  <yexiaoyang.star.map.region_ui_landing_rank>착륙 난이도 {value}/14</yexiaoyang.star.map.region_ui_landing_rank>
+  <yexiaoyang.star.map.region_ui_landing_survival>생존 능력 {value}</yexiaoyang.star.map.region_ui_landing_survival>
+  <yexiaoyang.star.map.region_ui_landing_ship>{value}티어 이상 함선</yexiaoyang.star.map.region_ui_landing_ship>
+  <yexiaoyang.star.map.region_ui_travel>항해 {value}</yexiaoyang.star.map.region_ui_travel>
+  <yexiaoyang.star.map.region_ui_cargo_crew>승선 인원 {value}명</yexiaoyang.star.map.region_ui_cargo_crew>
+  <yexiaoyang.star.map.region_ui_travel_cost>항로 비용 {value} AP</yexiaoyang.star.map.region_ui_travel_cost>
+  <yexiaoyang.star.map.region_ui_travel_ap>오늘 {value} AP 사용 가능</yexiaoyang.star.map.region_ui_travel_ap>
+  <yexiaoyang.star.map.region_ui_cargo>화물칸 · {value}칸</yexiaoyang.star.map.region_ui_cargo>
+</LanguageData>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.ui.console.star_fuel_visitor_queued>다음 손님은 플라즈마 연료 셀을 감정받으러 옵니다.</yexiaoyang.ui.console.star_fuel_visitor_queued>
+  <yexiaoyang.ui.console.star_fuel_appraisal_help>기본 게임의 무작위 플라즈마 연료 셀을 감정받으려는 손님을 다음 방문자로 지정합니다.</yexiaoyang.ui.console.star_fuel_appraisal_help>
+  <yexiaoyang.ui.console.star_random_fuel_help>기본 게임의 무작위 플라즈마 연료 셀 하나를 즉시 배낭에 넣습니다.</yexiaoyang.ui.console.star_random_fuel_help>
+  <yexiaoyang.ui.console.star_arrive_help>성도에서 목적지로 향하는 모든 원정대를 즉시 도착시킵니다. 원정 결과는 평소와 같은 방식으로 처리합니다.</yexiaoyang.ui.console.star_arrive_help>
+  <yexiaoyang.ui.console.star_sites_help>화이트 베이 분지의 모든 채굴지와 탐험 이벤트를 일시적으로 미리 볼 수 있습니다. 미리보기를 끄려면 명령어 뒤에 off를 붙이세요.</yexiaoyang.ui.console.star_sites_help>
+  <yexiaoyang.ui.console.star_sites_enabled>성도에서 화이트 베이 분지를 여세요. 화살표로 페이지를 넘기면 지점 {count}개를 모두 확인할 수 있습니다. 이 테스트용 미리보기는 다음에 저장 파일을 불러올 때까지만 유지됩니다.</yexiaoyang.ui.console.star_sites_enabled>
+  <yexiaoyang.ui.console.star_sites_disabled>화이트 베이 분지의 관심 지점 미리보기가 꺼져 있습니다.</yexiaoyang.ui.console.star_sites_disabled>
+  <yexiaoyang.ui.console.star_sites_preview_only>이 지점은 테스트용으로만 표시됩니다. 여기서는 행동을 시작할 수 없습니다.</yexiaoyang.ui.console.star_sites_preview_only>
+  <yexiaoyang.ui.console.star_ship_finish_help>조선소의 선체·부품 제작 작업과 진행 중인 공장 업그레이드를 즉시 완료합니다.</yexiaoyang.ui.console.star_ship_finish_help>
+  <yexiaoyang.ui.console.star_expedition_unavailable>현재 성도 원정을 이용할 수 없습니다.</yexiaoyang.ui.console.star_expedition_unavailable>
+  <yexiaoyang.ui.console.star_expedition_empty>현재 목적지로 향하는 원정대가 없습니다.</yexiaoyang.ui.console.star_expedition_empty>
+  <yexiaoyang.ui.console.star_expedition_arrived>원정대 {count}개가 도착했고, {remaining}개는 아직 이동 중입니다.</yexiaoyang.ui.console.star_expedition_arrived>
+  <yexiaoyang.ui.console.star_ship_unavailable>현재 우주선 조선소를 이용할 수 없습니다.</yexiaoyang.ui.console.star_ship_unavailable>
+  <yexiaoyang.ui.console.star_ship_empty>조선소에 진행 중인 작업이 없습니다.</yexiaoyang.ui.console.star_ship_empty>
+  <yexiaoyang.ui.console.star_ship_finished>선체 {hulls}척 제작 완료, 부품 {parts}개 수령 가능, 공장 업그레이드 {upgrades}건 완료.</yexiaoyang.ui.console.star_ship_finished>
+</LanguageData>

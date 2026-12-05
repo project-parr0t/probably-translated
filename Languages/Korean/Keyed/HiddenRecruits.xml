@@ -1,17 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
-  <yexiaoyang.hidden.frost_blade.description>샤오자오가 정거장 밖에서 가져온 육중한 칼입니다. 칼등을 따라 어두운 황동 걸쇠가 박혀 있고, 붉은 끈에는 작은 토끼 장식이 달려 있습니다.</yexiaoyang.hidden.frost_blade.description>
-  <yexiaoyang.hidden.frost_blade.name>서리칼</yexiaoyang.hidden.frost_blade.name>
-  <yexiaoyang.hidden.nuonuo.bio>정거장 곳곳을 돌아다니며 화학품을 모으는 종잡을 수 없는 다람쥐 화학자입니다. 만든 약에서는 어김없이 은은한 견과류 향이 납니다.</yexiaoyang.hidden.nuonuo.bio>
-  <yexiaoyang.hidden.nuonuo.name>다람쥐 눠눠</yexiaoyang.hidden.nuonuo.name>
-  <yexiaoyang.hidden.nuonuo.role>다람쥐 화학자</yexiaoyang.hidden.nuonuo.role>
-  <yexiaoyang.hidden.recruited>{name}: 이미 합류한 적이 있습니다.</yexiaoyang.hidden.recruited>
-  <yexiaoyang.hidden.waiting>{name}: 지휘소 모집 목록에서 기다립니다.</yexiaoyang.hidden.waiting>
-  <yexiaoyang.hidden.yexiaoyu.bio>상층 구역에서 온 수수께끼의 인물입니다. 몸집은 작지만 놀랄 만큼 날쌔고 싸움을 마다하지 않습니다. 자칭 젤나가의 후계자입니다.</yexiaoyang.hidden.yexiaoyu.bio>
   <yexiaoyang.hidden.yexiaoyu.name>예샤오위</yexiaoyang.hidden.yexiaoyu.name>
   <yexiaoyang.hidden.yexiaoyu.role>상층 구역에서 온 방문객</yexiaoyang.hidden.yexiaoyu.role>
-  <yexiaoyang.hidden.zhao.bio>정거장 밖에서 온 요원입니다. 키는 고작 1.1미터인데 용케도 거대한 칼을 들고 다닙니다.</yexiaoyang.hidden.zhao.bio>
+  <yexiaoyang.hidden.yexiaoyu.bio>상층 구역에서 온 수수께끼의 인물입니다. 몸집은 작지만 놀랄 만큼 날쌔고 싸움을 마다하지 않습니다. 자칭 젤나가의 후계자입니다.</yexiaoyang.hidden.yexiaoyu.bio>
+  <yexiaoyang.hidden.nuonuo.name>다람쥐 눠눠</yexiaoyang.hidden.nuonuo.name>
+  <yexiaoyang.hidden.nuonuo.role>다람쥐 화학자</yexiaoyang.hidden.nuonuo.role>
+  <yexiaoyang.hidden.nuonuo.bio>정거장 곳곳을 돌아다니며 화학품을 모으는 종잡을 수 없는 다람쥐 화학자입니다. 만든 약에서는 어김없이 은은한 견과류 향이 납니다.</yexiaoyang.hidden.nuonuo.bio>
   <yexiaoyang.hidden.zhao.name>샤오자오</yexiaoyang.hidden.zhao.name>
   <yexiaoyang.hidden.zhao.role>요원</yexiaoyang.hidden.zhao.role>
+  <yexiaoyang.hidden.zhao.bio>정거장 밖에서 온 요원입니다. 키는 고작 1.1미터인데 용케도 거대한 칼을 들고 다닙니다.</yexiaoyang.hidden.zhao.bio>
+  <yexiaoyang.hidden.recruited>{name}: 이미 합류한 적이 있습니다.</yexiaoyang.hidden.recruited>
+  <yexiaoyang.hidden.waiting>{name}: 지휘소 모집 목록에서 기다립니다.</yexiaoyang.hidden.waiting>
   <yexiaoyang.traits.fixed_hidden_trait>이 인물의 고정 특성은 잊을 수 없습니다.</yexiaoyang.traits.fixed_hidden_trait>
+  <yexiaoyang.hidden.frost_blade.name>서리칼</yexiaoyang.hidden.frost_blade.name>
+  <yexiaoyang.hidden.frost_blade.description>샤오자오가 정거장 밖에서 가져온 육중한 칼입니다. 칼등을 따라 어두운 황동 걸쇠가 박혀 있고, 붉은 끈에는 작은 토끼 장식이 달려 있습니다.</yexiaoyang.hidden.frost_blade.description>
+  <yexiaoyang.hidden.xiaoxi.katana_return>주인님, 제 검 사쿠라 유메·오보로즈키를 다시 가져왔어요. 지난번 강화 효과는 사라졌네요. 벚꽃잎을 새로 모을게요.</yexiaoyang.hidden.xiaoxi.katana_return>
 </LanguageData>

@@ -6,18 +6,6 @@
   <yexiaoyang.soldiers.ui.daily_refresh>매일 갱신</yexiaoyang.soldiers.ui.daily_refresh>
   <yexiaoyang.soldiers.ui.no_candidates>오늘 모집할 병사가 없습니다.</yexiaoyang.soldiers.ui.no_candidates>
   <yexiaoyang.soldiers.ui.no_soldiers>모집한 병사가 없습니다.</yexiaoyang.soldiers.ui.no_soldiers>
-  <yexiaoyang.soldiers.ui.identity_level>{identity} ({level}레벨)</yexiaoyang.soldiers.ui.identity_level>
-  <yexiaoyang.soldiers.ui.stats>화력: {firepower}
-생존력: {survival}
-가방 칸: {cells}</yexiaoyang.soldiers.ui.stats>
-  <yexiaoyang.soldiers.ui.recruit_cost>모집 비용: {credits} 크레딧</yexiaoyang.soldiers.ui.recruit_cost>
-  <yexiaoyang.soldiers.ui.recruit>모집</yexiaoyang.soldiers.ui.recruit>
-  <yexiaoyang.soldiers.ui.recruited>병사를 모집했습니다.</yexiaoyang.soldiers.ui.recruited>
-  <yexiaoyang.soldiers.ui.equipment>소지품</yexiaoyang.soldiers.ui.equipment>
-  <yexiaoyang.soldiers.ui.dismiss>해고</yexiaoyang.soldiers.ui.dismiss>
-  <yexiaoyang.soldiers.ui.explanation>화력은 병사의 공격력이며 들고 있는 무기에 따라 달라집니다. 총기의 스타일, 신뢰성, 반동 제어, 조작성, 명중률의 절반이 병사의 화력에 반영됩니다. 근접 무기는 자체 화력을 더합니다.
-생존력은 체력으로, 공격을 얼마나 버틸 수 있는지 나타냅니다. 의료 물품을 들려주면 높일 수 있습니다.
-가방 칸은 병사가 얼마나 많이 들 수 있는지 나타냅니다.</yexiaoyang.soldiers.ui.explanation>
   <yexiaoyang.soldiers.ui.roster_search>이름으로 병사 검색</yexiaoyang.soldiers.ui.roster_search>
   <yexiaoyang.soldiers.ui.roster_no_matches>일치하는 병사가 없습니다.</yexiaoyang.soldiers.ui.roster_no_matches>
   <yexiaoyang.soldiers.ui.pin_soldier>이 병사를 병사 기록 목록 맨 위에 고정</yexiaoyang.soldiers.ui.pin_soldier>
@@ -30,5 +18,20 @@
   <yexiaoyang.soldiers.ui.roster_sort_survival>생존력순 정렬</yexiaoyang.soldiers.ui.roster_sort_survival>
   <yexiaoyang.soldiers.ui.roster_sort_backpack>배낭 용량순 정렬</yexiaoyang.soldiers.ui.roster_sort_backpack>
   <yexiaoyang.soldiers.ui.roster_sort_label>정렬</yexiaoyang.soldiers.ui.roster_sort_label>
+  <yexiaoyang.soldiers.ui.identity_level>{identity} ({level}레벨)</yexiaoyang.soldiers.ui.identity_level>
+  <yexiaoyang.soldiers.ui.stats>화력: {firepower}
+생존력: {survival}
+가방 칸: {cells}</yexiaoyang.soldiers.ui.stats>
+  <yexiaoyang.soldiers.ui.recruit_cost>모집 비용: {credits} 크레딧</yexiaoyang.soldiers.ui.recruit_cost>
+  <yexiaoyang.soldiers.ui.recruit>모집</yexiaoyang.soldiers.ui.recruit>
+  <yexiaoyang.soldiers.ui.recruited>병사를 모집했습니다.</yexiaoyang.soldiers.ui.recruited>
+  <yexiaoyang.soldiers.ui.equipment>소지품</yexiaoyang.soldiers.ui.equipment>
+  <yexiaoyang.soldiers.ui.dismiss>해고</yexiaoyang.soldiers.ui.dismiss>
+  <yexiaoyang.soldiers.ui.explanation>화력은 병사의 공격력이며 들고 있는 무기에 따라 달라집니다. 총기의 스타일, 신뢰성, 반동 제어, 조작성, 명중률의 절반이 병사의 화력에 반영됩니다. 근접 무기는 자체 화력을 더합니다.
+생존력은 체력으로, 공격을 얼마나 버틸 수 있는지 나타냅니다. 의료 물품을 들려주면 높일 수 있습니다.
+가방 칸은 병사가 얼마나 많이 들 수 있는지 나타냅니다.</yexiaoyang.soldiers.ui.explanation>
   <yexiaoyang.soldiers.ui.backpack_items_retained>아이템이 임시 보관되어 있습니다. 해당 아이템의 원본 모드를 복원하고 공간을 확보한 뒤 저장 파일을 다시 불러오세요.</yexiaoyang.soldiers.ui.backpack_items_retained>
+  <yexiaoyang.soldiers.ui.recruit_hold>후보 고정</yexiaoyang.soldiers.ui.recruit_hold>
+  <yexiaoyang.soldiers.ui.recruit_hold_tooltip>선택하면 이 후보자가 모집 명단에 고정됩니다. 후보자를 영입하거나 고정을 해제하기 전까지는 날짜가 바뀌거나 명단이 갱신되어도 그대로 남습니다.</yexiaoyang.soldiers.ui.recruit_hold_tooltip>
+  <yexiaoyang.soldiers.ui.recruit_hold_permanent_tooltip>샤오자오는 영입될 때까지 모집 명단에 남습니다.</yexiaoyang.soldiers.ui.recruit_hold_permanent_tooltip>
 </LanguageData>

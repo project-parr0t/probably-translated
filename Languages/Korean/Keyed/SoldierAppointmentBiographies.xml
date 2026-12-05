@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.soldiers.ui.appointment_bio.chief>군관구 병력을 지휘하고 방어 계획을 세우며 각 구역의 훈련을 감독합니다.</yexiaoyang.soldiers.ui.appointment_bio.chief>
-  <yexiaoyang.soldiers.ui.appointment_bio.foreign_minister_upper>상층 구역을 대표해 대외 협상을 진행하고 통행 협정과 세력 간 분쟁을 처리합니다.</yexiaoyang.soldiers.ui.appointment_bio.foreign_minister_upper>
   <yexiaoyang.soldiers.ui.appointment_bio.general_lower>하층 구역 거점의 수비대를 지휘하고 신병을 모집하며 증원 병력을 파견합니다.</yexiaoyang.soldiers.ui.appointment_bio.general_lower>
   <yexiaoyang.soldiers.ui.appointment_bio.general_middle>중층 구역 수비대를 지휘하고 현지 병력 모집을 맡으며 승강기와 전초기지 사이의 통로를 확보합니다.</yexiaoyang.soldiers.ui.appointment_bio.general_middle>
   <yexiaoyang.soldiers.ui.appointment_bio.general_upper>상층 구역 수비대를 지휘하고 전투 준비, 장교 모집, 증원 병력 배치를 총괄합니다.</yexiaoyang.soldiers.ui.appointment_bio.general_upper>
   <yexiaoyang.soldiers.ui.appointment_bio.governor_lower>하층 구역 각 영토의 생산과 보급을 감독하고 크레딧, 식량, 자재를 배분합니다.</yexiaoyang.soldiers.ui.appointment_bio.governor_lower>
+  <yexiaoyang.soldiers.ui.appointment_bio.sergeant_lower>하층 구역 부대가 즉시 출동할 수 있도록 실탄 훈련과 전투 준비 점검을 맡습니다.</yexiaoyang.soldiers.ui.appointment_bio.sergeant_lower>
   <yexiaoyang.soldiers.ui.appointment_bio.governor_middle>중층 구역 각 영토의 생산을 조율하고 물자 수송과 배분을 지휘합니다.</yexiaoyang.soldiers.ui.appointment_bio.governor_middle>
+  <yexiaoyang.soldiers.ui.appointment_bio.mech_supervisor>아군 메크의 사격 통제 장치와 장갑을 점검하고 메크 부대의 전투 준비 상태를 감독합니다.</yexiaoyang.soldiers.ui.appointment_bio.mech_supervisor>
   <yexiaoyang.soldiers.ui.appointment_bio.governor_upper>상층 구역의 영토를 관리하고 관할 지역의 생산과 물자 배분을 조율합니다.</yexiaoyang.soldiers.ui.appointment_bio.governor_upper>
+  <yexiaoyang.soldiers.ui.appointment_bio.foreign_minister_upper>상층 구역을 대표해 대외 협상을 진행하고 통행 협정과 세력 간 분쟁을 처리합니다.</yexiaoyang.soldiers.ui.appointment_bio.foreign_minister_upper>
   <yexiaoyang.soldiers.ui.appointment_bio.major_lower>하층 구역 방어선의 한 구간을 맡아 순찰, 방어 시설 구축, 증원 병력 배치를 조율합니다.</yexiaoyang.soldiers.ui.appointment_bio.major_lower>
   <yexiaoyang.soldiers.ui.appointment_bio.major_middle>중층 구역 방어선의 한 구간을 맡아 수비대와 인근 전초기지의 지원을 조율합니다.</yexiaoyang.soldiers.ui.appointment_bio.major_middle>
   <yexiaoyang.soldiers.ui.appointment_bio.major_upper>상층 구역 방어선의 한 구간을 맡아 경계 태세와 수비대 교대를 감독합니다.</yexiaoyang.soldiers.ui.appointment_bio.major_upper>
-  <yexiaoyang.soldiers.ui.appointment_bio.mech_supervisor>아군 메크의 사격 통제 장치와 장갑을 점검하고 메크 부대의 전투 준비 상태를 감독합니다.</yexiaoyang.soldiers.ui.appointment_bio.mech_supervisor>
-  <yexiaoyang.soldiers.ui.appointment_bio.sergeant_lower>하층 구역 부대가 즉시 출동할 수 있도록 실탄 훈련과 전투 준비 점검을 맡습니다.</yexiaoyang.soldiers.ui.appointment_bio.sergeant_lower>
 </LanguageData>

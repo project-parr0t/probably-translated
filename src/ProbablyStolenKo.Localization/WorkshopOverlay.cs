@@ -29,7 +29,7 @@ namespace ProbablyStolenKo
     internal sealed class WorkshopPayloadCatalog
     {
         private const string ExpectedFingerprint = "e5419faf647c63a775501759d96e3bee0070369e7b6e76cf7f6f7cf1cca3eb32";
-        private const int ExpectedEntries = 21388;
+        private const int ExpectedEntries = 21727;
         private const int ExpectedMods = 22;
         private static readonly IReadOnlyDictionary<string, string> ExpectedWorkshopItems =
             new Dictionary<string, string>(StringComparer.Ordinal)

@@ -3,12 +3,12 @@ injector_name,드림 톡신 주사기
 injector_desc,"상층 구역 미용 클리닉에서 인기리에 쓰이는 제품입니다. 정제한 드림 톡신을 안면 근육에 극소량 주사하면 몇 시간 만에 주름이 펴지고, 사진에 가장 잘 나오는 표정으로 얼굴이 굳습니다. 클리닉에서는 제약 등급 이상만 받습니다."
 injector_flavor,미소는 선택 사항입니다.
 formula_name,드림 톡신 제조법
-formula_step_1,"[[section:1단계: 재료 준비]]\n[[image:vanilla_chem_ext:heating_plate_b|w=24|h=24|gap=6|float=left]]\n- 드림 캡 추출물과 나이트메어 추출물을 따로 준비합니다\n- 만드는 법은 화학 입문 가이드의 드림 더스트 항목을 참고하세요"
-formula_step_2,"[[gap:-4]]\n[[section:2단계: 혼합 및 냉각]]\n[[image:vanilla_chem_ext:fridge|w=24|h=24|gap=6|float=left]]\n- 두 추출물을 1:1로 섞습니다\n- 용기 속 전체 액체의 0.5%~5%만큼 산을 넣어 약산성으로 만듭니다"
-formula_step_3,"- 냉장고의 냉장 칸에서 2~8°C로 식히면 재료가 드림 톡신으로 바뀝니다"
-formula_step_4,"[[section:3단계: 정제(선택)]]\n[[image:vanilla_chem_ext:heating_plate_b|w=24|h=24|gap=6|float=left]]\n- (선택) 100°C를 넘겨 가열해 남은 추출물을 태워 없앱니다. 드림 톡신 자체는 열에 안정적입니다\n- (선택) 산과 같은 양의 염기를 넣어 중화하고 불용성 찌꺼기를 걸러 냅니다"
-formula_step_5,"[[section:4단계: 증발]]\n[[image:vanilla_chem_ext:evaporator_b|w=24|h=24|gap=6|float=left]]\n- 용기를 증발기에 넣습니다\n- 증발기에 전력을 공급할 에너지 셀이 있는지 확인합니다\n- 증발이 끝나는 다음 날까지 기다립니다"
-formula_step_6,"[[section:5단계: 완성]]\n[[image:vanilla_chem_ext:chem_finisher_b|w=24|h=24|gap=6|float=left]]\n- (필수) 물과 알코올이 모두 증발하면 용기를 화학 완성기에 넣습니다\n- 드림 톡신 주사기 레시피를 선택합니다\n- 출력 버튼을 누릅니다\n- (선택) 성분 분광기로 순도를 확인합니다"
+formula_step_1,[[section:1단계: 재료 준비]]\n[[image:vanilla_chem_ext:heating_plate_b|w=24|h=24|gap=6|float=left]]\n- 드림 캡 추출물과 나이트메어 추출물을 따로 준비합니다\n- 만드는 법은 화학 입문 가이드의 드림 더스트 항목을 참고하세요
+formula_step_2,[[gap:-4]]\n[[section:2단계: 혼합 및 냉각]]\n[[image:vanilla_chem_ext:fridge|w=24|h=24|gap=6|float=left]]\n- 두 추출물을 1:1로 섞습니다\n- 용기 속 전체 액체의 0.5%~5%만큼 산을 넣어 약산성으로 만듭니다
+formula_step_3,- 냉장고의 냉장 칸에서 2~8°C로 식히면 재료가 드림 톡신으로 바뀝니다
+formula_step_4,[[section:3단계: 정제(선택)]]\n[[image:vanilla_chem_ext:heating_plate_b|w=24|h=24|gap=6|float=left]]\n- (선택) 100°C를 넘겨 가열해 남은 추출물을 태워 없앱니다. 드림 톡신 자체는 열에 안정적입니다\n- (선택) 산과 같은 양의 염기를 넣어 중화하고 불용성 찌꺼기를 걸러 냅니다
+formula_step_5,[[section:4단계: 증발]]\n[[image:vanilla_chem_ext:evaporator_b|w=24|h=24|gap=6|float=left]]\n- 용기를 증발기에 넣습니다\n- 증발기에 전력을 공급할 에너지 셀이 있는지 확인합니다\n- 증발이 끝나는 다음 날까지 기다립니다
+formula_step_6,[[section:5단계: 완성]]\n[[image:vanilla_chem_ext:chem_finisher_b|w=24|h=24|gap=6|float=left]]\n- (필수) 물과 알코올이 모두 증발하면 용기를 화학 완성기에 넣습니다\n- 드림 톡신 주사기 레시피를 선택합니다\n- 출력 버튼을 누릅니다\n- (선택) 성분 분광기로 순도를 확인합니다
 liquid_calcite,방해석
 liquid_quartz,규사
 liquid_quicklime,생석회
@@ -16,17 +16,17 @@ liquid_calcium_carbonate,탄산칼슘
 liquid_water_glass,물유리
 liquid_silica_gel,실리카겔
 ore_notes_name,광석 화학 노트
-ore_notes_intro,"[[section:소개]]\n[[image:vanilla_chem_ext:chem_module|w=24|h=24|gap=6|float=left]]\n- 화학 장비 모듈을 4개 장착한 블렌더만 금속 광석을 분쇄할 수 있습니다\n- 화학 장비 모듈을 장착한 가열판만 120°C와 150°C에 도달할 수 있습니다"
-ore_notes_base,"[[section:분기 1: 염기 정제|fill=#41603F]]"
-ore_notes_base_1,"[[section:1단계: 재료 준비]]\n[[image:vanilla_chem_ext:blender_b|w=24|h=24|gap=6|float=left]]\n- 블렌더에 액체 용기를 장착합니다\n- 금속 광석을 넣습니다\n- 광석을 갈아 방해석을 얻습니다\n- (선택) 코튼 직물로 규사를 걸러 냅니다"
-ore_notes_base_2,"[[section:2단계: 소성]]\n[[image:vanilla_chem_ext:heating_plate_b|w=24|h=24|gap=6|float=left]]\n- 앞 단계에서 사용한 용기를 가져옵니다\n- 용기를 가열판에 올립니다\n- 150°C를 넘겨 가열해 방해석을 생석회로 바꿉니다\n[[gap:4]]\n[[text:참고: 생석회를 만드는 동안에는 물기가 없어야 합니다.|color=#853737|align=center]]"
+ore_notes_intro,[[section:소개]]\n[[image:vanilla_chem_ext:chem_module|w=24|h=24|gap=6|float=left]]\n- 화학 장비 모듈을 4개 장착한 블렌더만 금속 광석을 분쇄할 수 있습니다\n- 화학 장비 모듈을 장착한 가열판만 120°C와 150°C에 도달할 수 있습니다
+ore_notes_base,[[section:분기 1: 염기 정제|fill=#41603F]]
+ore_notes_base_1,[[section:1단계: 재료 준비]]\n[[image:vanilla_chem_ext:blender_b|w=24|h=24|gap=6|float=left]]\n- 블렌더에 액체 용기를 장착합니다\n- 금속 광석을 넣습니다\n- 광석을 갈아 방해석을 얻습니다\n- (선택) 코튼 직물로 규사를 걸러 냅니다
+ore_notes_base_2,[[section:2단계: 소성]]\n[[image:vanilla_chem_ext:heating_plate_b|w=24|h=24|gap=6|float=left]]\n- 앞 단계에서 사용한 용기를 가져옵니다\n- 용기를 가열판에 올립니다\n- 150°C를 넘겨 가열해 방해석을 생석회로 바꿉니다\n[[gap:4]]\n[[text:참고: 생석회를 만드는 동안에는 물기가 없어야 합니다.|color=#853737|align=center]]
 ore_notes_base_3,"[[gap:-4]]\n[[section:3단계: 정제]]\n- 정제할 염기에 만든 생석회를 넣고 반응이 끝날 때까지 기다립니다. 염기는 전체 액체의 50%를 넘어야 하며, 생석회는 화학 오염물보다 조금 더 많이 넣습니다\n- 염기가 50%를 넘으면 중금속이 수산화물 찌꺼기로 저절로 가라앉습니다\n- (선택) 80~120°C로 가열하면 반응이 빨라집니다\n- (선택) 정수 필터로 탄산칼슘과 남은 생석회를 걸러 냅니다"
-ore_notes_base_4,"[[section:4단계: 정제한 염기 회수]]\n- 정제한 염기를 보관합니다\n- (선택) 성분 분광기로 순도를 확인합니다"
-ore_notes_acid,"[[page]]\n[[section:분기 2: 산 정제|fill=#41603F]]"
-ore_notes_acid_1,"[[section:1단계: 재료 준비]]\n[[image:vanilla_chem_ext:blender_b|w=24|h=24|gap=6|float=left]]\n- 블렌더에 금속 광석을 넣습니다\n- 광석을 갈아 규사를 얻습니다"
-ore_notes_acid_2,"[[section:2단계: 가열]]\n[[image:vanilla_chem_ext:heating_plate_b|w=24|h=24|gap=6|float=left]]\n- 앞 단계에서 사용한 용기를 가져옵니다\n- 용기를 가열판에 올립니다\n- 규사와 같은 양의 염기를 넣습니다. 두 재료는 1:1로 반응합니다\n- 120°C를 넘겨 가열하면 규사가 녹아 물유리가 됩니다"
+ore_notes_base_4,[[section:4단계: 정제한 염기 회수]]\n- 정제한 염기를 보관합니다\n- (선택) 성분 분광기로 순도를 확인합니다
+ore_notes_acid,[[page]]\n[[section:분기 2: 산 정제|fill=#41603F]]
+ore_notes_acid_1,[[section:1단계: 재료 준비]]\n[[image:vanilla_chem_ext:blender_b|w=24|h=24|gap=6|float=left]]\n- 블렌더에 금속 광석을 넣습니다\n- 광석을 갈아 규사를 얻습니다
+ore_notes_acid_2,[[section:2단계: 가열]]\n[[image:vanilla_chem_ext:heating_plate_b|w=24|h=24|gap=6|float=left]]\n- 앞 단계에서 사용한 용기를 가져옵니다\n- 용기를 가열판에 올립니다\n- 규사와 같은 양의 염기를 넣습니다. 두 재료는 1:1로 반응합니다\n- 120°C를 넘겨 가열하면 규사가 녹아 물유리가 됩니다
 ore_notes_acid_3,"[[gap:-4]]\n[[section:3단계: 정제]]\n- 앞 단계에서 사용한 용기를 가져옵니다\n- 정수 필터로 용액을 거릅니다\n- 물유리와 같은 양의 산을 넣고 실리카겔이 생길 때까지 기다립니다\n- (선택) 코튼 직물로 굵은 오염물을 걸러 냅니다\n- 정제할 산에 만든 실리카겔을 넣고 100°C를 넘겨 가열한 뒤 반응이 끝날 때까지 기다립니다. 산은 전체 액체의 80%를 넘어야 하고, 실리카겔은 화학 오염물 양의 4분의 1을 넣습니다\n[[section:4단계: 마무리 정제(선택)]]\n[[image:vanilla_chem_ext:heating_plate_b|w=24|h=24|gap=6|float=left]]\n- (선택) 용기를 냉장고의 냉동 칸에 넣어 중금속을 제거합니다\n- (선택) 정수 필터로 용액을 거릅니다"
-ore_notes_acid_4,"[[section:5단계: 정제한 산 회수]]\n- 정제한 산을 보관합니다\n- (선택) 성분 분광기로 순도를 확인합니다"
+ore_notes_acid_4,[[section:5단계: 정제한 산 회수]]\n- 정제한 산을 보관합니다\n- (선택) 성분 분광기로 순도를 확인합니다
 liquid_yeast_wine,생 와인 효모
 liquid_yeast_super,생 슈퍼 효모
 liquid_yeast_red,생 적색 효모
@@ -35,7 +35,7 @@ liquid_ice,얼음
 yeast_hint,용기에 끌어다 놓아 녹이면 생효모가 {0} mL 추가됩니다.
 yeast_hint_microbes,용기에 끌어다 놓아 녹이면 생효모 {0} mL와 미생물 {1} mL가 추가됩니다.
 yeast_hint_reusable,용기에 끌어다 놓으면 생효모가 {0} mL 추가됩니다. 소모되지 않아 몇 번이고 사용할 수 있습니다.
-scanner_temperature," ({0} °C)"
+scanner_temperature, ({0} °C)
 liquid_acetic_acid,아세트산
 liquid_ethyl_acetate,아세트산 에틸
 recipe_blended_wine,혼합 와인 (750 mL)
@@ -49,27 +49,27 @@ category_blended_wine,와인 품질
 category_wine_blend,생산 방식
 making_notes_name,혼합 와인 제조법
 making_1,"[[image:vanilla_chem_ext:blender_b|w=24|h=24|gap=6|float=left]]\n- 블렌더에 액체 용기를 장착합니다\n- 밀 캡, 드림 캡, 나이트메어 캡처럼 식물성 물질을 얻을 수 있는 재료를 넣습니다\n- 재료를 갑니다. 드림 캡 곤죽과 나이트메어 캡 곤죽도 가열하면 식물성 물질이 됩니다\n[[section:8단계: 아세트산 제조]]\n[[image:vanilla_chem_ext:heating_plate_b|w=24|h=24|gap=6|float=left]]\n- 앞 단계에서 사용한 용기를 가져옵니다\n- 용기를 가열판에 올립니다\n- 100°C를 넘겨 물기가 없어질 때까지 끓인 다음 150°C를 넘겨 건류하면 식물성 물질이 아세트산과 탄화물로 바뀝니다"
-making_2,"[[section:9단계: 아세트산 에틸 제조]]\n[[image:vanilla_chem_ext:heating_plate_b|w=24|h=24|gap=6|float=left]]\n- 아세트산과 같은 양의 알코올을 넣습니다\n- 전체 액체의 1%만큼 산을 넣습니다\n- 60~75°C로 가열하면 아세트산과 알코올이 반응해 아세트산 에틸이 됩니다"
+making_2,[[section:9단계: 아세트산 에틸 제조]]\n[[image:vanilla_chem_ext:heating_plate_b|w=24|h=24|gap=6|float=left]]\n- 아세트산과 같은 양의 알코올을 넣습니다\n- 전체 액체의 1%만큼 산을 넣습니다\n- 60~75°C로 가열하면 아세트산과 알코올이 반응해 아세트산 에틸이 됩니다
 making_3,"[[section:10단계: 생성물 정제(선택)]]\n- 에스터화가 끝나면 염기로 중화합니다. 염기는 산부터 중화한 뒤 남은 아세트산과 반응합니다\n- 정수 필터로 찌꺼기를 걸러 냅니다. 남은 아세트산 에틸, 알코올, 물은 그대로 쓸 수 있습니다"
 making_4,"- 전체 액체의 알코올 비율이 20~25%, 아세트산 에틸은 액체 1000 mL당 1~2 mL, 그 밖의 불순물은 1% 이하가 되도록 섞습니다"
-making_5,"[[section:12단계: 완성]]\n[[image:vanilla_chem_ext:chem_finisher_b|w=24|h=24|gap=6|float=left]]\n- 용기를 화학 완성기에 넣습니다\n- 혼합 와인 레시피를 선택합니다\n- 출력 버튼을 누릅니다\n- (선택) 성분 분광기로 순도를 확인합니다\n[[gap:8]]\n[[text:참고: 혼합 와인은 숙성할 수 없으며 한 병에 750 mL가 들어갑니다|color=#3D823F|align=center]]"
-making_6,"[[section:경고: 메탄올 함량이 0.1%를 넘으면 공중 보건에 위험합니다|fill=#853737|color=#FFFFFF]]"
+making_5,[[section:12단계: 완성]]\n[[image:vanilla_chem_ext:chem_finisher_b|w=24|h=24|gap=6|float=left]]\n- 용기를 화학 완성기에 넣습니다\n- 혼합 와인 레시피를 선택합니다\n- 출력 버튼을 누릅니다\n- (선택) 성분 분광기로 순도를 확인합니다\n[[gap:8]]\n[[text:참고: 혼합 와인은 숙성할 수 없으며 한 병에 750 mL가 들어갑니다|color=#3D823F|align=center]]
+making_6,[[section:경고: 메탄올 함량이 0.1%를 넘으면 공중 보건에 위험합니다|fill=#853737|color=#FFFFFF]]
 selling_notes_name,혼합 와인 판매법
 selling_1,"[[section:혼합 와인 품질 점수]]\n- 기본 점수: +1\n- 알코올이 전체 액체의 25% 초과: +2\n- 알코올이 전체 액체의 20%~25%: +3\n- 알코올이 전체 액체의 5%~20%: +2\n- 알코올이 전체 액체의 5% 미만: -3\n- 아세트산 에틸 없음: -2\n- 액체 1000 mL당 아세트산 에틸 0.5 mL 미만: -1\n- 액체 1000 mL당 아세트산 에틸 4 mL 초과: -1\n- 액체 1000 mL당 아세트산 에틸 1~2 mL: +1\n- 불순물(물, 알코올, 아세트산 에틸 이외의 성분)이 전체 액체의 2% 초과: -1\n- 불순물이 전체 액체의 1% 미만: +1"
-selling_2,"[[gap:4]]\n[[section:혼합 와인 품질 등급]]\n- 6점 이상: 마스터 빈티지\n- 5점: 리저브\n- 3~4점: 양산 와인\n- 2점: 자가 양조\n- 1점: 양동이 술"
+selling_2,[[gap:4]]\n[[section:혼합 와인 품질 등급]]\n- 6점 이상: 마스터 빈티지\n- 5점: 리저브\n- 3~4점: 양산 와인\n- 2점: 자가 양조\n- 1점: 양동이 술
 selling_3,"[[section:혼합 와인 라벨]]\n- 라벨기로 혼합 와인의 두 라벨을 바꿀 수 있습니다. 하나는 와인 품질, 다른 하나는 생산 방식(정품/혼합)입니다\n- 혼합 라벨을 붙이면 가격 -15%\n- 상층 구역 손님은 혼합 와인을 사지 않습니다"
 selling_4,"[[page]]\n[[section:허위 라벨이 들통나는 경우]]\n- 품질을 2등급 이상 높게 표시하면 모든 손님이 알아챕니다\n- 품질을 1등급 높게 표시하면 상층 구역 손님, 관광객, 화학 성분을 검사하는 손님이 알아챕니다"
-selling_5,"- 실제 품질 등급을 표시하고 정품 라벨을 붙이면 화학 성분을 검사하는 손님만 알아챕니다\n- 실제 품질이 4등급 이상인 와인을 1등급 낮게 표시하면 아무도 알아채지 못합니다"
+selling_5,- 실제 품질 등급을 표시하고 정품 라벨을 붙이면 화학 성분을 검사하는 손님만 알아챕니다\n- 실제 품질이 4등급 이상인 와인을 1등급 낮게 표시하면 아무도 알아채지 못합니다
 selling_6,- 거래 게시판 주문에서는 모든 허위 라벨이 들통납니다
-selling_7,"- 들통나면 실제 품질 등급의 혼합 와인으로 팔립니다\n- 들키지 않고 허위 라벨을 붙여 판매한 건은 사기로 누적됩니다"
-making_alcohol,"[[section:1단계: 재료 준비]]"
-making_alcohol_1,"[[image:vanilla_chem_ext:blender_b|w=24|h=24|gap=6|float=left]]\n- 블렌더에 액체 용기를 장착합니다\n- 뉴트리프루트를 몇 개 넣습니다\n- 뉴트리프루트를 갈아 곤죽을 만듭니다"
-making_alcohol_2,"[[section:2단계: 당 제조]]\n[[image:vanilla_chem_ext:heating_plate_b|w=24|h=24|gap=6|float=left]]\n- 앞 단계에서 사용한 용기를 가져옵니다\n- 용기를 가열판에 올립니다\n- 전체 액체의 0.5%~1%만큼 산을 넣습니다\n- 90°C를 넘겨 가열하면 녹말이 가수 분해되어 당으로 바뀝니다\n[[gap:8]]\n[[text:참고: 이 단계에서 가하는 열로 미생물도 죽습니다|color=#3D823F|align=center]]"
-making_alcohol_3,"[[gap:-4]]\n[[section:3단계: 중화]]\n- 산과 염기의 합이 전체 액체의 1% 미만이 될 때까지 염기를 넣습니다\n[[section:4단계: 발효]]\n[[image:vanilla_chem_ext:heating_plate_b|w=24|h=24|gap=6|float=left]]\n- 45°C 미만으로 식힙니다"
+selling_7,- 들통나면 실제 품질 등급의 혼합 와인으로 팔립니다\n- 들키지 않고 허위 라벨을 붙여 판매한 건은 사기로 누적됩니다
+making_alcohol,[[section:1단계: 재료 준비]]
+making_alcohol_1,[[image:vanilla_chem_ext:blender_b|w=24|h=24|gap=6|float=left]]\n- 블렌더에 액체 용기를 장착합니다\n- 뉴트리프루트를 몇 개 넣습니다\n- 뉴트리프루트를 갈아 곤죽을 만듭니다
+making_alcohol_2,[[section:2단계: 당 제조]]\n[[image:vanilla_chem_ext:heating_plate_b|w=24|h=24|gap=6|float=left]]\n- 앞 단계에서 사용한 용기를 가져옵니다\n- 용기를 가열판에 올립니다\n- 전체 액체의 0.5%~1%만큼 산을 넣습니다\n- 90°C를 넘겨 가열하면 녹말이 가수 분해되어 당으로 바뀝니다\n[[gap:8]]\n[[text:참고: 이 단계에서 가하는 열로 미생물도 죽습니다|color=#3D823F|align=center]]
+making_alcohol_3,[[gap:-4]]\n[[section:3단계: 중화]]\n- 산과 염기의 합이 전체 액체의 1% 미만이 될 때까지 염기를 넣습니다\n[[section:4단계: 발효]]\n[[image:vanilla_chem_ext:heating_plate_b|w=24|h=24|gap=6|float=left]]\n- 45°C 미만으로 식힙니다
 making_alcohol_4,"- 용기에 효모를 녹이고 밤새 20~35°C로 유지합니다. 효모가 증식하면서 당을 같은 부피의 알코올로 바꿉니다(1:1)\n- 와인 효모는 알코올 도수 12%에서, 슈퍼 효모는 18%에서 발효를 멈춥니다\n- 당이 많은 곤죽에는 슈퍼 효모를 권장합니다\n[[gap:8]]\n[[text:참고: 적색 효모를 쓰거나 곤죽을 완전히 살균하지 않으면 발효 중 메탄올이 생깁니다. 게임에서는 65~75°C로 가열하면 메탄올이 증발합니다|color=#853737]]"
-making_alcohol_5,"[[gap:-4]]\n[[section:5단계: 알코올 농축]]\n[[image:vanilla_chem_ext:fridge|w=24|h=24|gap=6|float=left]]\n- 용기를 냉장고의 냉동 칸에 넣어 물을 얼립니다. 얼음을 제외한 액체에서 물 이외의 성분이 약 25%가 되면 꺼냅니다\n- 코튼 직물로 얼음을 걸러 내면 알코올이 전체의 약 25%까지 농축됩니다\n[[section:6단계: 알코올 정제(선택)]]\n[[image:vanilla_chem_ext:evaporator_b|w=24|h=24|gap=6|float=left]]\n- 증발기 용매 회수 모듈을 장착한 증발기에 용기를 넣습니다\n- 증발기에 전력을 공급할 에너지 셀이 있는지 확인합니다\n- 증발이 끝나는 다음 날까지 기다립니다"
-making_ester,"[[section:7단계: 아세트산 재료 준비]]"
-making_wine,"[[section:11단계: 혼합]]"
+making_alcohol_5,[[gap:-4]]\n[[section:5단계: 알코올 농축]]\n[[image:vanilla_chem_ext:fridge|w=24|h=24|gap=6|float=left]]\n- 용기를 냉장고의 냉동 칸에 넣어 물을 얼립니다. 얼음을 제외한 액체에서 물 이외의 성분이 약 25%가 되면 꺼냅니다\n- 코튼 직물로 얼음을 걸러 내면 알코올이 전체의 약 25%까지 농축됩니다\n[[section:6단계: 알코올 정제(선택)]]\n[[image:vanilla_chem_ext:evaporator_b|w=24|h=24|gap=6|float=left]]\n- 증발기 용매 회수 모듈을 장착한 증발기에 용기를 넣습니다\n- 증발기에 전력을 공급할 에너지 셀이 있는지 확인합니다\n- 증발이 끝나는 다음 날까지 기다립니다
+making_ester,[[section:7단계: 아세트산 재료 준비]]
+making_wine,[[section:11단계: 혼합]]
 advanced_fabric_name,고급 코튼 직물
 advanced_fabric_desc,"코튼 직물처럼 굵은 입자를 걸러 내며(기공 150), 매일 내구도가 1000 회복됩니다."
 advanced_fabric_flavor,자가 세척 코팅을 입혀 짠 직물입니다. 세탁할 필요가 없습니다.
@@ -107,7 +107,7 @@ nightlog_radiation_new,방사선에 노출되어 방사선병에 걸렸습니다
 nightlog_radiation_worse,방사선병이 악화됐습니다. 판매가 -{0}%.
 nightlog_radiation_max,방사선병이 더는 악화될 수 없을 정도로 심해졌습니다. 판매가 -{0}%.
 nc_notes_name,핵폐기물 재처리 기록
-nc_notes_warning,"[[section:경고: 무해하게 처리할 수 있을 때만 여세요!|fill=#853737|color=#FFFFFF|w=259|h=16|align=center]]"
+nc_notes_warning,[[section:경고: 무해하게 처리할 수 있을 때만 여세요!|fill=#853737|color=#FFFFFF|w=259|h=16|align=center]]
 nc_notes_1,"[[section:1단계: 개봉]]\n- 쇠지렛대로 드럼통을 조심스럽게 열고, 이어지는 단계에서 핵분열 생성물을 반드시 화학적으로 처리합니다.\n- 열린 드럼통은 안전하게 보관하세요. 핵분열 생성물은 통에서 흘러나오지 않으며 밖으로 새어 나가서도 안 됩니다."
 nc_notes_2,[[gap:-4]]\n[[section:2단계: 용해]]\n- 드럼통에 진한 산 약 500 mL를 붓고 반응이 완전히 끝날 때까지 기다립니다. 산은 드럼통 속 비방사성 액체의 98%를 넘어야 합니다.
 nc_notes_3,[[section:3단계: 산화 상태 조절]]\n- 드럼통에 환원제 약 20 mL를 붓습니다.
@@ -116,77 +116,77 @@ nc_notes_5,"[[gap:-4]]\n[[section:5단계: 분리]]\n- 드럼통 속 액체를 �
 nc_notes_6,"[[section:6단계: 플루토늄 회수]]\n[[image:vanilla_chem_ext:heating_plate_b|w=24|h=24|gap=6|float=left]]\n- 앞 단계에서 사용한 용기를 가져옵니다.\n- 용기를 가열판에 올립니다.\n- 혼합물을 100°C 넘게 가열해 물, 유기물, 알코올을 제거합니다."
 nc_notes_7,"[[section:7단계: 유리화]]\n- 드럼통 속 액체가 없어질 때까지 5-6단계를 반복합니다. 그러면 붕괴열로 드럼통 온도가 300°C를 넘습니다.\n- 드럼통에 물유리 50 mL를 부어 핵분열 생성물을 유리 속에 녹여 넣습니다. 물유리 제조법은 광석 화학 노트의 분기 2, 1-2단계를 참고하세요.\n- 핵분열 생성물이 스테인리스강 용기에 밀봉되므로 안전하게 폐기할 수 있습니다."
 nc_notes_8,[[section:8단계: 플루토늄]]\n[[image:vanilla_chem_ext:chem_finisher_b|w=24|h=24|gap=6|float=left]]\n- 순수한 플루토늄 용액이 든 용기를 화학 완성기에 넣고 플루토늄 앰풀 레시피를 선택합니다.\n- 출력 버튼을 누릅니다.\n[[gap:4]]\n[[text:팁: 음료나 와인에 플루토늄 앰풀을 넣으면 50 크레딧 더 비싼 핵 음료가 됩니다.|color=#3D823F|align=center]]
-nc_notes_9,"[[gap:-2]]\n[[section:안전 수칙: 방사선 노출 방지|fill=#853737]]\n- 처리하지 않은 폐기물 곁에서 절대 하룻밤을 보내지 마세요. 방사선병에 걸리며 이뮤니백스 주사기로만 치료할 수 있습니다."
-refuse_blended_wine,"그건 우리 와인 저장고에 들일 수 없어요."
-refuse_nuclear_drink,"그런 음료를 살 돈은 없어요. 그냥 평범한 걸로 주세요."
-refuse_nuclear_drink_lower,"그런 음료를 살 돈은 없어요. 그냥 평범한 걸로 주세요."
-ore_needs_modules,"금속 광석은 화학 장비 모듈이 {0}개 장착된 블렌더에서만 분해됩니다(현재 {1}개)."
+nc_notes_9,[[gap:-2]]\n[[section:안전 수칙: 방사선 노출 방지|fill=#853737]]\n- 처리하지 않은 폐기물 곁에서 절대 하룻밤을 보내지 마세요. 방사선병에 걸리며 이뮤니백스 주사기로만 치료할 수 있습니다.
+refuse_blended_wine,그건 우리 와인 저장고에 들일 수 없어요.
+refuse_nuclear_drink,그런 음료를 살 돈은 없어요. 그냥 평범한 걸로 주세요.
+refuse_nuclear_drink_lower,그런 음료를 살 돈은 없어요. 그냥 평범한 걸로 주세요.
+ore_needs_modules,금속 광석은 화학 장비 모듈이 {0}개 장착된 블렌더에서만 분해됩니다(현재 {1}개).
 beer_keg_name,맥주통
 beer_keg_desc,"직접 빚은 맥주 2 L. 더블클릭할 때마다 한 잔 분량이 나옵니다. 상온에서는 캔맥주 한 캔(약 333 mL), 냉장 온도(2-8°C)에서는 생맥주 한 잔(500 mL)이 나옵니다."
-beer_keg_flavor,"바닥에 찍힌 문구: 차갑게 드세요."
+beer_keg_flavor,바닥에 찍힌 문구: 차갑게 드세요.
 beer_can_name,캔맥주
-beer_can_desc,"직접 빚은 맥주 한 캔. 전원이 켜진 냉장고에 넣으면 차갑게 식습니다."
-beer_can_flavor,"뚜껑을 딸 때 나는 소리가 제일 좋다."
+beer_can_desc,직접 빚은 맥주 한 캔. 전원이 켜진 냉장고에 넣으면 차갑게 식습니다.
+beer_can_flavor,뚜껑을 딸 때 나는 소리가 제일 좋다.
 draft_beer_name,생맥주
-draft_beer_desc,"차가운 맥주통에서 갓 따른 생맥주. 거품이 아직 살아 있습니다. 하룻밤 지나면 김이 빠집니다."
-draft_beer_flavor,"차가울 때 마시세요."
+draft_beer_desc,차가운 맥주통에서 갓 따른 생맥주. 거품이 아직 살아 있습니다. 하룻밤 지나면 김이 빠집니다.
+draft_beer_flavor,차가울 때 마시세요.
 flat_beer_name,김 빠진 생맥주
-flat_beer_desc,"거품은 사라진 지 오래입니다. 캔맥주 값밖에 못 받습니다."
+flat_beer_desc,거품은 사라진 지 오래입니다. 캔맥주 값밖에 못 받습니다.
 beer_tier_undrinkable,음용 불가
 beer_tier_normal,일반
 beer_tier_premium,고급
 category_beer_quality,맥주 품질
 recipe_beer_keg,맥주통
-beer_tapped,"생맥주 한 잔을 따랐습니다. 맥주통에 {0} mL 남았습니다."
-beer_split,"맥주 한 캔을 따랐습니다. 맥주통에 {0} mL 남았습니다."
+beer_tapped,생맥주 한 잔을 따랐습니다. 맥주통에 {0} mL 남았습니다.
+beer_split,맥주 한 캔을 따랐습니다. 맥주통에 {0} mL 남았습니다.
 beer_keg_tooltip_cold,"온도 {0}°C, 잔량 {1} mL: 차갑게 식었습니다. 더블클릭하면 생맥주가 나옵니다."
 beer_keg_tooltip_warm,"온도 {0}°C, 잔량 {1} mL: 더블클릭하면 캔맥주가 나옵니다. 생맥주를 따르려면 2-8°C로 식히세요."
 beer_notes_name,맥주 양조 기록
 beer_1,"[[section:1단계: 재료 준비]]\n[[image:vanilla_chem_ext:blender_b|w=24|h=24|gap=6|float=left]]\n- 블렌더에 액체 용기를 연결합니다\n- 뉴트리프루트를 갈아 용기에 뉴트리프루트 곤죽 600-750 mL를 채웁니다. 보통 크기는 약 3개, 작은 것은 약 4개가 필요합니다\n[[section:2단계: 양조]]\n- 앞 단계에서 만든 곤죽을 가수분해하고 중화합니다\n- 방법은 이 안내서의 혼합 와인 레시피 2-3단계를 참고하세요\n- (선택 사항) 효모가 발효하기 좋은 환경을 만들려면 물을 넣어 1.2 L까지 채웁니다\n- 효모 한 봉지를 넣고 이틀 밤 동안 알코올이 든 발효액이 될 때까지 기다립니다\n- 깨끗한 물을 넣어 액체의 총량을 2000 mL로 맞춥니다\n[[gap:6]]\n[[text:참고: 이 과정에 베이스워터를 쓰면 일반 맥주가, 고급수나 정제수를 쓰면 고급 맥주가 됩니다|color=#3D823F|align=center]]"
 beer_2,"- 고급: 알코올 5-8%, 살아 있는 효모 0.1-1%, 당분 최대 4%, 단백질 최대 1%(모두 전체 기준). 불순물(물, 알코올, 효모, 당분, 단백질을 제외한 성분)은 물과 불순물을 합친 양의 최대 1%입니다."
 beer_3,"- 일반: 알코올 8-12%, 살아 있는 효모 0.1% 미만 또는 1-2%, 당분 4-8%, 단백질 1-2%, 불순물 1-2%. 고급과 일반 기준을 모두 벗어나거나 메탄올이 전체의 0.1%를 넘으면 음용 불가입니다."
-beer_4,"[[gap:-2]]\n[[section:3단계: 마무리]]\n[[image:vanilla_chem_ext:chem_finisher_b|w=24|h=24|gap=6|float=left]]\n- (필수) 액체가 2000 mL를 넘고 알코올이 들어 있는지 확인합니다.\n- 화학 완성기에 용기를 넣습니다.\n- 맥주통 레시피를 선택합니다.\n- 출력 버튼을 누릅니다."
-beer_5,"[[gap:6]]\n[[text:참고: 화학 완성기로 맥주통을 채울 때는 불순물이 생기지 않으므로 화학 장비 모듈이 필요 없습니다.|color=#3D823F|align=center]]"
+beer_4,[[gap:-2]]\n[[section:3단계: 마무리]]\n[[image:vanilla_chem_ext:chem_finisher_b|w=24|h=24|gap=6|float=left]]\n- (필수) 액체가 2000 mL를 넘고 알코올이 들어 있는지 확인합니다.\n- 화학 완성기에 용기를 넣습니다.\n- 맥주통 레시피를 선택합니다.\n- 출력 버튼을 누릅니다.
+beer_5,[[gap:6]]\n[[text:참고: 화학 완성기로 맥주통을 채울 때는 불순물이 생기지 않으므로 화학 장비 모듈이 필요 없습니다.|color=#3D823F|align=center]]
 beer_6,[[page]]\n[[section:맥주 따르기와 보관]]\n- 팁: 상온의 맥주통을 더블클릭하면 캔맥주 1개가 나옵니다. 한 통에서 최대 6캔까지 따를 수 있습니다.\n- 전원이 켜진 냉장고의 냉장 칸에 맥주통을 넣으세요. 2-8°C가 되면 더블클릭해 생맥주를 따를 수 있습니다. 한 통에 최대 4잔입니다.\n- 맥주통을 넣으려면 냉장고의 저장 공간을 두 번 업그레이드해야 합니다.
-beer_7,"- 생맥주는 당일에만 제값을 받습니다. 하룻밤이 지나면 탄산이 대부분 빠져 캔맥주 값밖에 못 받습니다.\n- 캔맥주는 냉장고에서 차갑게 식히면 더 비싸게 팔 수 있습니다."
-beer_keg_empty,"마지막 잔을 따랐습니다. 맥주통이 비었습니다."
+beer_7,- 생맥주는 당일에만 제값을 받습니다. 하룻밤이 지나면 탄산이 대부분 빠져 캔맥주 값밖에 못 받습니다.\n- 캔맥주는 냉장고에서 차갑게 식히면 더 비싸게 팔 수 있습니다.
+beer_keg_empty,마지막 잔을 따랐습니다. 맥주통이 비었습니다.
 beer_table_name,맥주 품질 기준표
 beer_table_head,"[[table:fills=#D8C6A2,#7F916C,#B99A63,#95645D|colors=#3A3A3A,#F4EEDB,#2F2A24,#F4EEDB|w=230|rowh=10.5|rowgap=1|cellgap=1|size=5.6|padding=2.5|align=left,center,center,center]]\n[[row:항목|고급|일반|음용 불가|fill=#665441|color=#F5EAD1|head=1]]"
-beer_table_alcohol,"[[row:알코올|5-8%|8-12%|그 외]]"
-beer_table_yeast,"[[row:살아 있는 효모|0.1-1%|1-2% *|2% 초과]]"
-beer_table_sugar,"[[row:당분|최대 4%|4-8%|8% 초과]]"
-beer_table_protein,"[[row:단백질|최대 1%|1-2%|2% 초과]]"
-beer_table_impurity,"[[row:불순물 **|최대 1%|1-2%|2% 초과]]"
-beer_table_methanol,"[[row:메탄올|-|-|0.1% 초과]]"
-beer_table_note_1,"[[gap:6]]\n- 불순물을 제외한 모든 비율은 맥주통 전체의 내용물을 기준으로 합니다. 항목별 등급 중 가장 낮은 것이 최종 등급입니다."
-beer_table_note_2,"- * 살아 있는 효모가 0.1% 미만이면(탄산 없음) 이 항목도 일반 등급입니다."
+beer_table_alcohol,[[row:알코올|5-8%|8-12%|그 외]]
+beer_table_yeast,[[row:살아 있는 효모|0.1-1%|1-2% *|2% 초과]]
+beer_table_sugar,[[row:당분|최대 4%|4-8%|8% 초과]]
+beer_table_protein,[[row:단백질|최대 1%|1-2%|2% 초과]]
+beer_table_impurity,[[row:불순물 **|최대 1%|1-2%|2% 초과]]
+beer_table_methanol,[[row:메탄올|-|-|0.1% 초과]]
+beer_table_note_1,[[gap:6]]\n- 불순물을 제외한 모든 비율은 맥주통 전체의 내용물을 기준으로 합니다. 항목별 등급 중 가장 낮은 것이 최종 등급입니다.
+beer_table_note_2,- * 살아 있는 효모가 0.1% 미만이면(탄산 없음) 이 항목도 일반 등급입니다.
 beer_table_note_3,"- ** 불순물은 물, 알코올, 효모, 당분, 단백질을 제외한 성분이며, 물과 불순물을 합친 양을 기준으로 비율을 계산합니다. 베이스워터로 빚으면 보통 1-2%로 일반 등급입니다. 고급 등급은 고급수나 정제수로만 얻을 수 있습니다."
 liquid_alkaloid,알칼로이드
 xinke_plant_name,신커 관목
 xinke_seed_name,신커 씨앗
-xinke_seed_desc,"가뭄에 강한 상록 관목의 씨앗입니다. 한 번 심으면 여러 번 수확할 수 있습니다. 붉은 열매 하나에 씨앗이 하나씩 들어 있습니다."
+xinke_seed_desc,가뭄에 강한 상록 관목의 씨앗입니다. 한 번 심으면 여러 번 수확할 수 있습니다. 붉은 열매 하나에 씨앗이 하나씩 들어 있습니다.
 xinke_leaf_name,신커 잎
 xinke_leaf_name_s,작은 신커 잎
 xinke_leaf_name_l,큰 신커 잎
-xinke_leaf_desc,"가죽처럼 질기고 길쭉한 신커 잎. 알칼로이드가 조금 들어 있습니다. 하층 구역 사람들은 기운을 내려 이 잎을 씹습니다. 값이 싸고 효과가 약합니다."
+xinke_leaf_desc,가죽처럼 질기고 길쭉한 신커 잎. 알칼로이드가 조금 들어 있습니다. 하층 구역 사람들은 기운을 내려 이 잎을 씹습니다. 값이 싸고 효과가 약합니다.
 xinke_leaf_flavor,"한동안 씹다 보면 혀가 얼얼해지고, 그러다 피곤한 줄도 잊는다."
 liquid_crackine_powder,크래카인 염산염 분말
 crackine_vial_name,작은 크래카인 약병
-crackine_vial_desc,"신커 잎에서 정제한 옅은 노란색 가루가 작은 유리병에 들어 있습니다. 잎을 씹는 것보다 효과가 훨씬 강하고 값도 훨씬 비쌉니다."
-crackine_vial_flavor,"아주 조금이면 충분하다. 그러고 나면 아주 조금만 더 원하게 된다."
+crackine_vial_desc,신커 잎에서 정제한 옅은 노란색 가루가 작은 유리병에 들어 있습니다. 잎을 씹는 것보다 효과가 훨씬 강하고 값도 훨씬 비쌉니다.
+crackine_vial_flavor,아주 조금이면 충분하다. 그러고 나면 아주 조금만 더 원하게 된다.
 crackine_vial_l_name,큰 크래카인 약병
-crackine_regular_1_1,"어제 그 {0} 말이에요… 솔직히 그렇게 깔끔한 건 처음이었어요."
-crackine_regular_1_2,"밤새 누가 머릿속을 말끔히 닦아 놓은 기분이었어요."
-crackine_regular_1_3,"좀 더 있어요? {1} 크레딧 가져왔어요."
-crackine_regular_2_1,"저 또 왔어요. 어제처럼 {0} 주세요."
+crackine_regular_1_1,어제 그 {0} 말이에요… 솔직히 그렇게 깔끔한 건 처음이었어요.
+crackine_regular_1_2,밤새 누가 머릿속을 말끔히 닦아 놓은 기분이었어요.
+crackine_regular_1_3,좀 더 있어요? {1} 크레딧 가져왔어요.
+crackine_regular_2_1,저 또 왔어요. 어제처럼 {0} 주세요.
 crackine_regular_2_2,"오늘은 안 오겠다고 다짐했는데, 결국 또 문 앞까지 왔네요."
-crackine_regular_2_3,"돈 좀 더 가져왔어요. {1} 크레딧이면 돼요?"
-crackine_regular_3_1,"묻지 마세요. 그냥 {0} 주세요."
-crackine_regular_3_2,"일은 미뤘어요. 월세도 나중에 내면 돼요. 괜찮아요. 정말이에요."
-crackine_regular_3_3,"{1} 크레딧. 이게 전부예요."
-crackine_regular_4_1,"{0}… 제발요. 여기 것만 효과가 있어요. 다른 데 건 느낌이 이상해요."
-crackine_regular_4_2,"아침부터 손이 떨려요."
-crackine_regular_4_3,"{1} 크레딧은 어떻게든 모았어요. 물건 몇 개를 팔았어요. 뭘 팔았는지는 묻지 마세요."
+crackine_regular_2_3,돈 좀 더 가져왔어요. {1} 크레딧이면 돼요?
+crackine_regular_3_1,묻지 마세요. 그냥 {0} 주세요.
+crackine_regular_3_2,일은 미뤘어요. 월세도 나중에 내면 돼요. 괜찮아요. 정말이에요.
+crackine_regular_3_3,{1} 크레딧. 이게 전부예요.
+crackine_regular_4_1,{0}… 제발요. 여기 것만 효과가 있어요. 다른 데 건 느낌이 이상해요.
+crackine_regular_4_2,아침부터 손이 떨려요.
+crackine_regular_4_3,{1} 크레딧은 어떻게든 모았어요. 물건 몇 개를 팔았어요. 뭘 팔았는지는 묻지 마세요.
 crackine_notes_name,크래카인 정제 기록
 crackine_1,[[section:1단계: 재료 준비]]\n[[image:vanilla_chem_ext:blender_b|w=24|h=24|gap=6|float=left]]\n- 블렌더에 액체 용기를 장착합니다.\n- 신커 잎을 넣습니다.\n- 잎을 갈아 알칼로이드를 얻습니다.\n- (선택 사항) 산이나 염기로 단백질을 응고시킨 뒤 코튼 직물로 굵은 오염물을 걸러 냅니다.
 crackine_2,[[section:2단계: 가열]]\n[[image:vanilla_chem_ext:heating_plate_b|w=24|h=24|gap=6|float=left]]\n- 앞 단계에서 사용한 용기를 가져옵니다.\n- 용기를 가열판에 올립니다.
@@ -194,75 +194,75 @@ crackine_3,- 산이 용기 속 전체 액체의 약 5%가 되도록 소량 넣�
 crackine_4,- 혼합물을 100°C 넘게 가열해 물을 증발시킵니다.\n- 물이 1% 미만이 되면 알칼로이드가 산과 결합해 크래카인 염산염 분말이 됩니다. 알칼로이드 1당 산 0.1이 소모됩니다.
 crackine_5,[[section:3단계: 증발]]\n[[image:vanilla_chem_ext:evaporator_b|w=24|h=24|gap=6|float=left]]\n- 용기를 증발기에 넣습니다.\n- 증발기에 전력을 공급할 에너지 셀이 있는지 확인합니다.\n- 증발기가 작동을 마치도록 다음 날까지 기다립니다.\n[[gap:4]]\n[[text:팁: 크래카인 분말에는 특이한 성질이 있습니다. 건조한 크래카인 분말에 남은 산은 증발시켜 제거할 수 있습니다.|color=#3D823F|align=center]]
 crackine_6,[[gap:-2]]\n[[section:4단계: 마무리]]\n[[image:vanilla_chem_ext:chem_finisher_b|w=24|h=24|gap=6|float=left]]\n- (필수) 물이 모두 증발하면 용기를 화학 완성기에 넣습니다.\n- 작은 크래카인 약병 또는 큰 크래카인 약병 레시피를 선택합니다.\n- 출력 버튼을 누릅니다.\n- (선택 사항) 성분 분광기로 순도를 확인합니다.
-crackine_7,"[[section:부록: 제품 특성]]\n- 제약 등급 이상의 크래카인은 중독성이 강합니다.\n- 고순도 크래카인을 팔면 다음 날 반드시 단골이 다시 찾아옵니다.\n- 고순도 크래카인을 매일 팔면 구매자의 예산이 하루에 25%씩 늘어나며 최대 2000 크레딧까지 오릅니다."
-lantern_plant_name,"할로의 등불"
-lantern_seed_name,"할로의 등불 씨앗"
+crackine_7,[[section:부록: 제품 특성]]\n- 제약 등급 이상의 크래카인은 중독성이 강합니다.\n- 고순도 크래카인을 팔면 다음 날 반드시 단골이 다시 찾아옵니다.\n- 고순도 크래카인을 매일 팔면 구매자의 예산이 하루에 25%씩 늘어나며 최대 2000 크레딧까지 오릅니다.
+lantern_plant_name,할로의 등불
+lantern_seed_name,할로의 등불 씨앗
 lantern_seed_desc,"연구실에서 개량한 고추의 씨앗입니다. 수확량이 많지만 영양분이 많이 필요하고, 뿌리가 물을 오염시킵니다."
-lantern_chili_name,"할로의 등불"
-lantern_chili_name_s,"작은 할로의 등불"
-lantern_chili_name_l,"큰 할로의 등불"
+lantern_chili_name,할로의 등불
+lantern_chili_name_s,작은 할로의 등불
+lantern_chili_name_l,큰 할로의 등불
 lantern_chili_desc,"연구실에서 개량한 고추입니다. 알코올 속에서 가열하면 화학적 자극 물질이 나오며, 강력한 진압 작전에 쓰입니다."
-lantern_chili_flavor,"너무 오래 개량한 탓에 이제는 양념으로 쓰기에도 영 마땅치 않다. 어차피 정거장 사람 대부분은 양념을 살 형편도 안 되지만."
-liquid_capsaicin,"캡사이신"
-liquid_lantern_ester,"등불 에스터"
-incapacitant_vial_name,"행동불능제 소형 유리병"
+lantern_chili_flavor,너무 오래 개량한 탓에 이제는 양념으로 쓰기에도 영 마땅치 않다. 어차피 정거장 사람 대부분은 양념을 살 형편도 안 되지만.
+liquid_capsaicin,캡사이신
+liquid_lantern_ester,등불 에스터
+incapacitant_vial_name,행동불능제 소형 유리병
 incapacitant_vial_desc,할로의 등불 고추에서 정제한 등불 에스터를 담은 작은 유리병입니다. 안개처럼 분사하면 거리 전체가 눈을 못 뜰 정도입니다. 보안대와 상층 구역의 사설 경비대가 사들입니다.
 incapacitant_vial_flavor,"합법이고, 허가도 받았고, 용도는 발주서에 적혀 있다."
-lantern_sale_upper_clean,"물건 좋네요. 기록도 깨끗하고요. 앞으로도 그렇게 지내세요."
-lantern_sale_upper_partial,"저희 저택 경비대에 이 물건이 부족했어요. 보안대에 있는 지인에게 당신 얘기를 해 두죠."
-lantern_sale_upper_cleared,"전화 한 통 넣어 뒀어요. 이제 보안대에 남아 있던 기록은 깨끗합니다."
+lantern_sale_upper_clean,물건 좋네요. 기록도 깨끗하고요. 앞으로도 그렇게 지내세요.
+lantern_sale_upper_partial,저희 저택 경비대에 이 물건이 부족했어요. 보안대에 있는 지인에게 당신 얘기를 해 두죠.
+lantern_sale_upper_cleared,전화 한 통 넣어 뒀어요. 이제 보안대에 남아 있던 기록은 깨끗합니다.
 lantern_sale_upper_slowed,"기록은 지웠고, 수사도 늦춰 달라고 했어요. 상층 구역은 우리를 도운 사람을 잊지 않습니다."
-lantern_sale_security_clean,"보급팀에서 좋아하겠군요. 지금까지 말썽 한번 안 일으키셨더군요. 좋습니다."
-lantern_sale_security_partial,"이번 물량은 저희가 사겠습니다. 기록에서 몇 장이 없어진 모양이군요."
-lantern_sale_security_cleared,"기록 말입니까? 저희한테 그런 건 없습니다."
-lantern_sale_security_slowed,"기록은 없습니다. 수사팀에도 얘기해 두죠. 다음 물량도 당신한테서 사겠습니다."
-refuse_lantern_lower,"우리 얼굴에 뿌려 대는 게 바로 그거잖아요. 그걸 집에 가져가라고요?"
-refuse_lantern_revolution,"지난주 광장에서 우리한테 뿌린 게 바로 이거예요. 어느 쪽 편인지부터 확실히 하세요."
-salt_ore_name,"암염 광석"
-liquid_salt,"소금"
-gas_canister_name,"빈 기체 용기"
-gas_canister_h2_name,"수소 용기"
-gas_canister_cl2_name,"염소 용기"
-gas_canister_mix_name,"수소·염소 혼합 기체 용기"
-gas_canister_hcl_name,"염화수소 용기"
+lantern_sale_security_clean,보급팀에서 좋아하겠군요. 지금까지 말썽 한번 안 일으키셨더군요. 좋습니다.
+lantern_sale_security_partial,이번 물량은 저희가 사겠습니다. 기록에서 몇 장이 없어진 모양이군요.
+lantern_sale_security_cleared,기록 말입니까? 저희한테 그런 건 없습니다.
+lantern_sale_security_slowed,기록은 없습니다. 수사팀에도 얘기해 두죠. 다음 물량도 당신한테서 사겠습니다.
+refuse_lantern_lower,우리 얼굴에 뿌려 대는 게 바로 그거잖아요. 그걸 집에 가져가라고요?
+refuse_lantern_revolution,지난주 광장에서 우리한테 뿌린 게 바로 이거예요. 어느 쪽 편인지부터 확실히 하세요.
+salt_ore_name,암염 광석
+liquid_salt,소금
+gas_canister_name,빈 기체 용기
+gas_canister_h2_name,수소 용기
+gas_canister_cl2_name,염소 용기
+gas_canister_mix_name,수소·염소 혼합 기체 용기
+gas_canister_hcl_name,염화수소 용기
 gas_canister_desc,압축 기체를 최대 5 L까지 담는 밸브 달린 소형 강철 용기입니다. 다른 기체 용기로 드래그하면 내용물을 옮깁니다. 염화수소나 일산화질소가 들어 있으면 물이 든 용기로 드래그해 각각 염산이나 질산을 만듭니다. 메탄올 증기가 들어 있으면 아무 액체 용기로 드래그해 메탄올로 응축합니다. 가열판에서 수소 용기를 150°C 이상으로 가열하면 수소가 공기 중 이산화탄소와 반응해 메탄올 증기를 만듭니다. 마우스 오른쪽 버튼을 눌러 비웁니다.
-gas_h2,"수소"
-gas_cl2,"염소"
-gas_hcl,"염화수소"
-gas_canister_tooltip_gas,"{0}: {1} mL"
-gas_canister_tooltip_empty,"비어 있음"
+gas_h2,수소
+gas_cl2,염소
+gas_hcl,염화수소
+gas_canister_tooltip_gas,{0}: {1} mL
+gas_canister_tooltip_empty,비어 있음
 gas_canister_tooltip_total,"{0} / {1} mL, {2} C"
-gas_canister_vent,"기체 비우기"
-gas_canister_vented,"기체 용기가 비었습니다."
-gas_canister_full,"그 기체 용기는 가득 찼습니다."
+gas_canister_vent,기체 비우기
+gas_canister_vented,기체 용기가 비었습니다.
+gas_canister_full,그 기체 용기는 가득 찼습니다.
 gas_canister_needs_water,기체가 산이 되려면 용기에 물이 있어야 합니다.
 gas_canister_saturated,이미 산 농도가 40%입니다. 더 녹이려면 물을 넣으세요.
-gas_canister_container_full,"용기가 가득 찼습니다."
-electrolyzer_name,"전기분해 장치"
+gas_canister_container_full,용기가 가득 찼습니다.
+electrolyzer_name,전기분해 장치
 electrolyzer_desc,"염수를 전기분해해 염기, 수소, 염소를 만듭니다. 생성물 A 슬롯에 액체 용기를 넣으면 대신 지방을 전기분해해 톨루엔과 수소를 만들고, 투입 슬롯을 비우면 공기에서 일산화질소를 만듭니다. 배터리가 필요하며 매일 밤 한 번 작동합니다."
-electrolyzer_manual_name,"전기분해 장치 사용 설명서"
-electrolyzer_manual_short,"전기분해 장치에 동봉된 사용 설명서입니다."
+electrolyzer_manual_name,전기분해 장치 사용 설명서
+electrolyzer_manual_short,전기분해 장치에 동봉된 사용 설명서입니다.
 electrolyzer_manual_flavor,"1. 왼쪽에는 에너지 셀을 넣습니다. 하룻밤에 전력 24를 소모합니다.\n2. 염수 슬롯에는 소금과 물이 담긴 용기를 넣습니다.\n3. 생성물 A에는 빈 가스통이나 수소 가스통을, 생성물 B에는 빈 가스통이나 염소 가스통을 넣습니다.\n4. 하룻밤에 소금 240 mL를 전기분해합니다. 소금 1 mL당 물 0.3 mL를 소모해 염기 1 mL, 수소 0.5 mL, 염소 0.5 mL를 만듭니다. 염기는 염수 용기에 남습니다. 소금, 물, 전력 또는 가스통의 공간이 부족하면 멈춥니다.\n5. 범용 모듈을 장착할 수 있습니다. 성능을 높이면 처리 속도가 빨라지고, 효율을 높이면 전력 소모가 줄며, 품질에 따라 수율이 달라집니다.\n6. 생성물 A에 액체 용기를 넣으면 대신 지방을 전기분해합니다. 하룻밤에 240 mL를 처리하며, 지방 1 mL당 톨루엔 0.8 mL가 생성물 A의 용기에, 수소 0.5 mL가 생성물 B의 빈 가스통이나 수소 가스통에 모입니다.\n7. 재료 패널 오른쪽 위 스위치는 일산화질소 생성만 제어하며, 처음에는 꺼져 있습니다. 염수와 지방은 스위치 상태와 관계없이 전기분해됩니다.\n8. 스위치를 켜서 파란색으로 만들고 재료 슬롯을 비우면 공기에서 하룻밤에 일산화질소 375 mL를 만듭니다. 생성물 A의 빈 가스통이나 일산화질소 가스통에 모입니다."
-electrolyzer_label_module,"모듈"
-electrolyzer_label_container,"투입구"
-electrolyzer_label_products,"생성물 A / B"
+electrolyzer_label_module,모듈
+electrolyzer_label_container,투입구
+electrolyzer_label_products,생성물 A / B
 electrolyzer_lines_title,매일 밤: 소금 1 + 물 0.3
 electrolyzer_lines_a,빨간색 선 → 생성물 A: 수소 0.5
 electrolyzer_lines_b,파란색 선 → 생성물 B: 염소 0.5
 electrolyzer_lines_base,염수 용기에 남는 생성물: 염기 1
 salt_ore_desc,"지하 암염층에서 캐낸 암염입니다. 대부분 염화나트륨이며, 점토와 다른 광물이 조금 섞여 있습니다."
-salt_order_small,"암염 광석 {0}개를 주문할게요. {1}일 뒤에 배송해 주세요."
-salt_order_large,"암염 광석 {0}개를 주문할게요. {1}일 뒤에 배송해 주세요."
-electrolysis_notes_name,"염수 전기분해 기록"
-electrolysis_1,"[[section:1단계: 재료]]\n[[image:vanilla_chem_ext:blender_b|w=24|h=24|gap=6|float=left]]\n- 블렌더에 액체 용기를 장착합니다.\n- 암염 광석을 몇 개 넣습니다.\n- 재료를 갈아 염화나트륨(소금)을 얻습니다.\n- 소금 부피의 0.3배 이상에 해당하는 깨끗한 물을 넣습니다."
+salt_order_small,암염 광석 {0}개를 주문할게요. {1}일 뒤에 배송해 주세요.
+salt_order_large,암염 광석 {0}개를 주문할게요. {1}일 뒤에 배송해 주세요.
+electrolysis_notes_name,염수 전기분해 기록
+electrolysis_1,[[section:1단계: 재료]]\n[[image:vanilla_chem_ext:blender_b|w=24|h=24|gap=6|float=left]]\n- 블렌더에 액체 용기를 장착합니다.\n- 암염 광석을 몇 개 넣습니다.\n- 재료를 갈아 염화나트륨(소금)을 얻습니다.\n- 소금 부피의 0.3배 이상에 해당하는 깨끗한 물을 넣습니다.
 electrolysis_2,[[section:2단계: 전기분해]]\n[[image:vanilla_chem_ext:icon_electrolyzer|w=24|h=24|gap=6|float=left]]\n- 앞 단계에서 사용한 용기를 가져옵니다.\n- 용기를 전기분해 장치에 넣습니다.\n- 전기분해 장치에 전력을 공급할 에너지 셀이 있는지 확인합니다.\n- 다음 날 두 기체 용기에서 수소와 염소를 회수합니다.
 electrolysis_3,"[[section:3단계: 기체 혼합]]\n- 수소 용기를 염소 용기로, 또는 그 반대로 끌어다 놓아 기체를 합칩니다. 공간이 부족해 옮기지 못한 기체는 원래 용기에 남습니다."
 electrolysis_4,[[section:4단계: 염화수소 제조]]\n[[image:vanilla_chem_ext:heating_plate_b|w=24|h=24|gap=6|float=left]]\n- 앞 단계에서 만든 혼합 기체 용기를 가져옵니다.\n- 용기를 가열판에 올립니다.\n- 120°C 넘게 가열하면 수소와 염소가 1:1로 연소해 그 두 배 부피의 염화수소가 됩니다.
 electrolysis_5,"[[page]]\n[[section:5단계: 진한 산 또는 묽은 산 제조]]\n- 염화수소 용기를 물이 든 용기로 끌어다 놓아 산으로 녹입니다.\n- 산이 전체 액체의 40%가 될 때까지 녹습니다. 물 500 mL에는 산이 최대 333 mL 녹으며, 남은 기체는 기체 용기에 남습니다.\n- 더 묽게 만들려면 스포이트나 눈금 실린더로 진한 산을 덜어 내고 물을 넣습니다.\n[[gap:4]]\n[[text:참고: 염기가 든 용기에 부은 염화수소는 염기를 중화하는 데 소모됩니다.|color=#853737|align=center]]"
 electrolysis_6,"[[section:6단계: 염기 회수]]\n[[image:vanilla_chem_ext:evaporator_b|w=24|h=24|gap=6|float=left]]\n- 2단계에서 전기분해한 염수 용기를 가져옵니다.\n- (선택 사항) 정수 필터로 점토, 광물 및 그 밖의 물리적 오염물을 걸러 냅니다.\n- 용기를 증발기에 넣습니다.\n- 증발기에 전력을 공급할 에너지 셀이 있는지 확인합니다.\n- 증발기가 작동을 마치도록 다음 날까지 기다립니다."
-electrolysis_7,"[[page]]\n[[section:부록: 재료]]\n- GP 광업에 전화로 암염 광석을 주문할 수 있습니다(1일 뒤 6개 또는 2일 뒤 12개, 350 크레딧을 쓰면 해금).\n- 아무 블렌더로나 암염 광석을 갈 수 있습니다. 광석 하나에서 소금 약 80 mL와 소량의 점토 및 광물이 나옵니다.\n- 카르텔 판매상에게서 빈 기체 용기를 살 수 있습니다.\n- 기체 용기의 용량은 5 L입니다. 마우스 오른쪽 버튼을 눌러 비웁니다."
+electrolysis_7,"[[page]]\n[[section:부록: 원료 소개]]\n- GP 광업에서 누적 350크레딧을 쓰면 전화로 암염 광석을 주문할 수 있습니다. 6개를 주문하면 하루 뒤에, 12개를 주문하면 이틀 뒤에 도착합니다.\n- 어떤 블렌더로든 암염 광석을 갈 수 있습니다. 광석 한 개당 소금 약 400 mL와 소량의 점토와 광물이 나옵니다.\n- 카르텔 판매상은 빈 기체 용기를 판매합니다.\n- 기체 용기에는 기체를 최대 5 L까지 담을 수 있습니다. 용기를 우클릭하면 안에 든 기체가 배출됩니다."
 electrolysis_8,"[[section:부록: 장치]]\n[[text:<u>전기분해 장치</u>|align=left|size=9]]\n[[gap:8]]\n[[image:vanilla_chem_ext:icon_electrolyzer|w=24|h=24|gap=6|float=left]]\n- 카르텔 판매상이 빈 기체 용기 두 개와 함께 판매합니다.\n- 왼쪽에는 배터리, 가운데에는 염수 용기, 오른쪽 위에는 생성물 A(수소), 오른쪽 아래에는 생성물 B(염소)를 넣습니다.\n- 하룻밤에 소금 240 mL를 전기분해하며, 성능이 높으면 더 많이 처리합니다.\n- 소금 1 mL당 물 0.3 mL를 소모하고 용기에 염기 1 mL를 남기며, 수소와 염소도 각각 0.5 mL씩 만듭니다.\n- 소금, 물, 전력이 떨어지거나 기체 용기가 가득 차면 멈춥니다.\n- 품질 -100~+100에서 생성량이 0.5~1.5배로 바뀝니다.\n- 생성물 A에 액체 용기를 넣으면 대신 투입 용기의 지방을 전기분해합니다. 지방 1 mL당 톨루엔 0.8 mL가 생성물 A의 용기에, 수소 0.5 mL가 생성물 B의 기체 용기에 모입니다."
-electrolysis_9,"[[omit]]"
+electrolysis_9,[[omit]]
 lantern_notes_name,행동불능제 제조 기록
 lantern_1,[[section:1단계: 재료 준비]]\n[[image:vanilla_chem_ext:blender_b|w=24|h=24|gap=6|float=left]]\n- 블렌더에 액체 용기를 장착합니다.\n- 할로의 등불을 넣습니다.\n- 재료를 갈아 캡사이신을 얻습니다.
 lantern_2,[[section:2단계: 추출]]\n[[image:vanilla_chem_ext:heating_plate_b|w=24|h=24|gap=6|float=left]]\n- 앞 단계에서 사용한 용기를 가져옵니다.\n- 용기를 가열판에 올립니다.\n- 캡사이신 부피의 4배만큼 알코올을 넣습니다.\n- 혼합물을 50°C 넘게 가열하면 캡사이신이 등불 에스터로 바뀝니다.\n[[gap:4]]\n[[text:참고: 알코올이 4배량보다 적으면 추출 중 물리적 오염물이 생깁니다. 그 비율은 (4 - 알코올/캡사이신) / 4입니다.|color=#853737]]\n[[gap:4]]\n[[text:팁: 캡사이신 1당 알코올 0.1이 소모됩니다. 알코올은 78°C에서 끓으므로 지나치게 가열하면 낭비됩니다. 50-78°C가 가장 좋습니다.|color=#3D823F|align=center]]
@@ -270,14 +270,14 @@ lantern_3,[[section:3단계: 증발]]\n[[image:vanilla_chem_ext:evaporator_b|w=2
 lantern_4,[[section:4단계: 제품 출력]]\n[[image:vanilla_chem_ext:chem_finisher_b|w=24|h=24|gap=6|float=left]]\n- (필수) 알코올이 모두 증발하면 용기를 화학 완성기에 넣습니다.\n- 화학 완성기에서 '행동불능제 소형 유리병' 레시피를 선택합니다.\n- '출력' 버튼을 누릅니다.\n- (선택 사항) 성분 분광기로 순도를 확인합니다.
 lantern_5,"[[page]]\n[[section:부록: 재료]]\n- 카르텔 판매상에게서 할로의 등불 씨앗을 살 수 있습니다.\n- 할로의 등불은 한해살이 식물이며, 수확할 때 씨앗 하나를 돌려받습니다.\n- 자라는 동안 영양분을 많이 소모하며, 뿌리가 주변을 오염시킵니다."
 lantern_6,"[[section:부록: 제품]]\n- 행동불능제는 합법 상품입니다. 의료품이나 무기를 구하는 상층 구역 및 보안대 손님들이 사며, 용병들도 자주 찾습니다.\n- 하층 구역 주민과 혁명군, 그리고 대다수의 일반 손님은 사기를 거부합니다."
-lantern_7,"- 상층 구역이나 보안대에 행동불능제를 팔면 판매가 × 순도 × 5만큼 보안대 기록에서 범죄가 지워집니다. 가장 중대한 범죄부터 지워집니다."
-lantern_8,"- 범죄 기록이 모두 지워지고 나면 남은 값이 100을 채울 때마다 수사 진행도가 1씩 내려갑니다."
-pu_battery_name,"플루토늄 화학 전지"
-pu_battery_desc,"옆면에 창이 달린 200 kJ 전지입니다. 전지 위로 플루토늄 앰풀을 드래그하면 앰풀 하나당 야간 자가 충전량이 2 kJ 늘어납니다. 최대 10개까지 넣을 수 있습니다."
-pu_battery_flavor,"잭슨 박사는 이게 원자력 전지가 아니라 화학 전지라고 우긴다. 차이는 청구서에 뭐라고 적느냐다."
-pu_battery_tooltip_fuel,"플루토늄: 앰풀 {0} / {1}개 (앰풀당 매일 밤 {2} kJ 자가 충전)"
-pu_battery_tooltip_hint,"플루토늄 앰풀을 전지 위로 드래그하면 자가 충전이 시작됩니다."
-pu_battery_fuelled,"플루토늄 추가: 매일 밤 {0} kJ 자가 충전 ({1} / {2})"
+lantern_7,- 상층 구역이나 보안대에 행동불능제를 팔면 판매가 × 순도 × 5만큼 보안대 기록에서 범죄가 지워집니다. 가장 중대한 범죄부터 지워집니다.
+lantern_8,- 범죄 기록이 모두 지워지고 나면 남은 값이 100을 채울 때마다 수사 진행도가 1씩 내려갑니다.
+pu_battery_name,플루토늄 화학 전지
+pu_battery_desc,옆면에 창이 달린 200 kJ 전지입니다. 전지 위로 플루토늄 앰풀을 드래그하면 앰풀 하나당 야간 자가 충전량이 2 kJ 늘어납니다. 최대 10개까지 넣을 수 있습니다.
+pu_battery_flavor,잭슨 박사는 이게 원자력 전지가 아니라 화학 전지라고 우긴다. 차이는 청구서에 뭐라고 적느냐다.
+pu_battery_tooltip_fuel,플루토늄: 앰풀 {0} / {1}개 (앰풀당 매일 밤 {2} kJ 자가 충전)
+pu_battery_tooltip_hint,플루토늄 앰풀을 전지 위로 드래그하면 자가 충전이 시작됩니다.
+pu_battery_fuelled,플루토늄 추가: 매일 밤 {0} kJ 자가 충전 ({1} / {2})
 cartel_network_name,카르텔 네트워크
 cartel_network_joined,마침내 카르텔에 진 빚을 다 갚았다. 이제 카르텔은 당신과 손잡기를 원한다. 하지만 그 결정은 어느 한쪽이 혼자 내릴 수 있는 게 아닐지도 모른다.
 cartel_note_name,쪽지
@@ -302,7 +302,7 @@ cartel_contact_return_2,살다 보면 두 번은 못 배우는 교훈도 있지.
 cartel_contact_return_choice_pay,[{0} 크레딧을 내고 카르텔에 가입한다]
 cartel_contact_return_welcome,한 식구가 된 걸 환영해. (비웃는다)
 cartel_raid_officer_name,보안대 요원
-cartel_raid_officer_1,"시민께 알립니다. 최근 이 구역에서 카르텔의 활동이 포착되었습니다. 수상한 정황이 있으면 신고해 주십시오."
+cartel_raid_officer_1,시민께 알립니다. 최근 이 구역에서 카르텔의 활동이 포착되었습니다. 수상한 정황이 있으면 신고해 주십시오.
 cartel_raid_choice_report,[카르텔을 신고한다]
 cartel_raid_choice_decline,[카르텔을 신고하지 않는다]
 cartel_raid_officer_report_1,좋습니다. 보안대는 조만간 이 구역의 불법 조직을 일제히 단속하기로 했습니다.
@@ -329,11 +329,11 @@ rep_perk_net_boycott_desc,다른 암시장 상인들이 더는 가게를 찾아�
 rep_perk_net_boycott_flavor,카르텔의 눈 밖에 나면 다른 암시장 상인들도 감히 당신과 거래하지 못한다.
 rep_perk_net_distrust_name,의심의 눈초리
 rep_perk_net_distrust_desc,카르텔의 의심을 사서 당신이 파는 밀수품의 신뢰도가 떨어집니다.
-rep_perk_net_distrust_flavor,"거래에서 약병의 라벨만으로 값이 정해지는 일은 드물다. 판매자의 이름과 그간 쌓아 온 신뢰가 더 중요할 때가 많다."
-cartel_distrust_suffix," (신뢰 상실)"
+rep_perk_net_distrust_flavor,거래에서 약병의 라벨만으로 값이 정해지는 일은 드물다. 판매자의 이름과 그간 쌓아 온 신뢰가 더 중요할 때가 많다.
+cartel_distrust_suffix, (신뢰 상실)
 rep_perk_net_open_trade_name,거래 개방
 rep_perk_net_open_trade_desc,카르텔의 거래망을 통해 매주 밀수품 상인 두 명이 가게를 찾아옵니다.
-rep_perk_net_open_trade_flavor,"아이러니하게도 위험한 장사일수록 서로 더 잘 뭉치기도 한다… 나머지 모두에게 해가 되는 방식으로."
+rep_perk_net_open_trade_flavor,아이러니하게도 위험한 장사일수록 서로 더 잘 뭉치기도 한다… 나머지 모두에게 해가 되는 방식으로.
 rep_perk_net_tight_lips_name,굳게 닫힌 입
 rep_perk_net_tight_lips_desc,손님들이 상품 품질에 불만을 제기할 확률이 낮아집니다.
 rep_perk_net_tight_lips_flavor,한 경제 연구에 따르면 손님은 카르텔 구역에서 물건을 산다는 사실을 알 때 품질에 더 만족한다고 한다.
@@ -369,8 +369,8 @@ cartel_peer_name,동업자
 cartel_peer_1,이런 물건에 관심 있을 것 같아서 말이야.
 cartel_peer_silence,......
 cartel_tourist_name,암시장 관광객
-cartel_tourist_1,"이럴 줄 알았어요. 이 아래는 어수선해서 그런지 작은 가게들도 어쩜 이렇게 별나죠?"
-cartel_tourist_2,"그쪽 윗분들이 보내서 왔어요… 무슨 뜻인지 아시죠?"
+cartel_tourist_1,이럴 줄 알았어요. 이 아래는 어수선해서 그런지 작은 가게들도 어쩜 이렇게 별나죠?
+cartel_tourist_2,그쪽 윗분들이 보내서 왔어요… 무슨 뜻인지 아시죠?
 cartel_tourist_more,이게 다예요?
 cartel_tourist_done,법 같은 거 무시하니까 정말 짜릿하네요!
 setting_cartel,카르텔 확장 기능 켜기
@@ -419,7 +419,7 @@ fermenter_manual_name,발효기 사용 설명서
 fermenter_manual_short,아크레모니움 발효기 사용법입니다.
 fermenter_manual_flavor,"1. 먹이: 급여기에 아무 음식이나 넣습니다. 열량만 계산합니다.\n2. 접종: 균주 슬롯에 균주 하나를 넣습니다. 배양을 마치면 소모됩니다.\n3. 수확: 형질이 표준이면 두 번째 밤이 끝날 때 균주 4개를 얻습니다. 생장 속도가 높으면 배양 기간이 짧아지고, 수율이 높으면 균주를 더 얻습니다.\n4. 모듈: 이 기계에서는 효율, 성능, 품질 모두 소비 전력을 줄이며, 0까지 낮출 수 있습니다.\n5. 주의: 수확한 균주는 원래 균주와 다르게 변이하며, 시간이 지날수록 대체로 성질이 나빠집니다. 보관할 균주는 듀어 용기에 넣어 두세요.\n6. 배양육: 균주 슬롯에 세포 현탁액이 든 동결 보존 바이알을 넣습니다. 한 번 배양하는 데 이틀 밤이 걸리며, 현탁액 5 mL마다 고기 한 조각을 만듭니다. 고기 한 조각당 먹이 1500 kcal를 소모합니다. 세포는 소모되고, 빈 동결 보존 바이알은 슬롯에 남습니다."
 antibiotic_notes_name,균주 육종 노트
-abx_1,"[[section:균주 냉동 보관]]\n[[image:vanilla_chem_ext:icon_strain_frozen|w=24|h=24|gap=6|float=left]]\n- 냉장고의 냉동 칸에 빈 3x3 공간이 있는지 확인합니다.\n- 균주를 냉동 칸에 넣습니다.\n- 냉장고에 전원을 공급할 에너지 셀이 있는지 확인합니다.\n- 다음 날이 되면 균주가 냉동됩니다.\n- 냉동 균주를 두 번 클릭하면 똑같은 균주를 꺼낼 수 있습니다. 횟수 제한은 없습니다.\n[[gap:4]]\n[[text:참고: 이렇게 꺼낸 균주는 접종에만 쓸 수 있습니다. 블렌더로 갈면 단백질만 나옵니다.|color=#853737]]\n[[gap:4]]\n[[text:팁: 발효기에서 나온 균주는 세대를 거듭할수록 성능이 나빠지니 좋은 균주는 미리 냉동하세요.|color=#3D823F|align=center]]"
+abx_1,[[section:균주 냉동 보관]]\n[[image:vanilla_chem_ext:icon_strain_frozen|w=24|h=24|gap=6|float=left]]\n- 냉장고의 냉동 칸에 빈 3x3 공간이 있는지 확인합니다.\n- 균주를 냉동 칸에 넣습니다.\n- 냉장고에 전원을 공급할 에너지 셀이 있는지 확인합니다.\n- 다음 날이 되면 균주가 냉동됩니다.\n- 냉동 균주를 두 번 클릭하면 똑같은 균주를 꺼낼 수 있습니다. 횟수 제한은 없습니다.\n[[gap:4]]\n[[text:참고: 이렇게 꺼낸 균주는 접종에만 쓸 수 있습니다. 블렌더로 갈면 단백질만 나옵니다.|color=#853737]]\n[[gap:4]]\n[[text:팁: 발효기에서 나온 균주는 세대를 거듭할수록 성능이 나빠지니 좋은 균주는 미리 냉동하세요.|color=#3D823F|align=center]]
 abx_2,"[[section:변이]]\n[[image:vanilla_chem_ext:icon_strain|w=24|h=24|gap=6|float=left]]\n- 스포이트나 눈금 실린더로 시약 약 5 mL를 덜어 냅니다.\n- 용기를 균주 위로 끌어다 놓으면 시약이 소모됩니다.\n[[gap:3]]\n[[table:fills=#D8C6A2,#7F916C|colors=#3A3A3A,#F4EEDB|w=230|rowh=10.5|rowgap=1|cellgap=1|size=6.1|padding=3|align=left,left]]\n[[row:시약|효과|fill=#665441|color=#F5EAD1|head=1]]\n[[row:산, 염기|작은 변화]]\n[[row:판타, N-메틸올 염기|큰 변화]]\n[[row:아세트산, 아세트산 에틸|큰 변화]]\n[[row:드림 캡 추출물|작은 변화, 대체로 개선]]\n[[row:나이트메어 추출물|추출 대상이 바뀔 수 있음]]\n[[row:드림 톡신|유전체가 바뀜]]\n[[row:플루토늄|급격한 변화, 개선될 가능성이 조금 더 높음]]\n[[/table]]\n[[gap:3]]\n[[text:참고: 시약의 양이 맞지 않거나 불순물이 있으면 균주가 변하기는 하지만 성능이 나빠지기만 합니다.|color=#853737]]"
 abx_traits,"[[section:균주 형질 연구]]\n[[table:fills=#D8C6A2,#7F916C|colors=#3A3A3A,#F4EEDB|w=230|cols=1,2.5|rowh=10.5|rowgap=1|cellgap=1|size=6.1|padding=3|align=left,left]]\n[[row:형질|+1.0당 효과|fill=#665441|color=#F5EAD1|head=1]]\n[[row:· 순도|정제 기본 가격 +5]]\n[[row:· 수확량|배양 1회당 균주 수 +10%]]\n[[row:· 성장 속도|10% 더 빠르게 성장]]\n[[row:· 탄소 이용 효율|밤마다 필요한 사료 5 kcal 감소]]\n[[row:· 추출 대상|액상: 효과 없음.<br>세포 표면: 이렇게 만든 항생제는 독극물이 되며 2단계 밀수품으로 분류됨.<br>세포 내부: 이렇게 만든 항생제는 마약이 되며 1단계 밀수품으로 분류됨.|height=42]]\n[[/table]]"
 abx_3,[[section:부록: 내성]]\n[[image:vanilla_chem_ext:icon_antibiotic|w=24|h=24|gap=6|float=left]]\n- 모든 균주에는 AGCTTAGCGATC와 같은 유전체가 있습니다.\n- 유전체가 같은 항생제를 많이 팔수록 내성이 생길 가능성이 높아집니다.\n- 내성이 생기면 해당 유전체의 항생제는 반값에 팔립니다.\n- 유전체가 비슷한 항생제도 영향을 받습니다. 연구에 따르면 유전자가 30% 이상 다르면 기존 내성의 영향을 받지 않습니다.\n- 한동안 판매를 중단하면 내성은 저절로 사라집니다.\n- 드림 톡신은 균주의 유전체를 바꿀 수 있습니다.
@@ -477,7 +477,7 @@ explosives_6,[[section:6단계: 나이트로화]]\n[[image:vanilla_chem_ext:heat
 explosives_7,[[section:7단계: 정제]]\n[[image:vanilla_chem_ext:evaporator_b|w=24|h=24|gap=6|float=left]]\n- 나이트로화가 끝나면 염기를 넣어 남은 산을 중화합니다.\n- 용기를 증발기에 넣습니다.\n- 증발기에 전력을 공급할 에너지 셀이 있는지 확인합니다.\n- 증발기가 작동을 마치도록 다음 날까지 기다립니다.\n[[gap:4]]\n[[text:참고: 반응하지 않은 톨루엔과 질산은 순도를 낮춥니다. 알맞은 비율로 섞으세요.|color=#853737]]
 explosives_8,[[section:8단계: 마무리]]\n[[image:vanilla_chem_ext:chem_finisher_b|w=24|h=24|gap=6|float=left]]\n- (필수) 물이 모두 증발하면 용기를 화학 완성기에 넣습니다.\n- 다이너마이트 묶음 레시피를 선택합니다.\n- 출력 버튼을 누릅니다.\n- (선택 사항) 성분 분광기로 순도를 확인합니다.\n[[gap:8]]\n[[text:참고: 다이너마이트 한 묶음에는 트리니트로톨루엔 250 mL가 필요합니다.|color=#3D823F|align=center]]
 explosives_9,[[page]]\n[[section:부록: 재료]]\n- 커피 원두 하나에서 지방 약 8 mL와 카페인 약 4.4 mL를 얻습니다. 알코올로 추출하면 커피콩 곤죽의 최대 75%가 카페인으로 바뀝니다.\n- 지방 1 mL는 전기분해로 톨루엔 0.8 mL가 됩니다. 톨루엔 1 mL당 질산 3 mL가 필요하며 트리니트로톨루엔 1 mL가 나옵니다.\n- 다이너마이트 한 묶음에는 커피 원두 약 10개와 전기분해 장치로 이틀 밤 동안 만든 일산화질소가 필요합니다.
-explosives_10,"[[section:부록: 완성품]]\n- 다이너마이트는 상위 단계 밀수품이며 하층 구역과 혁명군이 사들입니다.\n- 하층 구역이나 혁명군에 하루에 두 묶음 이상 팔면 다음 날 반드시 무언가의 가격이 오릅니다."
+explosives_10,[[section:부록: 완성품]]\n- 다이너마이트는 상위 단계 밀수품이며 하층 구역과 혁명군이 사들입니다.\n- 하층 구역이나 혁명군에 하루에 두 묶음 이상 팔면 다음 날 반드시 무언가의 가격이 오릅니다.
 explosives_11,"[[section:부록: 니트로셀룰로스]]\n- 질산이 든 용기를 코튼 섬유 위로 끌어다 놓으면 니트로셀룰로스로 바뀝니다.\n- 작은 코튼 섬유, 보통 코튼 섬유, 큰 코튼 섬유에는 각각 질산 30, 40, 50 mL가 필요합니다.\n- 니트로셀룰로스는 탄약 재장전 프레스의 추진제입니다."
 explosives_12,"[[section:부록: 장비]]\n[[text:<u>탄약 재장전 프레스</u>|align=left|size=9]]\n[[gap:8]]\n- 카르텔 판매상이 판매합니다.\n- 왼쪽은 니트로셀룰로스, 가운데는 액체 용기, 오른쪽은 배출 슬롯과 조작부입니다.\n- 넣은 니트로셀룰로스는 호퍼에 담깁니다. 작은 덩이, 보통 덩이, 큰 덩이는 각각 추진제 54, 69, 90을 채우며, 호퍼의 용량은 3000입니다.\n- 조작부에서 구경(.22 권총, 대형 권총)과 탄종(비살상탄, 일반탄, 철갑탄)을 고릅니다. 누르기 버튼을 누를 때마다 한 발을 만듭니다.\n- 한 발당 가격과 같은 양의 추진제가 필요합니다. .22 권총탄은 각각 14, 20, 26이며 대형 권총탄은 각각 24, 30, 36입니다.\n- 철갑탄은 용기의 트리니트로톨루엔도 소모합니다. .22 권총탄은 한 발당 3 mL, 대형 권총탄은 한 발당 4 mL가 필요합니다.\n- 추진제나 트리니트로톨루엔이 부족하거나 배출 슬롯이 가득 차면 작동하지 않습니다."
 setting_filter_residue,필터 잔류물 회수
@@ -507,8 +507,8 @@ sep_funnel_hint_past,남는 액체: 순수한 유기상. 배출: 수상과 소�
 sep_funnel_phase_oil,유기상(위층): {0} mL
 sep_funnel_phase_aqueous,수상(아래층): {0} mL
 sep_funnel_phase_total,합계: {0} / {1} mL
-sep_funnel_phase_item,"  · {0}: {1} mL"
-sep_funnel_phase_none,"  · (없음)"
+sep_funnel_phase_item,  · {0}: {1} mL
+sep_funnel_phase_none,  · (없음)
 sep_funnel_solute_head,용질(유기상 / 수상):
 sep_funnel_solute_row,{0}: {1} / {2} mL
 sep_funnel_particle_row,"{0}: {1} mL (가라앉은 입자, 첫 배출 때 나옴)"
@@ -532,11 +532,11 @@ hplc_label_table,극성
 hplc_head_name,이름
 hplc_head_polarity,극성
 hplc_head_slot,슬롯
-hplc_sort_asc," ▲"
-hplc_sort_desc," ▼"
+hplc_sort_asc, ▲
+hplc_sort_desc, ▼
 hplc_table_all,모든 용질을 표시합니다. 시료를 넣으면 그 안의 용질만 표시합니다. 열 제목을 클릭하면 정렬됩니다.
-hplc_table_solvent,"(용매 포함: 용매 선단과 함께 먼저 나옴)"
-hplc_table_particle,"(입자 포함: 주입 전에 여과 필요)"
+hplc_table_solvent,(용매 포함: 용매 선단과 함께 먼저 나옴)
+hplc_table_particle,(입자 포함: 주입 전에 여과 필요)
 hplc_table_cost,필요한 메탄올: {0} mL
 hplc_column_title,컬럼
 hplc_column_line_1,메탄올이 시료를 컬럼으로 운반하며 극성이 높은 성분부터 나옵니다.
@@ -605,7 +605,7 @@ hose_desc,밸브가 달린 호스입니다. 액체 용기에 끌어다 놓아 �
 hose_detach,분리
 hose_end_missing,(다른 쪽 끝이 매장에 없음)
 hose_fed_by,호스: {0}에서 액체를 받는 중
-hose_feeds,"호스: {0}(으)로 초당 {1} mL 이송"
+hose_feeds,호스: {0}(으)로 초당 {1} mL 이송
 hose_half_hint,한쪽 끝이 {0}에 연결되어 있습니다. 다른 액체 용기에 끌어다 놓으면 연결되고 같은 용기에 다시 놓으면 분리됩니다.
 hose_limit,이송 한도: {0} mL
 hose_limit_off,이송 한도: 꺼짐
@@ -631,10 +631,276 @@ fermenter_tooltip_meat_low,동결 보존 바이알의 세포 현탁액이 5 mL �
 artificial_meat_notes_name,배양육 제조 기록
 meat_notes_1,"[[section:1단계: 재료 준비]]\n[[image:vanilla_chem_ext:blender_b|w=24|h=24|gap=6|float=left]]\n- 배양육은 단백질과 지방으로 기르며, 둘 다 작물을 갈아 얻을 수 있습니다\n- 뉴트리프루트: 보통 크기 하나에 단백질 약 5 mL가 들어 있으며 지방은 없습니다\n- 커피 원두: 하나에 단백질 약 8 mL와 지방 약 8 mL가 들어 있습니다\n- 블렌더에 액체 용기를 장착하고 재료를 갑니다\n[[gap:4]]\n[[text:팁: 카페인을 150°C 넘게 가열하면 지방으로 바뀝니다|color=#3D823F|align=center]]"
 meat_notes_2,"[[section:2단계: 단백질과 지방 분리]]\n[[image:vanilla_chem_ext:icon_hplc|w=24|h=24|gap=6|float=left]]\n- HPLC로 분리합니다. 단백질의 극성은 58, 지방은 0이므로 서로 다른 수집 슬롯에 담깁니다\n- 또는 분액 깔때기로 지방을 유기상으로 분리한 뒤 수상을 빼냅니다\n- HPLC로 분리한 성분에는 용매가 섞여 나오므로 증발기로 건조합니다\n[[gap:4]]\n[[text:경고: 산이나 염기는 단백질을 변성시켜 불순물로 바꾸므로 정제하는 동안 용기 속을 중성으로 유지하세요|color=#853737|align=center]]"
-meat_notes_3,"[[section:3단계: 배합 비율]]\n[[image:vanilla_chem_ext:100ml75|w=24|h=24|gap=6|float=left]]\n- 건조한 재료를 25 mL 이상 준비합니다\n- 단백질과 지방을 합친 양에서 단백질이 75%-85%를 차지해야 합니다. 비율은 약 4:1입니다\n- 단백질과 지방을 합친 양이 전체의 95%를 넘어야 합니다\n- 예: 단백질 20 mL와 지방 5 mL"
-meat_notes_4,"[[section:4단계: 세포 현탁액 제조]]\n[[image:vanilla_chem_ext:chem_finisher_b|w=24|h=24|gap=6|float=left]]\n- 용기를 화학 완성기에 넣습니다\n- 동결 보존 바이알 (세포 현탁액) 레시피를 선택합니다\n- 출력 버튼을 누를 때마다 재료 25 mL를 소모해 세포 현탁액 5 mL가 든 동결 보존 바이알 하나를 만듭니다\n- 비율이 맞지 않으면 화학 완성기에 '단백질과 지방의 비율이 맞지 않음'이 표시됩니다"
+meat_notes_3,[[section:3단계: 배합 비율]]\n[[image:vanilla_chem_ext:100ml75|w=24|h=24|gap=6|float=left]]\n- 건조한 재료를 25 mL 이상 준비합니다\n- 단백질과 지방을 합친 양에서 단백질이 75%-85%를 차지해야 합니다. 비율은 약 4:1입니다\n- 단백질과 지방을 합친 양이 전체의 95%를 넘어야 합니다\n- 예: 단백질 20 mL와 지방 5 mL
+meat_notes_4,[[section:4단계: 세포 현탁액 제조]]\n[[image:vanilla_chem_ext:chem_finisher_b|w=24|h=24|gap=6|float=left]]\n- 용기를 화학 완성기에 넣습니다\n- 동결 보존 바이알 (세포 현탁액) 레시피를 선택합니다\n- 출력 버튼을 누를 때마다 재료 25 mL를 소모해 세포 현탁액 5 mL가 든 동결 보존 바이알 하나를 만듭니다\n- 비율이 맞지 않으면 화학 완성기에 '단백질과 지방의 비율이 맞지 않음'이 표시됩니다
 meat_notes_5,"[[section:5단계: 배양]]\n[[image:vanilla_chem_ext:icon_fermenter_meat|w=24|h=24|gap=6|float=left]]\n- 발효기의 균주 슬롯에 동결 보존 바이알을 넣습니다\n- 발효기에 에너지 셀이 있고 급여기에 충분한 열량의 먹이가 있는지 확인합니다\n- 한 번 배양하는 데 이틀 밤이 걸리며 세포 현탁액 5 mL마다 배양육 한 조각이 자랍니다\n- 한 조각당 먹이 1500 kcal가 필요합니다\n- 세포 현탁액은 소모되며, 동결 보존 바이알은 내용물을 다 쓰면 사라집니다\n[[gap:4]]\n[[text:팁: 여러 동결 보존 바이알의 내용물을 하나에 모아 가득 채우면(25 mL) 한 번에 5조각을 기를 수 있습니다|color=#3D823F|align=center]]"
 meat_notes_6,"[[section:부록: 동결 보존 바이알]]\n[[image:vanilla_chem_ext:icon_meat_cells|w=24|h=24|gap=6|float=left]]\n- 동결 보존 바이알의 용량은 25 mL이며 세포 현탁액만 담을 수 있습니다\n- 동결 보존 바이알을 다른 바이알에 끌어다 놓으면 내용물을 한데 모을 수 있습니다\n- 동결 보존 바이알은 일회용이며, 내용물을 모두 따르거나 발효기에서 다 쓰면 사라집니다\n[[section:부록: 완제품]]\n[[image:vanilla_chem_ext:icon_artificial_meat|w=24|h=24|gap=6|float=left]]\n- 배양육은 기본 게임의 생고기와 가치 및 태그가 같으므로 생고기처럼 팔거나 먹을 수 있습니다"
 strain_seed_feature,종균
 setting_hplc_methanol,HPLC 메탄올 소모량 (%)
 setting_hplc_methanol_tooltip,"HPLC가 용질을 분리할 때 소모하는 메탄올의 양입니다. 기본값은 100이며, 이때 용질 1 mL마다 메탄올을 0.02 x (50 + 시료 내 최고 극성) mL만큼, 즉 약 1~3 mL 소모합니다. 200은 기본 소모량의 두 배, 50은 절반이며, 0은 소모하지 않습니다(이동상에는 여전히 순도 99% 이상의 메탄올이 필요합니다)."
+acalc_cell_crit,임계 질량
+acalc_cell_k,K값
+acalc_cell_time,구속 시간
+acalc_cell_yield,예상 위력
+acalc_curve_note,"곡선은 연료 질량에 따른 예상 위력을, 흰 점은 현재 설정값을 나타냅니다."
+acalc_gun_prop,발사약 충족률 {0}%
+acalc_gun_slug,탄자 {0} kg
+acalc_gun_target,표적 블록 {0} kg
+acalc_imp_boost,코어 증강률 {0}%
+acalc_imp_core,코어 {0} kg
+acalc_imp_init,기폭 장치 {0} kg
+acalc_imp_lens_s,렌즈 성분 비율 {0}%
+acalc_imp_lens_v,렌즈 장약 충족률 {0}%
+acalc_mat_pu,플루토늄
+acalc_mat_u,농축 우라늄
+acalc_pu240,플루토늄-240 비율 {0}%
+acalc_pu_purity,플루토늄 순도 {0}%
+acalc_tamper_du,감손 우라늄 탬퍼
+acalc_tamper_du_val,감손 우라늄 {0} kg
+acalc_tamper_metal,금속 주괴 탬퍼
+acalc_tamper_metal_val,금속 주괴 {0}개
+acalc_tamper_none,탬퍼 없음
+acalc_title,조립대 계산기
+acalc_tu_fusion,"핵융합 연료(압축 중수소화 리튬, LiD) {0} kg"
+acalc_tu_fusion_purity,핵융합 연료 순도 {0}%
+acalc_tu_pri_k,1차 K값 {0}
+acalc_tu_pri_y,1차 폭발력 {0} kt
+acalc_tu_spark,점화 플러그 {0} kg
+acalc_u_enrich,U-235 농축도 {0}%
+assembly_bench_desc,"홀로그램 분석기가 장착된 정밀 조립대입니다. 포신형·증폭 내폭형·텔러–울람형 구성을 지원합니다. 각 부품 슬롯에 용기를 끌어다 놓으면 액체를 부을 수 있고, 빈 용기를 끌어다 놓으면 액체를 꺼낼 수 있습니다."
+assembly_bench_name,핵 장치 조립대
+bench_bd_gun,[질량 {0} · 순도 {1} · 추진제 {2} · 발사체 대 표적 비율 {3} · 조기 기폭 {4}]
+bench_bd_imp,[압축 {0}배 · 집속 {1} · 장약 {2} · 점화 배율 {3}배]
+bench_bd_tu,[1차 {0} · 핵융합 연료 순도 {1} · 점화 플러그 {2}배 · 2차 {3} Mt]
+bench_btn_assemble,조립
+bench_btn_calculator,계산기
+bench_btn_eject_count,주괴 꺼내기({0})
+bench_btn_eject_ingot,주괴 꺼내기
+bench_hint_boosted,증폭 활성화: 압축 중수소화 리튬(LiD)으로 인한 K값 변화 +{0}
+bench_hint_fusion_impure,현재 핵융합 연료 순도는 {0}%로 낮습니다. 90% 미만이면 폭발력이 크게 감소합니다.
+bench_hint_lens_quality,렌즈 품질 미달: 현재 {0}%
+bench_hint_lens_short,렌즈 장약량 부족: 현재 {0}%
+bench_hint_low_prop,추진제 부족: 현재 추력 {0}%
+bench_hint_pri_weak,1차 단계 위력 미달: 현재 기준치의 {0}%
+bench_hint_pu240,경고: 조기 기폭 위험이 높습니다. 조기에 기폭되면 위력이 크게 떨어집니다.
+bench_hint_slug_ratio,탄자와 표적의 질량비가 낮습니다(현재 {0}%).
+bench_notify_assembled,조립 완료: {0} (예상 폭발력: {1})
+bench_notify_inv_full,소지품 칸이 가득 차 금속 주괴를 꺼낼 수 없습니다.
+bench_notify_output_full,오른쪽 완성품 출력 칸에 공간이 부족합니다.
+bench_notify_tamper_has_ingots,탬퍼 슬롯에 금속 주괴가 들어 있습니다. 먼저 ‘주괴 꺼내기’를 눌러 슬롯을 비우세요.
+bench_panel_assembly,조립 구역
+bench_panel_output,완성품 출력
+bench_readout_detail,질량비 {0}배(임계 질량 {1} kg)  유지 시간 {2} μs
+bench_readout_main,K: {0}  예상 폭발력: {1}
+bench_slot_core,탄심
+bench_slot_det_e,오른쪽 뇌관
+bench_slot_det_n,위쪽 뇌관
+bench_slot_det_s,아래쪽 뇌관
+bench_slot_det_w,왼쪽 뇌관
+bench_slot_fusion,핵융합 연료
+bench_slot_initiator,점화기
+bench_slot_lens,폭약 렌즈
+bench_slot_primary,1차부
+bench_slot_propellant,발사약
+bench_slot_slug,탄자
+bench_slot_sparkplug,점화 플러그
+bench_slot_tamper,탬퍼
+bench_slot_tamper_bot,하부 탬퍼
+bench_slot_tamper_top,상부 탬퍼
+bench_slot_target,표적 블록
+bench_status_fizzle,경고: K < 1이면 불발됩니다(조립은 가능)
+bench_status_ready,준비 완료: ‘조립’을 눌러 핵 장치를 만드세요
+bench_tab_gun,포신형
+bench_tab_implosion,증폭식 내폭형
+bench_tab_thermo,텔러-울람형
+bench_warn_detonators,각각 {0} kJ 이상 충전된 배터리로 슬롯 4칸을 모두 채우세요
+bench_warn_fusion_cap,핵융합 연료가 허용량({0} kg)을 초과합니다
+bench_warn_gun_parts,연료 슬롯 두 곳을 모두 채워야 합니다
+bench_warn_gun_prop,발사약 슬롯에 필요한 재료를 모두 넣으세요
+bench_warn_init_cap,점화기 연료가 허용량({0} kg)을 초과합니다
+bench_warn_no_core,코어 슬롯이 비어 있습니다.
+bench_warn_no_fuel,핵분열 연료 슬롯이 비어 있습니다.
+bench_warn_no_lens,렌즈 슬롯이 비어 있습니다.
+bench_warn_no_primary,1차 장치 슬롯이 비어 있습니다.
+bench_warn_over_cap,핵분열 연료가 상한인 {0} kg을 초과했습니다.
+bench_warn_spark_cap,점화 플러그 연료가 상한인 {0} kg을 초과했습니다.
+bench_warn_tu_parts,두 슬롯을 모두 채워야 합니다.
+bench_yield_fizzle,0 (불발)
+calc_battery,배터리 잔량 {0}
+calc_cell_heat,열출력
+calc_cell_mode,작동 모드
+calc_cell_score,주괴 점수
+calc_cell_threshold,소비 전력 임계값
+calc_dot,"곡선은 U-235 농도에 따른 효과를, 흰 점은 현재 선택한 농도를 나타냅니다. 농축 시 점선은 원료의 농도를 나타냅니다. 곡선이 점선 아래에 있으면 농축되지 않습니다."
+calc_draw,소비 전력 {0}
+calc_draw_capped,소비 전력 {0} (배터리 잔량: {1})
+calc_eff_breed,하룻밤 플루토늄 생산량: {0} mL (Pu-240 비율: {1}%)
+calc_eff_enrich,효율 {0}%: 매일 밤 우라늄을 {1}%까지 농축합니다.
+calc_eff_enrich_none,"도달 가능한 농도는 {0}%로, 원료 농도인 {1}%보다 높지 않아 농축할 수 없습니다."
+calc_eff_idle,열출력이 500 MW 미만이면 기계가 작동하지 않습니다.
+calc_heat_bar,{0} / {1} MW
+calc_ingots,금속 주괴 (최대 4개)
+calc_mode_breed,증식
+calc_mode_enrich,농축
+calc_mode_idle,대기
+calc_purity_0,비어 있음
+calc_purity_1,매우 낮음 5
+calc_purity_2,낮음 6
+calc_purity_3,보통 7
+calc_purity_4,높음 8
+calc_purity_5,매우 높음 9
+calc_purity_6,완벽 10
+calc_results,예측
+calc_score_value,{0} / {1} (평균 {2})
+calc_share,U-235 농도 {0}%
+calc_threshold_over,{0} (초과)
+calc_title,분리기 계산기
+dev_boosted_name,증폭식 내폭형 핵장치
+dev_btn_ignite,점화
+dev_btn_nuclear_test,핵실험
+dev_gun_desc,핵 장치 조립대에서 조립한 포신형 핵분열 장치입니다.
+dev_gun_name,포신형 핵 장치
+dev_implosion_desc,대칭 압축 방식을 쓰는 내폭형 핵 장치입니다. 텔러-울람식 열핵 장치의 1차 장치로도 쓰입니다.
+dev_implosion_name,내폭형 핵 장치
+dev_notify_nuclear_test,당신이 일으킨 작은 시험 폭발 한 번에 정거장이 흔들리고 모두가 공포에 떨었습니다.
+dev_thermo_desc,메가톤급 위력을 낼 수 있는 2단계 방사선 내폭형 열핵 장치입니다.\n모드 제작자: 축하합니다! 이 모드의 최종 제작품 중 가장 복잡한 걸 완성하셨네요! 이제 마음껏 세상을 호령하세요!
+dev_thermo_name,텔러-울람식 열핵 장치
+dev_tip_casing_du,외피/탬퍼: 감손 우라늄
+dev_tip_casing_metal,외피/탬퍼: 금속
+dev_tip_stats,K값 {0}  ·  구속 시간 {1} μs  ·  폭발 위력 {2}
+ending_vive_rev_desc,"귀를 찢는 듯한 굉음과 함께 정거장이 산산조각 났습니다. 폭발 바로 1초 전에 우주선에 오른 십여 명을 빼고는, 재산이나 신분에 관계없이 주민 누구도 살아남지 못했습니다. 텔레비전 화면에는 또 하나의 폐허가 차디찬 우주를 떠다니고 있었습니다. 그 모습을 지켜보던 이들 중에는 보안대원들의 호통 소리 속에서 남몰래 환호하며 자신들이 사는 정거장에 남은 시간을 헤아리는 사람도 있었습니다. 어쩌면 그 미래는 코앞에 와 있는지도 모릅니다. 당신은 훗날 그 시대를 살아갈 이들의 가슴에 기념비로 남을지도 모릅니다. 하지만 당신은 그 답을 영영 알 수 없을 것입니다."
+ending_vive_rev_reason,혁명 만세
+gun_notes_1,【1. 농축】 분리기에서 처리 결과를 확인하세요. 처리 후 남은 감손 우라늄은 따로 보관할 수 있습니다.
+gun_notes_2,"【2. 조립대】 액체가 든 용기를 홈으로 끌어다 놓으면 액체를 붓고, 빈 용기를 끌어다 놓으면 액체를 꺼내 담습니다. 조립대 하단에서 계산기를 열 수 있습니다."
+gun_notes_3,【3. 탄체와 표적】 부품에는 질량과 재료 제한이 있습니다. 게임에서 정한 기준에 미달하면 큰 불이익을 받습니다.
+gun_notes_4,【4. 탬퍼와 추진제】 탬퍼 재료는 두 가지 중에서 선택할 수 있습니다. 필요한 추진제의 양은 탄체 질량에 따라 달라집니다.
+gun_notes_5,"【5. 완성된 장치의 용도】무기이자 고위험 금지품으로, 기본가는 1 kt당 200크레딧입니다. 우클릭 메뉴에서 ‘핵실험’을 선택하면 장치는 소모되지 않으며 판매가의 1/10을 받습니다. 모든 세력의 평판이 20 하락하고, 다음 날부터 7일 동안 핵 공황으로 정수, 식량, 의약품, 배터리, 무기의 판매가가 오릅니다. 위력이 20 kt를 초과하면 흥정에 반드시 성공합니다. 우클릭 메뉴에서 ‘점화’를 선택하면 최종 이벤트가 시작됩니다."
+gun_notes_6,【참고】게임에서 표시되는 예상 위력은 장치 구성에 따라 달라집니다.
+gun_notes_name,포신형 장치 조립 노트
+imp_notes_1,【1. 플루토늄 생산】게임 내 분리기는 플루토늄을 생산할 수 있습니다. 생산량과 동위원소 조성은 운전 조건에 따라 달라집니다.
+imp_notes_2,【2. 신형 폭약】옥토젠(HMX)은 게임에서 반응이 빠른 폭약으로 분류됩니다.
+imp_notes_3,【3. 기폭 장치와 렌즈】장착한 배터리는 조립할 때 소모됩니다. 렌즈 품질에 따라 게임 내 압축 효과가 달라집니다.
+imp_notes_4,"【4. 코어와 기폭기】두 부품의 합산 질량에는 상한이 있습니다. 기폭기에는 별도의 질량 제한이 있으며, 구성에 따라 게임 내 보너스가 달라집니다."
+imp_notes_5,【5. 압축 중수소화 리튬(LiD)의 증폭 효과】압축 중수소화 리튬은 게임에서 장치의 위력을 높이는 재료입니다.
+imp_notes_name,증폭형 내폭 장치 조립 노트
+isotope_separator_desc,"금속 주괴를 기화시킨 뒤 레이저로 동위원소를 분리합니다. 게임 내 기능으로 우라늄 농축, 플루토늄 생산, 압축 중수소화 리튬(LiD) 합성을 지원합니다."
+isotope_separator_name,레이저 동위원소 분리기
+liquid_hmx,옥토젠(HMX)
+liquid_lid,압축 중수소화 리튬(LiD)
+liquid_pu239,플루토늄-239
+liquid_pu240,플루토늄-240
+liquid_u235,우라늄-235
+liquid_u238,우라늄-238
+liquid_urotropine,헥사민
+nuclear_panic_feature,핵 공황에 따른 사재기
+nuclear_panic_morning,"【핵 공황】사재기가 계속되고 있습니다(남은 기간: {0}일). 정수, 식량, 의약품, 배터리, 무기 판매가: +{1}%."
+nuclear_panic_morning_bargain,"[핵 공황] 사재기 열풍 지속 중({0}일 남음): 정제수, 식량, 의약품, 배터리, 무기 판매가 +{1}%. 가격을 깎든 올리든 흥정은 반드시 성공합니다!"
+odin_warn_1,잘 들어. 요즘 혁명군 차림을 한 사람들이 여기서 어슬렁거린다는 얘길 들었어.
+odin_warn_2,혹시 그 사람들과 마주치면 이것만은 명심해:
+odin_warn_3,그 사람들은 우리 혁명군 소속이 아니야. 적어도 지금은.
+odin_warn_4,그 위험한 급진주의자들과는 절대 손잡지 마.
+odin_warn_5,명심하도록 해.
+rev_leader_name,혁명군 지도자
+rev_radical_buy_line,Vive la Commune...
+rev_radical_card_flavor,짙은 회색과 올리브색이 어우러진 조잡한 카드. 무정부주의 상징과 전화번호가 스텐실로 찍혀 있다.
+rev_radical_card_name,급진파 연락 카드
+rev_radical_dialog_1,"안녕, 반가워."
+rev_radical_dialog_2,"아니, 아직 경보기를 누르진 마."
+rev_radical_dialog_3,너희 부르주아를 보통 우리... 동지라고 부르지는 않는다는 거 알아.
+rev_radical_dialog_4,"그래도 알아줬으면 해. 우리 편에 선다면, 형제자매들이 새로운 세상에 네 자리를 마련해 줄 거야."
+rev_radical_dialog_5,이거라면 분명 너도 관심이 있을 거야.
+rev_radical_dialog_6,"이거 받아, Compañero."
+rev_radical_enriched_1,"네 일이 잘돼 간다는 얘기, 우리도 들었어. 동지."
+rev_radical_enriched_2,"명심해. 좋은 출발이지만, 그저 시작일 뿐이야."
+rev_radical_gun_1,"인상적이야, 동지."
+rev_radical_gun_2,"있잖아, 우리 형제자매 중엔 널... 썩 달가워하지 않는 사람들도 있어."
+rev_radical_gun_3,하지만 결과를 보면 다들 반대해도 내 뜻을 밀고 나가길 잘한 것 같아.
+rev_radical_gun_4,이게 우리 혁명의 다음 단계야. 준비는 거의 끝났어.
+rev_radical_imp_1,"훌륭해, 동지."
+rev_radical_imp_2,우리 꿈이 이루어지기까지 이제 딱 한 걸음 남았어.
+rev_radical_imp_3,코뮌 만세!
+rev_radical_leave_line,"힘내, 동지."
+rev_radical_name,혁명군 대원
+rev_radical_name_durruti,프리모 두루티
+rev_radical_phone_cooldown,거신 번호는 결번입니다.
+rev_radical_phone_first_1,여보세요.
+rev_radical_phone_first_2,전화할 줄 알았어.
+rev_radical_phone_first_3,이제 우리가 크게 한 건 벌일 거야. 너도 단단히 준비해 뒀으면 해.
+rev_radical_phone_first_4,무릎 꿇고 사느니 서서 죽는 게 낫다!
+rev_radical_phone_tomorrow,내일 도착할게.
+rev_radical_thermo_1,훌륭해! 네가 해낼 줄 알았어!
+rev_radical_thermo_2,인류의 미래를 만들어 가는 데 네가 얼마나 큰일을 해냈는지 모를 거야!
+rev_radical_thermo_3,머지않아 온 세상이 우리의 메시지를 듣게 될 거야!
+rev_radical_thermo_4,5만 크레딧을 줄게. 이것만은 기억해. 우린 널 잊지 않을 거야.
+rev_radical_thermo_accept_1,탁월한 선택이야!
+rev_radical_thermo_accept_2,"장담하는데, 5년 안에 새로운 세계의 교과서에 우리 두 사람의 이름이 실릴 거야!"
+rev_radical_thermo_choice_accept,"[50,000 크레딧 받기]"
+rev_radical_thermo_choice_refuse,[거절]
+rev_radical_thermo_refuse_1,뭐라고? 감히 거절해?
+rev_radical_thermo_refuse_2,"젠장... 아니, 우린 이 일을 절대 잊지 않을 거야!"
+rev_radical_visit_ellipsis,...
+sec_crime_nuclear_testing,핵실험
+sep_calculator,계산기
+sep_draw,전력 소모량 {0} (최대 {1})
+sep_draw_eff,전력 소모량 {0} (실제 {1} / 최대 {2})
+sep_heat,열 출력 {0} MW
+sep_label_control,제어
+sep_label_ingots,금속 주괴
+sep_label_module,모듈
+sep_label_output,생산물
+sep_label_uranium,우라늄
+sep_manual_flavor,"【동위원소 추출 절차】\n1. 배터리 1개와 금속 주괴 최대 4개를 넣으세요. 주괴의 실제 순도로 산정한 점수에 따라 전력 소모 기준치와 최대 열출력이 결정됩니다. 슬라이더로 전력 소모량을 설정하세요.\n2. 우라늄 슬롯에 여과한 우라늄 용액을 넣으세요. 용액 대신 순도 99% 이상의 물만 넣어도 됩니다. 오른쪽에는 농축 우라늄용, 잔류물용, 플루토늄/고온 생성물용 용기를 각각 연결하세요.\n3. 분리기는 밤새 배터리 전력과 주괴를 소모해 동위원소를 생산합니다. 오른쪽 아래의 계산기 버튼을 누르면 배합 비율에 따른 예상 생산량을 확인할 수 있습니다.\n\n【열출력 단계】\n· 500~2000 MW: 우라늄-235 농도를 최대 60%까지 높일 수 있습니다. 잔류물의 우라늄-235 농도가 0.5% 미만이면 열화 우라늄으로 사용할 수 있습니다.\n· 2000 MW 이상: 증식 모드입니다. 우라늄 소모량과 플루토늄 생산량의 비율은 1.5:1입니다.\n· 2600 MW 이상: 우라늄 없이 순수만 넣으면 압축 중수소화 리튬(LiD)이 합성되어 플루토늄 슬롯으로 나옵니다. 물 소모량은 생산량의 4배입니다.\n\n【범용 모듈 효과】\n· 성능: 성능이 ±100% 변할 때마다 하룻밤 처리량이 ±25% 변합니다.\n· 효율: 효율이 ±100% 변할 때마다 실제 배터리 전력 소모량이 25%씩 달라집니다. 설정한 열출력은 낮아지지 않습니다.\n· 품질: 품질이 ±100% 변할 때마다 최종 생산량이 ±10% 변합니다. 원료 소모량은 늘어나지 않습니다."
+sep_manual_name,레이저 동위원소 분리기 설명서
+sep_manual_short,"동위원소 추출 절차와 범용 모듈의 효과, 열출력 단계를 설명합니다."
+sep_no_uranium,우라늄 용기에 우라늄이 없습니다
+sep_out_pu,플루토늄
+sep_out_tails,잔류물
+sep_out_u235,농축 우라늄
+sep_pure_water,순수(2600 MW 이상에서 압축 중수소화 리튬(LiD) 합성 가능)
+sep_score,"주괴 점수 {0}/{1}, 평균 {2}"
+sep_share,우라늄-235 농도 {0}% (총 {1} mL)
+sep_threshold,전력 소모 기준치 {0}
+sep_threshold_over,전력 소모 기준치 {0}: 기준치를 넘는 전력은 효과가 미미합니다
+sep_zone_breed,"증식: 하룻밤에 플루토늄 {0} mL 생산, 플루토늄-240 비율 {1}%"
+sep_zone_enrich,"농축: 효율 {0}%, 최대 농축도 {1}%"
+sep_zone_enrich_none,현재 열출력에서 가능한 최대 농축도는 {0}%입니다. 투입한 우라늄의 농도는 이미 그 이상입니다.
+sep_zone_idle,대기 중 (500 MW 미만)
+sep_zone_lid,압축 중수소화 리튬(LiD): 하룻밤에 {0} mL 생산 (생산량의 4배만큼 물 소모)
+tu_notes_1,【1. 2단 구조】1차 장치와 2차 장치의 위력을 합산합니다. 2차 장치가 작동하지 않으면 1차 장치의 위력만 반영됩니다.
+tu_notes_2,【2. 1차 장치】1차 장치가 기준에 미달하면 2차 장치의 위력이 크게 줄어듭니다. 기준을 넘어도 추가 보너스는 최대 1%입니다.
+tu_notes_3,【3. 2차 장치의 관성층】재료 투입 한도는 앞서 설명한 관성층과 같습니다.
+tu_notes_4,[4. 핵융합 연료] 연료의 양과 순도에 따라 성능이 달라집니다. 순도가 기준에 못 미치면 성능이 크게 떨어집니다.
+tu_notes_5,[5. 스파크 플러그와 최대 위력] 스파크 플러그에는 점화기와 같은 재료 계수가 적용됩니다. 최대 위력은 장치 전체의 구성에 따라 결정됩니다.
+tu_notes_name,텔러-울람 장치 조립 노트
+uranium_ore_desc,"무거운 고품위 우라늄 광석 덩어리입니다.
+블렌더로 갈면 우라늄-235와 우라늄-238, 물리적 오염물이 섞인 액체를 약 500 mL 얻을 수 있습니다."
+uranium_ore_name,우라늄 광석
+well_core_name,탄심 홈
+well_fusion_name,핵융합 연료 홈
+well_hint_core,탄심 재료를 넣으세요. 조합에 따라 증폭 효과가 활성화됩니다.
+well_hint_fissile,핵분열성 재료를 넣으세요. 장치 유형에 따라 재료 선택과 투입량에 제한이 있습니다.
+well_hint_fusion,압축 핵융합 연료를 넣으세요. 이 홈에는 정해진 용량까지만 넣을 수 있습니다.
+well_hint_initiator,"점화기용 재료를 넣으세요. 투입 한도가 있으며, 권장량은 탄심 질량을 기준으로 합니다."
+well_hint_lens,폭약 렌즈용 혼합액을 넣으세요.
+well_hint_sparkplug,"스파크 플러그용 재료를 넣으세요. 투입 한도가 있으며, 권장량은 핵융합 연료의 질량을 기준으로 합니다."
+well_hint_tamper,탬퍼용 재료를 넣거나 금속 주괴를 이 홈에 직접 끌어다 놓으세요.
+well_initiator_name,점화기 홈
+well_lens_name,폭약 렌즈 홈
+well_slug_name,탄자 홈
+well_sparkplug_name,스파크 플러그 홈
+well_tamper_bot_name,하부 탬퍼 홈
+well_tamper_ring_name,탬퍼 고리 홈
+well_tamper_sec_name,2차 탬퍼 홈
+well_tamper_top_name,상부 탬퍼 홈
+well_target_name,표적 블록 홈
+well_tip_controls,"액체가 든 용기를 끌어다 놓으면 내용물을 붓고, 빈 용기를 끌어다 놓으면 액체를 빼냅니다"
+well_tip_controls_tamper,"용기를 끌어다 놓아 열화우라늄을 넣거나 빼세요. 금속괴는 끌어다 놓아 넣고, ‘꺼내기’를 눌러 꺼내세요"
+well_tip_du_invalid,액체에 U-235나 불순물이 너무 많아 열화우라늄 탬퍼로 사용할 수 없습니다
+well_tip_du_mass,열화우라늄: {0} / {1} kg
+well_tip_fissile_mass,핵분열성 연료: {0} / {1} kg
+well_tip_fusion_mass,압축 중수소화 리튬(LiD): {0} / {1} kg (순도 {2}%)
+well_tip_ingots,금속괴: {0} / {1}개
+well_tip_lens,옥토젠(HMX) 비율: {0}%  폭약 순도: {1}%
+well_tip_lid_boost,  압축 중수소화 리튬(LiD) 증폭재 비율: {0}%
+well_tip_pu_share,  플루토늄: {0} kg (Pu-240 비율 {1}%)
+well_tip_u_share,  우라늄: {0} kg (U-235 비율 {1}%)

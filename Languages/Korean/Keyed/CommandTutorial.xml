@@ -28,6 +28,13 @@
   <yexiaoyang.command.tutorial.intro.26>아, 설명할 게 제법 많아.</yexiaoyang.command.tutorial.intro.26>
   <yexiaoyang.command.tutorial.intro.27>설정에서 글자 속도를 좀 늦추고 싶으면</yexiaoyang.command.tutorial.intro.27>
   <yexiaoyang.command.tutorial.intro.28>그러고 와도 돼.</yexiaoyang.command.tutorial.intro.28>
+  <yexiaoyang.command.tutorial.intro_assist.01>아, 한 가지 더!</yexiaoyang.command.tutorial.intro_assist.01>
+  <yexiaoyang.command.tutorial.intro_assist.02>다른 모드 때문에 튜토리얼 도중에 눌러야 할 게 안 눌려서,</yexiaoyang.command.tutorial.intro_assist.02>
+  <yexiaoyang.command.tutorial.intro_assist.03>진행이 막혔다는 플레이어가 몇 명 있더라.</yexiaoyang.command.tutorial.intro_assist.03>
+  <yexiaoyang.command.tutorial.intro_assist.04>아마 넌 괜찮을 거야.</yexiaoyang.command.tutorial.intro_assist.04>
+  <yexiaoyang.command.tutorial.intro_assist.05>그래도 운 나쁘게 막히면,</yexiaoyang.command.tutorial.intro_assist.05>
+  <yexiaoyang.command.tutorial.intro_assist.06>그냥 10초만 기다려.</yexiaoyang.command.tutorial.intro_assist.06>
+  <yexiaoyang.command.tutorial.intro_assist.07>10초 뒤에 내가 대신 해 줄게.</yexiaoyang.command.tutorial.intro_assist.07>
   <yexiaoyang.command.tutorial.intro.29>내가 하는 말은 녹음기에도 남을 거야.</yexiaoyang.command.tutorial.intro.29>
   <yexiaoyang.command.tutorial.intro.30>자, 위쪽의 검은 화면을 눌러 봐.</yexiaoyang.command.tutorial.intro.30>
   <yexiaoyang.command.tutorial.resources.01>여긴 자원 관리 화면이야.</yexiaoyang.command.tutorial.resources.01>
@@ -155,7 +162,6 @@
   <yexiaoyang.command.tutorial.district_farewell.06>그리고 보안대 말인데……</yexiaoyang.command.tutorial.district_farewell.06>
   <yexiaoyang.command.tutorial.district_farewell.07>보안대를 점령하면 다시 찾아와서 또 재밌는 얘기를 해 줄게.</yexiaoyang.command.tutorial.district_farewell.07>
   <yexiaoyang.command.tutorial.district_farewell.08>중층 구역 이야기야.</yexiaoyang.command.tutorial.district_farewell.08>
-  <yexiaoyang.command.shortcut.enter>지휘소 들어가기</yexiaoyang.command.shortcut.enter>
   <yexiaoyang.command.tutorial.factory_intro.01>운 좋네. 여기서 방금 뮬 메크 한 대를 완성했거든. 이제 네 거야.</yexiaoyang.command.tutorial.factory_intro.01>
   <yexiaoyang.command.tutorial.factory_intro.02>한 대 더 만들고 싶으면 오른쪽 제조 목록을 눌러 봐.</yexiaoyang.command.tutorial.factory_intro.02>
   <yexiaoyang.command.tutorial.factory_intro.03>메크 한 대를 만들려면 본체에 팔다리 네 개가 필요해.</yexiaoyang.command.tutorial.factory_intro.03>
@@ -167,11 +173,5 @@
   <yexiaoyang.command.tutorial.factory_intro.09>지금은 생산 라인을 하나만 돌릴 수 있어.</yexiaoyang.command.tutorial.factory_intro.09>
   <yexiaoyang.command.tutorial.factory_intro.10>너무 느리다 싶으면 건설 메뉴에서 보조 조립대를 지어. 그럼 여러 작업을 한꺼번에 할 수 있어.</yexiaoyang.command.tutorial.factory_intro.10>
   <yexiaoyang.command.tutorial.factory_intro.11>조립이 끝나면 병사 명부에서 찾아봐. 힘쓰는 임무에만 보낼 수 있지만.</yexiaoyang.command.tutorial.factory_intro.11>
-  <yexiaoyang.command.tutorial.intro_assist.01>아, 한 가지 더!</yexiaoyang.command.tutorial.intro_assist.01>
-  <yexiaoyang.command.tutorial.intro_assist.02>다른 모드 때문에 튜토리얼 도중에 눌러야 할 게 안 눌려서,</yexiaoyang.command.tutorial.intro_assist.02>
-  <yexiaoyang.command.tutorial.intro_assist.03>진행이 막혔다는 플레이어가 몇 명 있더라.</yexiaoyang.command.tutorial.intro_assist.03>
-  <yexiaoyang.command.tutorial.intro_assist.04>아마 넌 괜찮을 거야.</yexiaoyang.command.tutorial.intro_assist.04>
-  <yexiaoyang.command.tutorial.intro_assist.05>그래도 운 나쁘게 막히면,</yexiaoyang.command.tutorial.intro_assist.05>
-  <yexiaoyang.command.tutorial.intro_assist.06>그냥 10초만 기다려.</yexiaoyang.command.tutorial.intro_assist.06>
-  <yexiaoyang.command.tutorial.intro_assist.07>10초 뒤에 내가 대신 해 줄게.</yexiaoyang.command.tutorial.intro_assist.07>
+  <yexiaoyang.command.shortcut.enter>지휘소 들어가기</yexiaoyang.command.shortcut.enter>
 </LanguageData>

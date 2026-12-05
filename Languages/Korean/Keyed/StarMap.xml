@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.star.map.title>성도</yexiaoyang.star.map.title>
+  <yexiaoyang.star.map.back>지휘 기지로 복귀</yexiaoyang.star.map.back>
+  <yexiaoyang.star.map.station>우주 정거장</yexiaoyang.star.map.station>
+  <yexiaoyang.star.map.fleet_player_count>정박 중인 플레이어 함선 {count}척</yexiaoyang.star.map.fleet_player_count>
+  <yexiaoyang.star.map.fleet_hostile_count>적 주둔군 함선 약 {count}척</yexiaoyang.star.map.fleet_hostile_count>
+  <yexiaoyang.star.map.station_tip>우주 정거장
+현재 위치입니다. 상층 구역 의회는 당신과 협력하기를 바랍니다. 의회는 정거장 밖에 모두가 나눠 가질 만큼 땅이 넓으니, 땅을 두고 목숨 걸고 싸울 필요는 없다고 봅니다.
+정거장의 법적 관할: 공화국
+정거장의 실질 관할: 공화국
+상층 구역의 실질 관할: 정거장 최고 의회
+중층 구역의 실질 관할: {nation}
+하층 구역의 실질 관할: {nation}</yexiaoyang.star.map.station_tip>
+  <yexiaoyang.star.map.enter_store>상점으로 이동</yexiaoyang.star.map.enter_store>
+  <yexiaoyang.star.map.enter_command>지휘부로 이동</yexiaoyang.star.map.enter_command>
+  <yexiaoyang.star.map.enter_ship_factory>우주선 제조 공장으로 이동</yexiaoyang.star.map.enter_ship_factory>
+  <yexiaoyang.star.map.enter_council>상층 구역 의회로 이동</yexiaoyang.star.map.enter_council>
+  <yexiaoyang.star.map.reserved>예비 출입구</yexiaoyang.star.map.reserved>
+  <yexiaoyang.star.map.planet_tip>{name}
+탐사 난이도 {difficulty}
+지역 {regions}개</yexiaoyang.star.map.planet_tip>
+  <yexiaoyang.star.map.region_tip>지역 난이도 {difficulty}   ·   세력 {faction}</yexiaoyang.star.map.region_tip>
+  <yexiaoyang.star.map.occupation_local_report>{region} 지역이 {nation}의 관할에 들어갔습니다. 작전에 투입된 인원은 현지에 남습니다.</yexiaoyang.star.map.occupation_local_report>
+  <yexiaoyang.star.map.occupation_arrival_report>{region} 지역이 {nation}의 관할에 들어갔습니다. 우주선과 인원은 현지에 남습니다.</yexiaoyang.star.map.occupation_arrival_report>
+  <yexiaoyang.star.map.roster>우주 정거장 인원 및 우주선 엔진   ·   {count}명</yexiaoyang.star.map.roster>
+  <yexiaoyang.star.map.archive>기타 병사 기록　·　{count}</yexiaoyang.star.map.archive>
+  <yexiaoyang.star.map.archive_tip>아래 편성표에 자리가 부족해 표시되지 않은 병사와 메카를 확인합니다.</yexiaoyang.star.map.archive_tip>
+  <yexiaoyang.star.map.crew_stats>레벨 {level}　·　가치 {value}　·　화력 {fire}　·　생존력 {survival}</yexiaoyang.star.map.crew_stats>
+  <yexiaoyang.star.map.deployed>현재 이용 불가</yexiaoyang.star.map.deployed>
+  <yexiaoyang.star.map.available>대기 중</yexiaoyang.star.map.available>
+  <yexiaoyang.star.map.crew_unavailable>해당 인원은 임무나 주둔 근무에 배정되었거나 아직 준비가 끝나지 않아 지금은 탑승할 수 없습니다.</yexiaoyang.star.map.crew_unavailable>
+  <yexiaoyang.star.map.ship>우주선</yexiaoyang.star.map.ship>
+  <yexiaoyang.star.map.ship_select>우주선 선택</yexiaoyang.star.map.ship_select>
+  <yexiaoyang.star.map.no_ships>선택할 수 있는 우주선이 없습니다.</yexiaoyang.star.map.no_ships>
+  <yexiaoyang.star.map.ship_tip>{tier}급 우주선   ·   속도 {speed}   ·   방어막 {shield}</yexiaoyang.star.map.ship_tip>
+  <yexiaoyang.star.map.cargo_help>유닛을 화물칸으로 끌어다 놓으세요. 빈 공간에서 드래그하면 여러 유닛을 한꺼번에 선택할 수 있습니다. 유닛을 끄는 동안 회전 키로 방향을 바꿀 수 있습니다.</yexiaoyang.star.map.cargo_help>
+  <yexiaoyang.star.map.cargo_pick>화물칸에서 {name} 배치 위치를 선택하세요</yexiaoyang.star.map.cargo_pick>
+  <yexiaoyang.star.map.cargo_no_fit>이 위치에는 선택한 유닛을 배치할 공간이 부족합니다.</yexiaoyang.star.map.cargo_no_fit>
+  <yexiaoyang.star.map.survey_text>이 지역에 채굴할 수 있는 광물이나 수원으로 쓸 얼음이 있는지 탐사합니다.</yexiaoyang.star.map.survey_text>
+  <yexiaoyang.star.map.action_difficulty>난이도 {difficulty}　·　생존 능력 {current} / {required}　·　승무원 최소 {crew}명　·　함선 등급 {tier} 이상</yexiaoyang.star.map.action_difficulty>
+  <yexiaoyang.star.map.action_days>항해 {travel}일　·　작업 {work}일　·　예상 소요 기간 {total}일</yexiaoyang.star.map.action_days>
+  <yexiaoyang.star.map.action_cost>비용: 크레딧 {credits}　식량 {food}　자재 {materials}</yexiaoyang.star.map.action_cost>
+  <yexiaoyang.star.map.action_note>착륙 생존 능력은 임무 참여 가능 여부를 판단할 때만 쓰이며, 화력은 전투에 적용됩니다. 함선의 일일 AP는 엔진과 연료에 따라 결정됩니다. 항로에 필요한 AP가 모두 차감되면 3초 후에 함선이 도착합니다.</yexiaoyang.star.map.action_note>
+  <yexiaoyang.star.map.launch>원정 시작</yexiaoyang.star.map.launch>
+  <yexiaoyang.star.map.colony_stalled>자원이 부족해 식민지 생산이 중단되었습니다.</yexiaoyang.star.map.colony_stalled>
+  <yexiaoyang.star.map.colony_population_prosperity>인구 {population}　·　번영도 {prosperity}</yexiaoyang.star.map.colony_population_prosperity>
+  <yexiaoyang.star.map.colony_income>일일 수지　·　크레딧 {credits}　·　식량 {food}　·　자재 {materials}　·　노동력(사용/전체) {usedWorkforce}/{totalWorkforce}</yexiaoyang.star.map.colony_income>
+  <yexiaoyang.star.map.rename>식민지 이름 변경</yexiaoyang.star.map.rename>
+  <yexiaoyang.star.map.rename_prompt>이 식민지의 이름을 정하세요</yexiaoyang.star.map.rename_prompt>
+  <yexiaoyang.star.map.apply_name>이름 확정</yexiaoyang.star.map.apply_name>
+  <yexiaoyang.star.map.flight_tip>{ship}
+{phase}　·　남은 기간 {days}일</yexiaoyang.star.map.flight_tip>
+  <yexiaoyang.star.map.flight_details>원정 보기</yexiaoyang.star.map.flight_details>
+  <yexiaoyang.star.map.flight_short>{phase}　{days}일</yexiaoyang.star.map.flight_short>
+  <yexiaoyang.star.map.flight_status>목적지 {region}　·　{phase}　·　남은 기간 {days}일</yexiaoyang.star.map.flight_status>
+  <yexiaoyang.star.map.flight_crew>탑승 인원　·　{crew}</yexiaoyang.star.map.flight_crew>
+  <yexiaoyang.star.map.recall>우주선 복귀 명령</yexiaoyang.star.map.recall>
+  <yexiaoyang.star.map.open_battle>전투 진입</yexiaoyang.star.map.open_battle>
+  <yexiaoyang.star.map.phase_outbound>목적지로 이동 중</yexiaoyang.star.map.phase_outbound>
+  <yexiaoyang.star.map.phase_working>작전 수행 중</yexiaoyang.star.map.phase_working>
+  <yexiaoyang.star.map.phase_battle>전투 대기 중</yexiaoyang.star.map.phase_battle>
+  <yexiaoyang.star.map.phase_returning>귀환 중</yexiaoyang.star.map.phase_returning>
+  <yexiaoyang.star.map.tag_soldier>병사</yexiaoyang.star.map.tag_soldier>
+  <yexiaoyang.star.map.tag_human>인간</yexiaoyang.star.map.tag_human>
+  <yexiaoyang.star.map.tag_mech>기계체</yexiaoyang.star.map.tag_mech>
+  <yexiaoyang.star.map.crew_level>레벨: {level}</yexiaoyang.star.map.crew_level>
+  <yexiaoyang.star.map.crew_fire>화력: {value}</yexiaoyang.star.map.crew_fire>
+  <yexiaoyang.star.map.crew_survival>생존력: {value}</yexiaoyang.star.map.crew_survival>
+  <yexiaoyang.star.map.crew_role>직책: {name}</yexiaoyang.star.map.crew_role>
+  <yexiaoyang.star.map.unavailable>지금은 성도를 열 수 없습니다. 같은 문제가 다시 발생하면 게임 로그를 확인하세요.</yexiaoyang.star.map.unavailable>
+  <yexiaoyang.star.map.eta_seconds>{seconds}초</yexiaoyang.star.map.eta_seconds>
+  <yexiaoyang.star.map.eta_days>{days}일</yexiaoyang.star.map.eta_days>
+  <yexiaoyang.star.map.flight_short_eta>{phase} · {eta}</yexiaoyang.star.map.flight_short_eta>
+  <yexiaoyang.star.map.flight_tip_eta>{ship}
+{phase}　·　남은 시간 {eta}</yexiaoyang.star.map.flight_tip_eta>
+  <yexiaoyang.star.map.action_rapid>당일 도착　·　{seconds}초 후 작전 시작</yexiaoyang.star.map.action_rapid>
+  <yexiaoyang.star.map.action_rapid_work>당일 도착　·　비행 {seconds}초　·　건설 {work}일</yexiaoyang.star.map.action_rapid_work>
+</LanguageData>

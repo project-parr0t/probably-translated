@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.star.map.local_enemy_force>적 함선 {ships}척 · 병력 {crew}명 · 화력 {fire} · 생존력 {survival} · 난이도 {difficulty}/14</yexiaoyang.star.map.local_enemy_force>
+  <yexiaoyang.star.map.local_captives>포로가 된 승무원 {count}명</yexiaoyang.star.map.local_captives>
+  <yexiaoyang.star.map.local_captured_member>적군에게 포로로 잡힘</yexiaoyang.star.map.local_captured_member>
+  <yexiaoyang.star.map.local_defend_colony>식민지 방어</yexiaoyang.star.map.local_defend_colony>
+  <yexiaoyang.star.map.local_defend_colony_desc>하선한 현지 인원을 선택해 식민지 방어전에 투입하세요. 이틀 안에 교전하지 않으면 적 함대가 방어선을 돌파합니다.</yexiaoyang.star.map.local_defend_colony_desc>
+  <yexiaoyang.star.map.local_defend_locked>현재 이 전투의 참전 명단을 변경할 수 없습니다.</yexiaoyang.star.map.local_defend_locked>
+  <yexiaoyang.star.map.local_defend_unavailable>이 병사는 현재 참전할 수 없습니다.</yexiaoyang.star.map.local_defend_unavailable>
+  <yexiaoyang.star.map.local_defend_no_selection>하선한 현지 인원 중 참전 가능한 사람을 한 명 이상 선택하세요.</yexiaoyang.star.map.local_defend_no_selection>
+  <yexiaoyang.star.map.local_defend_no_eligible>현재 하선한 현지 인원 중 참전 가능한 사람이 없습니다.</yexiaoyang.star.map.local_defend_no_eligible>
+  <yexiaoyang.star.map.local_defend_save_failed>참전 명단을 저장하지 못했습니다. 이전 명단을 복원했습니다.</yexiaoyang.star.map.local_defend_save_failed>
+  <yexiaoyang.district.siege.星际海盗>성간 해적</yexiaoyang.district.siege.星际海盗>
+  <yexiaoyang.district.siege.叛军>반란군</yexiaoyang.district.siege.叛军>
+  <yexiaoyang.district.siege.虫族>곤충 군체</yexiaoyang.district.siege.虫族>
+</LanguageData>

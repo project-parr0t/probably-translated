@@ -34,6 +34,9 @@
   <yexiaoyang.tactical.editor.map_missing>{id} 이름으로 저장된 초안이나 모드에 포함된 지도가 없습니다.</yexiaoyang.tactical.editor.map_missing>
   <yexiaoyang.tactical.editor.opened>{id} 지도를 열었습니다.</yexiaoyang.tactical.editor.opened>
   <yexiaoyang.tactical.editor.test_opened>{id} 지도에서 시험 전투를 시작했습니다.</yexiaoyang.tactical.editor.test_opened>
+  <yexiaoyang.tactical.editor.recruit_test_opened>숨은 영입 캐릭터로 무작위 테스트 전투를 시작했습니다.</yexiaoyang.tactical.editor.recruit_test_opened>
+  <yexiaoyang.tactical.editor.no_recruit_profiles>테스트할 숨은 영입 캐릭터가 없습니다.</yexiaoyang.tactical.editor.no_recruit_profiles>
+  <yexiaoyang.tactical.editor.recruit_target>훈련 상대 · {number}</yexiaoyang.tactical.editor.recruit_target>
   <yexiaoyang.tactical.editor.map_exists>{id} ID가 이미 있습니다. 열기를 누르거나 새 ID를 입력하세요.</yexiaoyang.tactical.editor.map_exists>
   <yexiaoyang.tactical.editor.invalid_size>너비는 {min}–{width}, 높이는 {min}–{height} 범위여야 합니다.</yexiaoyang.tactical.editor.invalid_size>
   <yexiaoyang.tactical.editor.invalid_background>사용 가능한 배경 에셋 키를 입력하거나 비워 두세요.</yexiaoyang.tactical.editor.invalid_background>
@@ -49,7 +52,8 @@
   <yexiaoyang.tactical.editor.facing>방향 {facing}</yexiaoyang.tactical.editor.facing>
   <yexiaoyang.tactical.editor.ownership>소유 · {side}</yexiaoyang.tactical.editor.ownership>
   <yexiaoyang.tactical.editor.selection>{name} · ({x}, {y})</yexiaoyang.tactical.editor.selection>
-  <yexiaoyang.tactical.editor.spawn_count>배치 지점&#10;아군 {players} · 적군 {enemies}</yexiaoyang.tactical.editor.spawn_count>
+  <yexiaoyang.tactical.editor.spawn_count>배치 지점
+아군 {players} · 적군 {enemies}</yexiaoyang.tactical.editor.spawn_count>
   <yexiaoyang.tactical.side.neutral>중립</yexiaoyang.tactical.side.neutral>
   <yexiaoyang.tactical.side.player>아군</yexiaoyang.tactical.side.player>
   <yexiaoyang.tactical.side.enemy>적군</yexiaoyang.tactical.side.enemy>
@@ -60,6 +64,7 @@
   <yexiaoyang.tactical.prop.abandoned_vehicle>버려진 차량</yexiaoyang.tactical.prop.abandoned_vehicle>
   <yexiaoyang.ui.console.tactical_edit_help>전투 지도 편집기를 엽니다. 기본 지도는 test입니다.</yexiaoyang.ui.console.tactical_edit_help>
   <yexiaoyang.ui.console.tactical_test_help>지정한 지도에서 독립된 전투를 시작합니다. 기본 지도는 test입니다.</yexiaoyang.ui.console.tactical_test_help>
+  <yexiaoyang.ui.console.recruit_battle_help>새로 추가된 숨은 영입 캐릭터로 무작위 테스트 전투를 시작합니다.</yexiaoyang.ui.console.recruit_battle_help>
   <yexiaoyang.tactical.battle.move>이동</yexiaoyang.tactical.battle.move>
   <yexiaoyang.tactical.battle.shoot>사격</yexiaoyang.tactical.battle.shoot>
   <yexiaoyang.tactical.battle.melee>근접 공격</yexiaoyang.tactical.battle.melee>

@@ -21,11 +21,11 @@ Probably Translated는 parr0t AI 번역 프레임워크를 통해 [Probably Stol
 다음 모드들을 지원합니다:
 - [Better Water Trading](https://steamcommunity.com/sharedfiles/filedetails/?id=3828878417) — v1.13.2
 - [GoFishing](https://steamcommunity.com/sharedfiles/filedetails/?id=3829110153) — v2.6.3
-- [Smart Inventory Arrange](https://steamcommunity.com/sharedfiles/filedetails/?id=3829206666) — v3.17.78
-- [Pen's Pipette](https://steamcommunity.com/sharedfiles/filedetails/?id=3829409725) — v1.1.5
+- [Smart Inventory Arrange](https://steamcommunity.com/sharedfiles/filedetails/?id=3829206666) — v3.17.79
+- [Pen's Pipette](https://steamcommunity.com/sharedfiles/filedetails/?id=3829409725) — v1.2.1
 - [Duoji's Hotkey Manager](https://steamcommunity.com/sharedfiles/filedetails/?id=3829508405) — v1.2.3
 - [Brewing Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3829730904) — v3.6.8.7
-- [Disaster Day](https://steamcommunity.com/sharedfiles/filedetails/?id=3829946713) — v2.0.3
+- [Disaster Day](https://steamcommunity.com/sharedfiles/filedetails/?id=3829946713) — v2.0.4
 - [Fishing Cuisine Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3830031787) — v2.1.1
 - [XIAOWO-KitchenBusiness](https://steamcommunity.com/sharedfiles/filedetails/?id=3830523891) — v2.1.6
 - [Unbox Moment](https://steamcommunity.com/sharedfiles/filedetails/?id=3830643693) — v1.5.2
@@ -33,37 +33,37 @@ Probably Translated는 parr0t AI 번역 프레임워크를 통해 [Probably Stol
 - [Visible Item Durability](https://steamcommunity.com/sharedfiles/filedetails/?id=3831464547) — v0.2.19
 - [Better Liquid Scanner](https://steamcommunity.com/sharedfiles/filedetails/?id=3831472187) — v1.2.3
 - [Gun Mod Tarkov](https://steamcommunity.com/sharedfiles/filedetails/?id=3831650864) — v1.7.1
-- [Vanilla Chemistry Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3832077837) — v1.11.1
-- [Probably a Farm Story](https://steamcommunity.com/sharedfiles/filedetails/?id=3832249311) — v2.3.5
+- [Vanilla Chemistry Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3832077837) — v1.12.0
+- [Probably a Farm Story](https://steamcommunity.com/sharedfiles/filedetails/?id=3832249311) — v2.3.6
 - [Tobacco Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3832840208) — v0.5.4.3
-- [Probably Regulars - AI Emporium](https://steamcommunity.com/sharedfiles/filedetails/?id=3832941698) — v1.3.81
+- [Probably Regulars - AI Emporium](https://steamcommunity.com/sharedfiles/filedetails/?id=3832941698) — v1.3.86
 - [Real Time Clock](https://steamcommunity.com/sharedfiles/filedetails/?id=3833083602) — v1.6.0
 - [Probably Flyers](https://steamcommunity.com/sharedfiles/filedetails/?id=3833522385) — v0.8.0
 - [Station Events](https://steamcommunity.com/sharedfiles/filedetails/?id=3833966506) — v1.4.0
 - [CS Weapon Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3834110482) — v0.5.53
-- [Perks: Probably Fun](https://steamcommunity.com/sharedfiles/filedetails/?id=3834226532) — v0.9.800
+- [Perks: Probably Fun](https://steamcommunity.com/sharedfiles/filedetails/?id=3834226532) — v0.9.817
 - [Combat Contract](https://steamcommunity.com/sharedfiles/filedetails/?id=3834364038) — v0.4.12
 - [In-Game Mod Settings](https://steamcommunity.com/sharedfiles/filedetails/?id=3834556946) — v1.0.2
-- [Vanilla Overhaul - Gunsmith](https://steamcommunity.com/sharedfiles/filedetails/?id=3834619049) — v3.0.1
-- [Dr Jojo's Containers](https://steamcommunity.com/sharedfiles/filedetails/?id=3837147782) — v1.0d
+- [Vanilla Overhaul - Gunsmith](https://steamcommunity.com/sharedfiles/filedetails/?id=3834619049) — v3.0.2
+- [Dr Jojo's Containers](https://steamcommunity.com/sharedfiles/filedetails/?id=3837147782) — v1.0e
 - [Holographic Trading Panel](https://steamcommunity.com/sharedfiles/filedetails/?id=3837476079) — v1.3.2
 - [Storage Bay Appearance](https://steamcommunity.com/sharedfiles/filedetails/?id=3837983447) — v1.2.8H2
-- [Upper Levels: Probably DLC](https://steamcommunity.com/sharedfiles/filedetails/?id=3838944803) — v0.9.34.1
+- [Upper Levels: Probably DLC](https://steamcommunity.com/sharedfiles/filedetails/?id=3838944803) — v0.9.34.4
 - [VA-11 Hall-A Fan MOD](https://steamcommunity.com/sharedfiles/filedetails/?id=3831732004) — v2.1.9
 - [Space Coffee](https://steamcommunity.com/sharedfiles/filedetails/?id=3834667583) — v4.3
 - [Better UV Lamp](https://steamcommunity.com/sharedfiles/filedetails/?id=3835898349) — v1.0.1
 - [Better Box Selection](https://steamcommunity.com/sharedfiles/filedetails/?id=3836727677) — v1.0.2
 - [Eleanor: Bring Her Back](https://steamcommunity.com/sharedfiles/filedetails/?id=3834076808) — v0.7.12
 - [Probably Mined](https://steamcommunity.com/sharedfiles/filedetails/?id=3838151650) — v0.4.0
-- [Probably Helpful](https://steamcommunity.com/sharedfiles/filedetails/?id=3838230589) — v1.0
+- [Probably Helpful](https://steamcommunity.com/sharedfiles/filedetails/?id=3838230589) — v1.0a
 - [Deep Space Clinic 2077](https://steamcommunity.com/sharedfiles/filedetails/?id=3832819040) — v0.1.0-ui.227
-- [Probably Stolen: Claims & Uprisings](https://steamcommunity.com/sharedfiles/filedetails/?id=3841509159) — v1.8.12
+- [Probably Stolen: Claims & Uprisings](https://steamcommunity.com/sharedfiles/filedetails/?id=3841509159) — v1.18.1
 - [Purchase Stay Counter](https://steamcommunity.com/sharedfiles/filedetails/?id=3829360413) — v1.0.1
 - [Brewing Expansion (Vanilla-Based)](https://steamcommunity.com/sharedfiles/filedetails/?id=3834547693) — v1.0.5
 - [Merchant Stock Pager](https://steamcommunity.com/sharedfiles/filedetails/?id=3835147893) — v0.2.1
 - [Probably Molly Guard](https://steamcommunity.com/sharedfiles/filedetails/?id=3849716547) — v1.1.0
-- [Probably Stolen: Fence Career Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3833407098) — v1.0.660
-- [Probably Smokers](https://steamcommunity.com/sharedfiles/filedetails/?id=3847469289) — v0.5.15
+- [Probably Stolen: Fence Career Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3833407098) — v1.0.705
+- [Probably Smokers](https://steamcommunity.com/sharedfiles/filedetails/?id=3847469289) — v0.6.6
 
 ## 다른 번역 모드들과 겹쳐도 작동하나요?
 확실하지 않습니다. 다만, 이 모드는 제가 개인적으로 즐기기 위해서 일괄로 번역을 수행하고 사용하고 있습니다.

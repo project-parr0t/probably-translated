@@ -8,6 +8,8 @@
   <yexiaoyang.traits.choice.body>특성 하나를 얻거나 잊을 수 있습니다. 결정을 내일로 미룰 수도 있습니다.</yexiaoyang.traits.choice.body>
   <yexiaoyang.traits.choice.gain>특성 얻기</yexiaoyang.traits.choice.gain>
   <yexiaoyang.traits.choice.choose_one>아래에서 특성 하나를 고르세요. 마우스를 올리면 효과를 볼 수 있습니다.</yexiaoyang.traits.choice.choose_one>
+  <yexiaoyang.traits.choice.refresh>다시 뽑기 ({count}/1)</yexiaoyang.traits.choice.refresh>
+  <yexiaoyang.traits.choice.no_refresh>다시 뽑을 수 있는 특성이 없습니다.</yexiaoyang.traits.choice.no_refresh>
   <yexiaoyang.traits.choice.back>뒤로</yexiaoyang.traits.choice.back>
   <yexiaoyang.traits.choice.entry>레벨 상승 특성 선택 ({count})</yexiaoyang.traits.choice.entry>
   <yexiaoyang.traits.choice.pending>대기 중인 특성 ({count})</yexiaoyang.traits.choice.pending>
@@ -20,7 +22,5 @@
   <yexiaoyang.traits.save_failed>특성 변경을 저장하지 못했습니다. 잠시 후 다시 시도하세요.</yexiaoyang.traits.save_failed>
   <yexiaoyang.traits.action_blocked>{soldier}: ‘{trait}’ 특성 때문에 이 행동을 할 수 없습니다.</yexiaoyang.traits.action_blocked>
   <yexiaoyang.traits.battle.permanent_death>{soldier}: 사망했습니다. 다시 돌아오지 않습니다.</yexiaoyang.traits.battle.permanent_death>
-  <yexiaoyang.traits.choice.no_refresh>다시 뽑을 수 있는 특성이 없습니다.</yexiaoyang.traits.choice.no_refresh>
-  <yexiaoyang.traits.choice.refresh>다시 뽑기 ({count}/1)</yexiaoyang.traits.choice.refresh>
   <yexiaoyang.traits.scrap_license_reward>{site} · 폐품 회수 허가증으로 자재 포인트 {materials} 추가 회수</yexiaoyang.traits.scrap_license_reward>
 </LanguageData>

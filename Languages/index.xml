@@ -2,7 +2,6 @@
 <LanguageFiles>
   <li>Languages/Korean/DefInjected/DistrictBuildingDef/Buildings.xml</li>
   <li>Languages/Korean/DefInjected/DistrictBuildingDef/MiddleCampaign.xml</li>
-  <li>Languages/Korean/DefInjected/DistrictBulletinArticleDef/BulletinArticles.xml</li>
   <li>Languages/Korean/DefInjected/DistrictSiteDef/MiddleCampaign.xml</li>
   <li>Languages/Korean/DefInjected/DistrictSiteDef/Sites.xml</li>
   <li>Languages/Korean/DefInjected/HotspotDef/BrewingRoom.xml</li>
@@ -13,7 +12,13 @@
   <li>Languages/Korean/DefInjected/HotspotDef/SmeltingRoom.xml</li>
   <li>Languages/Korean/DefInjected/HotspotDef/StorageRoom.xml</li>
   <li>Languages/Korean/DefInjected/HotspotDef/WaterRoom.xml</li>
+  <li>Languages/Korean/DefInjected/ItemDef/CommandFlag.xml</li>
+  <li>Languages/Korean/DefInjected/ItemDef/CommunityRecruitGear.xml</li>
+  <li>Languages/Korean/DefInjected/ItemDef/CouncilDocuments.xml</li>
+  <li>Languages/Korean/DefInjected/ItemDef/ExpeditionRewards.xml</li>
   <li>Languages/Korean/DefInjected/ItemDef/Mechs.xml</li>
+  <li>Languages/Korean/DefInjected/ItemDef/ShipParts.xml</li>
+  <li>Languages/Korean/DefInjected/ItemDef/StarCapturedParts.xml</li>
   <li>Languages/Korean/DefInjected/PawnDef/Yexiaoyang.xml</li>
   <li>Languages/Korean/DefInjected/RoomDef/BrewingRoom.xml</li>
   <li>Languages/Korean/DefInjected/RoomDef/CommandPost.xml</li>
@@ -31,6 +36,7 @@
   <li>Languages/Korean/DefInjected/RoomLevelDef/SmeltingRoom.xml</li>
   <li>Languages/Korean/DefInjected/RoomLevelDef/StorageRoom.xml</li>
   <li>Languages/Korean/DefInjected/RoomLevelDef/WaterRoom.xml</li>
+  <li>Languages/Korean/DefInjected/SoldierTraitDef/CommunityRecruits.xml</li>
   <li>Languages/Korean/DefInjected/SoldierTraitDef/HiddenRecruits.xml</li>
   <li>Languages/Korean/DefInjected/SoldierTraitDef/Traits.xml</li>
   <li>Languages/Korean/DefInjected/SoldierTraitDef/Traits077.xml</li>
@@ -40,17 +46,22 @@
   <li>Languages/Korean/Keyed/AutomationPanel.xml</li>
   <li>Languages/Korean/Keyed/Battle077.xml</li>
   <li>Languages/Korean/Keyed/BrewingRoom.xml</li>
+  <li>Languages/Korean/Keyed/CommandFlag.xml</li>
   <li>Languages/Korean/Keyed/CommandInvestigation.xml</li>
   <li>Languages/Korean/Keyed/CommandPost.xml</li>
   <li>Languages/Korean/Keyed/CommandResources.xml</li>
   <li>Languages/Korean/Keyed/CommandTutorial.xml</li>
   <li>Languages/Korean/Keyed/CommandUpdate063.xml</li>
   <li>Languages/Korean/Keyed/Common.xml</li>
+  <li>Languages/Korean/Keyed/CommunityPoison.xml</li>
+  <li>Languages/Korean/Keyed/CommunityRecruits.xml</li>
   <li>Languages/Korean/Keyed/Console.xml</li>
   <li>Languages/Korean/Keyed/Console070.xml</li>
   <li>Languages/Korean/Keyed/Console076.xml</li>
   <li>Languages/Korean/Keyed/Console078.xml</li>
   <li>Languages/Korean/Keyed/Console081.xml</li>
+  <li>Languages/Korean/Keyed/CouncilDocuments.xml</li>
+  <li>Languages/Korean/Keyed/CouncilTreaty.xml</li>
   <li>Languages/Korean/Keyed/District082.xml</li>
   <li>Languages/Korean/Keyed/DistrictActions068.xml</li>
   <li>Languages/Korean/Keyed/DistrictAutomation.xml</li>
@@ -58,8 +69,8 @@
   <li>Languages/Korean/Keyed/DistrictBalance081.xml</li>
   <li>Languages/Korean/Keyed/DistrictMarket064.xml</li>
   <li>Languages/Korean/Keyed/DistrictTribute.xml</li>
-  <li>Languages/Korean/Keyed/FactoryProduction.xml</li>
   <li>Languages/Korean/Keyed/DistrictUI.xml</li>
+  <li>Languages/Korean/Keyed/FactoryProduction.xml</li>
   <li>Languages/Korean/Keyed/ForgeWorkshop.xml</li>
   <li>Languages/Korean/Keyed/ForgeWorkshopTestCommands.xml</li>
   <li>Languages/Korean/Keyed/ForgeWorkshopTooltip.xml</li>
@@ -79,12 +90,15 @@
   <li>Languages/Korean/Keyed/MiddleTheft.xml</li>
   <li>Languages/Korean/Keyed/NuonuoActions.xml</li>
   <li>Languages/Korean/Keyed/Phone082.xml</li>
+  <li>Languages/Korean/Keyed/PlayerNation.xml</li>
   <li>Languages/Korean/Keyed/Progression066.xml</li>
   <li>Languages/Korean/Keyed/RankAppointmentPosts.xml</li>
   <li>Languages/Korean/Keyed/RankAppointmentUI.xml</li>
   <li>Languages/Korean/Keyed/RecruitCombatUI.xml</li>
   <li>Languages/Korean/Keyed/Recruitment077.xml</li>
   <li>Languages/Korean/Keyed/Reputation070.xml</li>
+  <li>Languages/Korean/Keyed/RongrongWater.xml</li>
+  <li>Languages/Korean/Keyed/ShipFactory.xml</li>
   <li>Languages/Korean/Keyed/Sieges070.xml</li>
   <li>Languages/Korean/Keyed/SmeltingRoom.xml</li>
   <li>Languages/Korean/Keyed/SoldierAppointmentBiographies.xml</li>
@@ -96,6 +110,14 @@
   <li>Languages/Korean/Keyed/SoldierSupply082.xml</li>
   <li>Languages/Korean/Keyed/SoldierTraits074.xml</li>
   <li>Languages/Korean/Keyed/SoldierWindows.xml</li>
+  <li>Languages/Korean/Keyed/StarCargoSpares.xml</li>
+  <li>Languages/Korean/Keyed/StarConsole.xml</li>
+  <li>Languages/Korean/Keyed/StarFleetBattle.xml</li>
+  <li>Languages/Korean/Keyed/StarFlightView.xml</li>
+  <li>Languages/Korean/Keyed/StarLocalPresentation.xml</li>
+  <li>Languages/Korean/Keyed/StarLocalRegion.xml</li>
+  <li>Languages/Korean/Keyed/StarMap.xml</li>
+  <li>Languages/Korean/Keyed/StarRegionPresentation.xml</li>
   <li>Languages/Korean/Keyed/StorageRoom.xml</li>
   <li>Languages/Korean/Keyed/TacticalAmmo.xml</li>
   <li>Languages/Korean/Keyed/TacticalAnnouncement.xml</li>

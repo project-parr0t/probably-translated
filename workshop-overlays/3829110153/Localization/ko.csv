@@ -2519,7 +2519,7 @@ nautilite.manual.gift,"나우틸라이트를 샀다고 들었어요. 얼마 전 
 nautilite.manual.giftLeft,(베테랑의 경험을 남깁니다.)
 nautilite.manual.giftPending,설명서를 둘 공간이 없습니다. 공간을 비우면 윌리가 다음 방문 때 다시 전달합니다.
 nautilite.manual.table.gem,녹색 형석 · 보석
-nautilite.manual.table.mineral,"녹니석 · 저급 광물"
+nautilite.manual.table.mineral,녹니석 · 저급 광물
 nautilite.manual.table.reveal,드러난 정도
 nautilite.manual.text.0,나우틸라이트 종류
 nautilite.manual.text.1,원석 나우틸라이트
@@ -3736,7 +3736,6 @@ fish.tournament.not_registered,아직 등록하지 않았습니다. 대회 주�
 fish.tournament.ongoing,진행 중인 대회가 있습니다. 참가 게시판을 잃어버렸다면 다시 받을 수 있습니다.
 fish.tournament.opens_day,8일차부터 열림
 fish.tournament.organizer.invitation,물고기 대회에 나가 보실래요? 여기 참가 게시판이에요. 날마다 어떤 대회가 열리는지 확인해 보세요. 우승하면 상품도 받을 수 있어요.
-fish.tournament.organizer.leave,다음에 할게요
 fish.tournament.organizer.register,참가 게시판 받기
 fish.tournament.pass_space,참가 게시판을 받을 소지품 공간을 비우세요.
 fish.tournament.pause,일시 정지
@@ -4020,8 +4019,3 @@ return.note.reason.underwater,물속의 무언가가 들이받아 배가 부서�
 return.note.rescue.general,{0}. 구조선이 내 신호를 받고 나를 데리고 돌아왔다.
 return.note.rescue.reef,배가 물속 암초에 부딪혔다. 다행히 구조선이 내 신호를 받고 나를 데리고 돌아왔다.
 return.note.waiting,\n귀항 기록을 받을 수 있습니다.
-processing.recipe.gf_sealed_can.0,소금에 절인 생선살
-processing.recipe.gf_sealed_can.1,매콤한 생선살
-processing.recipe.gf_sealed_can.2,기름에 담근 생선살
-processing.recipe.gf_sealed_can.3,고급 소금절임 생선살(슈퍼 소금)
-processing.recipe.gf_sealed_can.4,고급 매운 생선살(불타는 고추)
