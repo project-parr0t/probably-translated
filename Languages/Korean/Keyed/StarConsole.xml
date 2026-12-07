@@ -15,4 +15,9 @@
   <yexiaoyang.ui.console.star_ship_unavailable>현재 우주선 조선소를 이용할 수 없습니다.</yexiaoyang.ui.console.star_ship_unavailable>
   <yexiaoyang.ui.console.star_ship_empty>조선소에 진행 중인 작업이 없습니다.</yexiaoyang.ui.console.star_ship_empty>
   <yexiaoyang.ui.console.star_ship_finished>선체 {hulls}척 제작 완료, 부품 {parts}개 수령 가능, 공장 업그레이드 {upgrades}건 완료.</yexiaoyang.ui.console.star_ship_finished>
+  <yexiaoyang.ui.console.star_ship_grant_help>정거장에서 네 종류의 우주선을 한 척씩 지급합니다. 각 우주선에는 엔진, 화물칸, 보호막이 장착되어 있고 연료도 채워져 있습니다.</yexiaoyang.ui.console.star_ship_grant_help>
+  <yexiaoyang.ui.console.star_ship_granted>정거장에 모든 장비를 갖춘 우주선 {count}척을 추가했습니다. 성도에서 우주선을 선택하면 출발할 수 있습니다.</yexiaoyang.ui.console.star_ship_granted>
+  <yexiaoyang.ui.console.star_ship_grant_unavailable>먼저 성도와 우주선 조선소를 잠금 해제하세요.</yexiaoyang.ui.console.star_ship_grant_unavailable>
+  <yexiaoyang.ui.console.star_vouchers_grant_help>배낭에 식량 교환권과 자재 교환권을 2장씩 넣습니다. 교환권 한 장당 10,000포인트입니다.</yexiaoyang.ui.console.star_vouchers_grant_help>
+  <yexiaoyang.ui.console.star_vouchers_granted>배낭에 식량 교환권 {count}장과 자재 교환권 {count}장을 넣었습니다. 교환권 한 장당 {points}포인트입니다.</yexiaoyang.ui.console.star_vouchers_granted>
 </LanguageData>

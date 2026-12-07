@@ -133,4 +133,6 @@
   <yexiaoyang.ui.load.soldiers>병사 및 장비 복원 중</yexiaoyang.ui.load.soldiers>
   <yexiaoyang.ui.load.district>영토 및 주둔군 갱신 중</yexiaoyang.ui.load.district>
   <yexiaoyang.ui.load.loot>전리품 목록 준비 중</yexiaoyang.ui.load.loot>
+  <yexiaoyang.settings.enemy_attacks>적의 거점 공격 허용</yexiaoyang.settings.enemy_attacks>
+  <yexiaoyang.settings.enemy_attacks.tooltip>이 설정을 끄면 적이 플레이어의 거점과 다른 행성의 식민지를 더 이상 공격하지 않습니다. 진행 중인 방어전도 취소됩니다.</yexiaoyang.settings.enemy_attacks.tooltip>
 </LanguageData>

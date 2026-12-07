@@ -904,3 +904,9 @@ well_tip_lens,옥토젠(HMX) 비율: {0}%  폭약 순도: {1}%
 well_tip_lid_boost,  압축 중수소화 리튬(LiD) 증폭재 비율: {0}%
 well_tip_pu_share,  플루토늄: {0} kg (Pu-240 비율 {1}%)
 well_tip_u_share,  우라늄: {0} kg (U-235 비율 {1}%)
+plate_step,온도 조절 단위: {0}°C
+plate_step_btn,{0}°C
+setting_reaction_speed,모드 화학 반응 속도 (%)
+setting_reaction_speed_tooltip,"이 모드가 추가한 모든 실시간 화학 반응의 속도를 조절합니다. 액체 합성, 정제, 동결, 산·염기 반응, 폭약 반응, 핵폐기물 반응, 가스통을 가열하는 합성 반응에 적용됩니다. 기본값은 100입니다. 기본 게임의 끓는 속도나 기계의 야간 처리에는 영향을 주지 않습니다."
+setting_vanilla_reaction_speed,기본 게임 화학 반응 속도 (%)
+setting_vanilla_reaction_speed_tooltip,"기본 게임의 실시간 화학 반응(추출, 분해, 산·염기 중화, 침강, 살균, 광물화, 염소 소독 등) 속도를 조절합니다. 100은 기본 게임 설정입니다. 끓는 속도나 이 모드 및 다른 모드의 화학 반응에는 영향을 주지 않습니다."

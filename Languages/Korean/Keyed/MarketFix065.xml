@@ -23,4 +23,6 @@
   <yexiaoyang.market.result.item>{name} ×{count}</yexiaoyang.market.result.item>
   <yexiaoyang.market.result.legacy>이전 기록입니다. 상세 내역이 없습니다.</yexiaoyang.market.result.legacy>
   <yexiaoyang.market.result.continue>거점 보기</yexiaoyang.market.result.continue>
+  <yexiaoyang.market.voucher.food.redeemed>식량 {points}포인트를 획득했습니다.</yexiaoyang.market.voucher.food.redeemed>
+  <yexiaoyang.market.voucher.material.redeemed>자재 {points}포인트를 획득했습니다.</yexiaoyang.market.voucher.material.redeemed>
 </LanguageData>

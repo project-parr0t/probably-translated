@@ -18,6 +18,7 @@
   <li>Languages/Korean/DefInjected/ItemDef/ExpeditionRewards.xml</li>
   <li>Languages/Korean/DefInjected/ItemDef/Mechs.xml</li>
   <li>Languages/Korean/DefInjected/ItemDef/ShipParts.xml</li>
+  <li>Languages/Korean/DefInjected/ItemDef/ShipScrap.xml</li>
   <li>Languages/Korean/DefInjected/ItemDef/StarCapturedParts.xml</li>
   <li>Languages/Korean/DefInjected/PawnDef/Yexiaoyang.xml</li>
   <li>Languages/Korean/DefInjected/RoomDef/BrewingRoom.xml</li>
@@ -117,6 +118,7 @@
   <li>Languages/Korean/Keyed/StarLocalPresentation.xml</li>
   <li>Languages/Korean/Keyed/StarLocalRegion.xml</li>
   <li>Languages/Korean/Keyed/StarMap.xml</li>
+  <li>Languages/Korean/Keyed/StarRecycling.xml</li>
   <li>Languages/Korean/Keyed/StarRegionPresentation.xml</li>
   <li>Languages/Korean/Keyed/StorageRoom.xml</li>
   <li>Languages/Korean/Keyed/TacticalAmmo.xml</li>

@@ -6225,3 +6225,554 @@ navy.order.take_preview, (수령 예정: {0})
 perfguide.p10.body,"• 천생연분(×1.22): 대표 향수 레시피 17종 중 어느 것을 따라 만들어도 천생연분이 됩니다. 탑·미들·베이스 노트를 모두 다르게 고르고 베이스 노트로 우디, 수지, 오존, 스모크 중 하나를 써도 반드시 천생연분이 됩니다.\n• 향 충돌(×0.90): 세 노트가 모두 같으면 향이 충돌합니다. ‘클린 탑 노트 + 스모크 또는 중독성 미들 노트’, ‘구르망 탑 노트 + 클리니컬 미들 노트’, ‘시트러스 + 메탈릭 + 구르망’ 조합에서도 충돌합니다.\n• 만능 해결법: 베이스 노트에 수지를 쓰면 모든 향 충돌이 해소됩니다(세 노트가 모두 같아도 조화 상태가 됩니다).\n\n재료 빠르게 확인하기:\n• 조향사 경로를 활성화한 뒤 추출 가능한 물품에 마우스를 올리면 툴팁 맨 아래에 ‘추출 가능: XX 노트’가 표시됩니다. 손님이 계산대에 올려놓은 물품도 이렇게 확인할 수 있어 재료 목록을 외울 필요가 없습니다.\n\n재배 상자 팁:\n• 성능 모듈의 보너스 합계가 +50% 이상이면 성장에 걸리는 시간이 하룻밤 줄어듭니다(최대 하룻밤 단축). 품질 모듈에 표시된 백분율은 1개를 더 수확할 확률입니다(100%면 반드시 1개 추가)."
 perfguide.p10.title,조화도 규칙과 실용 팁
 perfume.tip.extractable,추출 가능: {0}
+act2.katya17.1,"안녕하세요, 사장님. 저 또 왔어요."
+act2.katya17.2,미리 귀띔해 드릴 게 있어서 들렀어요.
+act2.katya17.3,내일 공화국 직원들이 와서 사장님이 W의 물건을 대신 팔고 받은 몫을 전부 압수해 갈 거예요.
+act2.katya17.4,W와 엮인 사람들은 거의 다 그런 식으로 위탁 거래를 했거든요.
+act2.katya17.5,잠입국과 W는 사이가 나쁘지 않다고만 해 두죠. 앞으로 또 뵐 일이 있을 거예요.
+act2.katya17.6,그게 다예요. 그럼 갈게요.
+act2.katya17.p1,왜 나한테 그걸 알려 주는 거야?
+act2.katya20.1,"안녕하세요, 카탸예요. 저 기억하세요?"
+act2.katya20.10,"사장님, 혹시 그 화물 얘기가 들리나 귀 좀 기울여 주세요."
+act2.katya20.2,우리 쪽 고급 화물이 통째로 사라졌어요.
+act2.katya20.3,원래 W와 거래하기로 한 물건인데 갑자기 이런 일이 터졌어요.
+act2.katya20.4,"우린 벌써 창고를 봉쇄한 자가 누군지, 화물은 어디로 갔는지 백방으로 알아보고 있어요."
+act2.katya20.5,혹시 아시는 게 있으면 알려 주시겠어요? 정말 큰 도움이 될 거예요.
+act2.katya20.6,"아직 자세히는 말씀드릴 수 없지만, 이 정거장에서 만든 물건은 아니에요."
+act2.katya20.7,우리 정보원 말로는 곧 체포 작전이 있을 거래요. 표적은 이름난 농장주예요.
+act2.katya20.8,체포되기 전에 그분을 안전한 곳으로 빼내려고 했는데요.
+act2.katya20.9,"젠장, 그 화물만 사라지지 않았어도……"
+act2.katya20.p1,무슨 물건인데?
+act2.katya23.1,"안녕하세요, 사장님. 요즘 장사는 어때요?"
+act2.katya23.10,"아, ‘우리’한테 필요하다는 얘기예요."
+act2.katya23.2,하루 종일 부하들한테 이 일 저 일 시켰더니 배고파 죽겠어요. 뭐 맛있는 거 없어요?
+act2.katya23.3,온 김에 얘기 하나 해 드릴게요. 어디 가서 저한테 들었다고는 하지 마세요.
+act2.katya23.4,해군에 레이스라는 늙은 여우가 하나 있어요. 그 사람은 꼭 조심하세요.
+act2.katya23.5,요즘 해군이 군비를 늘리고 있잖아요. 다른 구역에선 그자와 손잡은 가게 주인이 꽤 많다더군요.
+act2.katya23.6,몇 년 전에도 보통 능구렁이가 아니었어요.
+act2.katya23.7,지금은 더 교활해졌을지도 몰라요.
+act2.katya23.8,사장님은 그자와 너무 가까이 지내지 않으셨으면 해요.
+act2.katya23.9,저한텐 아직 사장님이 대 주시는 보급품이 필요하거든요.
+act2.seraphina1.given_notify,세라피나가 ‘사무라이’ 페로몬 향수 {0}병을 가게 창고로 보냈습니다. 5일 안에 모두 판매하세요.
+act3.arthur35.1,"사장, 요즘 장사는 어때?"
+act3.arthur35.10,"그 창고가 엄청 크다는 건 알았는데, 설마 그 정도일 줄이야."
+act3.arthur35.11,"휴, 당분간은 얌전히 지내야지. 정직 처분을 받았거든."
+act3.arthur35.12,"젠장, 2년 전에 그 빌어먹을 구역장 자리만 꿰찼어도…"
+act3.arthur35.13,누가 감히 날 그렇게 두들겨팼겠어!
+act3.arthur35.14,지금은 경찰 윗선이 해군하고 손잡고 란체 가문을 압박하고 있어.
+act3.arthur35.15,며칠만 있으면 우리 장비를 되찾을지도 몰라. 복직하면 또 술 사러 올게!
+act3.arthur35.2,내가 술이랑 담배 안 사 주니까 요즘 재고만 쌓이는 거 아냐?
+act3.arthur35.3,"말도 마. 봐, 왼팔까지 부러졌어."
+act3.arthur35.4,저 앞 골목 어귀에서 그 빌어먹을 해군 놈들한테 몽둥이로 한 방 맞고 뻗었어.
+act3.arthur35.5,겨우 눈을 떴더니 머리고 얼굴이고 마구 얻어맞고 또 정신을 잃었지.
+act3.arthur35.6,날 풀어 주고 일대일로 붙었으면 그 개자식들 중 누가 내 상대나 됐겠어?
+act3.arthur35.7,그래도 하나는 알아냈어. 지금 그 창고를 맡고 있는 건 해군이 아니야.
+act3.arthur35.8,아마 란체 가문일 거야.
+act3.arthur35.9,"놈들 얘길 들었는데, 그 빌어먹을 해군 장비도 그 창고에 있대."
+act3.arthur35.p1,괜찮은 거야?
+act3.arthur35.p2,그래도 살아 돌아와서 다행이야.
+act3.arthur38.1,"사장, 이건 뜻밖인데."
+act3.arthur38.10,나 이제 구역장이야. 상층 구역 제1구역을 맡았다고.
+act3.arthur38.11,"사장은 잘 모를 텐데, 교전 구역에선 우리 애들이 매일 열 명 넘게 죽어 나가."
+act3.arthur38.12,내 동기들은 다들 구역장이 됐거나 전장에서 죽었어.
+act3.arthur38.13,아직 시신은 못 봤어. 어디선가 참호라도 파고 있겠지?
+act3.arthur38.14,그 녀석이 돌아오면 경찰 윗선까지 갈 것도 없어. 신디케이트랑 밴더린 가문이 죽이려고 들 테니까.
+act3.arthur38.15,"며칠간은 몸조심해. 정보가 하나 들어왔는데, 혁명군이 병력을 모아 크게 한판 벌일 모양이야."
+act3.arthur38.16,"지난번 탈옥 사건, 신문에서 봤지?"
+act3.arthur38.17,놈들 수법이 과격하긴 해. 그래도 왜 그러는지는 충분히 이해해.
+act3.arthur38.18,어쩌면 말로 싸움을 끝낼 방법이 있을지도 몰라.
+act3.arthur38.2,이렇게 금방 또 보네.
+act3.arthur38.3,잘 봐. 나 오늘 뭐 달라진 거 없어?
+act3.arthur38.4,"이 고릴라 암, 멋지지? 신디케이트에선 없어서 못 파는 물건이야."
+act3.arthur38.5,그래도 원래 내 팔이 좀 그립긴 해.
+act3.arthur38.6,"젠장, 며칠 전에 경찰 윗선이랑 해군이 압박한 게 제대로 먹혔어."
+act3.arthur38.7,란체 가문도 보호를 받으려니 결국 꼬리를 내렸지.
+act3.arthur38.8,"땡, 땡, 땡! 이 제복을 보고도 모르겠어?"
+act3.arthur38.9,드디어 그놈의 승진을 했다고!
+act3.arthur38.p1,제법 근사한데?
+act3.arthur38.p2,그럼 복직도 한 거야?
+act3.arthur38.p3,덱스는 어떻게 됐어?
+act3.bruce38.1,"안녕하세요, 사장님. 요즘 장사는 어때요?"
+act3.bruce38.2,란체 가문의 지하 경매장에는 가 보셨어요?
+act3.bruce38.3,제 물건은 찾으셨어요?
+act3.bruce38.4,"파란색 ID 카드인데, 아주 귀한 거예요. 딱 보면 예사 카드가 아니라는 걸 아실 거예요."
+act3.bruce38.5,조만간 밤에 비공개 입찰장에 한번 들러 보세요. 제 대신 그 카드를 사다 주시면 다른 물건으로 꼭 보답할게요.
+act3.bruce38.6,"아, 몇십 년 전만 해도 백만 크레딧쯤은 저한테 용돈이었는데 말이에요."
+act3.bruce38.7,"그럼 또 봐요, 사장님."
+act3.bruce38.notify,앞으로 다섯 번의 밤 중 한 번은 란체 비공개 입찰장에 브루스가 찾는 파란색 통행 카드가 나옵니다.
+act3.bruce38.p1,아직이요. 다른 단서는 없나요?
+act3.katya35.1,안녕하세요. 오늘 날씨 좋네요.
+act3.katya35.2,의료품 좀 사러 왔어요. 지금은 약이 제일 부족하거든요.
+act3.katya35.3,오늘 밤에 큰 작전이 하나 있어요.
+act3.katya35.4,상층 구역 교도소를 칠 거예요.
+act3.katya35.5,파스텔 사가 자기들 사업에 걸림돌이 되던 사람을 상대로 소송을 걸어 이겼거든요.
+act3.katya35.6,우리한테 아주 중요한 사람이에요. 정거장 전체를 뒤흔들 수도 있는 사람이죠.
+act3.katya35.7,오늘 밤 우리가 나서지 않으면 그 사람은 평생 감옥에서 못 나올지도 몰라요.
+act3.katya35.8,지난번에 세라믹 방탄판을 구한 것도 오늘 밤 작전 때문이었어요.
+act3.katya35.9,오랜만에 해군 제식 소총을 든 병사들을 상대해야겠네요.
+act3.katya35.bought.1,아무튼 지난번에 도와주셔서 고마워요.
+act3.katya35.bought.2,제가 무사히 돌아오면 요즘 상층 구역에서 잘 나간다는 고급 술로 같이 한잔해요.
+act3.katya35.bought.3,내일 신문 꼭 챙겨 보세요.
+act3.katya35.bought.4,그럼 가 볼게요.
+act3.kevin39.1,얼마 전에 누가 내 전속 무기상을 죽였어.
+act3.kevin39.2,여긴 다른 데선 못 구하는 물건도 판다던데.
+act3.kevin39.3,혹시 화력 센 무기가 있으면……
+act3.kevin39.4,원래 값에 200% 더 얹어 주지.
+act3.kevin39.markup,고화력 무기 할증
+act3.mira36.fail.1,사장님.
+act3.mira36.fail.10,"그때 제가…… (훌쩍) 저, 이만 갈게요?"
+act3.mira36.fail.11,안녕히 계세요.
+act3.mira36.fail.2,신문 보셨어요?
+act3.mira36.fail.3,카탸 언니가……
+act3.mira36.fail.4,맨 앞에서 걷고 있었어요.
+act3.mira36.fail.5,라플뢰르 아저씨가 저더러 오지 말라고 해서 몰래 뒤따라갔거든요.
+act3.mira36.fail.6,언니가 총에 맞는 걸 제 눈으로 봤어요.
+act3.mira36.fail.7,다들 제일 좋은 방탄복을 입었는데도 그 방탄판이 없으니까……
+act3.mira36.fail.8,총알을 한 발도 못 막았어요.
+act3.mira36.fail.9,전…… 언니를 거기서 데리고 나오지 못했어요.
+act3.mira36.fail.p1,……
+act3.mira36.fail.p2,잘 가.
+act3.mira36.ok.1,사장님! 신문 보셨어요?
+act3.mira36.ok.10,라플뢰르 아저씨가 주셨어요.
+act3.mira36.ok.2,거기 적힌 거 다 진짜예요!
+act3.mira36.ok.3,카탸 언니가 저더러 다녀오랬어요.
+act3.mira36.ok.4,근데 언니가 팔에 총을 한 발 맞았거든요.
+act3.mira36.ok.5,그래서 같이 못 왔어요.
+act3.mira36.ok.6,다들 그 방탄판이 정말 대단하대요.
+act3.mira36.ok.7,총알이 방탄판에 맞으니까 ‘팅’ 소리가 나면서 그대로 튕겨 나갔대요.
+act3.mira36.ok.8,"사장님, 저 여기서 먹을 거 좀 사고 싶어요."
+act3.mira36.ok.9,저 돈 있어요.
+act3.mira36.ok.bought,"사장님, 저도 이제 돌아갈게요. 안녕히 계세요!"
+act3.name.arthur_chief,아서 구역장
+act3.name.kevin,케빈
+act3.name.ray,레이
+act3.news36.fail.body,"""어젯밤 혁명군 무장 대원들이 상층 구역 교도소를 습격했으나, 외곽을 경비하던 해군이 이들을 전원 사살했다.""\n""사망자는 모두 7명으로, 수배 중이던 여성 도주범 1명이 포함됐다.""\n""교도소 측은 탈옥자가 없으며 수감자 전원이 무사하다고 밝혔다.""\n""공화국은 교도소 방어에 나선 교도관들의 공로를 치하했다."""
+act3.news36.notify,카운터에 오늘 자 《상층 구역 일보》 한 부가 놓여 있다
+act3.news36.ok.body,"""어젯밤 자정 무렵 복면을 쓴 무장 괴한들이 상층 구역 교도소를 습격해 교도관 다수가 숨지거나 다쳤다.""\n""교도소 측은 수감자 1명이 실종됐다고 밝혔다.""\n""공화국 해군이 조사에 착수했으며 교도소장은 직무 정지 처분을 받았다.""\n""교도소 외곽을 경비하던 해군 부대도 큰 인명 피해를 입었다. 생존자들은 습격자들의 방탄복이 워낙 견고해 총알이 뚫고 들어가지 못했다고 전했다."""
+act3.news36.title,《상층 구역 일보》
+act3.oscar37.1,"어이, 어이, 친구!"
+act3.oscar37.10,형들은 나보다 한참 위니까 아마 진작부터 가문 사업에 관여했을 거야.
+act3.oscar37.11,그래도 할아버지는 날 제일 좋아하셔.
+act3.oscar37.12,말도 내가 제일 잘 듣잖아!
+act3.oscar37.13,"하하, 얼마 전에 할아버지가 나한테 이런 얘길 해 주셨어."
+act3.oscar37.14,요즘 시중에 해군·군 합동 통행증이 한 장 나돈대.
+act3.oscar37.15,정거장 통행증은 보통 한 장에 한 명만 통과할 수 있잖아.
+act3.oscar37.16,근데 그 통행증 한 장이면 누구든 데리고 다닐 수 있대. 여기뿐 아니라 다른 정거장 어디로든 말이야.
+act3.oscar37.17,해군이든 경찰이든 아무도 널 못 막는 거지.
+act3.oscar37.18,"뭐, 제독쯤 되면 막을 수 있으려나?"
+act3.oscar37.19,"하긴, 내가 뭘 알겠어? 할아버지들끼리 맺은 인연인데."
+act3.oscar37.2,이젠 예전 같지 않지?
+act3.oscar37.20,내가 그 통행증만 손에 넣는다면…
+act3.oscar37.21,"친구, 무슨 말인지 알지?"
+act3.oscar37.22,"친구, 이 도련님이 그 자리에 앉는 날엔…"
+act3.oscar37.23,"하하, 그 통행증 어디 안 보이나 잘 좀 살펴봐 줘. 난 볼일이 있어서 이만 갈게!"
+act3.oscar37.3,"친구, 주위를 좀 둘러봐."
+act3.oscar37.4,요즘은 길만 걸어도 바람이 등 뒤에서 날 밀어 주는 기분이야.
+act3.oscar37.5,"친구, 그 빚 말이야. 집안에선 한 푼도 안 보태 줬어. 내 생각엔 그게 일종의…"
+act3.oscar37.6,시험이었던 거지.
+act3.oscar37.7,너한테 할 말이 있어서 왔어.
+act3.oscar37.8,"이번에 우리 가문 후계자를 뽑는데, 나도 나설 거야."
+act3.oscar37.9,내 위로 형이 몇 명 있어. 친형도 있고 사촌 형도 있지.
+act3.oscar37.p1,(가게 밖에 검은 옷을 입은 사내 몇 명이 흩어져 서 있다. 오스카의 경호원들인 듯하다.)
+act3.oscar37.p2,막내 손자라서?
+act3.ray37.1,크흠. 이 일과 관계없는 분들은 당장 자리를 비워 주세요.
+act3.ray37.10,차용증에 ‘오랜 친구’라고 적혀 있어요.
+act3.ray37.11,암시장 사설 탐정 말로는 오스카가 ‘오랜 친구!’ 하고 외치는 건 사장님 가게에 물건 사러 올 때뿐이래요.
+act3.ray37.12,저도 사장님을 곤란하게 하고 싶진 않아요.
+act3.ray37.13,오늘 안에 빚을 갚아 주시면 란체 가문에서 다시는 사장님을 귀찮게 하지 않을 거예요.
+act3.ray37.14,칼 맞을 놈은 밴더린 가문의 그 들개 새끼잖아요. 굳이 사장님이 대신 맞을 건 없죠.
+act3.ray37.2,(주변 사람들이 황급히 자리를 피한다.)
+act3.ray37.3,"사장님, 잠깐 실례할게요."
+act3.ray37.4,물건 사러 온 건 아니에요.
+act3.ray37.5,레이예요. 란체 가문에서 빚을 받아 내는 일을 하죠.
+act3.ray37.6,오스카 밴더린 3세가 우리한테 2만 크레딧을 빚졌어요.
+act3.ray37.7,갚기로 한 날이 지난 지도 벌써 수십 일은 됐을 거예요.
+act3.ray37.8,밴더린 가문 사람들은 요즘 그자를 못 봤다더군요.
+act3.ray37.9,그런데 우리 기억으론 오스카가 사장님을 보증인으로 지목했거든요.
+act3.ray37.a1,좋아요.
+act3.ray37.a2,앞으로는 그자를 가게에 들이지 않는 게 좋겠어요.
+act3.ray37.a3,그자는 이제 도박을 안 하면 못 견디거든요.
+act3.ray37.b1,이 빌어먹을 장사치 같으니!
+act3.ray37.b2,"장담하는데, 이게 사장님 인생에서 가장 큰 실수예요!"
+act3.ray37.b3,좋을 대로 하세요. 오늘부로 란체 가문을 적으로 돌리신 거예요.
+act3.ray37.c_pay,"오스카의 빚을 대신 갚는다. (20,000 크레딧 지불)"
+act3.ray37.c_refuse,갚지 않는다.
+act3.ray37.p1,제가 언제 그 사람 빚보증을 섰는데요?
+act3.seraphina39.1,세라피나예요.
+act3.seraphina39.2,오늘은 사장님께 일을 하나 맡기러 왔어요.
+act3.seraphina39.3,이건 ‘사무라이’ 원액이에요. 내일은 물 상인에게 질 좋은 물을 좀 가져다주라고 할게요.
+act3.seraphina39.4,신디케이트의 지시예요. 몰래 보급품을 사러 오는 혁명군 쓰레기들에게 이 원액을 탄 물을 파세요.
+act3.seraphina39.5,젊은 사장님이 이런 일의 속사정까지 이해하리라고는 기대하지 않아요.
+act3.seraphina39.6,사흘 뒤에 다시 올게요. 이번 일을 잘 해내면 다른 일에도 끼워 드리죠……
+act3.seraphina39.7,사장님이라면 분명 흥미를 느낄 만한 일이에요.
+act3.water.lace_confirm,이 병에 든 물에 ‘사무라이’ 향수를 타시겠습니까?
+act3.water.laced_done,물에 ‘사무라이’ 향수를 탔습니다.
+act3.water.laced_tag,‘사무라이’ 원액이 섞임
+act3.wc.buy_prompt,물 사러 왔어요.
+act3.wc.merchant.name,상층 구역 물 상인
+act3.wc.pol.name,경찰서 물자 조달 담당자
+act3.wc.rep.name,공화국 병사
+act3.wc.rev.name,혁명군 병사
+appraiser.buy.c_consign,개인 경매장에서 위탁 판매하기 (선불 비용 없음 · {0}일)
+appraiser.buy.consign_ok,"좋아요. 이건 사장님 개인 경매장에 맡길게요. {0}일 안에 팔리면 관례대로 수수료를 떼시고, 유찰되면 돌려주세요."
+appraiser.buy.offer_auc,[{0}] 등급으로 감정해 주셨으니 감정비는 빼고 감정가의 {1}%({2} 크레딧)에 넘길게요. 아니면 사장님 개인 경매장에 맡길까요? 팔리면 수수료를 드릴게요.
+appraiser.grade.1,완벽
+appraiser.grade.2,우수
+appraiser.grade.3,양호
+auc.abort.desc,지금 개인 경매를 끝내면 대관료는 돌려받을 수 없습니다. 남은 경매품은 가게 창고로 안전하게 돌아갑니다. (경매를 끝내지 않고 잠시 자리를 비우려면 '로비로 이동'을 누르세요.)
+auc.abort.opt_leave,대관료를 포기하고 종료하기
+auc.abort.opt_stay,경매 계속하기
+auc.abort.title,경매를 일찍 끝내시겠습니까?
+auc.appraisal.unlocked,"개인 경매장이 Lv.2로 승급했습니다! 모든 감정 자격이 해금되었습니다. 고급 감정 자격증은 진열장에 놓였고, 돋보기와 감정 가이드 3종(사이버네틱 의수, 립위치, 플라즈마 카트리지)이 도착했습니다."
+auc.apr.buy.offer.1,값을 정확히 짚으셨네요. 역시 여기선 물건 보는 눈이 남다르군요.
+auc.apr.client.1.more,실제로 팔면 얼마를 받을지 알려주세요. 상속인들이 유산 분할 서류에 서명하려고 기다리고 있어서요.
+auc.apr.client.1.name,유산 청산 변호사
+auc.apr.client.1.req,오랜 의뢰인 한 분이 돌아가셨어요. 우선 저택에 남은 물건부터 감정받아야 해요.
+auc.apr.client.2.more,얼마나 나가는지 좀 봐줘요. 푼돈밖에 안 되면 그냥 버리려고요.
+auc.apr.client.2.name,상층 구역 사모님
+auc.apr.client.2.req,전남편이 짐 빼면서 금고에 물건을 몇 개 두고 갔더라고요.
+auc.apr.client.3.more,이 경매장은 물건 보는 눈이 정확하다고 들었습니다. 팔면 얼마쯤 받을 수 있을지 솔직히 말씀해 주십시오.
+auc.apr.client.3.name,개인 요트 기관장
+auc.apr.client.3.req,선주가 새 요트를 샀습니다. 예전 배의 선창을 비우다가 꽤 괜찮은 물건을 몇 점 건졌습니다.
+auc.apr.client.4.more,못해도 얼마는 받을 수 있는지 좀 알려줘. 만찬에 나가서 웃음거리가 되긴 싫거든.
+auc.apr.client.4.name,만찬 단골손님
+auc.apr.client.4.req,"어젯밤 카드판에서 빚 대신 받은 건데, 얼마나 나갈지 감이 안 오네."
+auc.apr.client.5.more,"도련님이 바가지를 쓰신 건 아닌지, 어르신께서 여기서 한번 감정을 받아 보라 하셨습니다."
+auc.apr.client.5.name,저택 집사
+auc.apr.client.5.req,도련님께서 또 돈을 펑펑 쓰셨습니다. 이런 희한한 물건을 잔뜩 사 오셨지 뭡니까.
+auc.apr.client.6.more,우선 값부터 매겨 주시죠. 가격이 괜찮으면 나중에 여기서 팔 생각입니다.
+auc.apr.client.6.name,퇴역 장교
+auc.apr.client.6.req,위쪽 동네로 이사하기 전에 창고를 비우는 중입니다. 깊숙이 넣어 둔 물건들까지 다 가져갈 순 없겠더군요.
+auc.apr.client.done,감정서는 잘 받았어요. 다음에 또 봐요.
+auc.apr.vip.collector.1,"아는 사람한테서 귀한 물건을 하나 넘겨받았는데, 제 안목만 믿자니 영 자신이 없네요."
+auc.apr.vip.collector.2,"돋보기로 꼼꼼히 좀 봐주세요. 아는 사이라고 후하게 쳐 줬는데, 그만한 값어치는 하는지 궁금하네요."
+auc.apr.vip.collector.name,상층 구역 수집가
+auc.apr.vip.done,고마워요. 감정서는 가져갈게요. 귀한 물건이 또 생기면 다시 들를게요.
+auc.apr.vip.gallery.1,여기 개인 경매장에서 이제 상급 감정도 할 수 있다고 들었어요. 감정을 부탁드리려고 괜찮은 물건을 하나 가져왔어요.
+auc.apr.vip.gallery.2,업계에서도 부르는 값이 제각각이에요. 상태를 보시고 정확한 값을 매겨 주세요.
+auc.apr.vip.gallery.name,갤러리 매입 중개인
+auc.badge.certified,직접 감정 +5%
+auc.bark.c.appraiser,"""틀림없는 진품이군. {0}c."""
+auc.bark.c.arms,"""이 정도면 제값이지. {0}c."""
+auc.bark.c.clinic,"""순도는 기준에 맞는군. {0}c."""
+auc.bark.c.helios,"""수지가 맞겠군. {0}c로 올리지."""
+auc.bark.c.noble,"""이 정도는 불러야 격에 맞지. {0}c."""
+auc.bark.c.nouveau,"""그깟 푼돈! 단번에 {0}c!"""
+auc.bark.c.rebel,"""우리한테 필요한 물건이야. {0}c."""
+auc.bark.c.socialite,"""어머, 눈을 뗄 수가 없네요! {0}c!"""
+auc.bark.c.vanderlin,"""밴더린이 가져가겠습니다. {0}c."""
+auc.bark.prov.appraiser,"""제값으로 치면 이게 최고가야. {0}c!"""
+auc.bark.prov.arms,"""잡소리는 됐어. {0}c!"""
+auc.bark.prov.clinic,"""예산엔 한도가 없어. {0}c!"""
+auc.bark.prov.helios,"""골동품은 좀 비키시지. {0}c!"""
+auc.bark.prov.noble,"""체통은 지키시게. {0}c!"""
+auc.bark.prov.nouveau,"""나랑 돈으로 붙겠다고? {0}c!"""
+auc.bark.prov.rebel,"""가로챌 생각 마. {0}c!"""
+auc.bark.prov.socialite,"""오늘 밤엔 꼭 저걸 가져야겠어요. {0}c!"""
+auc.bark.prov.vanderlin,"""헬리오스가 감히 밴더린과 겨루겠다는 겁니까? {0}c!"""
+auc.codex.match_ok,세트 구성 가능!
+auc.codex.match_part,보유 {0}/{1}
+auc.live.act_call,추가 입찰 유도 (에너지 0 · 인내심 -1)
+auc.live.act_hype_cost,분위기 띄우기 ({0} · 인내심 소모 없음)
+auc.live.btn_pause,로비로 이동
+auc.live.demand_cold,한산
+auc.live.demand_hot,쟁탈전
+auc.live.demand_mild,눈치 보기
+auc.live.demand_rival, · 앙숙 동석
+auc.live.demand_warm,인기
+auc.live.guest_likes, [관심]
+auc.live.lot_meta_clean,기본 감정가: {0}c · 현장 반응: {1} (관심을 보인 큰손 {2}명{3})
+auc.loc.outing_refunded,경매를 시작하지 않고 나왔습니다. 오늘 밤 외출 횟수를 돌려받았습니다.
+auc.log.at_cap,입찰가가 이 경매품의 현재 상한에 도달했습니다. 바람잡이 입찰로도 더 올릴 수 없습니다!
+auc.log.call_ok,추가 입찰 유도: {0} 측에서 팻말을 들어 {1}c를 불렀습니다!
+auc.log.call_rival,앙숙끼리 맞붙었습니다! 발끈한 {0} 측에서 입찰가를 {1}c로 올렸습니다!
+auc.log.call_silent,추가 입찰 유도: 객석이 조용해졌습니다. 손님들이 생각한 최고가에 거의 다다른 듯합니다.
+auc.log.hype_eloquent_flat,재치 있는 입담으로 객석의 관심을 붙들었습니다 (열기 {0} · 의심 {1}까지 하락). 아직 더 높은 입찰가는 나오지 않았습니다.
+auc.log.hype_eloquent_ok,재치 있는 입담으로 경매장을 달궜습니다! 열기 {0} · 의심 {1}까지 하락. 입찰가가 {2}c까지 뛰었습니다!
+auc.log.lot_start_clean,{0}번 경매품 [{1}] 등장! 감정가 {2}c. 객석에서 입찰 팻말이 올라오기 시작합니다!
+auc.log.lot_start_tenth,"{0}번 경매품 [{1}] 등장! 감정가 {2}c, 시작가 {3}c. 객석에서 입찰 팻말이 올라오기 시작합니다!"
+auc.log.lv2_appraisal_soon,"★ 개인 경매장이 Lv.2로 승급했습니다! 내일 아침 모든 감정 품목(사이버네틱 의수, 립위치, 플라즈마 카트리지)이 해금되고 돋보기와 감정 가이드가 도착합니다. 그때부터 직접 감정해 값진 물건을 싸게 사들이거나 위탁 경매를 진행할 수 있습니다!"
+auc.lux.npc.name,모로 (명품 상인)
+auc.lux.phone.ask,모로야. 밴더린 신탁에서 명품이랑 수집품이 새로 들어왔어. 다 진품이야. 얼마나 가져다줄까?
+auc.lux.phone.bye,물건 떨어지면 언제든 전화해.
+auc.lux.phone.confirm,좋아. 내일 아침에 내가 직접 가게로 가져갈게. 하나씩 골라도 되고 전부 가져가도 돼.
+auc.lux.phone.confirm_big,좋아. 진열장에 내세울 만한 귀한 물건도 몇 점 더 챙겨 갈게. 내일 오전에 봐.
+auc.lux.phone.cool,방금 한 차례 물건이 나가서 창고를 다시 채우는 중이야. {0}일 뒤에 다시 전화해.
+auc.lux.phone.name,명품 상인 · 모로
+auc.lux.phone.opt_big,특선품 대량 주문 (정가 약 {0}c · 일괄 구매 시 정가의 {1}% · 진열장 대표 상품 포함)
+auc.lux.phone.opt_small,소량 주문 (정가 약 {0}c · 일괄 구매 시 정가의 {1}% · 낱개 구매 가능)
+auc.lux.phone.pending,네 물건은 벌써 차에 실었어. 내일 약속한 시간에 가게로 가져갈게.
+auc.lux.visit.done,"좋아, 계산 끝났어. 창고가 비면 또 전화해."
+auc.lux.visit.greet_big,주문한 특선품은 여기 다 펼쳐 놨어. 진열장에 내세울 물건도 몇 점 있어. 하나씩 골라도 돼. 전부 가져가면 정가의 {0}%에 줄게.
+auc.lux.visit.greet_small,전부 밴더린 신탁에서 확인한 진품이야. 필요한 것만 골라. 전부 가져가면 정가의 {0}%에 줄게.
+auc.set.box_contents,구성품: {0}
+auc.shop.lv2_badge,Lv.2에서 해금
+auc.shop.owned_badge,보유 중
+auc.shop.sign_lux_desc,"진열장에 놓으면 매일 45% 확률로 상층 구역 명품 상인이 찾아옵니다.
+명품 2~4점, 일괄 구매 시 10% 할인."
+auc.shop.sign_rare_desc,"진열장에 놓으면 매일 35% 확률로 희귀 수집품 상인이 찾아옵니다.
+고가 예술품·희귀품·모듈 중 1~3점, 일괄 구매 시 10% 할인."
+auc.summary.net_hero,오늘 밤 순이익 {0}c
+auc.summary.rep_pill,경매장 평판 {0} ({1}/100)
+auc.tip.certified,직접 감정한 진품 (개인 경매장 판매가 +5% · 경매품 준비대에서 진품 포장 시 벨벳 포장 상자 불필요)
+auc.tip.set_lot_contents_hdr,세트 경매품 구성 (총 {0}점):
+auc.tip.set_lot_contraband,금지품 ×{0} 포함 (포장해도 경찰 불시 점검에 적발됩니다. 가게 점검 전에 비밀 칸으로 옮기세요.)
+auc.tip.set_lot_item,  · {0} ({1}c)
+auc.tip.set_lot_item_contra,  · {0} ({1}c · 금지품)
+auc.tip.showcase_hdr,진열된 경매품 ({0}/4):
+auc.ui.btn_pick_lot,+ 가게 창고에서 빠른 진열
+auc.ui.btn_reroll_done,이번 경매 명단 재추첨 완료
+auc.ui.btn_reroll_guests,손님 명단 무료 재추첨
+auc.ui.btn_unstage,진열 해제
+auc.ui.guest_legend,허영심 = 가격 인상과 도발에 쉽게 반응함 · 감식안 = 가짜 골동품을 잘 가려냄
+auc.ui.guest_stats,허영심 {0}   감식안 {1}
+auc.ui.lanze_rep_pill,란체 가문 평판 {0}
+auc.ui.patron_ready_dyn,"Lv.{0} 특별 경매에 이름을 올릴 후원 세력 (낙찰 시 해당 세력 평판 +{1}, 해당 세력 큰손의 보유 현금 +20%):"
+auc.ui.picker_cancel,경매품 목록으로 돌아가기
+auc.ui.picker_empty,"가게 창고에 진열할 경매품이 없습니다. {0}c 이상의 가게 소유 물품, 위탁품 또는 직접 감정한 진품만 진열할 수 있습니다."
+auc.ui.picker_title,[{0}]에 진열할 경매품 선택
+aucguide.p5.body,"개인 경매장이 Lv.2에 도달한 다음 날 아침, 위원회 절차를 거치지 않고도 기본 게임의 감정 품목 3종(사이버네틱 의수 / 빈티지 립위치 / 플라즈마 카트리지)이 모두 해금됩니다. 상급 감정 자격증은 진열장에 자동으로 놓이며, 돋보기와 감정 도감 3권도 받습니다.\n\n• 돋보기 감정: 상층 구역 명문가의 상속인과 집사, 요트 기관장 등이 감정할 물건을 들고 찾아옵니다. 돋보기로 세부 특징을 살펴 도감과 대조한 뒤 감정가를 제출하면 평소처럼 감정비를 받습니다.\n• 매입 또는 위탁 판매: 감정이 정확하면 손님이 감정비를 빼고 물건을 넘기겠다고 제안할 수 있습니다. 감정 등급별 매입가는 [완벽] 감정가의 50%(제안 확률 90%), [우수] 75%(제안 확률 60%), [양호] 90%(제안 확률 25%)입니다. 매입하는 대신 [개인 경매장에서 위탁 판매하기]를 선택하면 선불 비용 없이 7일간 물건을 맡아 판매 수수료를 받을 수 있습니다.\n• 판매와 경매 출품: 매입하거나 위탁받은 감정품은 실제 가치가 반영된 정식 상품이 됩니다. 카운터에서 바로 팔거나 [직접 감정] 표시를 달아 개인 경매장에 출품하세요. 직접 감정한 물건은 경매품 준비대에서 벨벳 포장 상자 없이 진품 포장을 할 수 있고, 개인 경매장에서는 가치가 5% 더 오릅니다."
+aucguide.p5.title,5. Lv.2 해금: 개인 경매장 직접 감정과 할인 매입
+auction.badge.rare_legal,희귀 · 합법
+auction.blue_card.lot_desc,모서리가 반질반질하게 닳은 단단한 파란색 카드. 앞면에 ‘우주정거장 건립위원회’라는 문구와 일련번호 0007이 찍혀 있다.\n브루스가 오래전 란체 가문에 담보로 맡긴 소지품인 듯하다.
+auction.btn.bid_normal_delta,조금 올리기  {0}c\n<size=11><color=#fff2cc>+{1}c</color></size>
+auction.btn.bid_open_grab,시작가로 입찰하기  {0}c\n<size=11><color=#fff2cc>다른 입찰 없음 · 시작가에 낙찰</color></size>
+auction.btn.bid_strong_delta,크게 올리기  {0}c\n<size=11><color=#ffd6dc>+{1}c · 위협 발동</color></size>
+auction.btn.forfeit_rest,남은 경매품 포기
+auction.btn.pause_seat,잠시 자리 비우기
+auction.cash.k,{0}천c
+auction.cash.wan,{0}만c
+auction.confirm_leave.body,"아직 입찰이 시작되지 않은 경매품이 {0}개 남았습니다.\n지금 퇴장하면 남은 경매를 포기하게 되며, 오늘 밤에는 어떤 경매장에도 다시 입장할 수 없습니다. 이미 낙찰받은 경매품 {1}개는 가게로 배송됩니다.\n잠깐 나갔다 돌아오려면 ‘잠시 자리 비우기’를 누르세요."
+auction.confirm_leave.cancel,계속 입찰하기
+auction.confirm_leave.ok,포기하고 나가기
+auction.confirm_leave.title,남은 경매품을 포기할까요?
+auction.finish.empty_haul,오늘 밤은 빈손으로 돌아왔다. 란체 가문 금고에는 거래 기록이 남지 않았다.
+auction.finish.more_items,나머지는 상자에 담음
+auction.finish.no_delivery,이번에 낙찰받은 경매품은 없습니다. 입구나 가게로 바로 돌아갈 수 있습니다.
+auction.finish.stats_empty,오늘 밤 낙찰 0건 · 총지출 0c · 금지품 거래 증거 +0
+auction.finish.stats_rich,{0}건 낙찰 · 결제액 {1}c · 총 감정가 {2}c (차액 {3}c) · 금지품 거래 증거 +{4}
+auction.lobby.lanze_rep,란체 가문 평판 {0}
+auction.lobby.lanze_rep_disc,란체 가문 평판 {0} (입장료 -{1}%)
+auction.lot.counter,경매품 {0} / {1}
+auction.lot.cur_lead,최고 입찰가 {0}c · {1}
+auction.lot.cur_open,시작가 {0}c · 입찰 없음
+auction.lot.cur_you,최고 입찰가 {0}c · 나 (선두)
+auction.lot.delta_deal_short,시세 대비 -{0}%
+auction.lot.delta_fair_short,시세와 비슷
+auction.lot.delta_over_short,시세 대비 +{0}%
+auction.player_short,나 (선두)
+auction.req.deed_short,가게 소유권 증서 구매 후 해금 · 최소 현금 조건 없음
+auction.seat.cash_short,잔액 {0} · 낙찰 {1}건
+auction.seat.fin_cash,지출 {0} · 잔액 {1}
+auction.seat.fin_none,빈손으로 퇴장
+auction.seat.fin_won,{0}건 낙찰
+auction.seats.title_finish,오늘 밤 입찰자 최종 순위
+auction.stage.active_cnt,{0}명 입찰 중
+auction.stage.closed,경매 종료
+auction.stage.crime,금지품 거래 증거 +{0}
+auction.stage.est_short,감정가 {0}c
+auction.stage.est_total,낙찰품 총 감정가
+auction.stage.hammer,낙찰자
+auction.stage.leader,최고가 입찰자
+auction.stage.no_crime,금지품 거래 증거 없음
+auction.stage.open_floor,입찰 대기
+auction.stage.rivals,경쟁자 약 {0}명
+auction.stage.sold,낙찰 완료
+auction.stage.stamp_sold,판매 완료 · {0}c
+auction.stage.stamp_win,낙찰 성공 · {0}c
+auction.stage.won_cnt,{0}건 낙찰
+auction.ui.crest,란체 가문 금고 · 지하 경매
+faction_lanze_name,란체 가문
+item_ul_blue_card_desc,성명: 브루스 B. 란체\n소속: 건립위원회 · 구조팀\n출입 권한: 1등급 (정거장 전역 출입 가능)\n일련번호: 0007\n유효 기간: 영구
+item_ul_blue_card_flavor,모서리가 반질반질하게 닳은 단단한 파란색 카드.\n앞면에는 ‘우주정거장 건립위원회’라고 찍혀 있다.
+item_ul_blue_card_name,건립위원회 1등급 출입 카드 (파란색)
+item_ul_cat_ambergris_desc,"상층 구역에서도 좀처럼 구할 수 없는 최고급 보향 촉매.\n조향대 4번 칸에 넣으면 향수가 ‘★ 컬렉터 에디션’으로 승급합니다(감정가 ×1.50, 순도 +6%, 분사 +3회). 병입 시 전설 특성 1개가 발현됩니다."
+item_ul_cat_ambergris_flavor,은빛과 금빛이 감도는 향료 덩어리. 밀랍처럼 매끈하고 온기가 돈다. 밴더린 가문의 살롱에서는 그램 단위로 값을 매긴다.
+item_ul_cat_ambergris_name,심우주 용연향
+item_ul_cat_crimson_resin_desc,"거래가 금지된 희귀 촉매. 금지 작물을 수확할 때 얻을 수 있으며, 크리스틴도 한정 수량으로 판매합니다.\n조향대 4번 칸에 넣으면 ‘★ 컬렉터 금지 향수’를 조향할 수 있습니다(감정가 ×1.58, 순도 +12%, 분사 +2회). 암시장 특성 ‘벨벳의 황홀경’이 발현될 확률이 높습니다."
+item_ul_cat_crimson_resin_flavor,유전자 변이를 일으킨 용혈수에서 배어 나온 검붉은 수지. 쇠 냄새처럼 비릿하면서도 달콤한 향이 뜨겁게 번진다. 암시장 구매자들이 앞다퉈 찾는다.
+item_ul_cat_crimson_resin_name,진홍 용혈 수지
+item_ul_cat_cryo_dew_desc,"배양기에서 변이가 일어나면 얻을 수 있는 희귀 촉매. 아델도 한정 수량으로 판매합니다.\n조향대 4번 칸에 넣으면 향수가 ‘★ 컬렉터 에디션’으로 승급하고 순도가 크게 오릅니다(감정가 ×1.30, 순도 +16%, 분사 +1회). 병입 시 전설 특성이 발현됩니다."
+item_ul_cat_cryo_dew_flavor,궤도 응축탑에서 모은 영하의 초고순도 이슬 결정. 가장 쉽게 휘발되는 톱 노트의 향기 분자까지 붙잡아 둔다.
+item_ul_cat_cryo_dew_name,오로라 얼음이슬
+item_ul_cat_golden_stamen_desc,"배양기에서 작물을 수확할 때 드물게 변이가 일어나면 함께 얻는 희귀 촉매.\n조향대 4번 칸에 넣으면 향수가 ‘★ 컬렉터 에디션’으로 승급합니다(감정가 ×1.35, 순도 +10%). 병입 시 전설 특성 1개가 발현됩니다."
+item_ul_cat_golden_stamen_flavor,일정한 온도에서 재배등을 쬐고 자란 금실 같은 변이 꽃술. 좀처럼 보기 어렵다. 살짝만 기울여도 고운 꽃가루와 함께 따스한 향기가 피어오른다.
+item_ul_cat_golden_stamen_name,황금빛 변이 꽃술
+item_ul_cat_meteor_musk_desc,"조향사 2등급부터 아델이 한정 판매하는 희귀 촉매. 비공개 입찰 답례품으로도 받을 수 있습니다.\n조향대 4번 칸에 넣으면 아무리 상극인 향조도 어우러지고 향수가 ‘★ 컬렉터 에디션’으로 승급합니다(감정가 ×1.40, 순도 +8%, 분사 +2회, 완벽한 조화 확정)."
+item_ul_cat_meteor_musk_flavor,외곽 운철 광맥에서 맺힌 서늘한 사향 결정. 심우주의 먼지를 머금은 듯 금속성 잔향이 감돈다. 서로 겉도는 향조도 이 결정을 넣으면 자연스레 어우러진다.
+item_ul_cat_meteor_musk_name,운철 얼음사향 결정
+item_ul_cat_phantom_salt_desc,"거래가 금지된 희귀 촉매. 금지 작물을 수확할 때 얻을 수 있으며, 크리스틴도 한정 수량으로 판매합니다.\n조향대 4번 칸에 넣으면 금지 향수 중 감정가가 가장 높은 ‘★ 컬렉터 금지 향수’를 조향할 수 있습니다(감정가 ×1.70, 순도 +8%, 분사 +2회, 완벽한 조화 확정)."
+item_ul_cat_phantom_salt_flavor,금지된 드림 더스트 결정과 심우주의 소금물을 함께 재증류해 얻은 연보랏빛 결정. 실낱같은 향기 한 줄기도 눈앞에 어른거리는 신기루로 바꾼다.
+item_ul_cat_phantom_salt_name,신기루 신경 향염
+item_ul_cat_royal_wax_desc,"배양기에서 고등급 작물을 수확할 때 얻을 수 있는 희귀 촉매. 조향사 2등급부터는 아델도 한정 수량으로 판매합니다.\n조향대 4번 칸에 넣으면 향수가 잔향이 특히 오래가는 ‘★ 컬렉터 에디션’으로 승급합니다(감정가 ×1.38, 순도 +6%, 분사 +5회). ‘긴 여운’ 계열 특성이 발현될 확률이 높습니다."
+item_ul_cat_royal_wax_flavor,밴더린 저택에서 백 년 동안 간직해 온 여왕벌 밀랍. 벌집의 방을 봉하던 이 밀랍을 살짝만 발라도 밤새 방 안 가득 향기가 감돈다.
+item_ul_cat_royal_wax_name,밴더린 여왕벌 밀랍
+item_ul_cat_solar_saffron_desc,"배양기에서 고등급 작물을 수확할 때 얻을 수 있는 희귀 촉매. 조향사 2등급부터는 아델도 한정 수량으로 판매합니다.\n조향대 4번 칸에 넣으면 향수가 ‘★ 컬렉터 에디션’으로 승급합니다(감정가 ×1.42, 순도 +8%, 분사 +2회). 평판을 높이는 ‘사교계의 징표’ 계열 특성이 발현될 확률이 높습니다."
+item_ul_cat_solar_saffron_flavor,헬리오스의 인공 코로나 조명으로 성장을 재촉한 사프란 암술머리. 타오르는 듯한 금빛과 따스하고 알싸한 향기로 상층 구역 만찬에서 가장 사랑받는 향료다.
+item_ul_cat_solar_saffron_name,헬리오스 코로나 사프란
+item_ul_cat_starlight_oud_desc,"수지가 결정처럼 굳은 희귀 촉매. 3등급 작물을 수확할 때 얻을 수 있으며, 아델도 한정 수량으로 판매합니다.\n조향대 4번 칸에 넣으면 향수가 ‘★ 컬렉터 에디션’으로 승급합니다(감정가 ×1.45, 순도 +12%, 완벽한 조화 확정). 병입 시 전설 특성이 발현됩니다."
+item_ul_cat_starlight_oud_flavor,오래된 침향나무의 심재에서 눈물방울처럼 굳은 보랏빛 금빛 수지. 아무리 복잡한 향조에 섞어도 향의 중심을 잡아 준다.
+item_ul_cat_starlight_oud_name,별빛 침향 수지
+item_ul_cat_void_nectar_desc,"거래가 금지된 희귀 촉매.\n조향대 4번 칸에 넣으면 ‘★ 컬렉터 금지 향수’를 조향할 수 있습니다(감정가 ×1.65, 순도 +10%, 완벽한 조화 확정). 암시장 수익을 높이는 특성이나 고등급 전설 특성이 발현될 확률이 높습니다."
+item_ul_cat_void_nectar_flavor,진홍빛 형광을 띠는 끈끈한 꽃꿀. 향기를 한 번만 들이마셔도 심장이 걷잡을 수 없이 뛴다.
+item_ul_cat_void_nectar_name,금단의 난초 꿀
+item_ul_essence_cabinet_desc,"향조별 에센스, 눈금 실린더, 빈 향수병, 희귀 촉매 전용 6×4 항온 보관장. 조향사만 사용할 수 있습니다.\n조향대에서 ‘자동 병합’을 누르면 여러 병에 남은 같은 향조의 에센스를 향 성분 손실 없이 합칩니다."
+item_ul_essence_cabinet_flavor,"흑호두나무로 짜고 황동 걸쇠를 단 냉장 보관장. 문을 열면 차가운 빛깔부터 따뜻한 빛깔까지, 향마다 제자리가 있는 유리 칸들이 줄지어 있다."
+item_ul_essence_cabinet_name,에센스 냉장 보관장
+item_ul_sign_luxury_desc,"진열장에 놓으면 매일 45% 확률로 상층 구역 명품 판매자가 합법 명품 2~4개를 들고 찾아옵니다.\n낱개로 살 수 있으며, 전부 사면 10% 할인됩니다."
+item_ul_sign_luxury_flavor,은은한 샴페인 금빛을 내는 다이아몬드 모양 네온사인. 쇼윈도에 걸어 두면 좋은 물건은 값을 후하게 쳐준다고 온 거리에 알리는 셈이다.
+item_ul_sign_luxury_name,명품 매입 네온사인
+item_ul_sign_rare_desc,"진열장에 놓으면 매일 35% 확률로 희귀 수집품 판매자가 찾아옵니다.\n가져오는 물건은 고가 예술품, 희귀 향수, 성능 모듈 중 총 1~3개입니다.\n낱개로 살 수 있으며, 전부 사면 10% 할인됩니다."
+item_ul_sign_rare_flavor,차가운 푸른빛을 내는 네 갈래 별 모양 네온사인. 이 불빛을 보면 상층 구역 수집가들이 고이 간직하던 보물까지 꺼내 들고 찾아온다.
+item_ul_sign_rare_name,희귀 수집품 매입 네온사인
+lanze.broker.bye,좋아요. 다음 주 이 시간에 봬요.
+lanze.broker.c_consign,위탁하기: {0} (감정가 {1}c)
+lanze.broker.c_done,오늘은 이게 다예요. 다음 주에 봐요.
+lanze.broker.c_next_page,다음 물품 보기 ({0}/{1})
+lanze.broker.c_none,지금은 경매에 맡길 만한 고가품이 없네요. 다음 주에 봐요.
+lanze.broker.c_refresh,가게 재고 새로고침
+lanze.broker.greet.1,이번 주에도 물건 받으러 왔어요. 란체 가문 경매에 내놓을 물건 있나요?
+lanze.broker.greet.2,오늘 밤 란체 가문에서 경매를 열어요. 가게에 아껴 두신 귀한 물건이 있으면 제가 가져다드릴까요?
+lanze.broker.intro.1,"사장님, 전 란체 가문 지하 경매장에서 나왔어요. 가게를 돌면서 위탁품을 받는 일을 해요."
+lanze.broker.intro.2,"값나가는 물건이나 직접 조향한 향수, 가게 손님들에겐 너무 비싼 희귀품이 있으면 제게 맡기세요. 매주 들러서 경매에 부쳐 드릴게요."
+lanze.broker.intro.3,낙찰되면 수수료 10%를 뗀 나머지를 다음 주에 현금으로 가져다드려요. 유찰되면 물건은 그대로 돌려드리고 수수료도 한 푼 안 받아요.
+lanze.broker.menu,"감정가 {0}c 이상인 단품을 위탁할 수 있습니다 (수수료 {1}%, 주당 최대 {2}개)."
+lanze.broker.menu_full,이번 주에 받을 수 있는 위탁품 {0}개를 다 받았어요. 다음 주에 정산하러 오면 그때 더 맡겨 주세요.
+lanze.broker.menu_open,"이번 주 남은 위탁 자리: {0}/{1}칸 (개당 감정가 {2}c 이상, 낙찰 시 수수료 {3}%, 유찰 시 물품 그대로 반환):"
+lanze.broker.name,란체 가문 위탁 중개인
+lanze.broker.return_delivered,란체 가문 경매장에서 유찰된 위탁품이 창고로 돌아왔습니다: {0}
+lanze.broker.settle_empty,지난주에 맡기신 건 모두 정산했어요.
+lanze.broker.settle_sold,지난주에 낙찰된 건 이거예요: {0}. 수수료를 빼면 모두 {1}c예요. 세어 보세요.
+lanze.broker.settle_unsold,지난주에 유찰된 물건은 그대로 창고에 넣어 뒀어요: {0}.
+lanze.broker.settle_unsold_full,유찰된 물건을 가져왔는데 창고가 꽉 찼네요. 자리를 비워 두시면 내일 아침에 다시 가져다드릴게요: {0}.
+lanze.broker.sold_part,{0} (실수령액 {1}c)
+lanze.broker.take_failed,이건 지금 받을 수 없어요. 다른 걸로 골라 주세요.
+lanze.broker.taken,란체 가문 경매 목록에 올렸어요: {0} (감정가 {1}c). 다음 주에 낙찰 대금을 가져다드릴게요. 안 팔리면 물건을 그대로 돌려드리고요.
+mach_curation_batch_limit,진품 포장은 한 번에 최대 {0}개까지 가능합니다.
+mach_curation_btn_run,경매품 준비하기 (10P)
+mach_curation_done_white_batch,경매품 준비대에서 물품 {0}개를 한꺼번에 진품 포장했습니다!
+mach_curation_log_forge_saved,경매품 준비대에서 가짜 골동품 제작을 마쳤습니다: [{0}] (허점 {1} · 위조 키트 미소모)
+mach_curation_ready_white_batch,준비 완료: 클릭하면 {0}개를 한꺼번에 진품 포장합니다 (벨벳 포장 상자 {1}개 · 10P)
+mach_curation_ready_white_certified,준비 완료: 클릭하면 직접 감정한 물품을 진품 포장합니다 (상자 불필요 · 10P)
+mach_log_terr_mutation,배양기에서 희귀 변이가 일어났습니다! 추가로 수확한 희귀 촉매: {0}!
+mach_scent_mode_quick_rectify,고속 정제·탈수({0}P · 순도 +18%)
+mach_scent_mode_rectify,정제·탈수(+{0}P · 순도 +18%)
+mach_scent_status_rectify, · 정제·탈수(+{0}P)
+navy.cmd.call_dead,연락 채널 두절: 카탸가 탈옥 작전에서 전사해 지하 보급선이 완전히 끊겼습니다.
+navy.cmd.title_orders_only,해군 조달 단말기
+navy.ledger.desc,레이스의 주간 조달 요청에 쓰이는 증표입니다. 클릭하면 현재 요청의 납품 조건과 마감일을 확인할 수 있습니다.
+navy.ledger.flavor,공화국 해군 군수관의 개인 인장이 찍힌 종이 명세서. 레이스의 주간 조달 요청을 확인할 수 있다. 카이의 네트워크에서 외주 원정 허가증 구매 시 할인: 5
+navy.ledger.issued,가게에 레이스 조달 명세서가 도착했습니다. 명세서를 클릭해 현재 조달 요청을 확인하세요.
+navy.ledger.name,레이스 조달 명세서
+navy.ledger.pending,가게의 보관 공간이 가득 차 레이스 조달 명세서를 둘 수 없습니다. 공간을 비워 두면 내일 아침에 자동으로 지급됩니다.
+navy.rebel.dead_notify,이 주파수에서는 아무 응답도 없다. 카탸는 이미 죽었다.
+navy.reyes.act2_order_issued,레이스가 군수품 조달 요청서를 남겼습니다: {0} (7일 뒤 방문 수거)
+navy.term.diag_tip_orders_only,단말기를 클릭하면 레이스의 주간 조달 요청과 납품 현황을 확인할 수 있습니다. 납품할 때는 카운터 위의 물품부터 수거합니다. 남겨 둘 물품은 핀으로 고정하세요. 무장 원정을 보내려면 카이의 네트워크에서 ‘외주 원정 허가증’을 구매하세요.
+navy.terminal.issued,가게에 해군 조달 단말기가 도착했습니다. 단말기를 클릭해 레이스의 조달 요청을 확인하세요.
+navy.terminal.pending,가게의 보관 공간이 가득 차 해군 조달 단말기를 둘 수 없습니다. 공간을 비워 두면 내일 아침에 자동으로 지급됩니다.
+opt_eye_care,눈 보호 모드
+opt_eye_care_tip,상층 가게 인테리어와 UI에 기본 게임과 비슷한 부드러운 회색 필터를 적용해 강렬한 청록빛과 네온 조명의 눈부심을 줄입니다. 물품과 인물 일러스트의 색상은 그대로입니다. 언제든 켜거나 끌 수 있으며 변경 사항은 즉시 적용됩니다.
+opt_instant_loot_reveal,상자 개봉·시신 수색 시 물품 즉시 표시
+opt_instant_loot_reveal_tip,봉인된 상자를 열거나 전장의 시신을 수색할 때 물품마다 나오는 회전 애니메이션을 건너뛰고 기본 게임처럼 모든 물품을 즉시 표시합니다. 기본값은 꺼짐입니다.
+perfume.affix.gilded_essence.desc,향수 기본 감정가가 영구적으로 30% 오릅니다. 수집가들 사이에서는 금이나 다름없습니다.
+perfume.affix.gilded_essence.name,황금 에센스
+perfume.affix.line,✦ 전설 특성 [{0}]: {1}
+perfume.affix.lingering_aura.desc,"한 번 뿌리면 손님을 4명 더 맞을 때까지 향이 지속되며, 하룻밤 자고 나도 향이 남습니다."
+perfume.affix.lingering_aura.name,긴 여운
+perfume.affix.salon_craze.desc,상층 구역 수집가들이 앞다퉈 찾는 향수입니다. 명사들의 비공개 입찰가가 25% 오릅니다.
+perfume.affix.salon_craze.name,살롱의 열풍
+perfume.affix.social_crest.desc,비공개 입찰에서 낙찰되면 브랜드 명성과 상층 구역 평판을 각각 3씩 추가로 얻습니다.
+perfume.affix.social_crest.name,사교계의 징표
+perfume.affix.velvet_trance.desc,암시장 구매자들이 앞다퉈 값을 부릅니다. 이들의 비공개 입찰에서는 대금을 20% 더 받습니다.
+perfume.affix.velvet_trance.name,벨벳의 황홀경
+perfume.bid.bottle_row,{0} · 감정가 {1}c{2}
+perfume.bid.btn_accept,이 입찰가 수락
+perfume.bid.btn_limit,이번 주 입찰 횟수 소진
+perfume.bid.desc_a,안전한 현금 거래: 경찰 수사에 휘말릴 위험 없이 현금 {0}c와 브랜드 명성 {1}점을 즉시 받습니다.
+perfume.bid.desc_b,"명성과 실속: 현금 {0}c와 상층 구역 평판 {1}점, 브랜드 명성 {2}점을 즉시 받습니다. 답례품으로 ‘{3}’도 하나 받습니다!"
+perfume.bid.desc_c,암시장에서 한탕: 거액의 현금 {0}c를 즉시 받습니다. 대신 범죄 연루 금액으로 약 {1}만큼 기록되어 경찰의 주목을 받을 수 있습니다.
+perfume.bid.done,비공개 입찰 성사! ‘{0}’ 판매 대금으로 현금 {1}c를 받았습니다.
+perfume.bid.done_gift,비공개 입찰 성사! ‘{0}’ 판매 대금으로 현금 {1}c를 받았습니다. 희귀 답례품: {2}!
+perfume.bid.done_risk,"암시장 입찰 성사! ‘{0}’ 판매 대금으로 거액의 현금 {1}c를 받았지만, 경찰의 주목을 조금 받았습니다."
+perfume.bid.empty,매장에 명사들의 비공개 입찰에 내놓을 향수가 없습니다.\n희귀 촉매로 컬렉터 에디션을 조향하거나 엑스트레를 조향하세요. 브랜드 명성 35부터는 감정가 {0}c 이상의 미개봉 향수도 출품할 수 있습니다.
+perfume.bid.err_bottle,이 향수는 더 이상 출품할 수 없습니다. 다른 미개봉 향수를 선택하세요.
+perfume.bid.err_limit,이번 주 비공개 입찰 {0}회를 모두 사용했습니다. 다음 주 월요일부터 다시 출품할 수 있습니다.
+perfume.bid.list_desc,이번 주 남은 비공개 입찰: {0}/{1}회. 컬렉터 에디션과 엑스트레는 미개봉이면 모두 출품할 수 있습니다. 3등급부터는 감정가 500c 이상의 다른 미개봉 향수도 출품할 수 있습니다.
+perfume.bid.list_title,출품 가능한 고급 향수
+perfume.bid.offers_title,상층 구역 명사들의 비공개 입찰 (제안 3개 중 1개 선택)
+perfume.bid.opt_a,입찰 A · 귀족 수집가 (안전한 고가 현금 매입)
+perfume.bid.opt_b,입찰 B · 살롱의 명사 (현금 + 평판 + 희귀 답례품)
+perfume.bid.opt_c,입찰 C · 열성적인 암시장 구매자 (거액의 현금 · 경찰 적발 위험)
+perfume.bid.selected_info,선택한 경매품: {0} (참고 감정가 {1}c)
+perfume.bid.wait,왼쪽에서 향수 한 병을 선택하세요. 상층 구역 구매자 3명이 그 자리에서 각자 비공개로 입찰가를 제시합니다.
+perfume.cabinet.granted,"매장 창고에 ‘에센스 냉장 보관장’을 추가로 지급했습니다(에센스·눈금 실린더·희귀 촉매 전용, 6×4)."
+perfume.collector.prefix,★ 컬렉터 · {0}
+perfume.collector.tag,◆ 주입한 희귀 촉매: {0}
+perfume.rank.next_max,시그니처 향수 레시피 17종 모두 공개 · 최고 브랜드 명성 보너스 적용 중
+perfume.rank.next_t1,다음 등급(명성 15): 2등급 시그니처 향수 레시피 4종 공개 · 아델의 희귀 촉매 한정 판매 시작
+perfume.rank.next_t2,다음 등급(명성 35): 하이엔드 향수·금지 향수 레시피 5종 공개 · 하이엔드 조향기 사용 가능 · 비공개 입찰 출품 대상 확대
+perfume.rank.next_t3,다음 등급(명성 80): 마지막 전설 시그니처 향수 레시피 4종 공개 · 브랜드 Lv.3
+perfume.rank.t1,1등급 · 수습 조향사
+perfume.rank.t2,2등급 · 숙련 조향사
+perfume.rank.t3,3등급 · 하이엔드 조향사
+perfume.rank.t4,4등급 · 전설 조향사
+perfume.rank.unlock_t2,도감에 2등급 시그니처 향수 레시피 4종 공개 · 아델의 희귀 촉매 한정 판매 시작
+perfume.rank.unlock_t3,도감에 하이엔드 향수·금지 향수 레시피 5종 공개 · 브랜드 Lv.2 달성 · 하이엔드 조향기 사용 가능 · 명사들의 비공개 입찰 출품 대상 확대
+perfume.rank.unlock_t4,도감에 시그니처 향수 레시피 17종 모두 공개 · 브랜드 Lv.3 달성 · 최상위 고객층 확보 및 판매가 보너스 적용
+perfume.rank.up_notify,조향사 승급 [{0}]: {1}!
+perfume.tip.catalyst,희귀 촉매(4번 칸 재료): 완성된 향수의 감정가 ×{0} · 컬렉터 에디션으로 승급 · 전설 특성 발현
+perfume.tip.trend_match,★ 이번 주 상층 구역 인기 향조와 일치: 감정가 ×1.35
+perfume.trend.banner,이번 주 상층 구역 유행 [{0}]: 인기 향조 ‘{1}’ (일치하면 감정가 ×1.35 · 조향 시 명성 +1)
+perfume.trend.cold_minimal,첨탑의 미니멀리즘 · 서늘한 금속 향
+perfume.trend.morning_terrace,아침 이슬 맺힌 테라스 · 상쾌한 시트러스 비누 향
+perfume.trend.night_lounge,자정의 시가 라운지 · 짙은 로스팅 향과 훈연 향
+perfume.trend.notify,이번 주 상층 구역 유행 [{0}]: 인기 향조 ‘{1}’에 맞춰 조향하면 감정가 ×1.35!
+perfume.trend.old_library,명문가의 서재 · 그을린 나무와 향신료
+perfume.trend.underground_fever,암시장의 열풍 · 금단의 약품 향
+perfume.trend.vanderlin_gala,밴더린 만찬 · 우아하고 따스한 향기
+perfume.ui.bottled_collector,컬렉터 에디션 병입 완료: {0}! 전설 특성 [{1}] 발현!
+perfume.ui.btn_auto_merge,자동 병합
+perfume.ui.btn_load_recipe,조향대에 일괄 투입
+perfume.ui.cat_row,{0} · ×{1} · 순도 +{2}%{3}
+perfume.ui.cat_slot_val,{0} (감정가 ×{1} · 순도 +{2}% · 전설 특성 발현)
+perfume.ui.catalyst_empty,매장에 희귀 촉매가 없습니다.\n항온 허브 배양기에서 수확할 때 변이가 일어나면 희귀 촉매를 얻을 수 있습니다. 조향사 2등급부터는 아델과 크리스틴도 한정 수량으로 판매합니다.
+perfume.ui.catalyst_hit,★ 컬렉터 에디션 · ‘{0}’ 주입 (병입 시 전설 특성 발현)
+perfume.ui.catalyst_stock_title,보유 중인 희귀 촉매
+perfume.ui.codex_crafted_tag,도감에 기록됨
+perfume.ui.codex_missing,재료 부족(칸당 {1}ml 필요): {0}
+perfume.ui.codex_need_fame,명성 {0} 달성 시 공개
+perfume.ui.codex_revealed_tag,공개됨 · 첫 조향 시 명성 +2
+perfume.ui.merge_done,에센스 자동 병합 {0}회 완료(향조 {1}종). 향 성분 손실 없이 합쳤습니다.
+perfume.ui.merge_none,매장에 같은 향조끼리 합칠 수 있는 에센스가 없습니다. 고정한 물품과 기기 안의 물품은 병합하지 않습니다.
+perfume.ui.rank_bar,명성 {0} / {1}
+perfume.ui.rank_max,명성 {0} / 100 · 최고 등급
+perfume.ui.recipe_first_craft,시그니처 향수: {0} (첫 조향 시 명성 +2)
+perfume.ui.slot_catalyst_empty,촉매 없음 (비워 두면 일반 향수 조향)
+perfume.ui.slot_catalyst_role,희귀 촉매(4번 칸 · 선택 사항)
+perfume.ui.slot_remove,빼기
+perfume.ui.tab_bid,비공개 입찰 ({0}/{1})
+perfume.ui.trend_hit,★ 이번 주 인기 향조와 일치 · 감정가 ×1.35
+rep_perk_ULF_LANZE_COLD_desc,"란체 가문 지하 경매장 입장료가 25% 오릅니다. 단, 경매장의 전면 보복이 발동한 동안에는 기본 입장료의 150%를 냅니다.\n평판 하락 조건: 개인 경매장이 란체 가문과 결별해 독립하거나 란체 가문 지부와의 계약을 파기할 때"
+rep_perk_ULF_LANZE_COLD_flavor,"란체 가문의 문지기는 여전히 입장료를 받지만, 더는 앞줄 자리를 비워 두지 않습니다."
+rep_perk_ULF_LANZE_COLD_name,란체 가문의 냉대
+rep_perk_ULF_LANZE_PASS_desc,"란체 가문 지하 경매장 입장료가 15% 할인됩니다.\n평판 상승 조건: 지하 경매장에서 경매품을 낙찰받거나 (+2), 란체 가문 위탁 중개인을 통해 위탁품을 판매하거나 (+3), 개인 경매장이 란체 가문 지부에 소속될 때"
+rep_perk_ULF_LANZE_PASS_flavor,문지기가 얼굴을 알아보고는 입장권도 확인하지 않고 길을 터 줍니다.
+rep_perk_ULF_LANZE_PASS_name,란체 가문 단골 출입증
+rep_perk_ULF_LANZE_VIP_desc,"란체 가문 지하 경매장 입장료가 25% 할인되고, 란체 가문 위탁 중개인의 수수료가 10%에서 8%로 내려갑니다.\n평판 상승 조건: 지하 경매에 꾸준히 입찰하거나 위탁 판매가 성사되거나 란체 가문 경매장과 협력할 때"
+rep_perk_ULF_LANZE_VIP_flavor,란체 가문의 회계 담당자가 금박 명부 첫 장에 당신의 이름을 옮겨 적었습니다.
+rep_perk_ULF_LANZE_VIP_name,란체 가문 블랙골드 VIP
+sign.seller.done,거래가 시원시원해서 좋네. 다음에 좋은 물건이 생기면 또 가져올게.
+sign.seller.luxury.greet,"진열창에 명품 매입 네온사인이 있길래 오는 길에 상층 구역 정품 몇 점 챙겨 왔어. 마음에 드는 것만 골라도 되고, 전부 사도 돼."
+sign.seller.luxury.name,상층 구역 명품 판매상
+sign.seller.rare.greet,"진열창에 켜 둔 희귀품 매입 간판이 눈에 띄더라. 마침 내놓을 만한 희귀 수집품이 몇 점 있는데, 한번 볼래?"
+sign.seller.rare.name,희귀 수집품 판매상
+trait.ul_trait_auctioneer_p09.desc,경매마다 첫 [분위기 띄우기]는 에너지를 소모하지 않습니다. 경매품 태그나 참석한 손님의 취향에 맞으면 열기를 12 더 얻고 의심이 5 줄어듭니다. 의심 감소는 경매품마다 한 번만 적용됩니다.
+trait.ul_trait_auctioneer_p09.name,재치 있는 입담
+trait.ul_trait_auctioneer_p10.desc,"가짜 골동품 제작 시 기본 결함 수치가 20에서 10으로 줄어들고, 35% 확률로 위조 도구 세트를 소모하지 않습니다. 위조품이 들키지 않고 낙찰되면 경매장 평판을 1 더 얻습니다."
+trait.ul_trait_auctioneer_p10.name,골동품 위조의 달인
+trait.ul_trait_auctioneer_p12.desc,유찰된 경매품에는 감가 표시가 붙지 않아 다음 경매에 다시 내놓아도 가격이 15% 깎이지 않습니다. 유찰에 따른 평판 1 감소도 없습니다. 바람잡이 입찰 후 아무도 더 높은 값을 부르지 않으면 위약금이 8%에서 4%로 줄어듭니다.
+trait.ul_trait_auctioneer_p12.name,최저가 보장 협약
+trait.ul_trait_auctioneer_p15.desc,레벨 4가 아닌 레벨 2부터 후원 세력의 이름을 걸고 특별 경매를 열 수 있습니다. 특별 경매에서 낙찰이 성사되면 정산 시 얻는 해당 세력 평판이 3에서 4로 늘어납니다.
+trait.ul_trait_auctioneer_p15.name,후원사 명명권 조기 해금
+trait.ul_trait_auctioneer_u04.desc,경매 시작 시 모든 경매품이 무료로 밀봉 미확인 상품으로 자동 전환됩니다. 진품 포장을 마친 경매품과 세트 경매품도 포함됩니다. 낙찰가 범위가 72%부터 해당 경매의 상한까지 넓어져 가격 변동이 커집니다. 대신 현장 입찰 기술 네 가지와 외부 핫라인은 사용할 수 없습니다.
+trait.ul_trait_auctioneer_u04.name,밀봉 미확인 상품 열풍

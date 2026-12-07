@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.star.scrap.button>우주선 해체</yexiaoyang.star.scrap.button>
+  <yexiaoyang.star.scrap.confirm>‘{ship}’ 우주선을 해체하시겠습니까? 해체하면 부품이 분리되고 판매할 수 있는 우주선 폐자재를 얻습니다.</yexiaoyang.star.scrap.confirm>
+  <yexiaoyang.star.scrap.station_done>우주선을 해체했습니다. 부품과 화물, 우주선 폐자재를 우주선 화물 창고로 보냈습니다.</yexiaoyang.star.scrap.station_done>
+  <yexiaoyang.star.scrap.local_done>우주선을 해체했습니다. 승무원과 화물, 부품, 우주선 폐자재를 현지 칸으로 옮겼습니다.</yexiaoyang.star.scrap.local_done>
+  <yexiaoyang.star.scrap.blocked>우주선을 해체할 수 없습니다. 우주선이 정박 중인지, 화물칸과 부품을 분리할 수 있는지 확인하세요.</yexiaoyang.star.scrap.blocked>
+  <yexiaoyang.star.recycling.building>물품 재활용소</yexiaoyang.star.recycling.building>
+  <yexiaoyang.star.recycling.description>건설 후 물품을 재활용하면 물품 가치에 따라 재활용 포인트가 쌓입니다. {target}포인트를 모을 때마다 무작위 물품을 하나 얻습니다.</yexiaoyang.star.recycling.description>
+  <yexiaoyang.star.recycling.action>물품 재활용</yexiaoyang.star.recycling.action>
+  <yexiaoyang.star.recycling.grid>재활용 칸</yexiaoyang.star.recycling.grid>
+  <yexiaoyang.star.recycling.points>재활용 포인트 {points} / {target}</yexiaoyang.star.recycling.points>
+  <yexiaoyang.star.recycling.hint>물품을 재활용 칸으로 끌어다 놓으세요. 보상은 현지 칸에 들어갑니다.</yexiaoyang.star.recycling.hint>
+  <yexiaoyang.star.recycling.reward>재활용 보상: {item}. 현지 칸에 넣었습니다.</yexiaoyang.star.recycling.reward>
+  <yexiaoyang.star.recycling.reward_freight>재활용 보상: {item}. 우주선 화물 창고로 보냈습니다.</yexiaoyang.star.recycling.reward_freight>
+</LanguageData>

@@ -13,7 +13,7 @@ using UnityEngine.Events;
 
 namespace ProbablyStolenKo
 {
-    // Bound source: InteriorExpansion 1.18.1, 53d93039162e9b44f8645e21a0e64cbc7629a604f49356a6c0c85b0ebf8e3f9c.
+    // Bound source: InteriorExpansion 1.18.6, 8bfffd7af7781af2853581f76ea14295c1ee992e4447ee0868eab58e2f256f97.
     // A projected string has the ORIGINAL contents. Its reference carries an owned render recipe;
     // only TMP display sinks evaluate it. Save data, generated-name sets, client identities,
     // battle journals, notification colors and UI IDs consequently retain the original bytes.

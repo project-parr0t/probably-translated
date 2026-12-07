@@ -75,7 +75,7 @@ dsp_keen_nose_description,진행 중인 이벤트마다 거래 보너스가 2%�
 dsp_wild_ration_name,와일드의 매점
 dsp_new_world_rep_requisition_desc,애정부의 징발 담당관이 가끔 방문해 식량과 의료 물자를 매입합니다.
 dsp_theyre_millions_name,데이 아 밀리언즈
-dsp_theyre_millions_description,"오그의 수가 두 배가 되지만, 오그를 처치했을 때 얻는 보안대 평판과 크레딧 보상은 절반으로 줄어듭니다.\n오그가 등장한 다음 날부터 1주일 동안 오그 광풍 이벤트가 시작됩니다.\n2026년 11월 7일 판매량 100만 장 돌파 기념."
+dsp_theyre_millions_description,"오그의 수가 두 배가 되지만, 오그를 처치해 얻는 보안대 평판과 크레딧은 절반으로 줄어듭니다.\n오그가 등장한 다음 날부터 일주일 동안 오그 광풍 이벤트가 진행됩니다.\n2026년 11월 7일, 게임 판매량 100만 장 돌파를 기념합니다."
 dsp_distributor_description,멘토에게 훈련받던 시절부터 각 공급업체 담당자와 미리 관계를 다져 두었습니다. 공급망을 확보하면 남들보다 한발 앞서 나갈 수 있습니다.
 dsp_distributor_tag,Perks: Probably Fun
 dsp_smelting_description,고로 모듈이 장착된 허름한 용광로와 고철 6개를 가지고 시작합니다.
@@ -93,37 +93,6 @@ dsp_wall_expansion_name,벽 구멍 확장
 dsp_built_on_dump_serpico,폐기장에서 먹을 걸 잔뜩 주웠어요. 무슨 수로 내려보내셨는지는 모르겠지만요.
 dsp_foreknowledge_log,정보통: 예정된 이벤트: X
 dsp_foreknowledge_none,정보통: 현재 예정된 이벤트가 없습니다.
-dsp_wild_lover_line_news_harvest_2,하층 구역 과수원 과일이 땅에서 다 썩었어. 올해는 기대하지 마.
-dsp_wild_lover_line_news_harvest_3,블룸베리 과실주 값이 오를 거야. 마시려면 오늘내일 마셔 둬.
-dsp_wild_lover_line_news_evidence_2,보안대가 뭘 잃어버렸대. 뭔지는 안 알려 줘.
-dsp_wild_lover_line_news_med_3,진료소에서 구매량을 제한한대. 한 사람당 붕대 두 롤까지야.
-dsp_wild_lover_line_news_med_4,혈액 팩이 부족해. 줄이 거리까지 늘어섰어.
-dsp_wild_lover_line_news_meteor_2,외벽을 봉쇄할 거래. 볼일 끝내면 일찍 돌아와.
-dsp_wild_lover_line_after_freshdump_1,폐기장에 새 물량이 들어왔어. 꽤 큰 트럭 한 대 분량이야.
-dsp_wild_lover_line_after_freshdump_2,오늘 아침에 버린 거야. 아직 아무도 뒤지지 않았어.
-dsp_wild_lover_line_after_restock_2,도매상 쪽에서 팔기로 했어. 구할 수 있는 만큼 구해 둬.
-dsp_wild_lover_line_money_tight_4,무리하지 마. 그런 사람 많이 봤어. 소용없어.
-dsp_wild_lover_line_money_normal_2,겨우 먹고살 정도네. 굶지는 않겠지만 모으지도 못해.
-dsp_wild_lover_line_money_normal_3,월세 내고 나면 얼마 안 남겠네.
-dsp_wild_lover_line_svc_cartel_2,돈은 냈어. 말썽 피우지 말고 얼굴도 덜 비쳐.
-dsp_wild_lover_line_svc_crimnet_3,거기에 이름 남기지 마. 그놈들은 다 기록해 둬.
-dsp_wild_lover_line_chain_ship_5,보안대원 셋이 배에 올라탔어. 제복은 안 입었더라.
-dsp_wild_lover_line_chain_necklace_3,보안대 간부 이름이야. 무슨 뜻인지 생각해 봐.
-dsp_wild_lover_line_chain_debt_2,빚 받으러 오는 사람이 바뀌었어. 말이 안 통하는 놈이니 대들지 마.
-dsp_wild_lover_line_chain_debt_3,기한을 줬어. 월말 전까지래.
-dsp_wild_lover_line_chain_sting_1,보안대가 함정 수사를 벌이고 있어. 거기에 낚이는 바보는 되지 마.
-dsp_wild_lover_line_chain_sting_5,하루이틀 안에 잡아들일 거야. 좀 참고 물건 팔지 마.
-dsp_wild_lover_line_chain_letter_2,보낸 사람 이름은 없어. 주소도 번졌고.
-dsp_wild_lover_line_mix_broke_build_1,돈도 없는데 하필 공사까지 하네. 기가 막히게 때를 골랐어.
-dsp_wild_lover_line_mix_evidence_crim_1,증거물 보관소가 털렸는데 너는 아직도 네트워크를 구독하네. 돈 낭비야.
-dsp_wild_lover_line_daily_5,신문 봤어? 안 봤어도 돼. 별거 없어.
-dsp_wild_lover_line_daily_7,사람을 기다리고 있어. 여태 기다렸는데 안 오네.
-dsp_wild_lover_line_daily_19,이 일은 영 재미가 없어. 돈은 적고 일은 많고.
-dsp_wild_lover_opt_4,전해 줄 말이 있어
-dsp_wild_lover_reply_4_1,누가 전하래?
-dsp_wild_lover_reply_4_2,뜸 들이지 말고 말해.
-dsp_wild_lover_reply_4_3,말해 봐. 기억해 둘게.
-dsp_wild_lover_reply_6_3,심심해서라고. 알았어.
 dsp_meeting_room_description,주 인벤토리가 두 줄 줄어듭니다.
 dsp_rat_infestation_description,청소 서비스 비용이 10 크레딧 늘어납니다. 매일 주 인벤토리에 잔뜩 나타납니다... 쥐똥이요. 야간 서비스에서 쥐잡이를 고용하면 이 특성이 제거됩니다.
 dsp_godzilla_eaten,핵 폐기물 한 캔을 삼켰습니다. 오늘 밤은 유난히 기운이 넘칩니다.
@@ -193,9 +162,6 @@ dsp_ecommerce_description,"시작부터 장터 의뢰가 해금됩니다. 매일
 dsp_distributor_supplies_1,"레드 임프 양조장, 하층 구역 화학자, 상층 구역 약사, GP 광업 협동조합이 해금됩니다."
 dsp_zero_cost_description,범죄 혐의 수준이 150인 상태로 시작합니다. 처음부터 300 크레딧어치의 장물을 가지고 있습니다.
 dsp_money_laundering_description,"야간 서비스 이용료는 처음에 15크레딧이며 시간이 지날수록 오릅니다. 이용할 때마다 지불한 크레딧의 두 배만큼 와일드의 호의를 얻고, 범죄 의심도는 지불한 크레딧만큼 줄어듭니다."
-dsp_wild_lover_reply_2_1,뭘 들었느냐는 거야?
-dsp_wild_lover_greet_11,이 늦은 시간에?
-dsp_wild_lover_line_daily_12,"나한테 돈 빌린 놈이 있는데, 죽은 척하고 전화를 안 받아."
 dsp_former_assistant_description,시작부터 잭슨 투자 I이 해금됩니다. 잭슨 박사와 거래할 때 10% 거래 보너스를 받습니다. 3일마다 한 번 전화로 박사를 가게에 부를 수 있습니다.
 dsp_trashcan_desc_ondump,이 쓰레기통에는 바닥이 없어 넣은 물건이 곧바로 폐기장 바닥으로 떨어집니다. 밤이 지나기 전에 되찾을 수 있습니다.
 dsp_trashcan_desc_notrash,실은 쓰레기통이 아니라 비밀 보관칸입니다. 보안대는 안에 든 물건을 볼 수 없습니다.
@@ -209,3 +175,15 @@ dsp_mission_covers_description,"해결사 고용과 증거 인멸 서비스에 �
 dsp_mission_covers_name,은폐 전문가
 dsp_no_man_sky_name,노 맨즈 스카이
 dsp_porcelain_doll_description,가게를 나설 때마다 중상을 입습니다. 부상 중에는 모든 물건을 5% 더 비싸게 사고 5% 더 싸게 팝니다.
+dsp_jackson_college_description,"공급업자인 잭슨이 붙이는 할증액이 절반으로 줄어들며, 배터리와 전류 변환기에는 할증이 붙지 않습니다. 잭슨은 저품질 모듈을 더 많이 들여와 20% 할인된 가격에 판매합니다."
+dsp_jackson_college_name,잭슨(전문대 졸)
+dsp_perk_chooser_confirm,선택 확정
+dsp_perk_chooser_skip,이번 주 건너뛰기
+dsp_perk_chooser_title,별을 향하여: 특성 하나 선택
+dsp_perk_filter_point_all,전체
+dsp_star_crossed_pick_title,별을 향하여: {0}주 차 — 특성 하나 선택
+dsp_star_crossed_week,"별을 향하여: {0}주 차, +{1}크레딧, 획득 특성: {2}"
+dsp_wild_favor_description,"게임을 시작하면 와일드에게 전화할 수 있게 되고, 와일드의 호의 300점을 얻습니다."
+dsp_wild_favor_name,와일드의 호의
+dsp_wild_lover_description,이벤트가 발생할 때마다 와일드의 호의 10점을 얻습니다.
+dsp_wild_lover_name,와일드의 정보원

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "inventory_fingerprint": "f0e2d9122014e1e523329411c863c182753b9e9e5c588189699f8bda7e921ea7",
-  "entry_count": 33368,
+  "entry_count": 33493,
   "targets": {
     "chiqingsan.AquaSense": {
       "workshop_item_id": "3828878417",
@@ -96,7 +96,7 @@
       "refresh": [],
       "source_identity": {
         "assembly_relative_path": "KoreanTranslation.dll",
-        "assembly_sha256": "a85884580788b6873b5bff5b9a9b27e46113511344b814a3e3ecdc3ede6b7367"
+        "assembly_sha256": "1e085f5c14cacd0b48f98bf88cda91835baec0cd08564a1ee696cb90fd9f4446"
       }
     },
     "ps-fishing-gameplay": {
@@ -334,7 +334,7 @@
     "smart_inventory_arrange": {
       "workshop_item_id": "3829206666",
       "assembly_name": "SmartInventoryArrange.Mono",
-      "entry_count": 624,
+      "entry_count": 750,
       "manifest": {
         "name": "Smart Inventory Arrange",
         "description": "보관 시설과 컨테이너 아이콘, 다른 탭에 아이템을 놓을 때 공간을 자동으로 확보할 수 있는 스마트 인벤토리 정리 모드입니다. F6 키로 설정을 엽니다."
@@ -346,12 +346,7 @@
           "mode": "literal",
           "argument_index": 0,
           "entries": {
-            " (customized)": " (사용자 지정)",
-            " (storage, machines and batteries by default)": " (기본값: 보관함, 기계, 배터리)",
-            "+ Category": "+ 범주",
-            "; other items are arranged around them.": "; 다른 아이템은 그 주위에 배치됩니다.",
             "After putting items in, automatically arranges that container or the current page using the selected mode. Works with closed containers and never moves items between pages.": "아이템을 넣으면 선택한 모드에 따라 해당 컨테이너 또는 현재 페이지를 자동 정리합니다. 닫힌 컨테이너에서도 작동하며 페이지 간 아이템은 이동하지 않습니다.",
-            "All items are rearranged.": "모든 아이템을 재배열합니다.",
             "All open / under mouse; default keeps batch behavior.": "열려 있는 모든 컨테이너 / 커서 아래 컨테이너; 기본값은 일괄 정리",
             "All open containers": "열려 있는 모든 컨테이너",
             "An arrangement is already running; items stayed in place.": "정렬이 이미 진행 중입니다. 아이템은 제자리에 유지되었습니다.",
@@ -370,7 +365,6 @@
             "Categories kept in place": "그대로 둘 범주",
             "Change": "변경",
             "Changes are saved automatically": "변경 사항은 자동으로 저장됩니다",
-            "Choose items to keep in place ›": "제자리에 둘 아이템 선택 ›",
             "Clear": "지우기",
             "Close": "닫기",
             "Completed": "완료",
@@ -383,8 +377,6 @@
             "Did you know?": "알고 계셨나요?",
             "Do not rotate items when arranging": "정리할 때 아이템 회전 안 함",
             "Do not rotate items when arranging (vanilla orientation)": "정리할 때 아이템을 회전하지 않음 (기본 방향)",
-            "Drop items anywhere in an open container. If they do not fit, it rearranges to make room. Can be undone.": "열린 컨테이너 안이라면 어디든 아이템을 놓으세요. 들어가지 않으면 공간을 만들도록 재배열하며, 실행 취소할 수 있습니다.",
-            "Each appears only once": "각 항목은 한 번만 표시됩니다",
             "Enable arrange hotkey": "정리 단축키 활성화",
             "Enable arrangement shortcut": "정리 단축키 활성화",
             "Experimental": "실험적",
@@ -393,9 +385,7 @@
             "Experimental: make room when dropping items": "실험 기능: 아이템을 놓을 때 공간 확보",
             "Experimental: native default orientation": "실험적 기능: 바닐라 기본 방향",
             "Finding layout…": "배치 찾는 중…",
-            "Formerly “Keep Containers & Machines”": "이전 이름: “용기 및 기계 유지”",
             "Hold Alt as you release the item to place it at the position and orientation you chose. Blocking items move out of the way; if it still does not fit, nothing moves. When you arrange later, whether this item moves depends on the selected mode, just like any other item.": "Alt 키를 누른 채 아이템을 놓으면 선택한 위치와 방향으로 배치됩니다. 방해되는 아이템은 옆으로 이동하며, 그래도 들어가지 않으면 아무것도 이동하지 않습니다. 나중에 정리할 때 이 아이템이 이동할지는 다른 아이템과 마찬가지로 선택한 모드에 따라 달라집니다.",
-            "Hold Alt when releasing an item to place it at your chosen position; blocking items move aside.": "아이템을 원하는 위치에 놓으려면 Alt를 누른 채 놓으세요. 길을 막는 아이템은 옆으로 이동합니다.",
             "Hotkey": "단축키",
             "If items fit directly, nothing moves. If they don't, there is no need to clear a large space first: drop them anywhere inside the container and the mod will rearrange things to fit them in. Only works with open containers. When dropping multiple items, it tries to fit them all; any that don't fit remain in their original location.": "아이템이 그대로 들어가면 아무것도 이동하지 않습니다. 들어가지 않아도 먼저 넓은 공간을 비울 필요는 없습니다. 컨테이너 안 아무 곳에나 놓으면 모드가 공간에 맞게 아이템을 재배치합니다. 열린 컨테이너에서만 작동합니다. 여러 아이템을 놓으면 모두 들어가도록 시도하며, 들어가지 않는 아이템은 원래 위치에 남습니다.",
             "If items fit, they are placed without moving existing items. Otherwise, drop them anywhere in an open container to rearrange and make room; anything that still does not fit stays at the source.": "아이템이 들어가면 기존 아이템을 옮기지 않고 배치합니다. 들어가지 않으면 열린 컨테이너 아무 곳에나 놓아 재배치하고 공간을 만드세요. 그래도 들어가지 않는 아이템은 원래 자리에 남습니다.",
@@ -471,8 +461,6 @@
             "Show arrange notifications": "정리 알림 표시",
             "Show arrangement notifications": "배치 알림 표시",
             "Show automatic insertion status": "자동 삽입 상태 표시",
-            "Show make-room prompts": "공간 확보 알림 표시",
-            "Show new-feature notices": "새 기능 알림 표시",
             "Show prompts when making room": "공간을 확보할 때 안내 표시",
             "Show version update notices": "버전 업데이트 알림 표시",
             "Show “Keep Container Layout”": "‘컨테이너 배치 유지’ 표시",
@@ -498,11 +486,9 @@
             "Undo unavailable: reopen the affected containers; their grids must be unchanged.": "실행 취소할 수 없습니다. 해당 컨테이너를 다시 열어야 하며 그리드가 변경되지 않아야 합니다.",
             "Waiting to make room…": "공간 확보 대기 중…",
             "Waiting…": "대기 중…",
-            "When off, items are placed upright to save space. Firearms are excluded.": "끄면 공간 절약을 위해 아이템을 세워 배치합니다. 총기는 제외됩니다.",
             "When using Keep-in-Place Arrange, these items stay in place while other items are arranged around them.": "제자리에 두고 정리 기능을 사용하면 이 물품들은 제자리에 남고, 다른 물품은 주변에 정리됩니다.",
             "With \"Keep Containers & Machines\" selected, containers with storage windows, machines, chargers, batteries and energy arrays stay in place; other items are arranged around them.": "“용기 및 기계 유지”를 선택하면 보관 창이 있는 컨테이너, 기계, 충전기, 배터리, 에너지 어레이는 제자리에 유지되고 다른 아이템은 그 주변에 정리됩니다.",
             "Yes": "예",
-            "Your chosen items stay in place": "선택한 아이템은 제자리에 유지됩니다",
             "make room when dropping items": "아이템을 놓을 때 공간 확보",
             "use vanilla default item orientation": "기본 아이템 방향 사용",
             "‹ Back to settings": "‹ 설정으로 돌아가기",
@@ -510,7 +496,6 @@
             "仅供排障，保存八组有容量限制的输入和日志；默认关闭，不控制屏幕通知。": "문제 해결 전용입니다. 입력/로그 슬롯 8개로 제한되며 기본값은 꺼짐입니다. 화면 알림에는 영향을 주지 않습니다.",
             "仅处理明确拖入的已打开容器；尽量装入，剩余留在原处。可用撤销整理撤回上一次成功的自动腾位。": "아이템을 직접 끌어 넣은 열린 컨테이너만 처리합니다. 최대한 넣고, 남은 아이템은 원래 위치에 둡니다. 마지막으로 자동 공간을 확보한 작업은 ‘정렬 취소’로 되돌릴 수 있습니다.",
             "仅影响可移动物品；枪械可旋转以竖向互锁，其他物品使用默认朝向。无可用布局时保持原样。": "이동 가능한 아이템만 해당됩니다. 세로로 맞물리도록 총기는 회전할 수 있으며, 다른 아이템은 기본 방향을 사용합니다. 배치 가능한 후보가 없으면 현재 배치를 유지합니다.",
-            "你指定的物品留在原位": "선택한 아이템은 제자리에 유지됩니다",
             "你知道吗\n按 {0} 打开本模组设置。\n除了右键智能排列，还可以绑定一键整理和撤销快捷键、让物品按原版方向摆放、使用“保留原位排列”。\n这条提示只出现一次。": "알고 계셨나요?\n{0} 키를 눌러 이 모드의 설정을 여세요.\n우클릭 메뉴의 스마트 정렬 외에도, 한 번의 키 입력으로 정리와 실행 취소를 할 단축키를 지정하고, 아이템을 바닐라 방향으로 유지하거나 제자리 정리를 사용할 수 있습니다.\n이 팁은 한 번만 표시됩니다.",
             "你知道吗：": "알고 계셨나요?",
             "你知道吗：除枪械外，所有物品（比如肉块、针剂）都可以按原版方向摆放，不会被转成竖放。这次更新还大幅优化了这种排列方式的效果。\n按 {0} 打开设置，勾选\"物品不旋转，保持原版方向\"即可开启。\n这条提示只出现一次。\n这个功能还在完善中，欢迎试用并留言反馈，谢谢！": "알고 계셨나요? 총기를 제외한 모든 아이템(고기와 주사기 등)은 세워 놓는 대신 바닐라 방향을 유지할 수 있습니다. 이번 업데이트로 이 정렬 모드의 결과가 크게 개선되었습니다.\n{0}을(를) 눌러 설정을 열고 \"아이템을 회전하지 않고 기본 방향 유지\"를 활성화하세요.\n이 팁은 한 번만 표시됩니다. 이 기능은 계속 개선 중입니다. 사용해 보시고 의견을 남겨 주세요. 감사합니다!",
@@ -522,15 +507,12 @@
             "修改后自动保存": "변경 사항은 자동으로 저장됩니다",
             "关闭": "닫기",
             "关闭后右键只增加智能排列。": "끄면 우클릭 메뉴에 스마트 정렬만 추가됩니다.",
-            "关闭时会把物品竖放来省空间。枪械除外。": "끄면 공간 절약을 위해 아이템을 세워 배치합니다. 총기는 제외됩니다.",
             "关闭时保留原有菜单顺序。": "끄면 원래 메뉴 순서를 유지합니다.",
             "单独设置": "개별 설정",
-            "原\"保留容器和机器排列\"": "이전 이름: “용기 및 기계 유지”",
             "只整理实际收到物品的容器或页面，已关闭但仍加载的容器也可整理。": "아이템을 받은 컨테이너나 페이지만 정리합니다. 아직 불러온 상태라면 닫힌 컨테이너도 포함됩니다.",
             "可移动": "이동 가능",
             "否": "아니요",
             "启用批量智能整理快捷键": "일괄 정리 단축키 활성화",
-            "启用整理快捷键": "정리 단축키 활성화",
             "在指定位置找不到可用布局，物品留在原处。": "요청한 위치에 유효한 배치가 없어 아이템이 제자리에 남았습니다.",
             "实验": "실험적",
             "实验性：拖入放不下时自动腾位": "실험 기능: 놓은 아이템이 들어가지 않으면 공간을 만듭니다",
@@ -543,14 +525,10 @@
             "已撤销上一次整理。": "마지막 정리가 취소되었습니다.",
             "已撤销上一次自动腾位。": "마지막 자동 공간 확보를 되돌렸습니다.",
             "已有整理任务在执行，物品留在原处。": "정렬이 이미 진행 중입니다. 아이템은 제자리에 유지되었습니다.",
-            "所有打开的容器": "열려 있는 모든 컨테이너",
             "所有打开的容器 / 鼠标所在容器；默认保持批量行为。": "열려 있는 모든 컨테이너 / 커서 아래 컨테이너; 기본값은 일괄 정리",
-            "所有物品重新排列。": "모든 아이템을 재배열합니다.",
             "打开本窗口": "이 창 열기",
             "打开设置快捷键": "설정 단축키",
-            "把东西拖到已打开容器的任意位置，放不下会自动重排腾出位置。可以撤销。": "열린 컨테이너 안이라면 어디든 아이템을 놓으세요. 들어가지 않으면 공간을 만들도록 재배열하며, 실행 취소할 수 있습니다.",
             "拖入放不下时自动腾位": "아이템을 놓을 공간이 없으면 자동 확보",
-            "按住 Alt 松手，物品放在你指定的位置，挡路的东西自动让开。": "아이템을 원하는 위치에 놓으려면 Alt를 누른 채 놓으세요. 길을 막는 아이템은 옆으로 이동합니다.",
             "按键…": "키를 누르세요…",
             "排列 · ": "정렬 · ",
             "接收版本更新提示": "버전 업데이트 알림 표시",
@@ -573,33 +551,23 @@
             "智能整理快捷键": "정리 단축키",
             "有储物窗口的容器、机器、充能器、电池和能量阵列保持原位。": "보관 창이 있는 컨테이너, 기계, 충전기, 배터리 및 에너지 배열은 제자리에 유지됩니다.",
             "有新功能或重大更新时，会在屏幕顶部短暂提示，每条只显示一次。": "새 기능이나 주요 업데이트는 화면 상단에 간략히 표시됩니다. 각 알림은 한 번만 표시됩니다.",
-            "有新功能时显示提示": "새 기능 알림 표시",
             "未分类": "미분류",
             "未绑定": "키 미지정",
             "未能撤销自动腾位，请查看日志。": "자동 공간 확보를 실행 취소하지 못했습니다. 로그를 확인하세요.",
             "本次撤销未完成，请查看日志。": "실행 취소가 완료되지 않았습니다. 로그를 확인하세요.",
             "模组功能置顶": "모드 옵션 맨 위",
             "正在整理容器 {0}/{1}…": "컨테이너 정리 중 {0}/{1}…",
-            "每条只显示一次": "각 항목은 한 번만 표시됩니다",
             "清除": "지우기",
-            "用\"保留原位排列\"整理时，下面这些东西会留在原位，其他物品绕开它们。": "제자리에 두고 정리 기능을 사용하면 이 물품들은 제자리에 남고, 다른 물품은 주변에 정리됩니다.",
             "确定恢复？": "기본값을 복원할까요?",
             "等待腾位…": "공간 확보 대기 중…",
             "腾位 · ": "공간 확보 · ",
             "腾位时显示提示": "공간을 확보할 때 안내 표시",
-            "自动腾位时显示提示": "공간 확보 알림 표시",
-            "范围": "범위",
             "详细整理诊断导出": "상세 정리 진단 정보 내보내기",
             "请按键… Esc 取消": "키를 누르세요… Esc 키를 누르면 취소",
             "读取物品…": "아이템 읽는 중…",
-            "选择保留原位的物品 ›": "제자리에 둘 아이템 선택 ›",
             "重置": "초기화",
             "默认关闭。控制进行中、忙碌、队列和全部结果通知；错误日志不受影响。": "기본값은 꺼짐입니다. 모든 정리 알림을 제어하며, 오류는 계속 기록됩니다.",
-            "鼠标所在容器": "커서 아래 컨테이너",
-            "（已自定义）": " (사용자 지정)",
-            "（默认是储藏、机器、电池）": " (기본값: 보관함, 기계, 배터리)",
-            "＋ 类别": "+ 범주",
-            "，其他物品绕开它们整理。": "; 다른 아이템은 그 주위에 배치됩니다."
+            "鼠标所在容器": "커서 아래 컨테이너"
           }
         },
         {
@@ -644,54 +612,12 @@
         },
         {
           "type": "SmartInventoryArrange.UnifiedSettingsGui",
-          "method": "DrawFixedPage",
-          "mode": "literal_occurrence",
-          "argument_index": 0,
-          "entries": {
-            "Items kept in place\u001f0": "제자리에 둘 아이템",
-            "保留原位的物品\u001f0": "제자리에 둘 아이템"
-          }
-        },
-        {
-          "type": "SmartInventoryArrange.UnifiedSettingsGui",
           "method": "DrawMainPage",
           "mode": "literal_occurrence",
           "argument_index": 0,
           "entries": {
             "Reset All\u001f0": "모두 초기화",
-            "Show arrange prompts\u001f0": "정리 안내 표시",
-            "恢复默认\u001f0": "모두 초기화",
-            "整理时显示提示\u001f0": "정리 안내 표시"
-          }
-        },
-        {
-          "type": "SmartInventoryArrange.UnifiedSettingsGui",
-          "method": "get_AfterInsertCaption",
-          "mode": "literal_occurrence",
-          "argument_index": 0,
-          "entries": {
-            "Arrange after putting items in\u001f0": "아이템을 넣은 뒤 정리",
-            "放入后自动整理\u001f0": "아이템을 넣은 뒤 정리"
-          }
-        },
-        {
-          "type": "SmartInventoryArrange.UnifiedSettingsGui",
-          "method": "get_AltCaption",
-          "mode": "literal_occurrence",
-          "argument_index": 0,
-          "entries": {
-            "Hold Alt to force placement\u001f0": "강제로 배치하려면 Alt 키를 누른 채 놓으세요",
-            "按住 Alt 强制放置\u001f0": "강제로 배치하려면 Alt 키를 누른 채 놓으세요"
-          }
-        },
-        {
-          "type": "SmartInventoryArrange.UnifiedSettingsGui",
-          "method": "get_KeepMenuCaption",
-          "mode": "literal_occurrence",
-          "argument_index": 0,
-          "entries": {
-            "Show “Keep-in-Place Arrange”\u001f0": "“제자리에 두고 정리” 표시",
-            "显示\"保留原位排列\"\u001f0": "“제자리에 두고 정리” 표시"
+            "恢复默认\u001f0": "모두 초기화"
           }
         },
         {
@@ -705,24 +631,14 @@
           }
         },
         {
-          "type": "SmartInventoryArrange.UnifiedSettingsGui",
-          "method": "get_OrientationCaption",
-          "mode": "literal_occurrence",
-          "argument_index": 0,
-          "entries": {
-            "Do not rotate items; keep vanilla orientation\u001f0": "아이템을 회전하지 않고 기본 방향 유지",
-            "物品不旋转，保持原版方向\u001f0": "아이템을 회전하지 않고 기본 방향 유지"
-          }
-        },
-        {
           "type": "SmartInventoryArrange.ReleaseNotice",
           "method": "Text",
           "mode": "result_string_ko",
           "argument_index": 0,
           "entries": {
-            "New experiment: Sort across tabs.\nOff by default. Enable it in F6 → Automatic features → “Choose storage tabs by contents”. When you drop items into storage, it can make room on a matching tab, move a few misplaced items to more suitable tabs, and merge matching stacks scattered across tabs. It moves at most 3 items per drop and can be undone.\nThis feature is still experimental: if you run into issues, please leave a comment.": "새 실험 기능: 탭 간 분류\n기본값은 꺼짐입니다. F6 → 자동 기능 → ‘내용물에 맞춰 보관 탭 선택’에서 켤 수 있습니다. 보관 시설에 아이템을 넣을 때 분류가 맞는 탭에 자리를 만들거나, 잘못 들어간 아이템을 더 알맞은 탭으로 옮기거나, 여러 탭에 흩어진 같은 아이템을 합칠 수 있습니다. 한 번에 최대 3개를 옮기며 실행 취소할 수 있습니다.\n실험 중인 기능입니다. 문제가 있으면 댓글로 알려 주세요.",
-            "新实验功能：跨页归类（默认关闭）。\n可在 F6 → 自动功能 →「放入仓库时按内容选页」下开启。放入仓库时，必要时会在同类页里腾位，或把放错页的少量物品挪到更合适的页，并合并散落的同种堆叠。每次最多挪 3 件，可以撤销。\n功能还在实验中，遇到问题欢迎留言反馈。": "새 실험 기능: 탭 간 분류\n기본값은 꺼짐입니다. F6 → 자동 기능 → ‘내용물에 맞춰 보관 탭 선택’에서 켤 수 있습니다. 보관 시설에 아이템을 넣을 때 분류가 맞는 탭에 자리를 만들거나, 잘못 들어간 아이템을 더 알맞은 탭으로 옮기거나, 여러 탭에 흩어진 같은 아이템을 합칠 수 있습니다. 한 번에 최대 3개를 옮기며 실행 취소할 수 있습니다.\n실험 중인 기능입니다. 문제가 있으면 댓글로 알려 주세요.",
-            "Новая функция: распределение между вкладками.\nПо умолчанию выключено. Её можно включить в F6 → Автоматические функции → «Выбирать вкладку по содержимому». При помещении предметов в хранилище функция при необходимости освобождает место на подходящей вкладке, переносит несколько предметов на более подходящие вкладки и объединяет одинаковые стопки с разных вкладок. За одно перемещение переносится не более 3 предметов; действие можно отменить.\nФункция пока экспериментальная. Если возникнут проблемы, напишите в комментариях.": "새 실험 기능: 탭 간 분류\n기본값은 꺼짐입니다. F6 → 자동 기능 → ‘내용물에 맞춰 보관 탭 선택’에서 켤 수 있습니다. 보관 시설에 아이템을 넣을 때 분류가 맞는 탭에 자리를 만들거나, 잘못 들어간 아이템을 더 알맞은 탭으로 옮기거나, 여러 탭에 흩어진 같은 아이템을 합칠 수 있습니다. 한 번에 최대 3개를 옮기며 실행 취소할 수 있습니다.\n실험 중인 기능입니다. 문제가 있으면 댓글로 알려 주세요."
+            "F6 settings have a new layout.\nOptions are grouped under “Arrange”, “When placing items”, and “Window and prompts”. Each option has a short description, and related options sit under their main setting.\nYour settings are unchanged. The arrange shortcut and right-click menu settings are now under “Arrange”. On 2K and 4K screens, the window scales up.": "F6 설정 창의 구성이 바뀌었습니다.\n설정을 ‘정리’, ‘아이템을 넣을 때’, ‘창 및 알림’ 세 그룹으로 나눴습니다. 각 설정에는 짧은 설명이 있고, 관련 옵션은 주 설정 아래에 표시됩니다.\n기존 설정값은 그대로입니다. 정리 단축키와 우클릭 메뉴 설정은 ‘정리’ 그룹으로 옮겼습니다. 2K·4K 화면에서는 설정 창이 더 크게 표시됩니다.",
+            "设置页（F6）重新排版了。\n分成「整理」「放入物品时」「窗口与提示」三组，每个选项后面都有一句说明，相关选项挂在主选项下面。\n你原来的设置全部原样保留；整理快捷键和右键菜单移到了「整理」组。2K、4K 屏幕下窗口会跟着放大。": "F6 설정 창의 구성이 바뀌었습니다.\n설정을 ‘정리’, ‘아이템을 넣을 때’, ‘창 및 알림’ 세 그룹으로 나눴습니다. 각 설정에는 짧은 설명이 있고, 관련 옵션은 주 설정 아래에 표시됩니다.\n기존 설정값은 그대로입니다. 정리 단축키와 우클릭 메뉴 설정은 ‘정리’ 그룹으로 옮겼습니다. 2K·4K 화면에서는 설정 창이 더 크게 표시됩니다.",
+            "Обновили окно настроек (F6).\nТеперь в нём три раздела: «Сортировка», «При переносе» и «Окно и подсказки». У каждой настройки есть краткое пояснение, а связанные опции находятся под основной настройкой.\nВсе прежние параметры сохранились; горячая клавиша сортировки и контекстное меню перенесены в «Сортировка». На экранах 2K и 4K окно масштабируется.": "F6 설정 창의 구성이 바뀌었습니다.\n설정을 ‘정리’, ‘아이템을 넣을 때’, ‘창 및 알림’ 세 그룹으로 나눴습니다. 각 설정에는 짧은 설명이 있고, 관련 옵션은 주 설정 아래에 표시됩니다.\n기존 설정값은 그대로입니다. 정리 단축키와 우클릭 메뉴 설정은 ‘정리’ 그룹으로 옮겼습니다. 2K·4K 화면에서는 설정 창이 더 크게 표시됩니다."
           }
         },
         {
@@ -1070,7 +986,11 @@
           "argument_index": 0,
           "entries": {
             "放入后自动整理：已整理 {0} 个容器。": "컨테이너 {0}개를 자동 정리했습니다.",
-            "Auto-arranged {0} containers.": "컨테이너 {0}개를 자동 정리했습니다."
+            "Auto-arranged {0} containers.": "컨테이너 {0}개를 자동 정리했습니다.",
+            "放入后自动整理：布局未变。": "자동 정리: 배치가 바뀌지 않았습니다.",
+            "Auto-arrange: layout unchanged.": "자동 정리: 배치가 바뀌지 않았습니다.",
+            "Автосортировка: раскладка не изменилась.": "자동 정리: 배치가 바뀌지 않았습니다.",
+            "Auto-arranged 1 container.": "컨테이너 1개를 자동으로 정리했습니다."
           }
         },
         {
@@ -1091,30 +1011,6 @@
           "entries": {
             "容器 {0}/{1} 已关闭或失效，已跳过。": "컨테이너 {0}/{1}: 닫혀 있거나 사용할 수 없어 건너뛰었습니다.",
             "Container {0}/{1} closed or invalid; skipped.": "컨테이너 {0}/{1}: 닫혀 있거나 사용할 수 없어 건너뛰었습니다."
-          }
-        },
-        {
-          "type": "SmartInventoryArrange.UnifiedSettingsGui",
-          "method": "get_AfterInsertHint",
-          "mode": "literal",
-          "argument_index": 0,
-          "entries": {
-            "放入物品后，自动整理放入的地方，不会跨页移动。容器关着也有效。": "아이템을 받은 곳만 자동으로 정리하며 다른 탭으로 옮기지 않습니다. 닫힌 컨테이너에서도 작동합니다.",
-            "After placing items, arranges the receiving area without moving items between pages. Also works with closed containers.": "아이템을 받은 곳만 자동으로 정리하며 다른 탭으로 옮기지 않습니다. 닫힌 컨테이너에서도 작동합니다."
-          }
-        },
-        {
-          "type": "SmartInventoryArrange.UnifiedSettingsGui",
-          "method": "DrawFixedPage",
-          "mode": "literal_occurrence",
-          "argument_index": 0,
-          "entries": {
-            "类别待获取\u001f0": "범주 확인 중",
-            "Category pending\u001f0": "범주 확인 중",
-            "请先查看实物\u001f0": "먼저 아이템을 확인하세요",
-            "View item first\u001f0": "먼저 아이템을 확인하세요",
-            "恢复默认\u001f0": "기본값 복원",
-            "Restore defaults\u001f0": "기본값 복원"
           }
         },
         {
@@ -1223,7 +1119,7 @@
           "entries": {
             "查看最近一次更新说明": "최근 업데이트 안내 보기",
             "View latest update notes": "최근 업데이트 안내 보기",
-            "Что нового в последнем обновлении": "최근 업데이트 안내 보기"
+            "Последние изменения": "최근 업데이트 안내 보기"
           }
         },
         {
@@ -1593,12 +1489,418 @@
             ": a prefix skipped the original)": ": 프리픽스 패치가 원본 메서드 호출을 건너뜀)",
             ": префикс пропустил исходный вызов)": ": 프리픽스 패치가 원본 메서드 호출을 건너뜀)"
           }
+        },
+        {
+          "type": "SmartInventoryArrange.UnifiedSettingsGui",
+          "method": "DrawRuleHeader",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "Items kept in place": "제자리에 둘 아이템",
+            "保留原位的物品": "제자리에 둘 아이템",
+            "Предметы, оставляемые на месте": "제자리에 둘 아이템"
+          }
+        },
+        {
+          "type": "SmartInventoryArrange.UnifiedSettingsGui",
+          "method": "RuleCategory",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "类别待获取": "범주 확인 중",
+            "Category pending": "범주 확인 중"
+          }
+        },
+        {
+          "type": "SmartInventoryArrange.UnifiedSettingsGui+<>c__DisplayClass98_0",
+          "method": "<DrawRuleRows>b__0",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "请先查看实物": "먼저 아이템을 확인하세요",
+            "View item first": "먼저 아이템을 확인하세요"
+          }
+        },
+        {
+          "type": "SmartInventoryArrange.UnifiedSettingsGui",
+          "method": "DrawRuleFooter",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "恢复默认": "기본값 복원",
+            "Restore defaults": "기본값 복원",
+            "По умолчанию": "기본값 복원",
+            "Changes are saved automatically": "변경 사항이 자동으로 저장됩니다",
+            "修改后自动保存": "변경 사항이 자동으로 저장됩니다",
+            "确定恢复？": "기본값으로 복원할까요?",
+            "Restore defaults?": "기본값으로 복원할까요?",
+            "Сбросить?": "기본값으로 복원할까요?",
+            "返回设置": "설정으로 돌아가기",
+            "Back to settings": "설정으로 돌아가기",
+            "К настройкам": "설정으로 돌아가기"
+          }
+        },
+        {
+          "type": "SmartInventoryArrange.UnifiedSettingsGui",
+          "method": "MainCaption",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "整理时": "정리할 때",
+            "Arranging": "정리할 때",
+            "Сортировка": "정리할 때",
+            "自动腾位时": "자동으로 공간을 확보할 때",
+            "Making room": "자동으로 공간을 확보할 때",
+            "При тесноте": "자동으로 공간을 확보할 때",
+            "有新功能时": "새 기능이 있을 때",
+            "New features": "새 기능이 있을 때",
+            "О новом": "새 기능이 있을 때",
+            "跨页归类": "탭 간 아이템 분류",
+            "Sort across tabs": "탭 간 아이템 분류",
+            "Распределение между вкладками": "탭 간 아이템 분류",
+            "所有打开的": "열려 있는 모든 컨테이너",
+            "All open containers": "열려 있는 모든 컨테이너",
+            "Все открытые": "열려 있는 모든 컨테이너",
+            "物品不旋转，保持原版方向": "아이템을 회전하지 않고 기본 방향 유지",
+            "Do not rotate items; keep vanilla orientation": "아이템을 회전하지 않고 기본 방향 유지",
+            "Не вращать предметы: исходная ориентация": "아이템을 회전하지 않고 기본 방향 유지",
+            "显示\"保留原位排列\"": "“제자리에 두고 정리” 표시",
+            "Show “Keep-in-Place Arrange”": "“제자리에 두고 정리” 표시",
+            "Показывать «Сортировка с сохранением мест»": "“제자리에 두고 정리” 표시",
+            "放入后自动整理": "아이템을 넣은 뒤 정리",
+            "Arrange after putting items in": "아이템을 넣은 뒤 정리",
+            "按住 Alt 强制放置": "강제로 배치하려면 Alt 키를 누른 채 놓으세요",
+            "Hold Alt to force placement": "강제로 배치하려면 Alt 키를 누른 채 놓으세요",
+            "Пункты мода в начале меню": "모드 옵션 맨 위",
+            "Под курсором": "커서 아래 컨테이너"
+          }
+        },
+        {
+          "type": "SmartInventoryArrange.UnifiedSettingsGui",
+          "method": "MainHint",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "关闭后竖放物品更省空间，枪械除外": "끄면 공간 절약을 위해 아이템을 세워 배치합니다. 총기는 제외됩니다.",
+            "When off, saves space by standing items upright, except firearms": "끄면 공간 절약을 위해 아이템을 세워 배치합니다. 총기는 제외됩니다.",
+            "Выкл.: вертикально для экономии места, кроме огнестрельного оружия": "끄면 공간 절약을 위해 아이템을 세워 배치합니다. 총기는 제외됩니다.",
+            "不切换方式也能用另一种整理": "설정을 바꾸지 않고도 다른 정리 방식을 사용할 수 있습니다.",
+            "Use the other sort mode without switching settings": "설정을 바꾸지 않고도 다른 정리 방식을 사용할 수 있습니다.",
+            "Второй режим доступен без смены настройки": "설정을 바꾸지 않고도 다른 정리 방식을 사용할 수 있습니다.",
+            "SIA 的选项排在菜单最上面": "메뉴 맨 위에 SIA 명령을 표시합니다.",
+            "Lists SIA actions at the top": "메뉴 맨 위에 SIA 명령을 표시합니다.",
+            "Команды SIA вверху меню": "메뉴 맨 위에 SIA 명령을 표시합니다.",
+            "重排腾出位置，可撤销": "아이템을 재배치해 공간을 확보합니다. 실행 취소할 수 있습니다.",
+            "Rearranges items to make room. Undoable.": "아이템을 재배치해 공간을 확보합니다. 실행 취소할 수 있습니다.",
+            "Сдвигает вещи, чтобы освободить место. Отмена.": "아이템을 재배치해 공간을 확보합니다. 실행 취소할 수 있습니다.",
+            "拖到容器图标或其他页上时也腾位": "아이템을 컨테이너 아이콘이나 다른 탭에 끌어 놓을 때도 공간을 확보합니다.",
+            "Also makes room on container icons or other tabs": "아이템을 컨테이너 아이콘이나 다른 탭에 끌어 놓을 때도 공간을 확보합니다.",
+            "Также при переносе на значок контейнера или другую вкладку": "아이템을 컨테이너 아이콘이나 다른 탭에 끌어 놓을 때도 공간을 확보합니다.",
+            "拖到多页仓库图标时自动挑页": "여러 탭이 있는 보관함 아이콘에 아이템을 끌어 놓으면 넣을 탭을 자동으로 선택합니다.",
+            "Picks a tab when you drop onto a multi-tab storage icon": "여러 탭이 있는 보관함 아이콘에 아이템을 끌어 놓으면 넣을 탭을 자동으로 선택합니다.",
+            "Выбирает вкладку при переносе на значок хранилища": "여러 탭이 있는 보관함 아이콘에 아이템을 끌어 놓으면 넣을 탭을 자동으로 선택합니다.",
+            "名叫「食物」的页优先放食物": "음식은 ‘음식’이라는 이름의 탭에 우선 넣습니다.",
+            "Prefers a tab named “Food” for food": "음식은 ‘음식’이라는 이름의 탭에 우선 넣습니다.",
+            "Еда — прежде всего на вкладку «Еда»": "음식은 ‘음식’이라는 이름의 탭에 우선 넣습니다.",
+            "顺手把放错页的少量物品挪回去": "잘못된 탭에 있는 아이템 몇 개를 알맞은 탭으로 되돌립니다.",
+            "Moves a few misplaced items back to suitable tabs": "잘못된 탭에 있는 아이템 몇 개를 알맞은 탭으로 되돌립니다.",
+            "Возвращает несколько вещей на подходящие вкладки": "잘못된 탭에 있는 아이템 몇 개를 알맞은 탭으로 되돌립니다.",
+            "只整理放入的地方，按上面的整理方式": "위에서 선택한 방식으로 아이템을 넣은 곳만 정리합니다.",
+            "Sorts only the receiving area, using the mode above": "위에서 선택한 방식으로 아이템을 넣은 곳만 정리합니다.",
+            "Сортирует только место назначения в выбранном режиме": "위에서 선택한 방식으로 아이템을 넣은 곳만 정리합니다.",
+            "免得东西在眼前跳动": "보고 있는 동안에는 아이템 위치가 바뀌지 않습니다.",
+            "Keeps items from jumping while you look at them": "보고 있는 동안에는 아이템 위치가 바뀌지 않습니다.",
+            "Чтобы вещи не прыгали на глазах": "보고 있는 동안에는 아이템 위치가 바뀌지 않습니다.",
+            "放在指定位置，挡路的东西让开": "아이템을 끌어 놓은 자리에 배치하고, 그 자리에 있던 아이템은 옆으로 옮깁니다.",
+            "Places items where you drop them and moves blockers aside": "아이템을 끌어 놓은 자리에 배치하고, 그 자리에 있던 아이템은 옆으로 옮깁니다.",
+            "Предмет встаёт на выбранное место, помехи сдвигаются": "아이템을 끌어 놓은 자리에 배치하고, 그 자리에 있던 아이템은 옆으로 옮깁니다."
+          }
+        },
+        {
+          "type": "SmartInventoryArrange.UnifiedSettingsGui",
+          "method": "get_InsertSection",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "放入物品时": "아이템을 넣을 때",
+            "When placing items": "아이템을 넣을 때",
+            "При переносе": "아이템을 넣을 때"
+          }
+        },
+        {
+          "type": "SmartInventoryArrange.UnifiedSettingsGui",
+          "method": "get_WindowSection",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "窗口与提示": "창 및 알림",
+            "Window and prompts": "창 및 알림",
+            "Окно и подсказки": "창 및 알림"
+          }
+        },
+        {
+          "type": "SmartInventoryArrange.UnifiedSettingsGui",
+          "method": "get_SortWhy",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "按快捷键或右键菜单整理一个容器": "단축키나 우클릭 메뉴로 컨테이너 하나를 정리합니다.",
+            "Arrange a container using a shortcut or its right-click menu": "단축키나 우클릭 메뉴로 컨테이너 하나를 정리합니다.",
+            "Горячая клавиша или меню сортирует один контейнер": "단축키나 우클릭 메뉴로 컨테이너 하나를 정리합니다."
+          }
+        },
+        {
+          "type": "SmartInventoryArrange.UnifiedSettingsGui",
+          "method": "get_InsertWhy",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "拖东西进容器时自动处理": "아이템을 컨테이너에 끌어 놓을 때의 자동 동작을 설정합니다.",
+            "Options that apply when dropping items into a container": "아이템을 컨테이너에 끌어 놓을 때의 자동 동작을 설정합니다.",
+            "Автоматически при переносе вещей в контейнер": "아이템을 컨테이너에 끌어 놓을 때의 자동 동작을 설정합니다."
+          }
+        },
+        {
+          "type": "SmartInventoryArrange.UnifiedSettingsGui",
+          "method": "get_ArrangeCaption",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "整理快捷键": "정리 단축키",
+            "Arrange shortcut": "정리 단축키"
+          }
+        },
+        {
+          "type": "SmartInventoryArrange.UnifiedSettingsGui",
+          "method": "get_MenuCaption",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "右键菜单": "우클릭 메뉴",
+            "Right-click menu": "우클릭 메뉴",
+            "Контекстное меню": "우클릭 메뉴"
+          }
+        },
+        {
+          "type": "SmartInventoryArrange.UnifiedSettingsGui",
+          "method": "get_ScopeCaption",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "作用于": "적용 대상",
+            "Applies to": "적용 대상",
+            "Область": "적용 대상"
+          }
+        },
+        {
+          "type": "SmartInventoryArrange.UnifiedSettingsGui",
+          "method": "get_PromptCaption",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "显示提示：": "알림 표시:",
+            "Show prompts:": "알림 표시:",
+            "Показывать:": "알림 표시:"
+          }
+        },
+        {
+          "type": "SmartInventoryArrange.UnifiedSettingsGui",
+          "method": "get_SmartHint",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "所有物品重新排列": "모든 아이템을 재배열합니다.",
+            "Rearrange all items": "모든 아이템을 재배열합니다.",
+            "Перестроить все вещи": "모든 아이템을 재배열합니다."
+          }
+        },
+        {
+          "type": "SmartInventoryArrange.UnifiedSettingsGui",
+          "method": "get_PreserveHint",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "选中的物品不动，": "지정한 아이템은 제자리에 둡니다.",
+            "Leave chosen items in place.": "지정한 아이템은 제자리에 둡니다.",
+            "Выбранные вещи остаются на месте.": "지정한 아이템은 제자리에 둡니다."
+          }
+        },
+        {
+          "type": "SmartInventoryArrange.UnifiedSettingsGui",
+          "method": "get_SelectItems",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "选择物品": "제자리에 둘 아이템 선택 ›",
+            "Choose items": "제자리에 둘 아이템 선택 ›",
+            "Выбрать вещи": "제자리에 둘 아이템 선택 ›"
+          }
+        },
+        {
+          "type": "SmartInventoryArrange.UnifiedSettingsGui",
+          "method": "get_UndoHint",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "也能撤销放入时的腾位和整理": "아이템을 넣을 때 적용된 공간 확보와 정리도 실행 취소할 수 있습니다.",
+            "Also undoes room-making and sorting on drop": "아이템을 넣을 때 적용된 공간 확보와 정리도 실행 취소할 수 있습니다.",
+            "Отменяет также освобождение места и сортировку при переносе": "아이템을 넣을 때 적용된 공간 확보와 정리도 실행 취소할 수 있습니다."
+          }
+        },
+        {
+          "type": "SmartInventoryArrange.UnifiedSettingsGui",
+          "method": "get_PathOpen",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "拖进打开的容器": "열린 컨테이너 안에 끌어 놓기",
+            "Into an open container": "열린 컨테이너 안에 끌어 놓기",
+            "В открытый контейнер": "열린 컨테이너 안에 끌어 놓기"
+          }
+        },
+        {
+          "type": "SmartInventoryArrange.UnifiedSettingsGui",
+          "method": "get_PathIcon",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "拖到容器图标上": "컨테이너 아이콘 위에 끌어 놓기",
+            "Onto a container icon": "컨테이너 아이콘 위에 끌어 놓기",
+            "На значок контейнера": "컨테이너 아이콘 위에 끌어 놓기"
+          }
+        },
+        {
+          "type": "SmartInventoryArrange.UnifiedSettingsGui",
+          "method": "get_PathRoom",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "放不下就腾位": "자리가 부족하면 공간 확보",
+            "Make room if needed": "자리가 부족하면 공간 확보",
+            "Освободить место": "자리가 부족하면 공간 확보"
+          }
+        },
+        {
+          "type": "SmartInventoryArrange.UnifiedSettingsGui",
+          "method": "get_PathRoute",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "按内容选页": "내용물에 따라 탭 선택",
+            "Pick by contents": "내용물에 따라 탭 선택",
+            "Выбор вкладки": "내용물에 따라 탭 선택"
+          }
+        },
+        {
+          "type": "SmartInventoryArrange.UnifiedSettingsGui",
+          "method": "get_PathArrange",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "放入后整理": "넣은 뒤 정리",
+            "Arrange after drop": "넣은 뒤 정리",
+            "Автосортировка": "넣은 뒤 정리"
+          }
+        },
+        {
+          "type": "SmartInventoryArrange.UnifiedSettingsGui",
+          "method": "ScopeEditCaption",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "编辑": "편집",
+            "Edit": "편집",
+            "Изменить": "편집",
+            "收起": "접기",
+            "Collapse": "접기",
+            "Свернуть": "접기"
+          }
+        },
+        {
+          "type": "SmartInventoryArrange.UnifiedSettingsGui",
+          "method": "DrawRuleChips",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "＋ 添加类别": "+ 범주 추가",
+            "+ Add category": "+ 범주 추가",
+            "+ Добавить категорию": "+ 범주 추가"
+          }
+        },
+        {
+          "type": "SmartInventoryArrange.UnifiedSettingsGui",
+          "method": "DrawRuleBanner",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "当前整理方式是「智能排列」，切换到「保留原位排列」后这里的设置才生效。": "현재 ‘스마트 정리’가 선택되어 있습니다. 이 규칙을 사용하려면 ‘제자리에 두고 정리’로 전환하세요.",
+            "Smart Arrange is selected. Switch to Keep-in-Place Arrange to use these rules.": "현재 ‘스마트 정리’가 선택되어 있습니다. 이 규칙을 사용하려면 ‘제자리에 두고 정리’로 전환하세요.",
+            "Выбрана умная сортировка. Чтобы применить эти правила, включите «Сортировка с сохранением мест».": "현재 ‘스마트 정리’가 선택되어 있습니다. 이 규칙을 사용하려면 ‘제자리에 두고 정리’로 전환하세요.",
+            "当前整理方式是「智能排列」，这里的设置只在右键菜单选「保留原位排列」时生效。": "현재 ‘스마트 정리’가 선택되어 있습니다. 우클릭 메뉴에서 ‘제자리에 두고 정리’를 선택할 때만 이 규칙이 적용됩니다.",
+            "Smart Arrange is selected. These rules only apply when you choose Keep-in-Place Arrange from the right-click menu.": "현재 ‘스마트 정리’가 선택되어 있습니다. 우클릭 메뉴에서 ‘제자리에 두고 정리’를 선택할 때만 이 규칙이 적용됩니다.",
+            "Выбрана умная сортировка. Эти правила действуют только при выборе «Сортировка с сохранением мест» в контекстном меню.": "현재 ‘스마트 정리’가 선택되어 있습니다. 우클릭 메뉴에서 ‘제자리에 두고 정리’를 선택할 때만 이 규칙이 적용됩니다."
+          }
+        },
+        {
+          "type": "SmartInventoryArrange.UnifiedSettingsGui",
+          "method": "DrawFixedPage",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "用「保留原位排列」整理时，下面这些东西留在原位，其他物品绕开它们。": "‘제자리에 두고 정리’를 사용하면 아래 아이템은 제자리에 남고, 다른 아이템은 그 주위에 배치됩니다.",
+            "When using Keep-in-Place Arrange, these items stay in place while other items are arranged around them.": "‘제자리에 두고 정리’를 사용하면 아래 아이템은 제자리에 남고, 다른 아이템은 그 주위에 배치됩니다.",
+            "При сортировке с сохранением мест эти предметы остаются на месте, а остальные размещаются вокруг них.": "‘제자리에 두고 정리’를 사용하면 아래 아이템은 제자리에 남고, 다른 아이템은 그 주위에 배치됩니다.",
+            "勾选的类别整类不动": "선택한 범주의 아이템은 모두 제자리에 둡니다.",
+            "Checked categories stay in place": "선택한 범주의 아이템은 모두 제자리에 둡니다.",
+            "Отмеченные категории остаются на месте": "선택한 범주의 아이템은 모두 제자리에 둡니다.",
+            "单独设置优先于类别": "개별 규칙이 범주 규칙보다 우선합니다.",
+            "Individual rules override categories": "개별 규칙이 범주 규칙보다 우선합니다.",
+            "Отдельные правила важнее категорий": "개별 규칙이 범주 규칙보다 우선합니다.",
+            "点 × 删掉单独设置，这件物品改回按类别处理。": "×를 누르면 개별 규칙이 삭제되고 해당 아이템에 다시 범주 규칙이 적용됩니다.",
+            "Click × to remove an individual rule and use the category rule again.": "×를 누르면 개별 규칙이 삭제되고 해당 아이템에 다시 범주 규칙이 적용됩니다.",
+            "Нажмите ×, чтобы удалить отдельное правило и вернуться к правилу категории.": "×를 누르면 개별 규칙이 삭제되고 해당 아이템에 다시 범주 규칙이 적용됩니다."
+          }
+        },
+        {
+          "type": "SmartInventoryArrange.ArrangeFeedback",
+          "method": "WithRestriction",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "1 item stayed in place due to a restriction from the game or another mod.": "게임이나 다른 모드의 제한으로 아이템 1개가 제자리에 남았습니다.",
+            "{0} 件物品因游戏或其他模组的限制留在原位。": "게임이나 다른 모드의 제한으로 아이템 {0}개가 제자리에 남았습니다.",
+            "{0} items stayed in place due to restrictions from the game or other mods.": "게임이나 다른 모드의 제한으로 아이템 {0}개가 제자리에 남았습니다.",
+            "Предметы, оставленные на месте из-за ограничений игры или других модов: {0}.": "게임이나 다른 모드의 제한으로 아이템 {0}개가 제자리에 남았습니다."
+          }
+        },
+        {
+          "type": "SmartInventoryArrange.UnifiedSettingsGui",
+          "method": "ScopeSummary",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "整理范围 {0} 处": "정리 대상 {0}곳",
+            "Arrange in: {0} areas": "정리 대상 {0}곳",
+            "Зоны сортировки: {0}": "정리 대상 {0}곳",
+            "，{0}等 {1} 处除外": " ({0} 등 총 {1}곳 제외)",
+            " (except {0}; {1} in all)": " ({0} 등 총 {1}곳 제외)",
+            " (кроме: {0} и др., всего {1})": " ({0} 등 총 {1}곳 제외)",
+            "，{0} 处除外": " ({0}곳 제외)",
+            " ({0} excluded)": " ({0}곳 제외)",
+            " (исключено: {0})": " ({0}곳 제외)",
+            " (except ": " (",
+            " (кроме: ": " (",
+            ")": " 제외)",
+            "，": " (",
+            "除外": " 제외)",
+            "、": ", "
+          }
         }
       ],
       "refresh": [],
       "source_identity": {
         "assembly_relative_path": "SmartInventoryArrange.Mono.dll",
-        "assembly_sha256": "f40ac4a05153a98842cc0ff119d4d33361109bd7fd1617f74275e52f202b91a1"
+        "assembly_sha256": "c8c84236648f0d0375fc2d6267a15297e98b3be96c3d6c3b414141c47af64776"
       }
     },
     "Pen_mod_pipette": {
@@ -29278,7 +29580,7 @@
       "refresh": [],
       "source_identity": {
         "assembly_relative_path": "AiEmporium.dll",
-        "assembly_sha256": "2ffc1c60040cb648db0714248b2628f3456196d0ecb21f75e54045a13d4d8e39"
+        "assembly_sha256": "2e6b9d362c546682688e78781c86d38fdc0e8138c8d87c62bde43a249564342d"
       }
     },
     "user.realtimeclock": {
@@ -35992,13 +36294,13 @@
       "refresh": [],
       "source_identity": {
         "assembly_relative_path": "CS Weapon Case.dll",
-        "assembly_sha256": "fe8dfca5196da4b1e0be50a8189d9d13ca58276dbe39f156224587fd17c07526"
+        "assembly_sha256": "831ec8af0f3b871a34dad76aecab9c1990ab475f5a05411e5856630184259a2b"
       }
     },
     "traits_probably_fun": {
       "workshop_item_id": "3834226532",
       "assembly_name": "TraitsProbablyFun",
-      "entry_count": 62,
+      "entry_count": 57,
       "manifest": {
         "name": "Perks: Probably Fun",
         "description": "전문 분야 2종과 특성 96종을 추가합니다."
@@ -36116,7 +36418,6 @@
           "mode": "literal_occurrence",
           "force_exact_patch": true,
           "entries": {
-            "未分类\u001f0": "미분류",
             "全部\u001f0": "전체"
           }
         },
@@ -36165,15 +36466,6 @@
           "force_exact_patch": true,
           "entries": {
             "再点一次「确认删除」就会删掉 \u001f0": "「삭제 확인」을 한 번 더 누르면 삭제됩니다: "
-          }
-        },
-        {
-          "type": "TraitsProbablyFun.StarCrossed",
-          "method": "Tick",
-          "mode": "literal_occurrence",
-          "force_exact_patch": true,
-          "entries": {
-            "（无）\u001f0": "(없음)"
           }
         },
         {
@@ -36236,21 +36528,7 @@
           "mode": "literal",
           "argument_index": 0,
           "entries": {
-            "来源：所有": "출처: 전체",
-            "来源：原版": "출처: 기본 게임",
-            "来源：": "출처: "
-          }
-        },
-        {
-          "type": "TraitsProbablyFun.PerkFilters",
-          "method": ".cctor",
-          "mode": "literal",
-          "argument_index": 0,
-          "entries": {
-            "类型：所有": "유형: 전체",
-            "类型：正面": "유형: 긍정",
-            "类型：中性": "유형: 중립",
-            "类型：负面": "유형: 부정"
+            "来源：所有": "출처: 전체"
           }
         },
         {
@@ -36263,12 +36541,39 @@
             "当前分组：{0} · {1} 个": "현재 그룹: {0} · {1}개",
             " 个": " 개"
           }
+        },
+        {
+          "type": "TraitsProbablyFun.PerkChooser",
+          "method": "Build",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            " 点": " 점"
+          }
+        },
+        {
+          "type": "TraitsProbablyFun.PerkChooser+<>c",
+          "method": "<Build>b__24_0",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "先点一张卡再确认。": "먼저 카드 한 장을 선택한 뒤 확정하세요."
+          }
+        },
+        {
+          "type": "TraitsProbablyFun.StarCrossed+<>c__DisplayClass9_0",
+          "method": "<Tick>b__0",
+          "mode": "literal_occurrence",
+          "argument_index": 0,
+          "entries": {
+            "（跳过）\u001f1": "(건너뜀)"
+          }
         }
       ],
       "refresh": [],
       "source_identity": {
         "assembly_relative_path": "TraitsProbablyFun.dll",
-        "assembly_sha256": "a0a658138129ba1144fa7c1b3d16f8f6b7263ee7a80f4cfc358fec7edd6a04e4"
+        "assembly_sha256": "3417ca3e30ca2ced5f1313733903bcbb38e0c761b208cc23569ccb44760b7290"
       },
       "display_replacements": {
         "80天环游地球：只在跳过开场时可用": "80일간의 세계 일주: 도입부를 건너뛴 경우에만 사용할 수 있습니다.",
@@ -37244,10 +37549,10 @@
     "upper_levels": {
       "workshop_item_id": "3838944803",
       "assembly_name": "UpperLevels",
-      "entry_count": 18,
+      "entry_count": 20,
       "manifest": {
         "name": "Upper Levels: Probably DLC",
-        "description": "정거장 상층 구역에 전당포를 여세요. 임대료와 손님 한 명당 거래액이 높아지고, 상층 구역의 새 세력과 직업 이야기가 펼쳐집니다.\n\n【플레이 가능한 직업 5종 / 8종】\n상층 구역의 새 점주, 장기 밀매상, 밀봉 상자 사냥꾼, 공화국 해군 계약업자, 조향사. 나머지 3종은 개발 중입니다.\n\n【주요 콘텐츠】\n· 상층 구역 생태계: 제1막 본편, 상층 구역 전용 손님, 아이템과 기계 300종 이상, 직업별 전용 특성과 특성 탭, 5개 세력의 단골, 카이 와일드의 네트워크와 해결사, 란체 지하 경매, 야간 외출, 100만 크레딧 은퇴 결말.\n· 점포 꾸미기: 블랙 골드, 네온, 레트로 테마 3종과 사이버풍 인터페이스. 설정 → 상층 구역에서 켜거나 끌 수 있고, 기본 게임을 시작할 때 인테리어만 사용할 수도 있습니다.\n\n【사용법과 호환성】\n· 메인 메뉴에서 상층 구역 모드를 켜고 새 게임을 시작하면 적용됩니다. 모드를 끄면 기본 게임에는 영향이 없습니다.\n· 게임 버전 0.46D용입니다. 실행하거나 화면을 전환할 때 게임이 종료되면 먼저 설정에서 ‘기본 인터페이스 사용’을 켜 보세요. 제보용 QQ 그룹: 1132532956."
+        "description": "정거장 상층 구역에 전당포를 여세요. 임대료와 손님 한 명당 거래액이 높아지고, 상층 구역의 새 세력과 직업 이야기가 펼쳐집니다.\n\n【플레이 가능한 직업 6종 / 8종】\n상층 구역의 새 점주, 장기 밀매상, 밀봉 상자 사냥꾼, 공화국 해군 계약업자, 조향사, 개인 경매 주관자. 나머지 2종은 개발 중입니다.\n\n【주요 콘텐츠】\n· 상층 구역 생태계: 제1막 본편, 상층 구역 전용 손님, 아이템과 기계 300종 이상, 직업별 전용 특성과 특성 탭, 5개 세력의 단골, 카이 와일드의 네트워크와 해결사, 란체 지하 경매, 야간 외출, 100만 크레딧 은퇴 결말.\n· 점포 꾸미기: 블랙 골드, 네온, 레트로 테마 3종과 사이버풍 인터페이스. 설정 → 상층 구역에서 켜거나 끌 수 있고, 기본 게임을 시작할 때 인테리어만 사용할 수도 있습니다.\n\n【사용법과 호환성】\n· 메인 메뉴에서 상층 구역 모드를 켜고 새 게임을 시작하면 적용됩니다. 모드를 끄면 기본 게임에는 영향이 없습니다.\n· 게임 버전 0.46D용입니다. 실행하거나 화면을 전환할 때 게임이 종료되면 먼저 설정에서 ‘기본 인터페이스 사용’을 켜 보세요. 제보용 QQ 그룹: 1132532956."
       },
       "routes": [
         {
@@ -37283,15 +37588,6 @@
           }
         },
         {
-          "type": "UpperLevels.Social.AuctionUI",
-          "method": "BuildLobbyModal",
-          "mode": "literal_occurrence",
-          "force_exact_patch": true,
-          "entries": {
-            "HOUSE LANZE // VAULT\u001f0": "란체 가문 // 금고"
-          }
-        },
-        {
           "type": "UpperLevels.Professions.NavyExpeditionUI",
           "method": "BuildHeader",
           "mode": "literal_occurrence",
@@ -37299,7 +37595,8 @@
           "entries": {
             "SYS // NAV-CMD-07\u001f0": "시스템 // NAV-CMD-07",
             "NET // REV-OPS\u001f0": "통신망 // REV-OPS",
-            "SUB // SALVAGE-02\u001f0": "외주 // SALVAGE-02"
+            "SUB // SALVAGE-02\u001f0": "외주 // SALVAGE-02",
+            "SUB // REQ-01\u001f0": "외주 // REQ-01"
           }
         },
         {
@@ -37337,12 +37634,30 @@
           "entries": {
             "Lv.\u001f0": "레벨 "
           }
+        },
+        {
+          "type": "UpperLevels.Social.AuctionUI",
+          "method": "BuildStageOverlays",
+          "mode": "literal_occurrence",
+          "argument_index": 0,
+          "entries": {
+            "LOT #{0} / {1}\u001f0": "경매품 #{0} / {1}"
+          }
+        },
+        {
+          "type": "UpperLevels.Professions.AuctioneerItems",
+          "method": "FormatSetLotContentsInline",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "{0}({1}c)": "{0}({1} 크레딧)"
+          }
         }
       ],
       "refresh": [],
       "source_identity": {
         "assembly_relative_path": "UpperLevels.dll",
-        "assembly_sha256": "b7b0be41c099d03e9a97da4cb81417abb1a3797ff9fd4d918ca2285352d0d597"
+        "assembly_sha256": "a3aadbe49405a9a0ba4ac1a64513654f6f8f8f04e46bd77be5c9df7b5a47b277"
       }
     },
     "combat_contracts": {
@@ -46182,7 +46497,7 @@
     "gunmod_tarkov": {
       "workshop_item_id": "3831650864",
       "assembly_name": "GunModTarkov",
-      "entry_count": 344,
+      "entry_count": 336,
       "display_replacements": {
         "精准": "명중률",
         "点击槽位": "클릭한 슬롯",
@@ -46211,8 +46526,6 @@
           "mode": "literal",
           "argument_index": 0,
           "entries": {
-            "改装界面": "개조 화면",
-            "枪械列表": "총기 목록",
             "武器构建": "무기 구성",
             "全部枪械": "모든 총기",
             "卸下全部": "모두 분리",
@@ -46399,7 +46712,7 @@
         },
         {
           "type": "GunModTarkov.GunBenchView+<>c",
-          "method": "<get_ScaleEntry>b__101_1",
+          "method": "<get_ScaleEntry>b__111_1",
           "mode": "literal",
           "argument_index": 0,
           "entries": {
@@ -46408,7 +46721,7 @@
         },
         {
           "type": "GunModTarkov.GunBenchView+<>c",
-          "method": "<get_ReturnModeEntry>b__121_1",
+          "method": "<get_ReturnModeEntry>b__131_1",
           "mode": "literal",
           "argument_index": 0,
           "entries": {
@@ -46417,7 +46730,7 @@
         },
         {
           "type": "GunModTarkov.GunBenchView+<>c",
-          "method": "<get_HideInstalledEntry>b__125_1",
+          "method": "<get_HideInstalledEntry>b__135_1",
           "mode": "literal",
           "argument_index": 0,
           "entries": {
@@ -46426,7 +46739,7 @@
         },
         {
           "type": "GunModTarkov.GunBenchView+<>c",
-          "method": "<get_MergeDupEntry>b__129_1",
+          "method": "<get_MergeDupEntry>b__139_1",
           "mode": "literal",
           "argument_index": 0,
           "entries": {
@@ -46434,7 +46747,7 @@
           }
         },
         {
-          "type": "GunModTarkov.GunBenchView+<>c__DisplayClass85_2",
+          "type": "GunModTarkov.GunBenchView+<>c__DisplayClass84_2",
           "method": "<BuildPopup>b__5",
           "mode": "literal",
           "argument_index": 0,
@@ -46446,7 +46759,7 @@
           }
         },
         {
-          "type": "GunModTarkov.GunBenchView+<>c__DisplayClass85_3",
+          "type": "GunModTarkov.GunBenchView+<>c__DisplayClass84_3",
           "method": "<BuildPopup>b__9",
           "mode": "literal",
           "argument_index": 0,
@@ -46613,7 +46926,7 @@
           }
         },
         {
-          "type": "GunModTarkov.GunBenchView+<>c__DisplayClass165_0",
+          "type": "GunModTarkov.GunBenchView+<>c__DisplayClass175_0",
           "method": "<KeyButton>b__0",
           "mode": "literal",
           "argument_index": 0,
@@ -46629,16 +46942,6 @@
           "entries": {
             "长夜战术属性": "긴 밤 전술 능력치",
             "Long Night Tactics": "긴 밤 전술 능력치",
-            "伤害 ": "피해 ",
-            "DMG ": "피해 ",
-            "命中 ": "명중률 ",
-            "HIT ": "명중률 ",
-            "每次 ": "행동당 발사 ",
-            "Shots ": "행동당 발사 ",
-            "弹匣 ": "탄창 ",
-            "Mag ": "탄창 ",
-            "卡壳 ": "걸림 ",
-            "Jam ": "걸림 ",
             "点击展开 ▾": "펼치기 ▾",
             "Click to expand ▾": "펼치기 ▾"
           }
@@ -46751,12 +47054,24 @@
             "人机工效": "조작성",
             "精准度": "명중률"
           }
+        },
+        {
+          "type": "GunModTarkov.GunBenchView",
+          "method": "BuildNightRunOverlayEx",
+          "mode": "literal",
+          "argument_index": 0,
+          "entries": {
+            "枪械属性": "총기 성능",
+            "Weapon Stats": "총기 성능",
+            "收起 ▴": "접기 ▴",
+            "Collapse ▴": "접기 ▴"
+          }
         }
       ],
       "refresh": [],
       "source_identity": {
         "assembly_relative_path": "GunModTarkov.dll",
-        "assembly_sha256": "d55b62c72813556427af1ba8dc1ee52d9046cb9cd545cd0075a7526312ddf342"
+        "assembly_sha256": "e83ca619f73654c4f8aa8c77c41116896c4d6d057359e298327a4a4d1bd8485d"
       },
       "manifest": {
         "name": "Gun Mod Tarkov",
@@ -47252,7 +47567,7 @@
     "yexiaoyang.InteriorExpansion": {
       "workshop_item_id": "3841509159",
       "assembly_name": "yexiaoyang.InteriorExpansion",
-      "entry_count": 433,
+      "entry_count": 435,
       "manifest": {
         "name": "Probably Stolen: Claims & Uprisings",
         "description": "가게 뒷방을 확장해 정수·수경재배·제련·총기 제조·양조·보관 시설과 지휘소, 사이버네틱 의수 제작실을 마련할 수 있습니다. 지휘소에서는 자원을 관리하고 병사를 모집해 장비를 지급할 수 있습니다. 하층 구역과 중층 구역에서 작전을 수행하고, 메크 공장에서 모듈식 메크를 조립할 수 있습니다. 턴제 전투, 영지 개발, 일일 결산도 지휘소 기능에 포함됩니다. 중층 구역 작전을 마치고 우주 정거장 최고 의회와 계약을 맺으면 군사 지휘 기지를 건설하고 항성 지도와 우주선 제조 공장을 이용할 수 있습니다. 원정대를 파견해 식민지를 세울 수도 있습니다."
@@ -48735,7 +49050,9 @@
             "长风巨斑采集区": "장풍 대반점 채취 구역",
             "暮冕": "황혼의 왕관",
             "暗环急流带": "어둠고리 제트 기류대",
-            "极冠云港": "극관 구름항"
+            "极冠云港": "극관 구름항",
+            "物品回收站": "물품 재활용소",
+            "建成后可按物品估值积攒回收积分，每满 {0} 分获得一件随机物品。": "건설 후 물품을 재활용하면 물품 가치에 따라 재활용 포인트가 쌓입니다. {0}포인트를 모을 때마다 무작위 물품을 하나 얻습니다."
           }
         },
         {
@@ -48771,7 +49088,7 @@
       "refresh": [],
       "source_identity": {
         "assembly_relative_path": "Assemblies/yexiaoyang.InteriorExpansion.dll",
-        "assembly_sha256": "53d93039162e9b44f8645e21a0e64cbc7629a604f49356a6c0c85b0ebf8e3f9c"
+        "assembly_sha256": "8bfffd7af7781af2853581f76ea14295c1ee992e4447ee0868eab58e2f256f97"
       },
       "display_replacements": {
         "yexiaoyang.settings.section": "튜토리얼",
@@ -48818,7 +49135,7 @@
       "refresh": [],
       "source_identity": {
         "assembly_relative_path": "VanillaChemExt.dll",
-        "assembly_sha256": "0c7a1b44d8a7778195de522ddf5c6e54e10c14bab3985506836ddc200d38dfce"
+        "assembly_sha256": "48461b89967cc8eaeb1dadfab4746a55a8d778a832a24c1234a63d1ff8157a0c"
       },
       "display_replacements": {
         "蒸发 / Evaporation": "증발",
@@ -50863,14 +51180,14 @@
       ],
       "source_identity": {
         "assembly_relative_path": "UpperBlackGlove.dll",
-        "assembly_sha256": "e6f264d3d6947c34f3956c319a9fc712df03b77009894ddac69d750a6101a50b"
+        "assembly_sha256": "5231cf4a1c339764177fe67d0634ff964c68859e492d7ee3c357c45702437903"
       },
       "entry_count": 154
     },
     "ProbablySmokers": {
       "workshop_item_id": "3847469289",
       "assembly_name": "ProbablySmokers",
-      "entry_count": 439,
+      "entry_count": 447,
       "manifest": {
         "name": "Probably Smokers",
         "description": "기본 게임의 담배 콘텐츠를 확장합니다. 20종이 넘는 담배를 추가하며, 각 제품에 직접 그린 아이콘과 확대 이미지, 보루 아이콘을 제공합니다. 다양한 담배 구매자와 판매자, 사건, 의뢰 등도 추가됩니다. 이제 담배를 판매하고 해당 등급의 담배를 배급받으려면 보안대가 발급하는 담배 소매 허가증이 필요합니다. 암시장에서 거래하거나 금지된 담배를 직접 만들어 팔아 더 큰 수익을 낼 수도 있고, 영업이 끝난 뒤 행운의 담배 자판기에서 운을 시험해 볼 수도 있습니다."
@@ -51287,22 +51604,30 @@
             "烟叶槽": "담뱃잎",
             "烟纸槽": "담배 종이",
             "卷烟机": "담배 말이기",
-            "一台每天能将三片烟草叶自动切碎并烘干再卷制成散烟的机器。每卷制一根散烟需要消耗一张烟纸。夜间运行。": "매일 밤 담뱃잎 세 장을 자동으로 잘게 썰어 말린 뒤 낱개 담배로 마는 기계입니다.\n한 개비를 말 때마다 담배 종이 한 장을 소모합니다.",
             "由地下制烟点制作并出售的机器，在烟草管控严格的下层区颇受好评。": "지하 담배 공방에서 제작해 판매하는 기계로, 담배 단속이 엄격한 하층 구역에서 호평을 받고 있다.",
             "烘干热源": "건조 열원",
             "只要提供电力便可发热，每晚消耗2点能量。": "전력이 공급되는 동안 열을 내며, 밤마다 에너지 2를 소모합니다.",
             "热量的来源是放射性金属，然而制造商声称“完全无害”。": "방사성 금속으로 열을 내지만, 제조사는 “완전히 무해하다”고 주장한다.",
             "一盒烟纸": "담배 종이 한 갑",
-            "用于卷制散烟的烟纸，一盒50张。": "낱개 담배를 말 때 쓰는 담배 종이입니다. 한 갑에 50장 들어 있습니다.",
             "回收纸上涂的橘红色染料是为了模拟出不存在的滤嘴。": "재활용 종이에 주홍색 염료를 칠해 필터가 있는 것처럼 보이게 했다.",
             "卷烟机说明书": "담배 말이기 설명서",
-            "卷烟机每晚可以将三份烟草叶卷成三根烟，每卷一根烟会消耗一张烟纸。性能影响产出，效率影响耗电量，质量无影响。": "담배 말이기는 매일 밤 담뱃잎 세 장으로 낱개 담배 세 개비를 말 수 있습니다.\n한 개비를 말 때마다 담배 종이 한 장을 소모합니다.\n성능은 생산량에, 효율은 전력 소모량에 영향을 줍니다. 품질은 영향을 주지 않습니다.",
             "烟草叶": "담뱃잎",
             "新鲜烟草叶，需要经过烘干后才能卷制成烟。": "신선한 담뱃잎입니다. 담배로 말려면 먼저 건조해야 합니다.",
             "干嚼也别有一番风味。": "말려서 씹어도 나름의 풍미가 있다.",
             "烟草种子": "담배 씨앗",
             "一种基因编辑过的烟草作物，其生长不受任何营养物质或者水质的影响。一株烟草可以收获两次。": "유전자 편집을 거친 담배 품종의 씨앗입니다.\n영양분이나 수질에 관계없이 자라며, 한 포기에서 두 번 수확할 수 있습니다.",
-            "地下制烟点经过不懈的努力，终于将原本繁复的种植烟草工艺改成了只要有水就行。": "지하 담배 공방이 끈질기게 연구한 끝에, 그토록 손이 많이 가던 담배를 이제는 물만 있으면 키울 수 있게 됐다."
+            "地下制烟点经过不懈的努力，终于将原本繁复的种植烟草工艺改成了只要有水就行。": "지하 담배 공방이 끈질기게 연구한 끝에, 그토록 손이 많이 가던 담배를 이제는 물만 있으면 키울 수 있게 됐다.",
+            "一台每天能将三片烟草叶自动切碎并烘干再卷制成散烟的机器。每次卷制固定消耗三张烟纸，性能加成能多产烟而不多耗烟纸。夜间运行。": "매일 밤 담뱃잎 세 장을 자동으로 잘게 썰어 말린 뒤 낱개 담배로 마는 기계입니다.\n한 번 작동할 때마다 담배 종이 세 장을 소모합니다.\n성능 보너스로 담배를 더 많이 말아도 종이는 추가로 소모하지 않습니다.",
+            "卷烟机每晚可以将三片烟草叶卷成三根烟，固定消耗三张烟纸。性能加成能多产烟、烟纸消耗不变，效率影响耗电量，质量无影响。": "담배 말이기는 매일 밤 담뱃잎 세 장으로 낱개 담배 세 개비를 말 수 있습니다.\n성능 보너스로 생산량이 늘어나도 한 번에 소모하는 담배 종이는 세 장으로 고정됩니다.\n효율은 전력 소모량에 영향을 줍니다. 품질은 영향을 주지 않습니다.",
+            "用于卷制散烟的烟纸，一盒60张。": "낱개 담배를 말 때 쓰는 담배 종이입니다. 한 갑에 60장 들어 있습니다.",
+            "散烟收纳工具": "낱개 담배 보관 도구",
+            "由回收聚丙烯制作而成的收纳散烟的传统工具。": "재활용 폴리프로필렌으로 만든 전통적인 낱개 담배 보관 도구입니다.",
+            "也就是塑料袋。": "쉽게 말해, 비닐봉지입니다.",
+            "超科技塑封机": "하이퍼테크 비닐 포장기",
+            "由塑封机加装超科技电子元件组装而成，消耗能量即可一键封装整条香烟。": "기존 비닐 포장기에 하이퍼테크 전자 부품을 장착한 기계입니다.\n버튼을 한 번 누르면 에너지를 소모해 담배 한 보루를 통째로 밀봉합니다.",
+            "光是这台机器的外壳成本就已经超出了一般地下制烟工厂能承受的范围。": "웬만한 지하 담배 공장에서는 이 기계의 외장재 값조차 감당할 수 없습니다.",
+            "一键打包": "담배 보루 밀봉",
+            "操作": "조작"
           }
         },
         {
@@ -51344,7 +51669,7 @@
           }
         },
         {
-          "type": "ProbablySmokers.VossStory+<>c__DisplayClass76_0",
+          "type": "ProbablySmokers.VossStory+<>c__DisplayClass80_0",
           "method": "<ReplaceSlipCharge>b__1",
           "mode": "literal",
           "argument_index": 0,
@@ -51364,7 +51689,7 @@
       "refresh": [],
       "source_identity": {
         "assembly_relative_path": "ProbablySmokers.dll",
-        "assembly_sha256": "9dab24f0fccc7be19104b603c4e2f6eb9f804d2494f60c8c6ab63cbf67b2fb27"
+        "assembly_sha256": "106ce86a06bda24375590973cd7f22593f4719aa5ba732f7d5f89cd1c63c561c"
       }
     }
   }

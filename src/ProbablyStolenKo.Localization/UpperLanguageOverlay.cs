@@ -103,7 +103,7 @@ namespace ProbablyStolenKo
         {
             var bytes = ModHelper.ReadModFileBytes(TargetModId, "UpperLevels.dll");
             if (bytes == null) return false;
-            const string expected = "b7b0be41c099d03e9a97da4cb81417abb1a3797ff9fd4d918ca2285352d0d597";
+            const string expected = "a3aadbe49405a9a0ba4ac1a64513654f6f8f8f04e46bd77be5c9df7b5a47b277";
             const string hex = "0123456789abcdef";
             using (var hash = SHA256.Create())
             {

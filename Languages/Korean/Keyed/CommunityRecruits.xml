@@ -40,4 +40,6 @@
   <yexiaoyang.hidden.luying.name>리예푸</yexiaoyang.hidden.luying.name>
   <yexiaoyang.hidden.luying.role>위상 전투원</yexiaoyang.hidden.luying.role>
   <yexiaoyang.hidden.luying.bio>리예푸는 위상 이동으로 거리를 좁히고 적을 제자리에서 유인해 낸 뒤, 빈틈을 노려 공격합니다.</yexiaoyang.hidden.luying.bio>
+  <yexiaoyang.hidden.disable_extra_item_production>추가 물품 제작 끄기</yexiaoyang.hidden.disable_extra_item_production>
+  <yexiaoyang.hidden.disable_extra_item_production_tooltip>이 설정을 켜면 이 병사는 매일 또는 행동이 끝날 때 추가 물품을 제작하지 않습니다.</yexiaoyang.hidden.disable_extra_item_production_tooltip>
 </LanguageData>
