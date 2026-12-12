@@ -68,4 +68,9 @@
   <yexiaoyang.ship_factory.tooltip.fuel_unlocked>우주선 제작소에서 우주선 내부에 장착하세요.</yexiaoyang.ship_factory.tooltip.fuel_unlocked>
   <yexiaoyang.ship_factory.tooltip.shield_note>행성 착륙 생존력은 우주선의 행성 착륙 판정에만 적용되며, 전투에는 영향을 주지 않습니다.</yexiaoyang.ship_factory.tooltip.shield_note>
   <yexiaoyang.ship_factory.route_ap>항로 이용 시 {cost} AP 소모</yexiaoyang.ship_factory.route_ap>
+  <yexiaoyang.ship_factory.rename_button>이름 변경</yexiaoyang.ship_factory.rename_button>
+  <yexiaoyang.ship_factory.rename_hint>이름이나 ‘이름 변경’을 클릭하면 우주선 이름을 수정할 수 있어요. 이름을 지우면 기본 이름으로 돌아가요.</yexiaoyang.ship_factory.rename_hint>
+  <yexiaoyang.ship_factory.rename_unavailable>이제 여기서는 이 우주선의 이름을 변경할 수 없어요.</yexiaoyang.ship_factory.rename_unavailable>
+  <yexiaoyang.ship_factory.name_too_long>우주선 이름은 최대 {limit}자까지 입력할 수 있어요.</yexiaoyang.ship_factory.name_too_long>
+  <yexiaoyang.ship_factory.rename_failed>우주선 이름을 저장하지 못했어요.</yexiaoyang.ship_factory.rename_failed>
 </LanguageData>

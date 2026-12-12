@@ -1,4 +1,4 @@
-﻿dsp_no_trash_description,쓰레기통이 밀수 은닉처로 개조되어 청소 서비스가 더 이상 비우지 않습니다. 폐점 전에 카운터 밖에 물건을 두면 그대로 가져갑니다.
+dsp_no_trash_description,쓰레기통이 밀수 은닉처로 개조되어 청소 서비스가 더 이상 비우지 않습니다. 폐점 전에 카운터 밖에 물건을 두면 그대로 가져갑니다.
 dsp_cellar_description,"양조 기간이 1일 줄고, 완성된 술은 3일 숙성됩니다."
 dsp_picky_customers_description,손님들이 더 특이한 요구를 내놓습니다.
 dsp_never_empty_handed_description,밤에 다른 장소에 다녀온 뒤 가게로 돌아왔을 때 주머니가 하나 이상 비어 있으면 15 크레딧을 얻습니다. 배낭 칸은 세지 않습니다.
@@ -187,3 +187,59 @@ dsp_wild_favor_description,"게임을 시작하면 와일드에게 전화할 수
 dsp_wild_favor_name,와일드의 호의
 dsp_wild_lover_description,이벤트가 발생할 때마다 와일드의 호의 10점을 얻습니다.
 dsp_wild_lover_name,와일드의 정보원
+dsp_ashish_takeover_1,리베이원은 이제 없어. 그가 쓰던 전화카드를 내가 손에 넣었지.
+dsp_ashish_takeover_2,이제 오코모 히트 장사는 내가 맡는다.
+dsp_butcher_deliver_1,물건 가져왔어.
+dsp_butcher_deliver_2,골라.
+dsp_butcher_done,다음에 또 전화해.
+dsp_butcher_greet,좋은 물건 있어. 좀 살래?
+dsp_butcher_ready,내일 가져다주지.
+dsp_butcher_refuse,네 뱃살에서 비계를 도려내 그 기름에 네 살코기를 구워 주마.
+dsp_cartel_deliver_1,물건 여기 있어.
+dsp_cartel_deliver_2,다 보고 나면 말해.
+dsp_cartel_done,아무한테도 들키지 마.
+dsp_cartel_greet,물건 있어. 뭐가 필요하지?
+dsp_cartel_intro_1,우리 '화학자'가 네 얘기를 하더군.
+dsp_cartel_intro_2,믿을 만한 사람이라던데.
+dsp_cartel_intro_3,그래야 할 거야.
+dsp_cartel_ready,내일 가져다주지. 입단속 잘해.
+dsp_cartel_report_line,그래? 쓴맛을 좀 봐야 정신을 차리겠군.
+dsp_georgio_deliver_1,조르지오가 왔다!
+dsp_georgio_deliver_2,이 보물들 좀 봐!
+dsp_georgio_done,"또 보자고, 친구!"
+dsp_georgio_greet,"안녕, 친구! 오늘 자네 운이 아주 좋은데!"
+dsp_georgio_ready,이 조르지오가 내일 가져다줄게!
+dsp_hydro_menu_row,수경 재배용 물
+dsp_job_phone_bye,필요하면 또 전화해.
+dsp_job_phone_decline,지금은 됐어.
+dsp_job_phone_greet,"물건이 좀 있는데, 필요해?"
+dsp_job_phone_order,내일 가져다줘.
+dsp_job_phone_ready,"좋아, 내일 보자."
+dsp_li_deliver_1,주문한 물건이 왔네.
+dsp_li_deliver_2,천천히 살펴보게.
+dsp_li_done,좋은 거래였네.
+dsp_li_greet,뭐가 필요한가?
+dsp_li_ready,내일 가져다주지.
+dsp_no_trash_clear_service,쓰레기통 비우기
+dsp_officer_line_1,무슨 일이야?
+dsp_officer_line_2,보안대에 들러서 한잔하고 가자고.
+dsp_option_diag_mode,진단 모드
+dsp_option_diag_mode_tooltip,"켜면 이 모드의 상세 진단 정보가 로그에 기록됩니다(문제 해결용). 기본적으로 꺼져 있으며, 이때는 주요 경고와 오류만 기록됩니다."
+dsp_option_jackie_ring_len_tooltip,켜짐: 원본 게임처럼 벨소리 길이가 1~5초 사이에서 무작위로 정해집니다(멜로디는 그대로 유지됩니다). 꺼짐: 벨소리 길이가 기본값인 7초로 고정됩니다. '성룡' 특성이 있을 때의 전화벨 소리에만 적용됩니다.
+dsp_option_ui_scale,UI 확대
+dsp_option_ui_scale_percent,UI 확대 비율(%)
+dsp_option_vanessa_off_tooltip,켜짐: AI 모드를 판매하는 상인 바네사가 더 이상 찾아오지 않습니다. 꺼짐: '데이 아 밀리언즈' 특성이 있으면 평소처럼 바네사가 찾아옵니다. 오그 수가 두 배로 늘어나는 등 특성 자체의 효과에는 영향을 주지 않습니다.
+dsp_preset_rename_label,이름:
+dsp_ration_branch_description,매주 월요일에는 배급소 배달원이 찾아와 식품과 음료를 대량으로 정가의 80%에 판매합니다(배급권 잔액 우선 사용). 매주 일요일에는 배급소 회수원이 찾아와 식품을 정가의 70%에 매입합니다(크레딧으로 지급).
+dsp_ration_branch_name,배급소 분소
+dsp_ration_choice_amount,{0} 크레딧
+dsp_ration_choice_none,"아뇨, 괜찮아요."
+dsp_ration_courier_again,더 필요하신가요? 식품 할당량이 아직 {0} 남아 있어요.
+dsp_ration_courier_hello,이번 주 배급 식품을 가져왔어요. 식품 할당량이 {0} 남아 있어요. 얼마나 구매하시겠어요?
+dsp_ration_donate,기부
+dsp_ration_recycler_intro,저는 식량 창고 책임자예요. 배급소 분소에서 남는 식품을 매입하고 있어요. 매입 예산이 다 떨어지면 기부도 환영해요. 기부하시면 식품 할당량을 늘리는 데도 도움이 돼요.
+dsp_ration_week_log,"배급소 분소: 이번 주 할당량 +{0}, 현재 {1}."
+dsp_shutter_morning_failed,"오늘 아침 정산 중 오류가 발생했습니다. 배당금 지급, 감정서 발급 등 일부 정산 항목이 반영되지 않았을 수 있습니다. 상점은 정상적으로 열 수 있습니다."
+dsp_supplier_already_coming,이미 오는 중이야. 내일 도착해.
+dsp_supplier_order_line,"좋아, 내일 보자."
+dsp_trash_dump_menu,쏟아 버리기

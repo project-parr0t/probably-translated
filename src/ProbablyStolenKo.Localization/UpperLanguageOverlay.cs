@@ -103,7 +103,7 @@ namespace ProbablyStolenKo
         {
             var bytes = ModHelper.ReadModFileBytes(TargetModId, "UpperLevels.dll");
             if (bytes == null) return false;
-            const string expected = "a3aadbe49405a9a0ba4ac1a64513654f6f8f8f04e46bd77be5c9df7b5a47b277";
+            const string expected = "e61e2758fd98ecb7baf6bf07949d22bb32ea54967ee9d9c65d561c6cf2a0653d";
             const string hex = "0123456789abcdef";
             using (var hash = SHA256.Create())
             {
@@ -963,12 +963,13 @@ namespace ProbablyStolenKo
                 new LabelRule("Page 5", "페이지 5"),
                 new LabelRule("Page 6", "페이지 6"),
             }),
-            new BookRule("ul_auctioneer_guide", "03e102d4ae4cc4fecc2cff3688ee7aabc115d9f8da3ee1c2c51264543e939916", new LabelRule("典藏私拍手册", "개인 경매 안내서"), new[]
+            new BookRule("ul_auctioneer_guide", "15b5699f18dafe39e1f9afd430797dfce39c2c6dc31f84b03da078b002ea5735", new LabelRule("典藏私拍手册", "개인 경매 안내서"), new[]
             {
                 new LabelRule("Page 1", "페이지 1"),
                 new LabelRule("Page 2", "페이지 2"),
                 new LabelRule("Page 3", "페이지 3"),
                 new LabelRule("Page 4", "페이지 4"),
+                new LabelRule("Page 5", "페이지 5"),
             }),
             new BookRule("ul_newcomer_guide", "a135831f2f3a9c4199d3fcdeab38fefd67acdb922c90016defd3f444badbd490", new LabelRule("开店守则", "상점 운영 안내서"), new[]
             {

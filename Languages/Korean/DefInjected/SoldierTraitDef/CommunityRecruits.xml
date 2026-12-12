@@ -111,4 +111,7 @@
   <yexiaoyang.trait.changan_shadow_pursuit.label>그림자 추격</yexiaoyang.trait.changan_shadow_pursuit.label>
   <yexiaoyang.trait.changan_shadow_pursuit.description>창안이 그림자 속을 지나 다음 적에게 다가갈 때도 칼날의 열기는 아직 가시지 않았습니다.</yexiaoyang.trait.changan_shadow_pursuit.description>
   <yexiaoyang.trait.changan_shadow_pursuit.effect>근접 전투 직업의 ‘등 뒤 찌르기’로 적을 처치하면 해당 기술의 재사용 대기시간이 즉시 초기화되고, 이번 턴이 끝날 때까지 AP 소모량이 절반으로 줄어듭니다.</yexiaoyang.trait.changan_shadow_pursuit.effect>
+  <yexiaoyang.trait.heng_stone.label>괴력의 소유자</yexiaoyang.trait.heng_stone.label>
+  <yexiaoyang.trait.heng_stone.description>온몸이 하나의 돌덩어리로 이루어져 있다. 손상된 부위는 새 재료로 메울 수 있다.</yexiaoyang.trait.heng_stone.description>
+  <yexiaoyang.trait.heng_stone.effect>초기 생존력은 2,600이며, 재료를 소지하면 생존력이 증가합니다. 근접 화력은 200에 현재 체력의 6%를 더한 값입니다. 배낭이나 생체공학 의수를 장착할 수 없으며, 무기나 의약품을 소지할 수 없습니다. 단, 레테의 물과 구원주는 소지하고 사용할 수 있습니다.</yexiaoyang.trait.heng_stone.effect>
 </LanguageData>

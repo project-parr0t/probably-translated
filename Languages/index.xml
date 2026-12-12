@@ -19,6 +19,7 @@
   <li>Languages/Korean/DefInjected/ItemDef/Mechs.xml</li>
   <li>Languages/Korean/DefInjected/ItemDef/ShipParts.xml</li>
   <li>Languages/Korean/DefInjected/ItemDef/ShipScrap.xml</li>
+  <li>Languages/Korean/DefInjected/ItemDef/SoldierTonics.xml</li>
   <li>Languages/Korean/DefInjected/ItemDef/StarCapturedParts.xml</li>
   <li>Languages/Korean/DefInjected/PawnDef/Yexiaoyang.xml</li>
   <li>Languages/Korean/DefInjected/RoomDef/BrewingRoom.xml</li>
@@ -39,9 +40,20 @@
   <li>Languages/Korean/DefInjected/RoomLevelDef/WaterRoom.xml</li>
   <li>Languages/Korean/DefInjected/SoldierTraitDef/CommunityRecruits.xml</li>
   <li>Languages/Korean/DefInjected/SoldierTraitDef/HiddenRecruits.xml</li>
+  <li>Languages/Korean/DefInjected/SoldierTraitDef/SubmissionRats.xml</li>
+  <li>Languages/Korean/DefInjected/SoldierTraitDef/SubmissionTraitRevision1217.xml</li>
   <li>Languages/Korean/DefInjected/SoldierTraitDef/Traits.xml</li>
   <li>Languages/Korean/DefInjected/SoldierTraitDef/Traits077.xml</li>
   <li>Languages/Korean/DefInjected/SoldierTraitDef/VeteranTraits.xml</li>
+  <li>Languages/Korean/DefInjected/SoldierTraitDef/YexiaoyuTraits.xml</li>
+  <li>Languages/Korean/Keyed/AbyssCatalog.xml</li>
+  <li>Languages/Korean/Keyed/AbyssDynamicRewards.xml</li>
+  <li>Languages/Korean/Keyed/AbyssInterface.xml</li>
+  <li>Languages/Korean/Keyed/AbyssItemHints.xml</li>
+  <li>Languages/Korean/Keyed/AbyssMechLore.xml</li>
+  <li>Languages/Korean/Keyed/AbyssMechSkills.xml</li>
+  <li>Languages/Korean/Keyed/AbyssPotion.xml</li>
+  <li>Languages/Korean/Keyed/AbyssRunNotices.xml</li>
   <li>Languages/Korean/Keyed/Authority081.xml</li>
   <li>Languages/Korean/Keyed/Authority082.xml</li>
   <li>Languages/Korean/Keyed/AutomationPanel.xml</li>
@@ -65,6 +77,7 @@
   <li>Languages/Korean/Keyed/CouncilTreaty.xml</li>
   <li>Languages/Korean/Keyed/District082.xml</li>
   <li>Languages/Korean/Keyed/DistrictActions068.xml</li>
+  <li>Languages/Korean/Keyed/DistrictAssignmentStatus.xml</li>
   <li>Languages/Korean/Keyed/DistrictAutomation.xml</li>
   <li>Languages/Korean/Keyed/DistrictBackend.xml</li>
   <li>Languages/Korean/Keyed/DistrictBalance081.xml</li>
@@ -107,8 +120,11 @@
   <li>Languages/Korean/Keyed/SoldierInventory070.xml</li>
   <li>Languages/Korean/Keyed/SoldierMechanicalHands.xml</li>
   <li>Languages/Korean/Keyed/SoldierModel.xml</li>
+  <li>Languages/Korean/Keyed/SoldierPotions.xml</li>
   <li>Languages/Korean/Keyed/SoldierProfessions.xml</li>
   <li>Languages/Korean/Keyed/SoldierSupply082.xml</li>
+  <li>Languages/Korean/Keyed/SoldierTonicItems.xml</li>
+  <li>Languages/Korean/Keyed/SoldierTraitPreview.xml</li>
   <li>Languages/Korean/Keyed/SoldierTraits074.xml</li>
   <li>Languages/Korean/Keyed/SoldierWindows.xml</li>
   <li>Languages/Korean/Keyed/StarCargoSpares.xml</li>
@@ -121,6 +137,8 @@
   <li>Languages/Korean/Keyed/StarRecycling.xml</li>
   <li>Languages/Korean/Keyed/StarRegionPresentation.xml</li>
   <li>Languages/Korean/Keyed/StorageRoom.xml</li>
+  <li>Languages/Korean/Keyed/SubmissionRats.xml</li>
+  <li>Languages/Korean/Keyed/TacticalAbyssKit.xml</li>
   <li>Languages/Korean/Keyed/TacticalAmmo.xml</li>
   <li>Languages/Korean/Keyed/TacticalAnnouncement.xml</li>
   <li>Languages/Korean/Keyed/TacticalBriefing.xml</li>
@@ -132,4 +150,6 @@
   <li>Languages/Korean/Keyed/WaterRoom.xml</li>
   <li>Languages/Korean/Keyed/Yexiaoyang.xml</li>
   <li>Languages/Korean/Keyed/YexiaoyangContact069.xml</li>
+  <li>Languages/Korean/Keyed/YexiaoyangTonics.xml</li>
+  <li>Languages/Korean/Keyed/YexiaoyuTraits.xml</li>
 </LanguageFiles>

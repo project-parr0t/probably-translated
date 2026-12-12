@@ -13,4 +13,6 @@
   <yexiaoyang.district.siege.星际海盗>성간 해적</yexiaoyang.district.siege.星际海盗>
   <yexiaoyang.district.siege.叛军>반란군</yexiaoyang.district.siege.叛军>
   <yexiaoyang.district.siege.虫族>곤충 군체</yexiaoyang.district.siege.虫族>
+  <yexiaoyang.star.map.local_defend_deployed>이미 전장에 배치됨</yexiaoyang.star.map.local_defend_deployed>
+  <yexiaoyang.star.map.local_defend_reinforcement_unavailable>지금은 선택한 지원군을 전장에 배치할 수 없어요. 잠시 후 다시 시도해 주세요.</yexiaoyang.star.map.local_defend_reinforcement_unavailable>
 </LanguageData>

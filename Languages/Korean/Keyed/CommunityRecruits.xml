@@ -42,4 +42,18 @@
   <yexiaoyang.hidden.luying.bio>리예푸는 위상 이동으로 거리를 좁히고 적을 제자리에서 유인해 낸 뒤, 빈틈을 노려 공격합니다.</yexiaoyang.hidden.luying.bio>
   <yexiaoyang.hidden.disable_extra_item_production>추가 물품 제작 끄기</yexiaoyang.hidden.disable_extra_item_production>
   <yexiaoyang.hidden.disable_extra_item_production_tooltip>이 설정을 켜면 이 병사는 매일 또는 행동이 끝날 때 추가 물품을 제작하지 않습니다.</yexiaoyang.hidden.disable_extra_item_production_tooltip>
+  <yexiaoyang.anna.report_charity>{anna} 기자가 {site}에서 펼친 자선 활동을 보도해 현지 우호도가 {amount}점 올랐어요.</yexiaoyang.anna.report_charity>
+  <yexiaoyang.anna.report_crime>{anna} 기자가 {site}에서 벌어진 {action} 사건을 보도해 현지 우호도가 {amount}점 떨어졌어요.</yexiaoyang.anna.report_crime>
+  <yexiaoyang.traits.bribe_quoted>총비용에는 뇌물 {credits}크레딧이 포함돼 있어요.</yexiaoyang.traits.bribe_quoted>
+  <yexiaoyang.heng.intro>어제 밀수품을 1,000크레딧어치 넘게 파셨다면서요? 저는 쉬룽 유통 조합의 헝 펑정이라고 해요. 저희와 손잡을 생각이 있으시면 지휘소에서 얘기하시죠.</yexiaoyang.heng.intro>
+  <yexiaoyang.heng.accept>좋아요. 그럼 가서 한번 살펴볼게요.</yexiaoyang.heng.accept>
+  <yexiaoyang.heng.agreed>알겠어요. 장사에 방해가 되지 않게 이만 갈게요. 지휘소의 모집 명단에서 절 찾아보세요. 고용비는 12,000크레딧이에요.</yexiaoyang.heng.agreed>
+  <yexiaoyang.heng.decline>이번엔 사양할게요.</yexiaoyang.heng.decline>
+  <yexiaoyang.heng.declined>알겠어요. 장사에 방해가 되지 않게 이만 갈게요.</yexiaoyang.heng.declined>
+  <yexiaoyang.heng.supply>이번 주 밀수품이 들어왔어요. 세 가지를 묶어서 500크레딧에 드릴게요. 사시겠어요?</yexiaoyang.heng.supply>
+  <yexiaoyang.heng.buy>500크레딧에 구매</yexiaoyang.heng.buy>
+  <yexiaoyang.heng.supplied>물건은 이제 사장님 거예요. 가게에 도착하면 잊지 말고 물건을 둘 자리를 좀 비워 두세요.</yexiaoyang.heng.supplied>
+  <yexiaoyang.heng.test_help>헝 펑정의 가게 방문을 예약해요. 계산대가 비면 만날 수 있어요.</yexiaoyang.heng.test_help>
+  <yexiaoyang.heng.test_scheduled>헝 펑정의 방문을 예약했어요. 가게 문을 연 뒤 계산대가 비면 찾아올 거예요.</yexiaoyang.heng.test_scheduled>
+  <yexiaoyang.heng.test_at_counter>헝 펑정이 가게에 도착했어요.</yexiaoyang.heng.test_at_counter>
 </LanguageData>

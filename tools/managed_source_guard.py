@@ -32,6 +32,10 @@ def _assembly_candidates(item_root: Path, assembly_name: str) -> list[Path]:
     )
     expected = f"{assembly_name}.dll".casefold()
     exact = [path for path in dlls if path.name.casefold() == expected]
+    if len(exact) > 1:
+        top = [path for path in exact if path.parent == item_root]
+        if len(top) == 1:
+            return top
     if exact:
         return exact
     return dlls if len(dlls) == 1 else []

@@ -10,12 +10,12 @@
     "ps-fishing-gameplay": {
       "workshop_item_id": "3829110153",
       "csv_path": "workshop-overlays/3829110153/Localization/ko.csv",
-      "entry_count": 4021
+      "entry_count": 4226
     },
     "Pen_mod_pipette": {
       "workshop_item_id": "3829409725",
       "csv_path": "workshop-overlays/3829409725/Localization/ko.csv",
-      "entry_count": 147
+      "entry_count": 173
     },
     "brewing_expansion": {
       "workshop_item_id": "3829730904",
@@ -25,7 +25,7 @@
     "disaster_day": {
       "workshop_item_id": "3829946713",
       "csv_path": "workshop-overlays/3829946713/Localization/ko.csv",
-      "entry_count": 1371
+      "entry_count": 1374
     },
     "fishing-cuisine-expansion": {
       "workshop_item_id": "3830031787",
@@ -45,7 +45,7 @@
     "ai.emporium": {
       "workshop_item_id": "3832941698",
       "csv_path": "workshop-overlays/3832941698/Localization/ko.csv",
-      "entry_count": 2612
+      "entry_count": 2630
     },
     "gunsmith_expansion": {
       "workshop_item_id": "3834619049",
@@ -69,12 +69,12 @@
     "upper_levels": {
       "workshop_item_id": "3838944803",
       "csv_path": "workshop-overlays/3838944803/Localization/ko.csv",
-      "entry_count": 6696
+      "entry_count": 6697
     },
     "traits_probably_fun": {
       "workshop_item_id": "3834226532",
       "csv_path": "workshop-overlays/3834226532/Localization/ko.csv",
-      "entry_count": 189
+      "entry_count": 245
     },
     "combat_contracts": {
       "workshop_item_id": "3834364038",
@@ -123,8 +123,8 @@
     "upper.blackglove": {
       "workshop_item_id": "3833407098",
       "csv_path": "workshop-overlays/3833407098/Localization/ko.csv",
-      "entry_count": 1349
+      "entry_count": 1471
     }
   },
-  "entry_count": 22260
+  "entry_count": 22691
 }

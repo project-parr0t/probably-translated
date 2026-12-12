@@ -59,6 +59,7 @@ def main() -> int:
         "version": manifest.findtext("ModVersion"),
         "commit": args.release_commit,
         "game_version": manifest.findtext("./GameVersions/Version"),
+        "game_versions": [node.text for node in manifest.findall("./GameVersions/Version")],
     }
     state["parr0t"]["branch"] = checkpoint["sdk"]["branch"]
     state["parr0t"]["commit"] = checkpoint["sdk"]["commit"]

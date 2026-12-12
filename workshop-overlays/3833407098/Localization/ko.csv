@@ -1350,3 +1350,125 @@ bg_mentor_note_p2_b,두 번째 퍼즐: 193896
 bg_mentor_note_prev,이전 페이지
 bg_pop_purple_done,향수를 한 번 뿌렸습니다. 질릴 만큼 달콤한 제비꽃 향이 퍼집니다. 이번 거래에서는 값을 꽤 후하게 받겠네요.
 bg_pop_purple_no_client,지금은 물건을 사 가는 손님이 없어 향수를 뿌려도 맡을 사람이 없습니다. (향수 미소모)
+bg_bw_line1,"이보게, 친구. 조만간 목격자가 자네를 찾아올지도 모르네."
+bg_bw_line2,이렇게 하지. 돈을 조금만 주면 내가 신선한 고기를 구해 와서 우리 친구를 잘 대접해 주겠네. 그래야 자네를 찾아와 귀찮게 굴지 않겠지.
+bg_bw_note_body,이건 그 친구를 대접하고 남은 고기일세. 고기는 내가 가져다줄 테니 자네는 팔기만 하게. 고기가 어디서 났는지는 아무도 물을 필요 없겠지.
+bg_bw_opt_pay,{0} 크레딧 지불 (현상금의 20%)
+bg_bw_opt_self,내가 알아서 하겠네
+bg_bw_pay_reply,내 연락을 기다리게.
+bg_bw_refuse_reply,"알겠네, 친구. 또 찾아오지."
+bg_ca_accept_no,거절하겠습니다.
+bg_ca_accept_ok,좋습니다. 아주 훌륭하군요.
+bg_ca_accept_yes,그 일은 제가 맡겠습니다.
+bg_ca_betray_1,연락책: 그놈이 보입니다. 카운터 뒤에 숨어서 벌벌 떨고 있군요.
+bg_ca_betray_2,잘했습니다. 그런 놈은 살려 둘 가치가 없죠.
+bg_ca_betray_3,"약속한 3,000 크레딧입니다. 생각보다 결단력이 있으시군요."
+bg_ca_chem_1,날 죽이지 않을 줄 알았어. 정말 고마워.
+bg_ca_chem_2,여긴 사방에 카르텔의 끄나풀이 깔려 있어. 가게 문을 닫을 때가 다 돼서야 겨우 올 수 있었어.
+bg_ca_chem_3,이젠 여기서 갈 곳도 없어. 한 번만 더 도와줘. 여비를 좀 보태 주면 나중에 꼭 은혜를 갚을게.
+bg_ca_chem_betray,(연락책에게 눈짓한다.)
+bg_ca_chem_betray2,"제발, 이러지 마…… 살려 줘!"
+bg_ca_chem_betray3,"옳은 선택을 하셨군요. 정말 기쁩니다. 이 3,000 크레딧은 제가 개인적으로 드리는 사례금입니다."
+bg_ca_chem_no,도와줄 수 없어.
+bg_ca_chem_no_reply,알겠어. 이해해…… 지금 바로 갈게.
+bg_ca_chem_opt_betray,카르텔 연락책 호출
+bg_ca_chem_opt_no,거절
+bg_ca_chem_opt_pay,"여비 지급 (3,000 크레딧)"
+bg_ca_chem_pay,"여기 3,000 크레딧이야. 이거 받고 떠나."
+bg_ca_chem_pay_ok,정말 고마워. 지금 바로 떠날게.
+bg_ca_chemist_name,화학자
+bg_ca_disappointed,"흠, 흠…… 정말 실망스럽군요."
+bg_ca_gift_1,다시 한번 정말 고마워. 요즘은 상층 구역 부잣집 도련님들한테 줄 약을 만들어서 돈도 꽤 벌고 있어.
+bg_ca_gift_2,"이건 내가 오랫동안 아껴 온 소장품이야. 원래는 무덤까지 가져갈 생각이었는데, 진심으로 고맙다는 뜻에서 너한테 줄게."
+bg_ca_intro_1,안녕하세요. 저는 카르텔 연락책입니다. 실례를 범할 생각은 없습니다.
+bg_ca_intro_2,부탁 하나 드리고 싶습니다. 전에 드림 더스트를 만들던 녀석은 할당량을 채우지 못해서 저희가 이미 처리했습니다.
+bg_ca_intro_3,그래서 새로 일할 사람이 필요합니다. 저희 대신 한 명 찾아 주시겠습니까?
+bg_ca_intro_4,"일이 성사되면 보수로 2,000 크레딧을 드리겠습니다."
+bg_ca_name,카르텔 연락책
+bg_ca_opt_no,거절
+bg_ca_opt_yes,수락
+bg_ca_r1_settle_1,약속한 {0} 크레딧입니다.
+bg_ca_r1_settle_2,그 화학자는 확실히 쓸모가 있었지만 끝내 저희와 협력하기를 거부했습니다. 결국 지난번 녀석과 같은 최후를 맞았죠.
+bg_ca_r1_settle_3,그 녀석이 마약 중독을 치료하는 드림 더스트까지 만들었더군요. 전부 폐기해 주십시오.
+bg_ca_r1_settle_4,조직은 여전히 당신의 안목을 믿고 있습니다. 한 명 더 찾아 주시겠습니까? 보수는 {0} 크레딧입니다.
+bg_ca_r2_go,좋습니다. 아주 훌륭하군요.
+bg_ca_r2_settle_1,약속한 {0} 크레딧입니다.
+bg_ca_r2_settle_2,이번 녀석은 실력도 뛰어나고 무척 교활했습니다.
+bg_ca_r2_settle_3,그 녀석은 실험실 등급의 드림 더스트를 대량으로 만들었습니다. 저희 고객들이 거기에 푹 빠지자 순도 높은 독을 섞은 드림 더스트를 들이마시게 했죠.
+bg_ca_r2_settle_4,"그 빌어먹을 놈은 혼란을 틈타 달아났습니다. 그놈 때문에 우리 평판은 땅에 떨어졌고, 이제 드림 더스트도 거의 필요 없게 됐습니다."
+bg_ca_r2_settle_5,윗선에서 당신에게 마지막으로 한 가지 일을 더 맡기라고 하더군요. 그 화학자를 찾아 처형하십시오.
+bg_ca_r2_yes,계속하겠습니다.
+bg_ca_r3_go,좋습니다. 아주 훌륭합니다.
+bg_ca_r3_settle_1,잘해 주셨습니다. 여기 {0} 크레딧입니다.
+bg_ca_r3_settle_2,이제부터 13구역 카르텔이 당신을 보호할 겁니다.
+bg_ca_r3_yes,제가 처리하겠습니다.
+bg_ca_slip_detained,카르텔이 화학자를 데려갔다.
+bg_ca_slip_fail_detain,그는 환각제를 뿌리고 달아났다.
+bg_ca_slip_fail_kill,그 교활한 놈이 또 빠져나갔다.
+bg_ca_slip_killed,화학자는 처형됐다. 죽기 직전 흐느끼며 무언가를 중얼거린 듯하다.
+bg_ca_slip_title,카르텔
+bg_ca_task_detain,화학자 억류 (폐점 후 인원 파견)
+bg_ca_task_kill,화학자 처형 (폐점 후 인원 파견)
+bg_ca_ui_hint,"폐점 후 인원을 파견하세요. 성공하면 다음 날 쪽지와 화학용품 5개가 남고, 일주일 뒤 연락책이 정산하러 찾아옵니다."
+bg_ca_ui_money,보상: {0} 크레딧
+bg_ca_ui_none,먼저 한 명 이상 선택하세요.
+bg_ca_ui_title,카르텔 의뢰
+bg_cfg_dev_bw,개발자: 도살자의 목격자 접대
+bg_cfg_dev_bw_reset,개발자: 도살자의 접대 상태 초기화
+bg_cfg_dev_bw_reset_tip,반복 테스트를 위해 ‘결제 완료’와 ‘오늘 방문’ 기록을 삭제합니다.
+bg_cfg_dev_bw_tip,"목격자의 방문일을 내일로 설정하고 도살자가 오늘 찾아오게 해, 돈을 주고 목격자 접대를 맡기는 전 과정을 테스트합니다."
+bg_cfg_dev_cartel_chemist,개발자: 화학자 오늘 방문 및 도움 요청
+bg_cfg_dev_cartel_chemist_tip,개발자: 세 번째 의뢰를 거절하는 단계를 건너뛰고 화학자가 오늘 찾아와 도움을 청하게 합니다.
+bg_cfg_dev_cartel_now,개발자: 카르텔 연락책 오늘 방문
+bg_cfg_dev_cartel_now_tip,개발자: 카르텔 스토리를 ‘시작 전’ 상태로 초기화하고 연락책이 오늘 찾아오게 합니다.
+bg_cfg_dev_cartel_protect,개발자: 카르텔 보호 즉시 활성화
+bg_cfg_dev_cartel_protect_tip,개발자: 즉시 카르텔의 보호를 받습니다. (야간 보험료 면제)
+bg_cfg_dev_cartel_reset,개발자: 카르텔 스토리 초기화
+bg_cfg_dev_cartel_reset_tip,개발자: 카르텔과 화학자 관련 진행 상황을 모두 초기화합니다.
+bg_cfg_dev_cartel_settle,개발자: 카르텔 의뢰 오늘 정산
+bg_cfg_dev_cartel_settle_tip,개발자: 현재 단계를 완료 처리하고 연락책이 오늘 정산하러 찾아오게 합니다.
+bg_cfg_dev_cleanup,개발자: 유효하지 않은 임시 아이템(?) 정리
+bg_cfg_dev_cleanup_tip,이 모드의 이전 버전에서 남은 물음표 표시 임시 아이템을 제거합니다. 한 번만 실행할 수 있습니다.
+bg_cfg_dev_dream_night,개발자: 드림 더스트 5개 지급 (나이트메어 추출물)
+bg_cfg_dev_dream_night_tip,개발자: 겉보기에는 드림 더스트지만 실제 내용물은 나이트메어 캡 추출물인 아이템 5개를 지급합니다.
+bg_cfg_dev_dream_oxy,개발자: 드림 더스트 5개 지급 (옥시모어 용액)
+bg_cfg_dev_dream_oxy_tip,개발자: 겉보기에는 드림 더스트지만 실제 내용물은 옥시모어 용액인 아이템 5개를 지급합니다.
+bg_cfg_dev_dream_repair,개발자: 보유 중인 드림 더스트 성분 복구
+bg_cfg_dev_dream_repair_tip,이전 버전에서 생성되어 현재 가방이나 계산대에 있는 드림 더스트 두 종류의 성분 정보를 다시 설정합니다.
+bg_cfg_dev_force_fail,주사위 판정 무조건 실패
+bg_cfg_dev_force_fail_tip,개발자: 다음 의뢰 판정은 무조건 실패합니다. (1회만 적용)
+bg_cfg_dev_net_charge,주사위 다시 굴리기 1회 추가
+bg_cfg_dev_net_charge_tip,개발자: 주사위를 다시 굴릴 수 있는 횟수가 1회 늘어납니다.
+bg_cfg_dev_net_exempt,처벌 면제 1회 부여
+bg_cfg_dev_net_exempt_tip,개발자: 처벌 면제 1회 추가 (무료)
+bg_cfg_dev_perf,개발자: 프레임 시간 측정 (끊김 현상 진단)
+bg_cfg_dev_perf_tip,활성화하면 프레임마다 처리 시간을 측정합니다. 처리 시간이 50ms를 넘으면 로그를 한 줄씩 남겨 어느 장면에서 끊김이 발생하는지 확인할 수 있습니다.
+bg_cfg_dev_prayer_beads,개발자: 염주 팔찌 지급
+bg_cfg_dev_prayer_beads_tip,개발자: 염주 팔찌(3×3) 하나를 지급합니다.
+bg_cfg_hotkey_name,영업 종료 후 암살 의뢰 창을 다시 여는 단축키
+bg_cfg_hotkey_tip,"기본값은 F9입니다. 영업 종료 후에만 작동하며, 단축키를 변경하면 게임을 재시작할 필요 없이 즉시 적용됩니다."
+bg_item_chemist_gift_desc,한 화학자가 수년간 소중히 간직해 오다가 감사의 뜻으로 당신에게 선물한 수집품.
+bg_item_chemist_gift_name,화학자의 보물
+bg_item_dream_night_desc,겉보기엔 그저 드림 더스트 한 봉지다. 분석을 의뢰해 보니 안에 든 건 나이트메어 캡 추출액 2ml였다.
+bg_item_dream_night_name,드림 더스트
+bg_item_dream_oxy_desc,겉보기엔 그저 드림 더스트 한 봉지다. 분석을 의뢰해 보니 안에 든 건 옥시코돈 용액 2ml였다.
+bg_item_dream_oxy_name,드림 더스트
+bg_item_prayer_beads_desc,"푸른색 염주 팔찌. 오랫동안 손으로 굴린 구슬은 반질반질하고, 매듭에는 전 주인의 땀 자국이 아직 남아 있다. 보유하는 동안 밀수품을 팔아도 범죄 금액이 증가하지 않는다."
+bg_item_prayer_beads_name,염주 팔찌
+bg_mentor_note_h1,멘토의 노트: 장물업 확장을 위한 몇 가지 조언
+bg_mentor_note_h2,정답
+bg_mentor_note_s1,첫 번째 수수께끼: 0271
+bg_mentor_note_s2,두 번째 수수께끼: 193896
+bg_net_exempt_bought,구매 완료 (1회만 사용 가능)
+bg_net_exempt_desc,"2,000크레딧을 내면 임무 실패 시 처벌을 한 번 더 면제받을 수 있습니다. 기본 면제 1회와 합쳐 두 번 연속 실패해도 처벌받지 않습니다. 한 번만 구매할 수 있습니다."
+bg_net_exempt_sub,장물아비
+bg_net_exempt_title,처벌 면제
+bg_net_reroll_desc,"마지막으로 실패한 판정에 쓰인 주사위를 다시 굴립니다. 재사용 대기 시간은 3일이며, 사용할 때마다 가격이 50크레딧씩 오릅니다. 또 실패하면 암살 의뢰 창으로 돌아가 주사위를 다시 굴릴 수 있습니다."
+bg_net_reroll_owned,구매 완료 (반복 구매 가능)
+bg_net_reroll_sub,장물아비
+bg_net_reroll_title,주사위 다시 굴리기
+bg_ui_reroll_free,다시 굴리기
+network_BG_EXEMPTION_already_bought,구매 완료
+network_BG_REROLL_already_bought,구매 완료 (반복 구매 가능)
+network_bg_exemption_already_bought,구매 완료
+network_bg_reroll_already_bought,구매 완료 (반복 구매 가능)

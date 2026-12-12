@@ -1,4 +1,4 @@
-﻿book.card_claude.item.description,"두꺼운 카드지에 인쇄된 상층 구역 신탁 사무소의 명함. 명함 주인이 직접 찾아와 감정을 의뢰하며, 적힌 번호로 전화하면 방문을 예약할 수 있다."
+book.card_claude.item.description,"두꺼운 카드지에 인쇄된 상층 구역 신탁 사무소의 명함. 명함 주인이 직접 찾아와 감정을 의뢰하며, 적힌 번호로 전화하면 방문을 예약할 수 있다."
 book.card_claude.item.name,Claude의 명함
 book.card_claude.page.1.name,명함
 book.card_claude.title,Claude의 명함
@@ -2611,3 +2611,21 @@ ds.ui.water.hydro_help,"‘급수 탱크에 물 보충’을 누르면 정수 �
 ds.ui.water.no_grade,이번 배치: 탱크에 물 없음
 ds.ui.water.refill_rack,급수 탱크에 물 보충
 ds.ui.water.tank_full,탱크가 가득 찼습니다.
+ds.ui.device.modules,모듈 보너스　성능 {0}%　에너지 효율 {1}%　품질 {2}%
+ds.ui.device.power,생산동 전력망: {0}
+ds.ui.device.service_short,정비
+ds.ui.device.stats,장치 능력치
+ds.ui.editor.apply,적용 성공률 {0}%
+ds.ui.editor.blocked,현재 구성으로 작동 불가
+ds.ui.editor.disk,DNA 디스크 대기 중
+ds.ui.editor.extract,추출 성공률 {0}%
+ds.ui.editor.gap,성공률 100%까지 품질 +{0}% 필요
+ds.ui.editor.locked,이번 시도 성공률 {0}%(고정)
+ds.ui.editor.next_gap,같은 씨앗으로 재시도 시 성공률 100%까지 품질 +{0}% 필요
+ds.ui.editor.next_ready,같은 씨앗으로 재시도 시 성공률 100% 달성 가능
+ds.ui.editor.no_quality,현재 장치의 품질 보너스로는 성공률 100% 달성 불가
+ds.ui.editor.ready,성공률 100% 달성
+ds.ui.editor.seed,씨앗 대기 중
+settings.phone_list.description,"이 옵션을 켜면 아래에서 선택한 캐릭터만 전화를 받아요. 선택한 캐릭터는 한 번 만나고 나면 단축 다이얼에 표시돼요. 기본적으로 DeepSeek이 선택되어 있어요. 다른 손님들도 평소처럼 가게를 방문하고, 이미 예약한 손님도 예정대로 찾아와요."
+settings.phone_list.label,선택한 캐릭터에게만 연락
+settings.section.phone_list,전화 연락처

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <yexiaoyang.abyss.ui.left_arm>왼팔</yexiaoyang.abyss.ui.left_arm>
+  <yexiaoyang.abyss.ui.right_arm>오른팔</yexiaoyang.abyss.ui.right_arm>
+  <yexiaoyang.abyss.ui.left_leg>왼쪽 다리</yexiaoyang.abyss.ui.left_leg>
+  <yexiaoyang.abyss.ui.right_leg>오른쪽 다리</yexiaoyang.abyss.ui.right_leg>
+  <yexiaoyang.abyss.ui.installed>장착됨  </yexiaoyang.abyss.ui.installed>
+  <yexiaoyang.abyss.ui.empty>비어 있음</yexiaoyang.abyss.ui.empty>
+  <yexiaoyang.abyss.ui.no_matching_parts_in_this_backpack_or_on>개인 배낭과 심연 인벤토리의 현재 페이지에 교체할 수 있는 부품이 없어요.</yexiaoyang.abyss.ui.no_matching_parts_in_this_backpack_or_on>
+  <yexiaoyang.abyss.ui.install>장착</yexiaoyang.abyss.ui.install>
+  <yexiaoyang.abyss.ui.back>뒤로</yexiaoyang.abyss.ui.back>
+  <yexiaoyang.abyss.ui.the_squad_fell_on_floor_the_trial_is>{floor}층에서 분대원이 모두 쓰러졌어요. 시련이 끝났어요.</yexiaoyang.abyss.ui.the_squad_fell_on_floor_the_trial_is>
+  <yexiaoyang.abyss.ui.the_squad_fell_on_floor_normal_equipment_and>{floor}층에서 분대원이 모두 쓰러졌어요. 소지하고 있던 일반 장비와 이번 도전에서 획득한 전리품을 잃었어요.</yexiaoyang.abyss.ui.the_squad_fell_on_floor_normal_equipment_and>
+  <yexiaoyang.abyss.ui.squad_settlement_was_interrupted_progress_is_saved>분대원 소지품 정산이 중단됐어요. 진행 상황은 저장됐어요.</yexiaoyang.abyss.ui.squad_settlement_was_interrupted_progress_is_saved>
+  <yexiaoyang.abyss.ui.the_squad_is_returning_to_the_shop>분대가 상점으로 돌아오는 중이에요…</yexiaoyang.abyss.ui.the_squad_is_returning_to_the_shop>
+  <yexiaoyang.abyss.ui.retry>정산 재시도</yexiaoyang.abyss.ui.retry>
+  <yexiaoyang.abyss.ui.return_to_shop>상점으로 돌아가기</yexiaoyang.abyss.ui.return_to_shop>
+  <yexiaoyang.abyss.ui.the_action_could_not_be_completed_see_the>작업을 완료하지 못했어요. 로그를 확인해 주세요.</yexiaoyang.abyss.ui.the_action_could_not_be_completed_see_the>
+  <yexiaoyang.abyss.ui.pass_accepted>통행증 인증 완료</yexiaoyang.abyss.ui.pass_accepted>
+  <yexiaoyang.abyss.ui.infinite_abyss>무한 심연</yexiaoyang.abyss.ui.infinite_abyss>
+  <yexiaoyang.abyss.ui.enter_abyss>심연 입장</yexiaoyang.abyss.ui.enter_abyss>
+  <yexiaoyang.abyss.ui.continue_run>도전 이어하기</yexiaoyang.abyss.ui.continue_run>
+  <yexiaoyang.abyss.ui.form_squad>분대 편성</yexiaoyang.abyss.ui.form_squad>
+  <yexiaoyang.abyss.ui.squad>분대</yexiaoyang.abyss.ui.squad>
+  <yexiaoyang.abyss.ui.run_in_progress_floor>도전 진행 중 · {floor}층</yexiaoyang.abyss.ui.run_in_progress_floor>
+  <yexiaoyang.abyss.ui.ready_to_enter>입장 준비 완료</yexiaoyang.abyss.ui.ready_to_enter>
+  <yexiaoyang.abyss.ui.form_a_squad_first>먼저 분대를 편성하세요</yexiaoyang.abyss.ui.form_a_squad_first>
+  <yexiaoyang.abyss.ui.symbols>, </yexiaoyang.abyss.ui.symbols>
+  <yexiaoyang.abyss.ui.send_this_squad_into_the_abyss>다음 대원들로 분대를 편성해 심연에 보낼까요? [{names}]</yexiaoyang.abyss.ui.send_this_squad_into_the_abyss>
+  <yexiaoyang.abyss.ui.enter>입장</yexiaoyang.abyss.ui.enter>
+  <yexiaoyang.abyss.ui.ok>확인</yexiaoyang.abyss.ui.ok>
+  <yexiaoyang.abyss.ui.cancel>취소</yexiaoyang.abyss.ui.cancel>
+  <yexiaoyang.abyss.ui.choose_an_abyss_reward>심연 보상 선택</yexiaoyang.abyss.ui.choose_an_abyss_reward>
+  <yexiaoyang.abyss.ui.choose>선택</yexiaoyang.abyss.ui.choose>
+  <yexiaoyang.abyss.ui.view_pack>배낭 보기</yexiaoyang.abyss.ui.view_pack>
+  <yexiaoyang.abyss.ui.reroll_choices>보상 다시 뽑기</yexiaoyang.abyss.ui.reroll_choices>
+  <yexiaoyang.abyss.ui.who_receives_this_reward>어느 분대원에게 보상을 줄까요?</yexiaoyang.abyss.ui.who_receives_this_reward>
+  <yexiaoyang.abyss.ui.total_slots>총 {used} / {capacity}칸</yexiaoyang.abyss.ui.total_slots>
+  <yexiaoyang.abyss.ui.squad_pack>분대 배낭</yexiaoyang.abyss.ui.squad_pack>
+  <yexiaoyang.abyss.ui.back_to_route>경로로 돌아가기</yexiaoyang.abyss.ui.back_to_route>
+  <yexiaoyang.abyss.ui.personal_pack>개인 배낭</yexiaoyang.abyss.ui.personal_pack>
+  <yexiaoyang.abyss.ui.firepower>화력 </yexiaoyang.abyss.ui.firepower>
+  <yexiaoyang.abyss.ui.abyss_inventory>심연 인벤토리</yexiaoyang.abyss.ui.abyss_inventory>
+  <yexiaoyang.abyss.ui.pending>수령 대기 중</yexiaoyang.abyss.ui.pending>
+  <yexiaoyang.abyss.ui.drag_from_an_empty_slot_or_the_edge>빈칸이나 칸 가장자리에서 드래그해 여러 아이템을 한꺼번에 선택하세요. 선택한 아이템은 다시 드래그하면 옮길 수 있어요. 보급품은 더블 클릭하면 사용할 수 있어요.</yexiaoyang.abyss.ui.drag_from_an_empty_slot_or_the_edge>
+  <yexiaoyang.abyss.ui.replace_mech_part>메카 부품 교체</yexiaoyang.abyss.ui.replace_mech_part>
+  <yexiaoyang.abyss.ui.the_old_part_goes_into_the_abyss_inventory>떼어 낸 부품은 심연 인벤토리에 보관돼요.</yexiaoyang.abyss.ui.the_old_part_goes_into_the_abyss_inventory>
+  <yexiaoyang.abyss.ui.use>사용</yexiaoyang.abyss.ui.use>
+  <yexiaoyang.abyss.ui.which_soldier_should_use_it>어느 대원이 사용할까요?</yexiaoyang.abyss.ui.which_soldier_should_use_it>
+  <yexiaoyang.abyss.ui.squad_members>분대원</yexiaoyang.abyss.ui.squad_members>
+  <yexiaoyang.abyss.ui.downed>쓰러짐</yexiaoyang.abyss.ui.downed>
+  <yexiaoyang.abyss.ui.run_effects>이번 탐사 효과</yexiaoyang.abyss.ui.run_effects>
+  <yexiaoyang.abyss.ui.items_at_this_node>현재 지점에서 획득 가능한 아이템</yexiaoyang.abyss.ui.items_at_this_node>
+  <yexiaoyang.abyss.ui.items_left_here_are_lost_when_you_leave>이 지점을 떠나면 남겨 둔 아이템은 사라져요.</yexiaoyang.abyss.ui.items_left_here_are_lost_when_you_leave>
+  <yexiaoyang.abyss.ui.pick_up>줍기</yexiaoyang.abyss.ui.pick_up>
+  <yexiaoyang.abyss.ui.no_effects_acquired_yet>아직 획득한 효과가 없어요.</yexiaoyang.abyss.ui.no_effects_acquired_yet>
+  <yexiaoyang.abyss.ui.previous>이전 페이지</yexiaoyang.abyss.ui.previous>
+  <yexiaoyang.abyss.ui.next>다음 페이지</yexiaoyang.abyss.ui.next>
+  <yexiaoyang.abyss.ui.back_to_pack>배낭으로 돌아가기</yexiaoyang.abyss.ui.back_to_pack>
+  <yexiaoyang.abyss.ui.back_to_entrance>입구로 돌아가기</yexiaoyang.abyss.ui.back_to_entrance>
+  <yexiaoyang.abyss.ui.clear_positions>배치 모두 해제</yexiaoyang.abyss.ui.clear_positions>
+  <yexiaoyang.abyss.ui.finish_formation>편성 완료</yexiaoyang.abyss.ui.finish_formation>
+  <yexiaoyang.abyss.ui.starting_formation>초기 진형</yexiaoyang.abyss.ui.starting_formation>
+  <yexiaoyang.abyss.ui.members>대원</yexiaoyang.abyss.ui.members>
+  <yexiaoyang.abyss.ui.enemies_appear_on_this_side>이쪽에서 적이 나타나요.</yexiaoyang.abyss.ui.enemies_appear_on_this_side>
+  <yexiaoyang.abyss.ui.formation_rules>편성 안내</yexiaoyang.abyss.ui.formation_rules>
+  <yexiaoyang.abyss.ui.deploy_exactly_six_different_soldiers_or_combat_ready>병사와 출전 가능한 메카 중에서 중복 없이 대원 6명을 선택하세요.</yexiaoyang.abyss.ui.deploy_exactly_six_different_soldiers_or_combat_ready>
+  <yexiaoyang.abyss.ui.drag_a_roster_card_to_an_empty_tile>아래 목록에서 대원 카드를 빈칸으로 드래그하세요. 대원 카드를 먼저 클릭한 다음 빈칸을 클릭해도 돼요.</yexiaoyang.abyss.ui.drag_a_roster_card_to_an_empty_tile>
+  <yexiaoyang.abyss.ui.move_a_deployed_soldier_to_an_empty_tile>배치한 대원을 드래그해 빈칸으로 옮기거나 다른 대원과 자리를 바꿀 수 있어요. 아래 목록으로 다시 드래그하면 분대에서 제외돼요.</yexiaoyang.abyss.ui.move_a_deployed_soldier_to_an_empty_tile>
+  <yexiaoyang.abyss.ui.the_squad_begins_combat_in_the_positions_saved>전투가 시작되면 분대는 여기서 저장한 진형대로 배치돼요.</yexiaoyang.abyss.ui.the_squad_begins_combat_in_the_positions_saved>
+  <yexiaoyang.abyss.ui.soldiers_and_mechs>선택 가능한 병사와 메카</yexiaoyang.abyss.ui.soldiers_and_mechs>
+  <yexiaoyang.abyss.ui.includes_soldiers_in_the_reserve_archive>예비 명단에 등록된 병사 포함</yexiaoyang.abyss.ui.includes_soldiers_in_the_reserve_archive>
+  <yexiaoyang.abyss.ui.all>전체</yexiaoyang.abyss.ui.all>
+  <yexiaoyang.abyss.ui.soldiers>병사</yexiaoyang.abyss.ui.soldiers>
+  <yexiaoyang.abyss.ui.mechs>메카</yexiaoyang.abyss.ui.mechs>
+  <yexiaoyang.abyss.ui.assigned>편성됨</yexiaoyang.abyss.ui.assigned>
+  <yexiaoyang.abyss.ui.unavailable>출전 불가</yexiaoyang.abyss.ui.unavailable>
+  <yexiaoyang.abyss.ui.no_matching_squad_members>현재 조건에 맞는 대원이 없어요.</yexiaoyang.abyss.ui.no_matching_squad_members>
+  <yexiaoyang.abyss.ui.this_squad_member_is_unavailable_for_deployment>이 대원은 현재 출전할 수 없어요.</yexiaoyang.abyss.ui.this_squad_member_is_unavailable_for_deployment>
+  <yexiaoyang.abyss.ui.new_members_need_an_empty_tile>새 대원은 빈칸에 배치해야 해요.</yexiaoyang.abyss.ui.new_members_need_an_empty_tile>
+  <yexiaoyang.abyss.ui.the_squad_has_six_soldiers_remove_one_to>분대에 이미 6명이 편성돼 있어요. 새 대원을 추가하려면 먼저 한 명을 제외하세요.</yexiaoyang.abyss.ui.the_squad_has_six_soldiers_remove_one_to>
+  <yexiaoyang.abyss.ui.route_map>경로 지도</yexiaoyang.abyss.ui.route_map>
+  <yexiaoyang.abyss.ui.pan>지도 이동</yexiaoyang.abyss.ui.pan>
+  <yexiaoyang.abyss.ui.wheel_zoom>마우스 휠로 확대/축소</yexiaoyang.abyss.ui.wheel_zoom>
+  <yexiaoyang.abyss.ui.reset_view>시점 초기화</yexiaoyang.abyss.ui.reset_view>
+  <yexiaoyang.abyss.ui.open_pack>배낭 열기</yexiaoyang.abyss.ui.open_pack>
+  <yexiaoyang.abyss.ui.floor>{floor}층</yexiaoyang.abyss.ui.floor>
+  <yexiaoyang.abyss.ui.combat>전투</yexiaoyang.abyss.ui.combat>
+  <yexiaoyang.abyss.ui.effects>효과 선택</yexiaoyang.abyss.ui.effects>
+  <yexiaoyang.abyss.ui.rest>휴식</yexiaoyang.abyss.ui.rest>
+  <yexiaoyang.abyss.ui.extraction>철수 지점</yexiaoyang.abyss.ui.extraction>
+  <yexiaoyang.abyss.ui.descend>더 깊이 내려가기</yexiaoyang.abyss.ui.descend>
+  <yexiaoyang.abyss.ui.starting_point>분대 출발 지점</yexiaoyang.abyss.ui.starting_point>
+  <yexiaoyang.abyss.ui.node_legend>노드 범례</yexiaoyang.abyss.ui.node_legend>
+  <yexiaoyang.abyss.ui.floor_alt>{floor}층</yexiaoyang.abyss.ui.floor_alt>
+  <yexiaoyang.abyss.ui.floor_step>{floor}층 · {step}단계</yexiaoyang.abyss.ui.floor_step>
+  <yexiaoyang.abyss.ui.selected_node>선택한 노드</yexiaoyang.abyss.ui.selected_node>
+  <yexiaoyang.abyss.ui.choose_reward>보상 선택</yexiaoyang.abyss.ui.choose_reward>
+  <yexiaoyang.abyss.ui.return_to_combat>전투 복귀</yexiaoyang.abyss.ui.return_to_combat>
+  <yexiaoyang.abyss.ui.current_position>현재 위치</yexiaoyang.abyss.ui.current_position>
+  <yexiaoyang.abyss.ui.travel>이동</yexiaoyang.abyss.ui.travel>
+  <yexiaoyang.abyss.ui.visited>통과 완료</yexiaoyang.abyss.ui.visited>
+  <yexiaoyang.abyss.ui.unreachable>이동 불가</yexiaoyang.abyss.ui.unreachable>
+  <yexiaoyang.abyss.ui.defeat_the_guards_to_open_the_next_route>경비병을 물리치면 다음 경로가 열려요.</yexiaoyang.abyss.ui.defeat_the_guards_to_open_the_next_route>
+  <yexiaoyang.abyss.ui.choose_one_of_the_effects_on_offer>제시된 효과 중 하나를 선택하세요.</yexiaoyang.abyss.ui.choose_one_of_the_effects_on_offer>
+  <yexiaoyang.abyss.ui.revive_one_fallen_ally_if_all_are_standing>쓰러진 분대원 한 명을 부활시켜요. 쓰러진 분대원이 없으면 분대원 전원의 체력을 회복해요.</yexiaoyang.abyss.ui.revive_one_fallen_ally_if_all_are_standing>
+  <yexiaoyang.abyss.ui.end_the_run_and_collect_your_loot>도전을 마치고 전리품을 정산해요.</yexiaoyang.abyss.ui.end_the_run_and_collect_your_loot>
+  <yexiaoyang.abyss.ui.proceed_to_the_next_section>다음 구간으로 이동해요.</yexiaoyang.abyss.ui.proceed_to_the_next_section>
+  <yexiaoyang.abyss.ui.select_a_connected_node_to_begin>연결된 노드를 선택해 탐험을 시작하세요.</yexiaoyang.abyss.ui.select_a_connected_node_to_begin>
+  <yexiaoyang.abyss.ui.the_trial_squad_has_extracted>시련에 참가한 분대가 철수했어요.</yexiaoyang.abyss.ui.the_trial_squad_has_extracted>
+  <yexiaoyang.abyss.ui.the_squad_has_extracted_collect_the_extraction_chest>분대가 철수했어요. 상점으로 돌아가 카운터에서 철수 보상 상자를 받으세요.</yexiaoyang.abyss.ui.the_squad_has_extracted_collect_the_extraction_chest>
+  <yexiaoyang.abyss.ui.extract_from_the_abyss>심연에서 철수</yexiaoyang.abyss.ui.extract_from_the_abyss>
+  <yexiaoyang.abyss.ui.extraction_ends_this_trial>철수하면 이번 시련이 종료돼요.</yexiaoyang.abyss.ui.extraction_ends_this_trial>
+  <yexiaoyang.abyss.ui.end_this_run_and_bring_the_loot_in>분대가 이번 도전을 마치고 배낭에 담긴 전리품을 가져와요.</yexiaoyang.abyss.ui.end_this_run_and_bring_the_loot_in>
+  <yexiaoyang.abyss.ui.extract>철수 확정</yexiaoyang.abyss.ui.extract>
+</LanguageData>

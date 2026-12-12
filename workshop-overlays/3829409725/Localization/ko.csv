@@ -1,4 +1,4 @@
-﻿pipette_name,실험실 피펫
+pipette_name,실험실 피펫
 pipette_desc,"용량은 최대 100 ml이며 한 번에 흡입할 양을 자유롭게 정할 수 있습니다. 비어 있으면 액체를 흡입하고, 들어 있으면 전부 따릅니다."
 pipette_flavor,"오른쪽 클릭 후 열기를 선택해 보정하세요. 장착한 상태에서 왼쪽 클릭하면 흡입하거나 비우며, 빈 곳을 클릭하면 보정 창이 열립니다."
 pipette_tip_liquid,액체: {0} / {1}
@@ -145,3 +145,29 @@ hydra_water_source_short,{0} 옮길 예정 (옮길 물이 부족해 다음 수�
 hydra_water_target,목표 수질: {0}
 hydra_water_target_short,{0} 옮길 예정 (받는 용기에 공간이 부족해 다음 수질 등급에 도달할 수 없습니다)
 hydra_water_unavailable,대상은 물을 섞을 수 있는 용기가 아닙니다
+hydra_mode_catalytic_culture,촉매 배양물
+hydra_mode_char,목탄
+hydra_mode_organic_waste,유기성 폐기물
+hydra_mode_plant_matter,식물성 물질
+hydra_mode_saltpeter,초석
+hydra_mode_starch,전분
+hydra_mode_sugar,설탕
+hydra_mode_sulfur,유황
+hydra_stage_black_powder,흑색 화약 생성
+hydra_stage_black_powder_char,흑색 화약 생성(목탄)
+hydra_stage_black_powder_saltpeter,흑색 화약 생성(초석)
+hydra_stage_black_powder_sulfur,흑색 화약 생성(유황)
+hydra_stage_char_ashing,목탄 회화
+hydra_stage_charring,탄화
+hydra_stage_saltpeter,초석 생성
+hydra_stage_saltpeter_mineral,초석 생성(광물)
+hydra_stage_saltpeter_organic,초석 생성(유기성 폐기물)
+hydra_stage_sugar_precipitation,설탕 석출
+hydra_stage_topup_char_from_saltpeter,목탄 보충(초석 기준)
+hydra_stage_topup_char_from_sulfur,목탄 보충(유황 기준)
+hydra_stage_topup_culture_mineral,촉매 배양물 보충(광물)
+hydra_stage_topup_culture_organic,촉매 배양물 보충(유기성 폐기물)
+hydra_stage_topup_saltpeter_from_char,초석 보충(목탄 기준)
+hydra_stage_topup_saltpeter_from_sulfur,초석 보충(유황 기준)
+hydra_stage_topup_sulfur_from_char,유황 보충(목탄 기준)
+hydra_stage_topup_sulfur_from_saltpeter,유황 보충(초석 기준)

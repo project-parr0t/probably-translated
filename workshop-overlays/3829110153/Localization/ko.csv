@@ -1062,8 +1062,6 @@ feed.meat.description,육류 기반 산업 사료입니다. 물고기는 필요�
 feed.meat.name,산업용 육류 사료
 fish.farm.label,양식
 fish.farm.wild,자연산
-fish.meat.economy.rate,생선 살코기 가격: 약 {0} 크레딧/kg
-fish.meat.economy.reference,통조림 적합성 기준 분량: {0}g
 fish.native.fry.name,{0} 치어
 fish.native.roe.fertilized,{0} 수정란
 fish.native.roe.name,{0} 알
@@ -4019,3 +4017,210 @@ return.note.reason.underwater,물속의 무언가가 들이받아 배가 부서�
 return.note.rescue.general,{0}. 구조선이 내 신호를 받고 나를 데리고 돌아왔다.
 return.note.rescue.reef,배가 물속 암초에 부딪혔다. 다행히 구조선이 내 신호를 받고 나를 데리고 돌아왔다.
 return.note.waiting,\n귀항 기록을 받을 수 있습니다.
+fish.meat.economy.weight,무게: {0} g
+gemprocessing.manual.p1.extract,미리보기를 확인한 후 ‘광물 추출’을 누르세요.
+gemprocessing.manual.p1.gems,보석 · 장신구 제작
+gemprocessing.manual.p1.ores,광물 · 분쇄 및 정제
+gemprocessing.manual.p1.origin,"아이템 설명에서 산지, 출처, 등급, 특성을 확인할 수 있어요. 보석은 원석의 형태와 산출량 배율도 표시돼요."
+gemprocessing.manual.p1.title,광물 추출
+gemprocessing.manual.p1.yield,"광물이 드러난 절단면마다 광물 1개를 얻어요. 껍데기의 남은 가치 중 등급에 따라 15%, 15%, 25% 또는 35%를 회수할 수 있어요."
+gemprocessing.manual.p2.arrange,윤곽선을 끌어다 결정면 위에 배치하세요.
+gemprocessing.manual.p2.begin,보석과 주형을 넣고 ‘커팅 화면 열기’를 누르세요.
+gemprocessing.manual.p2.earring,귀걸이
+gemprocessing.manual.p2.finish,수량과 총 예상 가격을 확인한 후 ‘커팅’을 누르세요. 주형은 여러 번 사용할 수 있어요.
+gemprocessing.manual.p2.necklace,목걸이
+gemprocessing.manual.p2.outlines,"윤곽선은 작은 원형, 마름모형, 타원형, 물방울형 네 가지예요. 오른쪽의 윤곽선을 결정면 위로 끌어다 놓고, 윤곽선 사이에 커팅에 필요한 간격을 남겨 두세요. 빨간색 윤곽선은 위치를 조정해야 해요. 윤곽선을 오른쪽으로 다시 끌어다 놓으면 제거할 수 있어요."
+gemprocessing.manual.p2.ring,반지
+gemprocessing.manual.p2.sizes,"완성된 반지와 귀걸이는 각각 1×1칸, 목걸이는 1×3칸을 차지해요."
+gemprocessing.manual.p2.title,장신구 제작
+gemprocessing.manual.p3.base,"장신구의 기본 가격은 보석의 종류, 디자인, 크기에 따라 정해져요. 여기에 원재료의 품질과 특성에 따른 배율을 적용해요."
+gemprocessing.manual.p3.batch,장신구마다 가격을 따로 계산해요.
+gemprocessing.manual.p3.example,품질 배율이 ×1.10이면 소형 푸른 결정핵 반지의 판매가는 46이에요.
+gemprocessing.manual.p3.face,커팅 형태
+gemprocessing.manual.p3.large,"타원형, 물방울형"
+gemprocessing.manual.p3.large_size,대형
+gemprocessing.manual.p3.mount,부속품 칸에 금속 받침 1개를 넣을 수 있어요.
+gemprocessing.manual.p3.mount_rule,"커팅에 성공하면 받침 1개가 소모되고, 한 번에 제작한 장신구의 총판매가가 20% 올라요. 추가 금액은 최대 150이에요."
+gemprocessing.manual.p3.small,"작은 원형, 마름모형"
+gemprocessing.manual.p3.small_size,소형
+gemprocessing.manual.p3.spec,완성품 크기
+gemprocessing.manual.p3.title,가치 산정
+gemprocessing.manual.p3.total,"보석을 추출할 때 원석의 형태가 정해져요. 산출량 배율은 결정면에서 실제로 커팅할 수 있는 면적에 따라 계산되며, 원석의 판매가에 영향을 줘요. 커팅 미리보기에는 각 장신구의 판매가를 합산한 금액이 표시돼요."
+gemprocessing.manual.p4.example,"한 번에 한 종류의 결과물만 만들 수 있으며, 같은 제작법을 최대 10회까지 반복할 수 있어요. 적철석 가루 ×3, 남동석 가루 ×4, 자수정 가루 ×1을 넣으면 받침 3개가 만들어지고 남동석 가루와 자수정 가루가 1개씩 남아요."
+gemprocessing.manual.p4.grind,"고순도 광석을 먼저 사용하며, 고순도 광석 1개로 가루 2개를 얻어요. 일반 광석은 같은 종류 2개로 가루 1개를 얻어요. 잘 부스러지거나 불순물이 많은 광석은 같은 종류의 광석이 1개 더 필요할 수 있어요. 추가 광석 대신 연마제를 사용할 수도 있어요."
+gemprocessing.manual.p4.inputs,재료
+gemprocessing.manual.p4.mixed,8칸에 여러 재료를 섞어 넣을 수 있어요. 미리보기에는 사용 가능한 제작법 중 가장 왼쪽에 있는 것부터 표시돼요.
+gemprocessing.manual.p4.output,결과물
+gemprocessing.manual.p4.recipes,제작법 한눈에 보기
+gemprocessing.manual.p4.title,8칸 광물 정제
+gemprocessing.manual.p5.circle,초록색 원은 작은 원형을 배치할 수 있는 빈자리를 나타내요.
+gemprocessing.manual.p5.full,"결과물 칸에 완성된 장신구와 회수한 광물 가루가 모두 들어갈 공간이 있어야 해요. 공간이 부족하면 보석, 주형, 받침은 그대로 남고 윤곽선 배치도 유지돼요."
+gemprocessing.manual.p5.install,현재 가공대 영구 업그레이드
+gemprocessing.manual.p5.install_rule,"‘재료’ 칸에 정밀도 모듈만 넣고 설치하세요. 대형 장신구에는 일정 금액의 세공 보너스가 붙고, 저품질 광석을 정제할 때는 추가 재료가 필요 없어요."
+gemprocessing.manual.p5.offcuts,자투리 회수
+gemprocessing.manual.p5.recovery,"커팅에 필요한 간격을 충분히 두고도 작은 원형 하나가 온전히 들어갈 공간이 남으면, 커팅 시 같은 색의 일반 광물 가루 1개를 회수해요."
+gemprocessing.manual.p5.title,정밀도와 자투리
+handcut.cut,커팅
+handcut.inputs_changed,재료가 변경됐어요. 커팅 화면을 다시 열어 주세요.
+handcut.invalid,빨간색 윤곽선이 보석의 경계를 벗어났거나 서로 너무 가까워요.
+handcut.offcut,자투리 회수: {0} ×1
+handcut.place,오른쪽 도구대에서 윤곽선을 보석 표면에 끌어다 놓으세요. 오른쪽으로 다시 끌어가면 제거할 수 있어요.
+handcut.result,보석 {0}개 커팅 완료 · 총 감정가 {1}
+handcut.shape_0,작은 원형
+handcut.shape_1,마름모꼴
+handcut.shape_2,타원형
+handcut.shape_3,물방울형
+handcut.space,보석을 넣을 공간을 충분히 확보해 주세요. 현재 배치는 저장됐어요.
+handcut.title,보석 커팅
+handcut.total,감정가 {0}
+item.gf_nautilite_advanced_polish.name,고급 연마제
+item.gf_nautilite_advanced_polish.short,저품질 광물을 연마할 때 추가로 필요한 광석 1개를 대신할 수 있어요. 정밀 모듈 제작에도 쓰여요.
+item.gf_nautilite_amethyst_powder.name,자수정 가루
+item.gf_nautilite_amethyst_powder.short,광석을 갈아 얻은 가루예요. 연마제를 배합하거나 받침을 만드는 데 쓰여요.
+item.gf_nautilite_azurite_powder.name,남동석 가루
+item.gf_nautilite_azurite_powder.short,광석을 갈아 얻은 가루예요. 연마제를 배합하거나 받침을 만드는 데 쓰여요.
+item.gf_nautilite_basic_polish.name,기본 연마제
+item.gf_nautilite_basic_polish.short,저품질 광물을 정제하거나 고급 연마제를 배합하는 데 쓰여요.
+item.gf_nautilite_chlorite_powder.name,녹니석 가루
+item.gf_nautilite_chlorite_powder.short,광석을 갈아 얻은 가루예요. 연마제를 배합하거나 받침을 만드는 데 쓰여요.
+item.gf_nautilite_disassembly_manual.name,노틸라이트 가공 안내서
+item.gf_nautilite_disassembly_manual.short,"분해 결과 미리 보기, 보석 커팅, 광물 정제 방법을 그림과 함께 설명한 안내서예요."
+item.gf_nautilite_earring_1.name,녹색 형석 귀걸이
+item.gf_nautilite_earring_1.short,보석으로 만든 장신구예요.
+item.gf_nautilite_earring_2.name,푸른 수정 귀걸이
+item.gf_nautilite_earring_2.short,보석으로 만든 장신구예요.
+item.gf_nautilite_earring_3.name,선홍빛 코어 귀걸이
+item.gf_nautilite_earring_3.short,보석으로 만든 장신구예요.
+item.gf_nautilite_earring_4.name,보랏빛 별 귀걸이
+item.gf_nautilite_earring_4.short,보석으로 만든 장신구예요.
+item.gf_nautilite_hematite_powder.name,적철석 가루
+item.gf_nautilite_hematite_powder.short,광석을 갈아 얻은 가루예요. 연마제를 배합하거나 받침을 만드는 데 쓰여요.
+item.gf_nautilite_metal_mount.name,금속 받침
+item.gf_nautilite_metal_mount.short,정밀 모듈 제작에 쓰여요. 보석 커팅에 성공하면 받침 1개가 소모돼요.
+item.gf_nautilite_mold_earring.name,귀걸이 주형
+item.gf_nautilite_mold_earring.short,보석과 함께 가공대에 넣으면 장신구를 만들 수 있어요. 주형은 여러 번 사용할 수 있어요.
+item.gf_nautilite_mold_necklace.name,목걸이 주형
+item.gf_nautilite_mold_necklace.short,보석과 함께 가공대에 넣으면 장신구를 만들 수 있어요. 주형은 여러 번 사용할 수 있어요.
+item.gf_nautilite_mold_ring.name,반지 주형
+item.gf_nautilite_mold_ring.short,보석과 함께 가공대에 넣으면 장신구를 만들 수 있어요. 주형은 여러 번 사용할 수 있어요.
+item.gf_nautilite_necklace_1.name,녹색 형석 목걸이
+item.gf_nautilite_necklace_1.short,보석으로 만든 장신구예요.
+item.gf_nautilite_necklace_2.name,푸른 수정 목걸이
+item.gf_nautilite_necklace_2.short,보석으로 만든 장신구예요.
+item.gf_nautilite_necklace_3.name,붉은 노을 코어 목걸이
+item.gf_nautilite_necklace_3.short,보석으로 만든 장신구예요.
+item.gf_nautilite_necklace_4.name,보랏빛 별 코어 목걸이
+item.gf_nautilite_necklace_4.short,보석으로 만든 장신구예요.
+item.gf_nautilite_ore_1.name,녹색 형석 코어
+item.gf_nautilite_ore_1.short,노틸라이트에서 추출한 보석이에요. 틀을 사용해 가공할 수 있어요.
+item.gf_nautilite_ore_2.name,청수정 코어
+item.gf_nautilite_ore_2.short,노틸라이트에서 추출한 보석이에요. 틀을 사용해 가공할 수 있어요.
+item.gf_nautilite_ore_3.name,붉은 노을 코어
+item.gf_nautilite_ore_3.short,노틸라이트에서 추출한 보석이에요. 틀을 사용해 가공할 수 있어요.
+item.gf_nautilite_ore_4.name,보랏빛 별 코어
+item.gf_nautilite_ore_4.short,노틸라이트에서 추출한 보석이에요. 틀을 사용해 가공할 수 있어요.
+item.gf_nautilite_ore_5.name,녹니석
+item.gf_nautilite_ore_5.short,노틸라이트에서 추출한 광물이에요. 정제할 수 있어요.
+item.gf_nautilite_ore_6.name,남동석
+item.gf_nautilite_ore_6.short,노틸라이트에서 추출한 광물이에요. 정제할 수 있어요.
+item.gf_nautilite_ore_7.name,적철석
+item.gf_nautilite_ore_7.short,노틸라이트에서 추출한 광물이에요. 정제할 수 있어요.
+item.gf_nautilite_ore_8.name,자수정
+item.gf_nautilite_ore_8.short,노틸라이트에서 추출한 광물이에요. 정제할 수 있어요.
+item.gf_nautilite_precision_module.name,가공대 정밀도 향상 모듈
+item.gf_nautilite_precision_module.short,재료 칸에 이 모듈만 넣으면 가공대가 영구적으로 업그레이드돼요.
+item.gf_nautilite_ring_1.name,녹색 형석 코어 반지
+item.gf_nautilite_ring_1.short,보석으로 만든 장신구예요.
+item.gf_nautilite_ring_2.name,청수정 코어 반지
+item.gf_nautilite_ring_2.short,보석으로 만든 장신구예요.
+item.gf_nautilite_ring_3.name,붉은 노을 코어 반지
+item.gf_nautilite_ring_3.short,보석으로 만든 장신구예요.
+item.gf_nautilite_ring_4.name,보랏빛 별 코어 반지
+item.gf_nautilite_ring_4.short,보석으로 만든 장신구예요.
+item.gf_nautilite_shell.name,노틸라이트 껍데기 조각
+item.gf_nautilite_shell.short,광물을 추출하고 남은 껍데기예요.
+item.gf_nautilite_workbench.name,노틸라이트 가공대
+item.gf_nautilite_workbench.short,노틸라이트에서 광물을 추출하고 정제할 수 있어요. 보석을 세공해 장신구도 만들 수 있어요.
+nautilite.gemcut.cut_desc,커팅: {0} ({1})
+nautilite.gemcut.size_large,대형
+nautilite.gemcut.size_small,소형
+nautilite.mineral.affix.clean,무결점
+nautilite.mineral.affix.clean.detail,결정이 맑고 투명하며 내포물이 거의 없어요.
+nautilite.mineral.affix.copper,구리 광맥
+nautilite.mineral.affix.copper.detail,광석 표면에 푸른빛을 띠는 구리 광맥이 보여요.
+nautilite.mineral.affix.cracked,내부 균열
+nautilite.mineral.affix.cracked.detail,결정 내부에 미세한 균열이 보여요.
+nautilite.mineral.affix.dense,고밀도
+nautilite.mineral.affix.dense.detail,광물의 구조가 치밀해요.
+nautilite.mineral.affix.fluorescent,형광
+nautilite.mineral.affix.fluorescent.detail,빛을 비추면 결정이 형광을 띠어요.
+nautilite.mineral.affix.hard,단단함
+nautilite.mineral.affix.hard.detail,결정이 단단하고 각 면의 윤곽이 뚜렷해요.
+nautilite.mineral.affix.impure,불순물 많음
+nautilite.mineral.affix.impure.detail,광석에 불순물이 많아요. 작업대를 업그레이드하지 않으면 일부 광석을 분쇄할 때 재료가 더 필요해요.
+nautilite.mineral.affix.inclusions,내포물
+nautilite.mineral.affix.inclusions.detail,결정 안에 미세한 광물 입자가 섞여 있어 탁해 보여요.
+nautilite.mineral.affix.loose,잘 부스러짐
+nautilite.mineral.affix.loose.detail,광석이 쉽게 부스러져요. 작업대를 업그레이드하지 않으면 일부 광석을 분쇄할 때 재료가 더 필요해요.
+nautilite.mineral.affix.ordinary,보통
+nautilite.mineral.affix.ordinary.detail,광석의 결이 균일해요.
+nautilite.mineral.affix.pure,고순도
+nautilite.mineral.affix.pure.detail,광석 한 덩이를 분쇄하면 일반 광석 가루 2개를 얻을 수 있어요.
+nautilite.mineral.affix.refractive,높은 굴절률
+nautilite.mineral.affix.refractive.detail,결정의 각 면에서 빛이 강하게 굴절돼요.
+nautilite.mineral.affix.star,별무늬
+nautilite.mineral.affix.star.detail,결정 깊숙한 곳에 별 모양의 무늬가 보여요.
+nautilite.mineral.affix.violet,자수정 광맥
+nautilite.mineral.affix.violet.detail,광석 표면에 보랏빛 결정이 줄기처럼 뻗어 있어요.
+nautilite.mineral.face.0,짧은 결정
+nautilite.mineral.face.1,긴 결정
+nautilite.mineral.face.2,폭이 넓은 결정
+nautilite.mineral.face.3,가늘고 긴 결정
+nautilite.mineral.face.4,넓적한 결정
+nautilite.mineral.face.5,거친 결정
+nautilite.mineral.material,{0} · 산출량 ×{1:0.00}
+nautilite.mineral.source,획득처: {0} · {1} · {2}
+nautilite.mineral.trait,특성: {0}
+nautilite.workbench.accessory_mount,금속 받침 · 총액 +{0}% (최대 {1})
+nautilite.workbench.accessory_optional,부속품은 넣지 않아도 돼요.
+nautilite.workbench.accessory_slot,부속품
+nautilite.workbench.already_upgraded,이미 업그레이드한 작업대예요.
+nautilite.workbench.cut_inputs,보석과 틀을 넣어 주세요.
+nautilite.workbench.cut_needs_gem,보석을 넣어 주세요.
+nautilite.workbench.cut_needs_mold,틀을 넣어 주세요.
+nautilite.workbench.cut_preview,장신구 디자인: {0}
+nautilite.workbench.cut_section,장신구 가공
+nautilite.workbench.extract,광물 추출
+nautilite.workbench.extract_gem,{0}. {1} · {2}
+nautilite.workbench.extract_idle,절단한 노틸라이트를 넣으면 추출 결과를 미리 볼 수 있어요.
+nautilite.workbench.extract_no_space,결과물을 놓을 공간이 부족해요.
+nautilite.workbench.extract_ore,{0}. {1}
+nautilite.workbench.extract_section,광물 추출
+nautilite.workbench.failed,가공에 실패했어요. 재료는 그대로 남아 있어요.
+nautilite.workbench.gem_slot,보석
+nautilite.workbench.install,모듈 설치
+nautilite.workbench.install_ready,이 가공대를 영구적으로 업그레이드해요.
+nautilite.workbench.mineral_a,재료
+nautilite.workbench.mold_slot,거푸집
+nautilite.workbench.no_recipe,이 재료 조합으로는 가공할 수 없어요.
+nautilite.workbench.no_space,완성품 칸에 공간이 부족해요. 완성품을 꺼내면 가공이 자동으로 재개돼요.
+nautilite.workbench.output,완성품 칸
+nautilite.workbench.process,절단 트레이 열기
+nautilite.workbench.refine,광물 가공
+nautilite.workbench.refine_debit,소모 재료: {0}
+nautilite.workbench.refine_idle,광물과 제작법에 나온 재료를 함께 넣을 수 있어요.
+nautilite.workbench.refine_needs_extra,같은 종류의 광석 1개 또는 연마제 1개가 더 필요해요.
+nautilite.workbench.refine_no_space,완성품 칸에 공간이 부족해요. 공간을 확보한 후 다시 시도해 주세요.
+nautilite.workbench.refine_preview,예상 결과: {0} ×{1}
+nautilite.workbench.refine_section,광물 정제
+nautilite.workbench.stone_slot,노틸라이트
+nautilite.workbench.success,가공이 완료됐어요.
+nautilite.workbench.upgraded,정밀 모듈을 설치했어요.
+willy.processing.nautilite.description,"잠금을 해제하면 노틸라이트 가공 안내서와 노틸라이트 가공대, 반지·귀걸이·목걸이용 거푸집을 각각 1개씩 받을 수 있어요."
+willy.processing.nautilite.failed,지금은 노틸라이트 가공의 잠금을 해제할 수 없어요. 잠시 후 다시 시도해 주세요.
+willy.processing.nautilite.name,노틸라이트 가공
+willy.processing.nautilite.pending,아직 받지 않은 입문용 아이템이 있어요. 카운터나 창고에 공간을 확보한 후 나머지 아이템을 받아 주세요.
+willy.processing.nautilite.unlocked,노틸라이트 가공 잠금 해제 완료
+fish.tournament.organizer.decline,관심 없어
+fish.tournament.organizer.declined,알겠어요. 앞으로는 대회 참가 신청판을 가져오지 않을게요.
+fish.tournament.pass_setup_failed,대회 참가 신청판을 준비하지 못했습니다. 다시 시도하세요.

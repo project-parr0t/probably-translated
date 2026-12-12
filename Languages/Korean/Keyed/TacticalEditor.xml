@@ -89,4 +89,23 @@
   <yexiaoyang.tactical.battle.auto_error_changed>전투나 장비가 변경되었습니다. 새 예상 결과를 생성하세요.</yexiaoyang.tactical.battle.auto_error_changed>
   <yexiaoyang.tactical.battle.auto_error_stalled>자동 전투가 한도에 도달할 때까지 승패가 나지 않았습니다. 계속하려면 직접 전투를 진행하세요.</yexiaoyang.tactical.battle.auto_error_stalled>
   <yexiaoyang.tactical.battle.auto_error_settlement>전투 결과가 적용되었습니다. 정산을 마치려면 결과창을 다시 여세요.</yexiaoyang.tactical.battle.auto_error_settlement>
+  <yexiaoyang.ui.console.recruit_diagnostics_help>대원 진단을 실행하고 결과를 Player.log에 기록해요. 명령어 뒤에 battle을 붙이면 조작 내역이 기록되는 테스트 전투를 시작할 수 있어요.</yexiaoyang.ui.console.recruit_diagnostics_help>
+  <yexiaoyang.tactical.battle.attack_retry>공격이 실행되지 않았어요. 자세한 내용은 게임 로그에 기록됐어요.</yexiaoyang.tactical.battle.attack_retry>
+  <yexiaoyang.tactical.battle.attack_error>공격 처리 중 오류가 발생했어요. 자세한 내용은 게임 로그에 기록됐어요.</yexiaoyang.tactical.battle.attack_error>
+  <yexiaoyang.tactical.battle.attack_pick_target>공격할 대상을 우클릭하세요.</yexiaoyang.tactical.battle.attack_pick_target>
+  <yexiaoyang.tactical.battle.alice_attack_target>이번에 무작위로 선택된 대상: {target}. 강조 표시된 적 중 하나를 우클릭해 공격하세요.</yexiaoyang.tactical.battle.alice_attack_target>
+  <yexiaoyang.tactical.battle.attack_ap>공격하려면 {need} AP가 필요해요. 현재 보유한 AP는 {have} AP예요.</yexiaoyang.tactical.battle.attack_ap>
+  <yexiaoyang.tactical.battle.attack_turn>지금은 행동할 수 없어요.</yexiaoyang.tactical.battle.attack_turn>
+  <yexiaoyang.tactical.battle.attack_skip>이번 턴에는 쉬어야 해서 공격할 수 없어요.</yexiaoyang.tactical.battle.attack_skip>
+  <yexiaoyang.tactical.battle.attack_category>{trait} 효과가 적용됐어요. 이번 턴에는 이미 다른 유형의 행동을 선택해서 공격할 수 없어요.</yexiaoyang.tactical.battle.attack_category>
+  <yexiaoyang.tactical.battle.attack_mode>이 대원은 해당 공격을 사용할 수 없어요.</yexiaoyang.tactical.battle.attack_mode>
+  <yexiaoyang.tactical.battle.attack_target>공격할 수 있는 대상을 선택하세요.</yexiaoyang.tactical.battle.attack_target>
+  <yexiaoyang.tactical.battle.attack_protected>이 대상은 보호받고 있어 공격할 수 없어요.</yexiaoyang.tactical.battle.attack_protected>
+  <yexiaoyang.tactical.battle.attack_alice>강조 표시된 적만 공격할 수 있어요.</yexiaoyang.tactical.battle.attack_alice>
+  <yexiaoyang.tactical.battle.attack_ammo>호환되는 탄약이 없어요. 적에게 다가가면 근접 공격을 할 수 있어요.</yexiaoyang.tactical.battle.attack_ammo>
+  <yexiaoyang.tactical.battle.attack_near>대상이 너무 가까워요. 거리를 벌린 뒤 사격하세요.</yexiaoyang.tactical.battle.attack_near>
+  <yexiaoyang.tactical.battle.attack_far>대상이 너무 멀어요. 더 가까이 다가간 뒤 공격하세요.</yexiaoyang.tactical.battle.attack_far>
+  <yexiaoyang.tactical.battle.attack_blocked>공격 경로가 막혀 있어요.</yexiaoyang.tactical.battle.attack_blocked>
+  <yexiaoyang.tactical.battle.chest_stored>배낭에 보관 완료</yexiaoyang.tactical.battle.chest_stored>
+  <yexiaoyang.tactical.battle.chest_no_space>배낭에 공간이 부족해 상자를 제자리에 두었어요.</yexiaoyang.tactical.battle.chest_no_space>
 </LanguageData>

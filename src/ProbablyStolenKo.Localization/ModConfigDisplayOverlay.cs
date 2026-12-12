@@ -62,6 +62,7 @@ namespace ProbablyStolenKo
             {
                 if (__1 == "section_诊断" && __0 == "诊断") __0 = "진단";
                 else if (__1 == "section_开局预设" && __0 == "开局预设") __0 = "시작 프리셋";
+                else if (__1 == "section_内部存档（请勿手动修改）" && __0 == "内部存档（请勿手动修改）") __0 = "내부 저장 데이터(직접 수정하지 마세요)";
             }
             else if (windowId == SmartWindowId)
             {

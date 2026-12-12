@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <yexiaoyang.abyss.catalog.E01.name>조준경 보정</yexiaoyang.abyss.catalog.E01.name>
+  <yexiaoyang.abyss.catalog.E01.description>분대원이 원거리 기본 공격을 할 때 화력이 {value} 증가합니다.</yexiaoyang.abyss.catalog.E01.description>
+  <yexiaoyang.abyss.catalog.E02.name>병렬 펄스</yexiaoyang.abyss.catalog.E02.name>
+  <yexiaoyang.abyss.catalog.E02.description>각 분대원이 매 턴 첫 기본 공격을 할 때 화력이 {value} 증가합니다.</yexiaoyang.abyss.catalog.E02.description>
+  <yexiaoyang.abyss.catalog.E03.name>돌파용 단검</yexiaoyang.abyss.catalog.E03.name>
+  <yexiaoyang.abyss.catalog.E03.description>분대원이 근접 기본 공격을 할 때 화력이 {value} 증가합니다.</yexiaoyang.abyss.catalog.E03.description>
+  <yexiaoyang.abyss.catalog.E04.name>충격 제동기</yexiaoyang.abyss.catalog.E04.name>
+  <yexiaoyang.abyss.catalog.E04.description>분대원의 기본 공격이 장애물에 {value}의 추가 피해를 줍니다.</yexiaoyang.abyss.catalog.E04.description>
+  <yexiaoyang.abyss.catalog.E05.name>안정화 약실</yexiaoyang.abyss.catalog.E05.name>
+  <yexiaoyang.abyss.catalog.E05.description>각 분대원이 매 턴 탄약을 소모해 처음으로 기본 사격을 할 때 피해가 {value}% 증가합니다.</yexiaoyang.abyss.catalog.E05.description>
+  <yexiaoyang.abyss.catalog.E06.name>재조준 보정기</yexiaoyang.abyss.catalog.E06.name>
+  <yexiaoyang.abyss.catalog.E06.description>사격이 빗나가면 자신의 다음 턴이 끝날 때까지 같은 적을 대상으로 한 사격의 명중률이 12%p 증가합니다. 이 효과로 명중률은 최대 95%까지 증가합니다.</yexiaoyang.abyss.catalog.E06.description>
+  <yexiaoyang.abyss.catalog.E07.name>다층 세라믹 장갑</yexiaoyang.abyss.catalog.E07.name>
+  <yexiaoyang.abyss.catalog.E07.description>각 분대원의 최대 체력이 {value} 증가합니다.</yexiaoyang.abyss.catalog.E07.description>
+  <yexiaoyang.abyss.catalog.E08.name>직조 완충재</yexiaoyang.abyss.catalog.E08.name>
+  <yexiaoyang.abyss.catalog.E08.description>분대원이 적의 직접 공격으로 받는 피해가 30% 감소합니다. 피격 1회당 최대 {value}의 피해를 막습니다.</yexiaoyang.abyss.catalog.E08.description>
+  <yexiaoyang.abyss.catalog.E09.name>속경화 수리 키트</yexiaoyang.abyss.catalog.E09.name>
+  <yexiaoyang.abyss.catalog.E09.description>전투에서 승리하면 쓰러지지 않은 각 분대원이 최대 체력의 10%만큼 체력을 회복합니다. 최대 회복량은 {value}입니다.</yexiaoyang.abyss.catalog.E09.description>
+  <yexiaoyang.abyss.catalog.E10.name>독소 필터</yexiaoyang.abyss.catalog.E10.name>
+  <yexiaoyang.abyss.catalog.E10.description>각 분대원이 전투당 중독, 화상 등으로 인한 지속 피해를 최대 {value}까지 막을 수 있습니다.</yexiaoyang.abyss.catalog.E10.description>
+  <yexiaoyang.abyss.catalog.E11.name>보강 장갑</yexiaoyang.abyss.catalog.E11.name>
+  <yexiaoyang.abyss.catalog.E11.description>한 턴 내내 이동하지 않은 분대원은 자신의 다음 턴이 시작될 때까지 적의 직접 공격으로 받는 피해가 15% 감소합니다.</yexiaoyang.abyss.catalog.E11.description>
+  <yexiaoyang.abyss.catalog.E12.name>충격 흡수 내피</yexiaoyang.abyss.catalog.E12.name>
+  <yexiaoyang.abyss.catalog.E12.description>각 분대원이 전투마다 적의 직접 공격에 처음 맞을 때 피해를 최대 {value}까지 막습니다.</yexiaoyang.abyss.catalog.E12.description>
+  <yexiaoyang.abyss.catalog.E13.name>관성 플라이휠</yexiaoyang.abyss.catalog.E13.name>
+  <yexiaoyang.abyss.catalog.E13.description>각 분대원이 매 턴 AP를 {value}만큼 추가로 회복합니다.</yexiaoyang.abyss.catalog.E13.description>
+  <yexiaoyang.abyss.catalog.E14.name>미끄럼 방지 밑창</yexiaoyang.abyss.catalog.E14.name>
+  <yexiaoyang.abyss.catalog.E14.description>각 분대원이 매 턴 처음 걸어서 이동할 때 AP 소모량이 6 감소합니다. 단, 최소 5 AP는 소모합니다.</yexiaoyang.abyss.catalog.E14.description>
+  <yexiaoyang.abyss.catalog.E15.name>단축형 복귀 스프링</yexiaoyang.abyss.catalog.E15.name>
+  <yexiaoyang.abyss.catalog.E15.description>각 분대원은 매 턴 탄약을 소모하는 첫 기본 사격 시 6 AP를 돌려받아요. 단, 해당 사격에는 최소 5 AP가 소모돼요.</yexiaoyang.abyss.catalog.E15.description>
+  <yexiaoyang.abyss.catalog.E16.name>시계 동기화 장치</yexiaoyang.abyss.catalog.E16.name>
+  <yexiaoyang.abyss.catalog.E16.description>15 AP 이상을 남기고 턴을 종료하면 다음 턴에 10 AP를 추가로 회복해요.</yexiaoyang.abyss.catalog.E16.description>
+  <yexiaoyang.abyss.catalog.E17.name>초반 압박</yexiaoyang.abyss.catalog.E17.name>
+  <yexiaoyang.abyss.catalog.E17.description>전투 시작 시 배치된 분대원은 첫 턴에 12 AP를 추가로 회복해요.</yexiaoyang.abyss.catalog.E17.description>
+  <yexiaoyang.abyss.catalog.E18.name>의무병의 퀵 버클</yexiaoyang.abyss.catalog.E18.name>
+  <yexiaoyang.abyss.catalog.E18.description>각 분대원이 매 턴 처음으로 의료용품을 사용할 때 소모하는 AP가 10 감소해요. 단, 감소량은 원래 소모량의 절반을 넘을 수 없으며, 최소 5 AP가 소모돼요.</yexiaoyang.abyss.catalog.E18.description>
+  <yexiaoyang.abyss.catalog.E19.name>이중 중계기</yexiaoyang.abyss.catalog.E19.name>
+  <yexiaoyang.abyss.catalog.E19.description>분대원이 처음으로 적에게 피해를 주면 자신의 다음 턴이 시작될 때까지 해당 적에게 표식을 남겨요. 그다음으로 표식이 있는 적에게 공격을 명중시킨 동료는 {value}의 추가 피해를 줘요. 각 적은 라운드당 한 번만 이 추가 피해를 받아요.</yexiaoyang.abyss.catalog.E19.description>
+  <yexiaoyang.abyss.catalog.E20.name>야전 구호 깃발</yexiaoyang.abyss.catalog.E20.name>
+  <yexiaoyang.abyss.catalog.E20.description>분대원이 공격에 직격당한 뒤에도 본인과 인접한 동료가 둘 다 쓰러지지 않으면 해당 분대원이 HP를 최대 {value}만큼 회복해요. 분대 전체에서 라운드당 한 번만 발동해요.</yexiaoyang.abyss.catalog.E20.description>
+  <yexiaoyang.abyss.catalog.E21.name>상호 엄호</yexiaoyang.abyss.catalog.E21.name>
+  <yexiaoyang.abyss.catalog.E21.description>분대원이 적의 공격에 직격당하면 인접한 동료가 피해의 20%를 대신 받을 수 있어요. 각 동료는 라운드당 한 번만 피해를 대신 받을 수 있어요.</yexiaoyang.abyss.catalog.E21.description>
+  <yexiaoyang.abyss.catalog.E22.name>순찰용 조준경</yexiaoyang.abyss.catalog.E22.name>
+  <yexiaoyang.abyss.catalog.E22.description>3칸 이내에 쓰러지지 않은 동료가 있으면 매 턴 첫 원거리 공격의 명중률이 10%p 증가해요. 이 효과로 명중률은 최대 95%까지 올라가요.</yexiaoyang.abyss.catalog.E22.description>
+  <yexiaoyang.abyss.catalog.E23.name>연결 버클</yexiaoyang.abyss.catalog.E23.name>
+  <yexiaoyang.abyss.catalog.E23.description>쓰러지지 않은 동료와 인접한 상태로 턴을 종료하면 다음 턴에 5 AP를 추가로 회복해요.</yexiaoyang.abyss.catalog.E23.description>
+  <yexiaoyang.abyss.catalog.E24.name>측면 기동 날개</yexiaoyang.abyss.catalog.E24.name>
+  <yexiaoyang.abyss.catalog.E24.description>적의 측면에서 기본 공격을 명중시키면 피해량이 {value}% 증가해요.</yexiaoyang.abyss.catalog.E24.description>
+  <yexiaoyang.abyss.catalog.E25.name>심박 조절 클램프</yexiaoyang.abyss.catalog.E25.name>
+  <yexiaoyang.abyss.catalog.E25.description>전투마다 적의 공격에 직격당해 쓰러질 위기에 처한 첫 분대원은 최대 HP의 10%를 남기고 살아남아요. 이때 남는 HP는 최대 {value} HP예요.</yexiaoyang.abyss.catalog.E25.description>
+  <yexiaoyang.abyss.catalog.E26.name>비상 포드 코어</yexiaoyang.abyss.catalog.E26.name>
+  <yexiaoyang.abyss.catalog.E26.description>마지막 분대원이 쓰러지면 분대원 전원이 각자 최대 HP의 20%를 회복한 상태로 부활해 전투를 이어가요. 원정당 한 번만 발동해요.</yexiaoyang.abyss.catalog.E26.description>
+  <yexiaoyang.abyss.catalog.E27.name>잠금 밸브</yexiaoyang.abyss.catalog.E27.name>
+  <yexiaoyang.abyss.catalog.E27.description>각 분대원은 전투마다 적의 밀치기, 끌어당기기, 넉백 중 가장 먼저 받는 효과를 무시해요.</yexiaoyang.abyss.catalog.E27.description>
+  <yexiaoyang.abyss.catalog.E28.name>푸른 모래 방패</yexiaoyang.abyss.catalog.E28.name>
+  <yexiaoyang.abyss.catalog.E28.description>분대원이 적의 공격에 직격당해 받을 피해가 자신의 최대 HP의 40%를 초과하면 해당 피해량이 20% 감소해요. 피해 감소량은 최대 {value}이며, 분대원마다 전투당 한 번만 발동해요.</yexiaoyang.abyss.catalog.E28.description>
+  <yexiaoyang.abyss.catalog.E29.name>냉각 펄스 조절기</yexiaoyang.abyss.catalog.E29.name>
+  <yexiaoyang.abyss.catalog.E29.description>자신의 턴이 시작될 때 HP가 25% 미만인 분대원은 HP를 최대 {value}만큼 회복해요. 분대원마다 전투당 한 번만 발동해요.</yexiaoyang.abyss.catalog.E29.description>
+  <yexiaoyang.abyss.catalog.E30.name>보온 구명환</yexiaoyang.abyss.catalog.E30.name>
+  <yexiaoyang.abyss.catalog.E30.description>휴식 지점에서 부활하거나 물약으로 부활한 분대원은 최대 HP의 15%를 추가로 회복해요. 추가 회복량은 최대 {value} HP이며, 분대원마다 층당 한 번만 발동해요.</yexiaoyang.abyss.catalog.E30.description>
+  <yexiaoyang.abyss.catalog.E31.name>분대용 전투식량 통</yexiaoyang.abyss.catalog.E31.name>
+  <yexiaoyang.abyss.catalog.E31.description>각 층에서 처음 승리하면 농축 전투식량을 하나 얻어요. 배낭이 가득 찼다면 미수령 전리품에서 받을 수 있어요.</yexiaoyang.abyss.catalog.E31.description>
+  <yexiaoyang.abyss.catalog.E32.name>보온 침낭</yexiaoyang.abyss.catalog.E32.name>
+  <yexiaoyang.abyss.catalog.E32.description>각 층에서 처음 휴식할 때 쓰러지지 않은 분대원은 최대 HP의 15%를 추가로 회복해요. 추가 회복량은 최대 {value} HP예요.</yexiaoyang.abyss.catalog.E32.description>
+  <yexiaoyang.abyss.catalog.E33.name>회수 보너스</yexiaoyang.abyss.catalog.E33.name>
+  <yexiaoyang.abyss.catalog.E33.description>철수 시 이번 원정에서 획득해 가져온 크레딧 교환권의 액면가 합계의 15%에 해당하는 크레딧을 추가로 받아요. 추가 보상은 최대 {value}크레딧이에요.</yexiaoyang.abyss.catalog.E33.description>
+  <yexiaoyang.abyss.catalog.E34.name>추가 적재 공간</yexiaoyang.abyss.catalog.E34.name>
+  <yexiaoyang.abyss.catalog.E34.description>이번 원정 동안 심연 인벤토리가 {value}칸 늘어나요.</yexiaoyang.abyss.catalog.E34.description>
+  <yexiaoyang.abyss.catalog.E35.name>회수 영수증</yexiaoyang.abyss.catalog.E35.name>
+  <yexiaoyang.abyss.catalog.E35.description>철수 시 이번 원정에서 획득해 가져온 재료 교환권의 액면가 합계의 20%에 해당하는 재료 포인트를 추가로 받아요. 추가 보상은 최대 {value}포인트예요.</yexiaoyang.abyss.catalog.E35.description>
+  <yexiaoyang.abyss.catalog.E36.name>재장전 나침반</yexiaoyang.abyss.catalog.E36.name>
+  <yexiaoyang.abyss.catalog.E36.description>분대원이 처음으로 범용 탄창의 탄약을 모두 소모하면 즉시 6발을 보충해요. 층당 한 번만 발동해요.</yexiaoyang.abyss.catalog.E36.description>
+  <yexiaoyang.abyss.catalog.I01.name>무한 심연 입장권</yexiaoyang.abyss.catalog.I01.name>
+  <yexiaoyang.abyss.catalog.I01.description>더블 클릭하면 무한 심연의 입구가 열려요. 반복해서 사용할 수 있어요.</yexiaoyang.abyss.catalog.I01.description>
+  <yexiaoyang.abyss.catalog.I02.name>크레딧 교환권</yexiaoyang.abyss.catalog.I02.name>
+  <yexiaoyang.abyss.catalog.I02.description>철수 후 {value}크레딧으로 교환할 수 있어요.</yexiaoyang.abyss.catalog.I02.description>
+  <yexiaoyang.abyss.catalog.I03.name>식량 교환권</yexiaoyang.abyss.catalog.I03.name>
+  <yexiaoyang.abyss.catalog.I03.description>철수 후 식량 {value}포인트로 교환할 수 있어요.</yexiaoyang.abyss.catalog.I03.description>
+  <yexiaoyang.abyss.catalog.I04.name>자재 교환권</yexiaoyang.abyss.catalog.I04.name>
+  <yexiaoyang.abyss.catalog.I04.description>철수 후 자재 {value}포인트로 교환할 수 있어요.</yexiaoyang.abyss.catalog.I04.description>
+  <yexiaoyang.abyss.catalog.I05.name>범용 탄창</yexiaoyang.abyss.catalog.I05.name>
+  <yexiaoyang.abyss.catalog.I05.description>대원의 배낭에 넣어 두면 전투마다 탄약 100발을 공급해요. 모든 총기에 사용할 수 있어요.</yexiaoyang.abyss.catalog.I05.description>
+  <yexiaoyang.abyss.catalog.I07.name>철수 전리품 상자</yexiaoyang.abyss.catalog.I07.name>
+  <yexiaoyang.abyss.catalog.I07.description>철수 후 정거장에서 열어 전리품을 회수할 수 있어요. 여러 번에 걸쳐 나눠 꺼낼 수도 있어요.</yexiaoyang.abyss.catalog.I07.description>
+  <yexiaoyang.abyss.catalog.I08.name>신속 지혈 붕대</yexiaoyang.abyss.catalog.I08.name>
+  <yexiaoyang.abyss.catalog.I08.description>자신이나 1칸 이내의 아군 한 명의 HP를 최대 HP의 30%만큼 회복시켜요. 회복량은 최대 {value} HP이며, 쓰러진 아군에게는 사용할 수 없어요. 전투 중에는 20 AP를 소모하며, 비전투 지점에서도 사용할 수 있어요.</yexiaoyang.abyss.catalog.I08.description>
+  <yexiaoyang.abyss.catalog.I09.name>농축 전투식량</yexiaoyang.abyss.catalog.I09.name>
+  <yexiaoyang.abyss.catalog.I09.description>휴식 중에 먹으면 최대 HP의 15%만큼 HP를 회복해요. 회복량은 최대 {value} HP예요. 다음 전투의 첫 턴에 8 AP를 추가로 회복해요. 쓰러지지 않은 대원은 층마다 한 명당 한 번씩 먹을 수 있어요.</yexiaoyang.abyss.catalog.I09.description>
+  <yexiaoyang.abyss.catalog.I10.name>신속 장착식 장갑판</yexiaoyang.abyss.catalog.I10.name>
+  <yexiaoyang.abyss.catalog.I10.description>15 AP를 소모해 이번 전투 동안 분대원 한 명에게 임시 HP 5,000을 부여하고 최대 HP도 5,000만큼 늘려요. 피해를 받으면 임시 HP가 먼저 소모돼요. 분대 전체를 통틀어 전투당 한 번만 사용할 수 있어요. 사용해도 사라지지 않아요.</yexiaoyang.abyss.catalog.I10.description>
+  <yexiaoyang.abyss.catalog.I11.name>단기 지속형 각성제</yexiaoyang.abyss.catalog.I11.name>
+  <yexiaoyang.abyss.catalog.I11.description>자신의 AP를 즉시 40만큼 회복해요. 분대 전체를 통틀어 전투당 한 번만 사용할 수 있어요. 사용해도 사라지지 않아요.</yexiaoyang.abyss.catalog.I11.description>
+  <yexiaoyang.abyss.catalog.I12.name>접이식 정리함</yexiaoyang.abyss.catalog.I12.name>
+  <yexiaoyang.abyss.catalog.I12.description>비전투 지점에서 사용하면 이번 탐사 동안 심연 인벤토리가 40칸 늘어나요. 사용할 때마다 정리함 1개를 소모하며, 탐사당 최대 2개까지 사용할 수 있어요.</yexiaoyang.abyss.catalog.I12.description>
+  <yexiaoyang.abyss.catalog.W01.name>리벳 나이프</yexiaoyang.abyss.catalog.W01.name>
+  <yexiaoyang.abyss.catalog.W01.description>매 턴 처음으로 공격을 명중시키면 같은 턴에 그 대상을 상대로 하는 다음 기본 공격의 AP 소모량이 4만큼 줄어들어요. 단, 최소 10 AP는 소모해요.</yexiaoyang.abyss.catalog.W01.description>
+  <yexiaoyang.abyss.catalog.W02.name>화물용 갈고리</yexiaoyang.abyss.catalog.W02.name>
+  <yexiaoyang.abyss.catalog.W02.description>2칸 떨어진 적에게 공격을 명중시키면 그 적을 자신 쪽으로 1칸 끌어당겨요.</yexiaoyang.abyss.catalog.W02.description>
+  <yexiaoyang.abyss.catalog.W03.name>메아리 새총</yexiaoyang.abyss.catalog.W03.name>
+  <yexiaoyang.abyss.catalog.W03.description>매 턴 새총으로 처음 사격할 때 약한 엄폐물로 인한 명중률 감소 폭이 절반으로 줄어들어요.</yexiaoyang.abyss.catalog.W03.description>
+  <yexiaoyang.abyss.catalog.W04.name>뒷골목 신호 권총</yexiaoyang.abyss.catalog.W04.name>
+  <yexiaoyang.abyss.catalog.W04.description>공격이 명중하면 적에게 표식을 남겨요. 이후 동료가 그 적에게 처음으로 기본 공격을 할 때 해당 공격의 명중률이 10%p 높아져요. 표식은 늦어도 자신의 다음 턴이 시작될 때 사라져요.</yexiaoyang.abyss.catalog.W04.description>
+  <yexiaoyang.abyss.catalog.W05.name>실란트 진압봉</yexiaoyang.abyss.catalog.W05.name>
+  <yexiaoyang.abyss.catalog.W05.description>기본 공격으로 장애물에 주는 피해가 60% 증가해요.</yexiaoyang.abyss.catalog.W05.description>
+  <yexiaoyang.abyss.catalog.W06.name>레일 도끼</yexiaoyang.abyss.catalog.W06.name>
+  <yexiaoyang.abyss.catalog.W06.description>남은 HP가 최대 HP의 60% 이하인 적에게 주는 피해가 18% 증가해요.</yexiaoyang.abyss.catalog.W06.description>
+  <yexiaoyang.abyss.catalog.W07.name>쌍열 점화봉</yexiaoyang.abyss.catalog.W07.name>
+  <yexiaoyang.abyss.catalog.W07.description>공격이 명중하면 적이 다음 턴에 회복하는 AP가 8만큼 줄어들어요. 매 턴 적 하나당 한 번만 적용돼요.</yexiaoyang.abyss.catalog.W07.description>
+  <yexiaoyang.abyss.catalog.W08.name>그레이박스 펄서</yexiaoyang.abyss.catalog.W08.name>
+  <yexiaoyang.abyss.catalog.W08.description>사격이 빗나가면 5 AP를 돌려받아요. 턴당 한 번만 적용돼요.</yexiaoyang.abyss.catalog.W08.description>
+  <yexiaoyang.abyss.catalog.W09.name>강철 왜가리 스파이커</yexiaoyang.abyss.catalog.W09.name>
+  <yexiaoyang.abyss.catalog.W09.description>5칸 이상 떨어진 적에게 사격할 때 명중률이 12%p 높아져요.</yexiaoyang.abyss.catalog.W09.description>
+  <yexiaoyang.abyss.catalog.W10.name>응축 바늘</yexiaoyang.abyss.catalog.W10.name>
+  <yexiaoyang.abyss.catalog.W10.description>공격이 명중하면 적이 다음 턴에 처음 이동할 때 1칸당 3 AP를 추가로 소모해요. 추가 소모량은 최대 9 AP예요.</yexiaoyang.abyss.catalog.W10.description>
+  <yexiaoyang.abyss.catalog.W11.name>견인 망치</yexiaoyang.abyss.catalog.W11.name>
+  <yexiaoyang.abyss.catalog.W11.description>매 턴 밀쳐낼 수 있는 적에게 처음으로 공격을 명중시키면 그 적을 뒤로 1칸 밀쳐내요.</yexiaoyang.abyss.catalog.W11.description>
+  <yexiaoyang.abyss.catalog.W12.name>파도 가위</yexiaoyang.abyss.catalog.W12.name>
+  <yexiaoyang.abyss.catalog.W12.description>적 보호막의 피해 감소율을 최대 15%p까지 무시해요.</yexiaoyang.abyss.catalog.W12.description>
+  <yexiaoyang.abyss.catalog.W13.name>리플렉스 석궁</yexiaoyang.abyss.catalog.W13.name>
+  <yexiaoyang.abyss.catalog.W13.description>사격으로 피해를 주면 탄환이 튕겨 대상에게서 2칸 이내에 있는 다른 적 중 시야에 들어오는 가장 가까운 적에게 원래 피해의 35%를 줘요.</yexiaoyang.abyss.catalog.W13.description>
+  <yexiaoyang.abyss.catalog.W14.name>수문 리벳건</yexiaoyang.abyss.catalog.W14.name>
+  <yexiaoyang.abyss.catalog.W14.description>사격 시 대상과 인접한 적 최대 2명에게도 각각 원래 피해의 25%를 줘요. 범위 피해는 장애물에 가로막혀요.</yexiaoyang.abyss.catalog.W14.description>
+  <yexiaoyang.abyss.catalog.W15.name>유리의 창</yexiaoyang.abyss.catalog.W15.name>
+  <yexiaoyang.abyss.catalog.W15.description>2칸 떨어진 적을 공격할 때 기본 화력이 22% 증가해요.</yexiaoyang.abyss.catalog.W15.description>
+  <yexiaoyang.abyss.catalog.W16.name>유압 미늘창</yexiaoyang.abyss.catalog.W16.name>
+  <yexiaoyang.abyss.catalog.W16.description>매 턴 능동 공격이 처음 명중하면 대상과 인접한 적 중 시야와 공격 범위에 모두 들어오는 적 1명에게도 원래 피해의 40%를 줘요.</yexiaoyang.abyss.catalog.W16.description>
+  <yexiaoyang.abyss.catalog.W17.name>광륜 톱</yexiaoyang.abyss.catalog.W17.name>
+  <yexiaoyang.abyss.catalog.W17.description>기본 공격 시 두 번 타격하며, 각 타격에 기본 화력의 60%가 적용돼요.</yexiaoyang.abyss.catalog.W17.description>
+  <yexiaoyang.abyss.catalog.W18.name>조수 축적 소총</yexiaoyang.abyss.catalog.W18.name>
+  <yexiaoyang.abyss.catalog.W18.description>2턴부터는 직전 턴에 사격하지 않았다면 이번 턴에 이 무기로 하는 첫 기본 사격의 기본 화력이 35% 증가해요.</yexiaoyang.abyss.catalog.W18.description>
+  <yexiaoyang.abyss.catalog.W19.name>종울림 펄스포</yexiaoyang.abyss.catalog.W19.name>
+  <yexiaoyang.abyss.catalog.W19.description>사격으로 피해를 입은 적은 자신의 다음 턴이 시작될 때까지 반응 공격을 할 수 없어요.</yexiaoyang.abyss.catalog.W19.description>
+  <yexiaoyang.abyss.catalog.W20.name>그림자를 접는 권총</yexiaoyang.abyss.catalog.W20.name>
+  <yexiaoyang.abyss.catalog.W20.description>턴의 첫 행동으로 2~3칸 떨어진 적에게 사격하면 AP 소모량이 6 감소해요. 단, 최소 10 AP는 소모해요.</yexiaoyang.abyss.catalog.W20.description>
+  <yexiaoyang.abyss.catalog.W21.name>역류의 낫</yexiaoyang.abyss.catalog.W21.name>
+  <yexiaoyang.abyss.catalog.W21.description>매 턴 첫 능동 공격이 명중하면 AP를 소모하지 않고 대상과 인접한 칸으로 1칸 이동해요.</yexiaoyang.abyss.catalog.W21.description>
+  <yexiaoyang.abyss.catalog.W22.name>압력 건틀릿</yexiaoyang.abyss.catalog.W22.name>
+  <yexiaoyang.abyss.catalog.W22.description>매 턴 첫 능동 공격이 명중하면 최대 HP의 12%에 해당하는 보호막을 얻어요. 보호막은 최대 4,500의 피해를 흡수하며 자신의 다음 턴까지 유지돼요.</yexiaoyang.abyss.catalog.W22.description>
+  <yexiaoyang.abyss.catalog.W23.name>조수의 여섯 고리</yexiaoyang.abyss.catalog.W23.name>
+  <yexiaoyang.abyss.catalog.W23.description>기본 사격이 명중할 때마다 고리를 1개씩, 턴당 최대 2개까지 얻어요. 고리 6개를 모두 소모하면 사격 1회의 기본 화력이 75% 증가해요. 전투가 끝나면 고리는 사라져요.</yexiaoyang.abyss.catalog.W23.description>
+  <yexiaoyang.abyss.catalog.W24.name>빛소금 관통총</yexiaoyang.abyss.catalog.W24.name>
+  <yexiaoyang.abyss.catalog.W24.description>5칸 이상 떨어진 적에게 사격할 때 연성 엄폐물로 인한 명중률 감소를 무시해요.</yexiaoyang.abyss.catalog.W24.description>
+  <yexiaoyang.abyss.catalog.W25.name>열에너지 대검</yexiaoyang.abyss.catalog.W25.name>
+  <yexiaoyang.abyss.catalog.W25.description>처음에는 칼날이 붉은색이며, 능동 공격을 할 때마다 칼날의 색이 붉은색과 푸른색으로 번갈아 바뀌어요. 붉은 칼날은 HP가 50% 이하인 적에게 30% 더 큰 피해를 줘요. 푸른 칼날에 맞은 적은 다음 턴에 처음 이동할 때 AP를 10 더 소모해요.</yexiaoyang.abyss.catalog.W25.description>
+  <yexiaoyang.abyss.catalog.W26.name>심부 단층 도끼</yexiaoyang.abyss.catalog.W26.name>
+  <yexiaoyang.abyss.catalog.W26.description>이번 턴에 연속으로 3칸 이상 이동한 뒤 처음 명중하는 공격은 대상 바로 뒤에 있는 적이 시야에 들어오면 그 적에게도 원래 피해의 45%를 줘요.</yexiaoyang.abyss.catalog.W26.description>
+  <yexiaoyang.abyss.catalog.W27.name>비컨 제로</yexiaoyang.abyss.catalog.W27.name>
+  <yexiaoyang.abyss.catalog.W27.description>전투마다 처음으로 피해를 주면 대상에게서 2칸 이내에 있는 부상당한 아군이 각자 최대 HP의 5%를 회복해요. 회복량은 아군 1명당 최대 2,500 HP예요.</yexiaoyang.abyss.catalog.W27.description>
+  <yexiaoyang.abyss.catalog.W28.name>밤지기 장궁</yexiaoyang.abyss.catalog.W28.name>
+  <yexiaoyang.abyss.catalog.W28.description>매 턴 첫 화살을 쏘기 전까지 1칸 이동할 때마다 그 화살의 기본 화력이 10%씩, 최대 30%까지 증가해요.</yexiaoyang.abyss.catalog.W28.description>
+  <yexiaoyang.abyss.catalog.W29.name>심연의 조각칼</yexiaoyang.abyss.catalog.W29.name>
+  <yexiaoyang.abyss.catalog.W29.description>전투당 한 번, HP가 15% 이하인 적에게 공격이 명중하면 적의 최대 HP의 20%만큼 추가 피해를 줘요. 추가 피해는 최대 3,500이며 보스에게는 적용되지 않아요.</yexiaoyang.abyss.catalog.W29.description>
+  <yexiaoyang.abyss.catalog.W30.name>깊은 물결의 창공</yexiaoyang.abyss.catalog.W30.name>
+  <yexiaoyang.abyss.catalog.W30.description>공격이 명중하면 대상에게서 정확히 2칸 떨어진 적 최대 2명을 대상 쪽으로 1칸 끌어당겨요.</yexiaoyang.abyss.catalog.W30.description>
+  <yexiaoyang.abyss.catalog.N01.name>녹슨낫사마귀</yexiaoyang.abyss.catalog.N01.name>
+  <yexiaoyang.abyss.catalog.N01.description>2칸 이내에 있는 적을 향해 1칸 이동한 뒤 적을 베어 화력의 60%에 해당하는 근접 피해를 줘요.</yexiaoyang.abyss.catalog.N01.description>
+  <yexiaoyang.abyss.catalog.N02.name>용광로딱정벌레</yexiaoyang.abyss.catalog.N02.name>
+  <yexiaoyang.abyss.catalog.N02.description>인접한 아군이 다음에 공격에 맞으면 피해의 30%를 대신 받아요. 대신 받는 피해는 딱정벌레의 최대 HP의 12%를 넘지 않아요. 딱정벌레와 아군이 서로 인접하지 않게 되거나 딱정벌레의 다음 턴이 끝나면 보호 효과가 사라져요.</yexiaoyang.abyss.catalog.N02.description>
+  <yexiaoyang.abyss.catalog.N03.name>유약나방</yexiaoyang.abyss.catalog.N03.name>
+  <yexiaoyang.abyss.catalog.N03.description>4칸 이내에서 시야에 들어오는 적에게 사격해 화력의 65%에 해당하는 피해를 줘요. 사격에 맞은 적은 다음에 이동할 때 AP를 5 더 소모해요.</yexiaoyang.abyss.catalog.N03.description>
+  <yexiaoyang.abyss.catalog.N04.name>올가미거미</yexiaoyang.abyss.catalog.N04.name>
+  <yexiaoyang.abyss.catalog.N04.description>3칸 이내에서 시야에 들어오는 빈칸에 걸림줄을 설치해요. 걸림줄을 가장 먼저 밟은 적은 AP를 10 더 소모해요. 걸림줄은 발동하거나 거미의 다음 턴이 끝나면 사라져요.</yexiaoyang.abyss.catalog.N04.description>
+  <yexiaoyang.abyss.catalog.N05.name>능선메뚜기</yexiaoyang.abyss.catalog.N05.name>
+  <yexiaoyang.abyss.catalog.N05.description>3칸 이내의 빈칸으로 도약해요. 이번 턴에 도약 후 처음 명중하는 근접 공격의 화력이 15% 증가해요.</yexiaoyang.abyss.catalog.N05.description>
+  <yexiaoyang.abyss.catalog.N06.name>재주머니 허물</yexiaoyang.abyss.catalog.N06.name>
+  <yexiaoyang.abyss.catalog.N06.description>2칸 이내에 있는 부상당한 동종 아군 하나를 치료해요. 회복량은 대상 최대 체력의 6%이며, 재주머니 허물 최대 체력의 8%를 넘지 않아요.</yexiaoyang.abyss.catalog.N06.description>
+  <yexiaoyang.abyss.catalog.N07.name>등불나방</yexiaoyang.abyss.catalog.N07.name>
+  <yexiaoyang.abyss.catalog.N07.description>5칸 이내에 보이는 적 하나에게 대상의 다음 턴이 끝날 때까지 표식을 남겨요. 표식이 있는 적에게 처음 명중하는 원거리 기본 공격에 한해 엄폐 효과가 20% 감소해요.</yexiaoyang.abyss.catalog.N07.description>
+  <yexiaoyang.abyss.catalog.N08.name>사슬턱지네</yexiaoyang.abyss.catalog.N08.name>
+  <yexiaoyang.abyss.catalog.N08.description>인접한 적 하나를 두 번 물어 공격할 때마다 화력의 35%만큼 피해를 줘요.</yexiaoyang.abyss.catalog.N08.description>
+  <yexiaoyang.abyss.catalog.N09.name>광재껍질이</yexiaoyang.abyss.catalog.N09.name>
+  <yexiaoyang.abyss.catalog.N09.description>껍질 속으로 몸을 숨겨요. 다음 턴이 시작될 때까지 제자리에 머물며 정면에서 받는 원거리 피해가 20% 감소해요.</yexiaoyang.abyss.catalog.N09.description>
+  <yexiaoyang.abyss.catalog.N10.name>응축잠자리</yexiaoyang.abyss.catalog.N10.name>
+  <yexiaoyang.abyss.catalog.N10.description>1칸 이동한 뒤 4칸 이내에 보이는 적 하나를 사격해 화력의 55%만큼 피해를 줘요.</yexiaoyang.abyss.catalog.N10.description>
+  <yexiaoyang.abyss.catalog.N11.name>포신말벌</yexiaoyang.abyss.catalog.N11.name>
+  <yexiaoyang.abyss.catalog.N11.description>5칸 이내의 한 칸을 조준해요. 포신말벌의 다음 턴이 시작될 때 해당 칸에 남아 있는 적이 보이면 사격해 화력의 80%만큼 피해를 줘요.</yexiaoyang.abyss.catalog.N11.description>
+  <yexiaoyang.abyss.catalog.N12.name>메아리귀뚜라미</yexiaoyang.abyss.catalog.N12.name>
+  <yexiaoyang.abyss.catalog.N12.description>3칸 이내에 보이는 적 최대 둘에게 표식을 남겨요. 표식이 있는 적은 다음에 직업 스킬이나 액티브 스킬을 사용할 때 AP를 5만큼 추가로 소모해요.</yexiaoyang.abyss.catalog.N12.description>
+  <yexiaoyang.abyss.catalog.N13.name>법랑달팽이</yexiaoyang.abyss.catalog.N13.name>
+  <yexiaoyang.abyss.catalog.N13.description>껍질을 치켜들어 바로 뒤 칸에 엄폐 효과를 제공해요. 다음 턴이 시작될 때까지 아군과 적 모두 이 엄폐 효과를 받을 수 있어요.</yexiaoyang.abyss.catalog.N13.description>
+  <yexiaoyang.abyss.catalog.N14.name>석탄솜털애벌레</yexiaoyang.abyss.catalog.N14.name>
+  <yexiaoyang.abyss.catalog.N14.description>3칸 이내에서 서로 인접한 빈 두 칸을 잿구름으로 뒤덮어요. 잿구름은 다음 턴이 끝날 때까지 아군과 적 모두의 원거리 시야를 차단해요.</yexiaoyang.abyss.catalog.N14.description>
+  <yexiaoyang.abyss.catalog.N15.name>방패뿔게</yexiaoyang.abyss.catalog.N15.name>
+  <yexiaoyang.abyss.catalog.N15.description>공격이 오는 쪽으로 등딱지를 돌려요. 다음 턴이 시작될 때까지 전방 세 방향에서 받는 피해가 25% 감소해요.</yexiaoyang.abyss.catalog.N15.description>
+  <yexiaoyang.abyss.catalog.N16.name>부식하루살이</yexiaoyang.abyss.catalog.N16.name>
+  <yexiaoyang.abyss.catalog.N16.description>최대 4칸 길이의 직선 구간을 감시해요. 이 구간을 가장 먼저 가로지르는 적을 사격해 화력의 60%만큼 피해를 줘요.</yexiaoyang.abyss.catalog.N16.description>
+  <yexiaoyang.abyss.catalog.N17.name>공허해파리</yexiaoyang.abyss.catalog.N17.name>
+  <yexiaoyang.abyss.catalog.N17.description>4칸 이내에서 중심 칸 하나와 그에 인접한 두 칸에 표식을 남겨요. 다음 턴이 시작될 때 표시된 범위 안에 남아 있는 모든 아군과 적에게 화력의 60%만큼 피해를 줘요.</yexiaoyang.abyss.catalog.N17.description>
+  <yexiaoyang.abyss.catalog.N18.name>첨탑 여왕충</yexiaoyang.abyss.catalog.N18.name>
+  <yexiaoyang.abyss.catalog.N18.description>3칸 이내의 동종 아군을 최대 둘까지 강화해요. 강화된 아군의 다음 공격은 피해량이 15% 증가해요. 강화 효과는 각 아군의 다음 턴이 끝나면 사라져요.</yexiaoyang.abyss.catalog.N18.description>
+  <yexiaoyang.abyss.catalog.N19.name>순찰 보행기</yexiaoyang.abyss.catalog.N19.name>
+  <yexiaoyang.abyss.catalog.N19.description>4칸 이내에서 시야에 들어오는 칸 하나를 조준해요. 다음 턴이 시작될 때 해당 칸의 적이 여전히 보이면 사격해 화력의 65%만큼 피해를 줘요.</yexiaoyang.abyss.catalog.N19.description>
+  <yexiaoyang.abyss.catalog.N20.name>압력 파수꾼</yexiaoyang.abyss.catalog.N20.name>
+  <yexiaoyang.abyss.catalog.N20.description>인접한 아군 하나에게 다음 공격으로 받는 피해의 25%를 흡수하는 보호막을 부여해요. 최대 흡수량은 압력 파수꾼 최대 체력의 10%예요. 보호막은 두 유닛이 서로 떨어지거나 압력 파수꾼의 다음 턴이 끝나면 사라져요.</yexiaoyang.abyss.catalog.N20.description>
+  <yexiaoyang.abyss.catalog.N21.name>추적 플랫폼</yexiaoyang.abyss.catalog.N21.name>
+  <yexiaoyang.abyss.catalog.N21.description>최대 6칸 길이의 직선 구간을 표시해요. 다음 턴이 시작될 때 해당 구간에 보이는 적 중 가장 가까운 적을 사격해 화력의 85%만큼 피해를 줘요.</yexiaoyang.abyss.catalog.N21.description>
+  <yexiaoyang.abyss.catalog.N22.name>긴급 회수기</yexiaoyang.abyss.catalog.N22.name>
+  <yexiaoyang.abyss.catalog.N22.description>인접한 적 하나를 타격해 화력의 55%만큼 근접 피해를 주고 1칸 밀어내요.</yexiaoyang.abyss.catalog.N22.description>
+  <yexiaoyang.abyss.catalog.N23.name>섬유 절단기</yexiaoyang.abyss.catalog.N23.name>
+  <yexiaoyang.abyss.catalog.N23.description>1칸 전진한 뒤 인접한 적 하나를 베어 화력의 70%만큼 피해를 줘요. 대상이 자신의 다음 턴이 끝나기 전에 이동하면 첫 이동에 한해 AP를 10만큼 추가로 소모해요.</yexiaoyang.abyss.catalog.N23.description>
+  <yexiaoyang.abyss.catalog.N24.name>중심축 수호자</yexiaoyang.abyss.catalog.N24.name>
+  <yexiaoyang.abyss.catalog.N24.description>4칸 이내에서 중심 칸 하나와 그에 인접한 두 칸에 표식을 남겨요. 다음 턴이 시작될 때 표시된 범위 안에 남아 있는 모든 적에게 화력의 80%만큼 피해를 줘요. 충전 중에는 후방에서 받는 피해가 20% 증가해요.</yexiaoyang.abyss.catalog.N24.description>
+  <yexiaoyang.abyss.catalog.M50.name>공화국 스카이워커 메카 · 차체</yexiaoyang.abyss.catalog.M50.name>
+  <yexiaoyang.abyss.catalog.M50.description>탈출 후 상점에서 차체를 더블 클릭하면 자신이 관리하는 메카 공장에 등록할 수 있어요.</yexiaoyang.abyss.catalog.M50.description>
+  <yexiaoyang.abyss.catalog.M51.name>공화국 스카이워커 메카 · 왼팔</yexiaoyang.abyss.catalog.M51.name>
+  <yexiaoyang.abyss.catalog.M51.description>분대 배낭에서 이 왼팔을 장착할 메카를 선택하세요.</yexiaoyang.abyss.catalog.M51.description>
+  <yexiaoyang.abyss.catalog.M52.name>공화국 스카이워커 메카 · 오른팔</yexiaoyang.abyss.catalog.M52.name>
+  <yexiaoyang.abyss.catalog.M52.description>분대 배낭에서 이 오른팔을 장착할 메카를 선택하세요.</yexiaoyang.abyss.catalog.M52.description>
+  <yexiaoyang.abyss.catalog.M53.name>공화국 스카이워커 메카 · 왼다리</yexiaoyang.abyss.catalog.M53.name>
+  <yexiaoyang.abyss.catalog.M53.description>분대 가방에서 왼쪽 다리를 장착할 메카를 선택하세요.</yexiaoyang.abyss.catalog.M53.description>
+  <yexiaoyang.abyss.catalog.M54.name>공화국 스카이워커 메카 · 오른쪽 다리</yexiaoyang.abyss.catalog.M54.name>
+  <yexiaoyang.abyss.catalog.M54.description>분대 가방에서 오른쪽 다리를 장착할 메카를 선택하세요.</yexiaoyang.abyss.catalog.M54.description>
+  <yexiaoyang.abyss.catalog.M60.name>공화국 실험형 메카 · 섀시</yexiaoyang.abyss.catalog.M60.name>
+  <yexiaoyang.abyss.catalog.M60.description>철수 후 상점에서 섀시를 더블 클릭하면 관리 중인 메카 공장에 등록할 수 있어요.</yexiaoyang.abyss.catalog.M60.description>
+  <yexiaoyang.abyss.catalog.M61.name>공화국 실험형 메카 · 왼팔</yexiaoyang.abyss.catalog.M61.name>
+  <yexiaoyang.abyss.catalog.M61.description>분대 가방에서 왼팔을 장착할 메카를 선택하세요.</yexiaoyang.abyss.catalog.M61.description>
+  <yexiaoyang.abyss.catalog.M62.name>공화국 실험형 메카 · 오른팔</yexiaoyang.abyss.catalog.M62.name>
+  <yexiaoyang.abyss.catalog.M62.description>분대 가방에서 오른팔을 장착할 메카를 선택하세요.</yexiaoyang.abyss.catalog.M62.description>
+  <yexiaoyang.abyss.catalog.M63.name>공화국 실험형 메카 · 왼쪽 다리</yexiaoyang.abyss.catalog.M63.name>
+  <yexiaoyang.abyss.catalog.M63.description>분대 가방에서 왼쪽 다리를 장착할 메카를 선택하세요.</yexiaoyang.abyss.catalog.M63.description>
+  <yexiaoyang.abyss.catalog.M64.name>공화국 실험형 메카 · 오른쪽 다리</yexiaoyang.abyss.catalog.M64.name>
+  <yexiaoyang.abyss.catalog.M64.description>분대 가방에서 오른쪽 다리를 장착할 메카를 선택하세요.</yexiaoyang.abyss.catalog.M64.description>
+  <yexiaoyang.abyss.catalog.M70.name>심연의 수호자 메카 · 섀시</yexiaoyang.abyss.catalog.M70.name>
+  <yexiaoyang.abyss.catalog.M70.description>철수 후 상점에서 섀시를 더블 클릭하면 관리 중인 메카 공장에 등록할 수 있어요.</yexiaoyang.abyss.catalog.M70.description>
+  <yexiaoyang.abyss.catalog.M71.name>심연의 수호자 메카 · 왼팔</yexiaoyang.abyss.catalog.M71.name>
+  <yexiaoyang.abyss.catalog.M71.description>분대 가방에서 왼팔을 장착할 메카를 선택하세요.</yexiaoyang.abyss.catalog.M71.description>
+  <yexiaoyang.abyss.catalog.M72.name>심연의 수호자 메카 · 오른팔</yexiaoyang.abyss.catalog.M72.name>
+  <yexiaoyang.abyss.catalog.M72.description>분대 가방에서 오른팔을 장착할 메카를 선택하세요.</yexiaoyang.abyss.catalog.M72.description>
+  <yexiaoyang.abyss.catalog.M73.name>심연의 수호자 메카 · 왼쪽 다리</yexiaoyang.abyss.catalog.M73.name>
+  <yexiaoyang.abyss.catalog.M73.description>분대 가방에서 왼쪽 다리를 장착할 메카를 선택하세요.</yexiaoyang.abyss.catalog.M73.description>
+  <yexiaoyang.abyss.catalog.M74.name>심연의 수호자 메카 · 오른쪽 다리</yexiaoyang.abyss.catalog.M74.name>
+  <yexiaoyang.abyss.catalog.M74.description>분대 가방에서 오른쪽 다리를 장착할 메카를 선택하세요.</yexiaoyang.abyss.catalog.M74.description>
+  <yexiaoyang.abyss.catalog.M80.name>심연의 군주 메카 · 섀시</yexiaoyang.abyss.catalog.M80.name>
+  <yexiaoyang.abyss.catalog.M80.description>철수 후 상점에서 섀시를 더블 클릭하면 관리 중인 메카 공장에 등록할 수 있어요.</yexiaoyang.abyss.catalog.M80.description>
+  <yexiaoyang.abyss.catalog.M81.name>심연의 군주 메카 · 왼팔</yexiaoyang.abyss.catalog.M81.name>
+  <yexiaoyang.abyss.catalog.M81.description>분대 가방에서 왼팔을 장착할 메카를 선택하세요.</yexiaoyang.abyss.catalog.M81.description>
+  <yexiaoyang.abyss.catalog.M82.name>심연의 군주 메카 · 오른팔</yexiaoyang.abyss.catalog.M82.name>
+  <yexiaoyang.abyss.catalog.M82.description>분대 가방에서 오른팔을 장착할 메카를 선택하세요.</yexiaoyang.abyss.catalog.M82.description>
+  <yexiaoyang.abyss.catalog.M83.name>심연의 군주 메카 · 왼쪽 다리</yexiaoyang.abyss.catalog.M83.name>
+  <yexiaoyang.abyss.catalog.M83.description>분대 가방에서 왼쪽 다리를 장착할 메카를 선택하세요.</yexiaoyang.abyss.catalog.M83.description>
+  <yexiaoyang.abyss.catalog.M84.name>심연의 군주 메카 · 오른쪽 다리</yexiaoyang.abyss.catalog.M84.name>
+  <yexiaoyang.abyss.catalog.M84.description>분대 가방에서 오른쪽 다리를 장착할 메카를 선택하세요.</yexiaoyang.abyss.catalog.M84.description>
+</LanguageData>

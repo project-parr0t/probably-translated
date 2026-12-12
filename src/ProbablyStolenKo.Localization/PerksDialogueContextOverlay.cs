@@ -10,7 +10,6 @@ namespace ProbablyStolenKo
     {
         private const string ModId = "traits_probably_fun";
         private const string FirstPhoneLine = "dsp_former_assistant_call_1";
-        private const string SecondPhoneLine = "dsp_former_assistant_call_2";
         private const string FarewellKey = "dsp_byproduct_return_done";
         private const string TierAskKey = "dsp_sp_tier_ask";
         private const string TierDoneKey = "dsp_sp_tier_done";
@@ -106,20 +105,12 @@ namespace ProbablyStolenKo
         {
             var code = new List<CodeInstruction>(instructions);
             var first = UniqueKey(code, FirstPhoneLine);
-            var second = UniqueKey(code, SecondPhoneLine);
             RequireCall(code, first + 1, _getMethod);
             RequireCall(code, first + 2, _setTextMethod);
-            RequireCall(code, second + 1, _getMethod);
-            RequireCall(code, second + 2, _setTextMethod);
-            if (first == 0 || second <= first || !IsLocalLoad(code[first - 1]) ||
-                code[second - 1].opcode != OpCodes.Ldstr || !Equals(code[second - 1].operand, "PLAYER"))
+            if (first == 0 || (!IsLocalLoad(code[first - 1]) && code[first - 1].opcode != OpCodes.Ldfld))
                 throw new InvalidOperationException("Perks phone speaker argument shape changed.");
 
-            // Reuse the doctor's already-localized V_1, rather than doing another lookup.
-            var doctor = new CodeInstruction(code[first - 1].opcode, code[first - 1].operand);
-            // Leave both original SetText calls intact; alter only their speaker expressions.
-            InsertArgument(code, second, CodeInstruction.Call(typeof(PerksDialogueContextOverlay), nameof(DoctorSpeaker)));
-            InsertArgument(code, second, doctor);
+            // Leave the original SetText call intact; alter only its speaker expression.
             InsertArgument(code, first, CodeInstruction.Call(typeof(PerksDialogueContextOverlay), nameof(PlayerSpeaker)));
             return code;
         }
@@ -215,9 +206,6 @@ namespace ProbablyStolenKo
 
         private static string PlayerSpeaker(string speaker) =>
             LocHelper.GetCurrentLocaleCode() == "ko" ? "PLAYER" : speaker;
-
-        private static string DoctorSpeaker(string speaker, string doctor) =>
-            LocHelper.GetCurrentLocaleCode() == "ko" ? doctor : speaker;
 
         private static string GetFarewell(string key, string supplier)
         {

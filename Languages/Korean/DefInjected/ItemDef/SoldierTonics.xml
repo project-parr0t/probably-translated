@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <styx_water.label>레테의 물</styx_water.label>
+  <styx_water.description>보헤미아에서 온 신비한 물약이에요. 병사의 배낭에 넣고 더블 클릭하면 해당 병사가 마셔요. 특성과 직업이 초기화되어 다시 선택할 수 있어요. 영구 특성은 그대로 유지돼요.</styx_water.description>
+  <savior_sake.label>구원주</savior_sake.label>
+  <savior_sake.description>보헤미아에서 온 신비한 물약이에요. 병사의 배낭에 넣고 더블 클릭하면 해당 병사가 마셔요. 병사의 특성 중 하나를 선택해 영구 특성으로 만들 수 있어요. 이렇게 영구 특성이 된 특성은 어떤 방법으로도 잊거나 제거할 수 없어요.</savior_sake.description>
+  <potion_crate.label>물약 상자</potion_crate.label>
+  <potion_crate.description>물약 운반용 상자예요. 안에 10×20칸의 수납공간이 있어요. 더블 클릭하면 열려요.</potion_crate.description>
+  <fox_moon.label>호월</fox_moon.label>
+  <fox_moon.description>예샤오양의 전용 무기예요. 숨겨진 이스터 에그를 찾아 이 무기를 손에 넣다니, 진정한 고수시네요! 정말 자랑스러워요. 이 모드를 즐겨 주셔서 감사해요.</fox_moon.description>
+  <fox_moon_case.label>호월 무기 보관함</fox_moon_case.label>
+  <fox_moon_case.description>호월을 안전하게 운반하기 위한 보호 케이스예요. 더블 클릭하면 열려요.</fox_moon_case.description>
+</LanguageData>

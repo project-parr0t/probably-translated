@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <yexiaoyang.mechshop.abyss_skill.5>기계 날개</yexiaoyang.mechshop.abyss_skill.5>
+  <yexiaoyang.mechshop.abyss_skill.5.detail>한 칸 이동할 때마다 5 AP를 덜 소모해요.</yexiaoyang.mechshop.abyss_skill.5.detail>
+  <yexiaoyang.mechshop.abyss_skill.6>임계점</yexiaoyang.mechshop.abyss_skill.6>
+  <yexiaoyang.mechshop.abyss_skill.6.detail>즉시 50 AP를 회복해요. 재사용 대기 시간: 2턴.</yexiaoyang.mechshop.abyss_skill.6.detail>
+  <yexiaoyang.mechshop.abyss_skill.7>심연의 심판</yexiaoyang.mechshop.abyss_skill.7>
+  <yexiaoyang.mechshop.abyss_skill.7.detail>적을 공격하면 5% 확률로 대상을 즉사시켜요. 연발 공격은 발동 여부를 한 번만 판정해요.</yexiaoyang.mechshop.abyss_skill.7.detail>
+  <yexiaoyang.mechshop.abyss_skill.8>별들의 정렬</yexiaoyang.mechshop.abyss_skill.8>
+  <yexiaoyang.mechshop.abyss_skill.8.detail>이번 턴 동안 화력이 100% 증가해요. 자신의 다음 턴이 시작될 때까지 받는 피해가 50% 감소해요. 재사용 대기 시간: 3턴.</yexiaoyang.mechshop.abyss_skill.8.detail>
+</LanguageData>

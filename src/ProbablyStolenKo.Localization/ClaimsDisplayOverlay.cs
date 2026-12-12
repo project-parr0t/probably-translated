@@ -13,7 +13,7 @@ using UnityEngine.Events;
 
 namespace ProbablyStolenKo
 {
-    // Bound source: InteriorExpansion 1.18.6, 8bfffd7af7781af2853581f76ea14295c1ee992e4447ee0868eab58e2f256f97.
+    // Bound source: InteriorExpansion 1.21.13, 2621ddd9fcb4a25a0a93b4f0bdcd1c7ea2ca1644ae276b1d6e88cf55d2a56a96.
     // A projected string has the ORIGINAL contents. Its reference carries an owned render recipe;
     // only TMP display sinks evaluate it. Save data, generated-name sets, client identities,
     // battle journals, notification colors and UI IDs consequently retain the original bytes.
@@ -1087,8 +1087,8 @@ namespace ProbablyStolenKo
             "Yexiaoyang.InteriorExpansion.DistrictService|CreateTacticalTest",
             "Yexiaoyang.InteriorExpansion.DistrictService|EnsureBattleHydrated",
             "Yexiaoyang.InteriorExpansion.DistrictService|GrantExperience",
-            "Yexiaoyang.InteriorExpansion.DistrictService+<>c|<ReportReturn>b__222_0",
-            "Yexiaoyang.InteriorExpansion.DistrictService+<>c|<StartBattle>b__74_4",
+            "Yexiaoyang.InteriorExpansion.DistrictService+<>c|<ReportReturn>b__275_0",
+            "Yexiaoyang.InteriorExpansion.DistrictService+<>c|<StartBattle>b__107_4",
             "Yexiaoyang.InteriorExpansion.DistrictUI|AddAssignmentTooltip",
             "Yexiaoyang.InteriorExpansion.FactoryFirstVisit|Queue",
             "Yexiaoyang.InteriorExpansion.MechCombat|EquipGuard",
@@ -1131,8 +1131,8 @@ namespace ProbablyStolenKo
             "Yexiaoyang.InteriorExpansion.DistrictService|Format",
             "Yexiaoyang.InteriorExpansion.DistrictService|GrantExperience",
             "Yexiaoyang.InteriorExpansion.DistrictService|ReportReturn",
-            "Yexiaoyang.InteriorExpansion.DistrictService+<>c|<ReportReturn>b__222_0",
-            "Yexiaoyang.InteriorExpansion.DistrictService+<>c|<StartBattle>b__74_4",
+            "Yexiaoyang.InteriorExpansion.DistrictService+<>c|<ReportReturn>b__275_0",
+            "Yexiaoyang.InteriorExpansion.DistrictService+<>c|<StartBattle>b__107_4",
             "Yexiaoyang.InteriorExpansion.DistrictUI|AddAssignmentTooltip",
             "Yexiaoyang.InteriorExpansion.DistrictUI|F",
             "Yexiaoyang.InteriorExpansion.FactoryFirstVisit|IntroductionLines",
@@ -1157,8 +1157,9 @@ namespace ProbablyStolenKo
             "Yexiaoyang.InteriorExpansion.TacticalBattleBriefing|BuildTeam",
             "Yexiaoyang.InteriorExpansion.TacticalBattleBriefing|Format",
             "Yexiaoyang.InteriorExpansion.TacticalBattleJournal|Name",
-            "Yexiaoyang.InteriorExpansion.TacticalBattleView|<BuildPersonalSkillButton>b__128_2",
-            "Yexiaoyang.InteriorExpansion.TacticalBattleView|<BuildSupportSkillButton>b__130_2",
+            "Yexiaoyang.InteriorExpansion.TacticalBattleView|<BuildPersonalSkillButton>b__163_2",
+            "Yexiaoyang.InteriorExpansion.TacticalBattleView|<BuildPersonalSkillButton>b__163_5",
+            "Yexiaoyang.InteriorExpansion.TacticalBattleView|<BuildSupportSkillButton>b__165_2",
             "Yexiaoyang.InteriorExpansion.TacticalBattleView|BattleUnitName",
             "Yexiaoyang.InteriorExpansion.TacticalBattleView|Format",
             "Yexiaoyang.InteriorExpansion.TacticalBattleView|Impact",

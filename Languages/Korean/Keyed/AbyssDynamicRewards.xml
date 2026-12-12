@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <yexiaoyang.abyss.reward.fire_name>화력 강화</yexiaoyang.abyss.reward.fire_name>
+  <yexiaoyang.abyss.reward.life_name>생존력 강화</yexiaoyang.abyss.reward.life_name>
+  <yexiaoyang.abyss.reward.fire_pct_name>과압 증폭</yexiaoyang.abyss.reward.fire_pct_name>
+  <yexiaoyang.abyss.reward.life_pct_name>생명력 증폭</yexiaoyang.abyss.reward.life_pct_name>
+  <yexiaoyang.abyss.reward.ap_name>예비 행동력</yexiaoyang.abyss.reward.ap_name>
+  <yexiaoyang.abyss.reward.fire>이번 원정이 끝날 때까지 분대 전체의 화력이 {0}만큼 증가해요.</yexiaoyang.abyss.reward.fire>
+  <yexiaoyang.abyss.reward.life>이번 원정이 끝날 때까지 분대 전체의 생존력이 {0}만큼 증가해요.</yexiaoyang.abyss.reward.life>
+  <yexiaoyang.abyss.reward.fire_pct>이번 원정이 끝날 때까지 분대 전체의 화력이 {0}% 증가해요.</yexiaoyang.abyss.reward.fire_pct>
+  <yexiaoyang.abyss.reward.life_pct>이번 원정이 끝날 때까지 분대 전체의 생존력이 {0}% 증가해요.</yexiaoyang.abyss.reward.life_pct>
+  <yexiaoyang.abyss.reward.ap>분대원 한 명을 선택하세요. 선택한 분대원은 이번 원정이 끝날 때까지 매 턴 {0} AP를 추가로 얻어요.</yexiaoyang.abyss.reward.ap>
+  <yexiaoyang.abyss.reward.ap_acquired>{0}에게 매 턴 {1} AP가 추가로 주어져요.</yexiaoyang.abyss.reward.ap_acquired>
+  <yexiaoyang.abyss.reward.spent>{0} (발동됨)</yexiaoyang.abyss.reward.spent>
+  <yexiaoyang.abyss.reward.weapon_melee>근접 무기 · 화력 {0} · 가치 {1} 크레딧</yexiaoyang.abyss.reward.weapon_melee>
+  <yexiaoyang.abyss.reward.weapon_ranged>원거리 무기 · 화력 {0} · 가치 {1} 크레딧</yexiaoyang.abyss.reward.weapon_ranged>
+  <yexiaoyang.abyss.reward.plate>소지 시 생존력이 {0} 증가해요.</yexiaoyang.abyss.reward.plate>
+</LanguageData>

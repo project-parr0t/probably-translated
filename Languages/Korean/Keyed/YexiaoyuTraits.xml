@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <yexiaoyang.traits.kind.neutral>중립</yexiaoyang.traits.kind.neutral>
+  <yexiaoyang.soldier.dream_dust_required>{name}이(가) 이 임무를 수락하거나 전투를 시작하려면 순도가 70%를 넘는 드림 더스트 한 병을 배낭에 넣어 둬야 해요.</yexiaoyang.soldier.dream_dust_required>
+  <yexiaoyang.ui.console.soldier_traits_test_help>새로 추가된 병사 특성 8가지를 즉시 점검하고 각 항목의 예상값, 실제 값, 통과 여부를 콘솔과 Player.log에 출력해요.</yexiaoyang.ui.console.soldier_traits_test_help>
+</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <yexiaoyang.tactical.abyss_kit.supplies>심연 보급품</yexiaoyang.tactical.abyss_kit.supplies>
+  <yexiaoyang.tactical.abyss_kit.available>사용 가능한 보급품</yexiaoyang.tactical.abyss_kit.available>
+  <yexiaoyang.tactical.abyss_kit.used>이번 전투에서 사용한 보급품</yexiaoyang.tactical.abyss_kit.used>
+  <yexiaoyang.tactical.abyss_kit.hook>갈고리낫 이동 · 빈칸 선택</yexiaoyang.tactical.abyss_kit.hook>
+  <yexiaoyang.tactical.abyss_kit.overload>과부하 선택됨</yexiaoyang.tactical.abyss_kit.overload>
+  <yexiaoyang.tactical.abyss_kit.empty>사용 가능한 보급품 없음</yexiaoyang.tactical.abyss_kit.empty>
+  <yexiaoyang.tactical.abyss_kit.move_hint>이동할 수 있는 빈칸을 우클릭하세요.</yexiaoyang.tactical.abyss_kit.move_hint>
+  <yexiaoyang.tactical.abyss_kit.armor_hint>방어구를 착용할 대원을 우클릭하세요.</yexiaoyang.tactical.abyss_kit.armor_hint>
+  <yexiaoyang.tactical.abyss_kit.heal_hint>치료할 대원을 우클릭하세요.</yexiaoyang.tactical.abyss_kit.heal_hint>
+  <yexiaoyang.tactical.abyss_kit.recover_ap>행동력 회복</yexiaoyang.tactical.abyss_kit.recover_ap>
+</LanguageData>

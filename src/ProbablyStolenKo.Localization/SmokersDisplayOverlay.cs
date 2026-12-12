@@ -9,7 +9,7 @@ using UnityEngine;
 
 namespace ProbablyStolenKo
 {
-    // Source: ProbablySmokers 0.6.13, 106ce86a06bda24375590973cd7f22593f4719aa5ba732f7d5f89cd1c63c561c.
+    // Source: ProbablySmokers 0.6.31, 5b7fbd657cb4acf2d32693a3529af6b6b4f7b3d5fdbb05aeaec6f86410abd9d9.
     // Install only with the companion Loc.T exclusion list. Raw dialogue is retained until its typed display sink.
     internal sealed partial class SmokersDisplayOverlay
     {

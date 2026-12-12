@@ -80,7 +80,8 @@ def main() -> int:
     if manifest.findtext("ModVersion") != state["release"]["version"]:
         raise ValueError("manifest version does not match continuation state")
     versions = [node.text for node in manifest.findall("./GameVersions/Version")]
-    if versions != [state["release"]["game_version"]]:
+    expected_versions = state["release"].get("game_versions") or [state["release"]["game_version"]]
+    if versions != expected_versions:
         raise ValueError("manifest game version does not match continuation state")
 
     managed = json.loads((root / "managed-ko-runtime.json").read_text(encoding="utf-8"))

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <yexiaoyang.soldiers.potions.sake_title>구원자 슈냅스</yexiaoyang.soldiers.potions.sake_title>
+  <yexiaoyang.soldiers.potions.choose_trait>현재 보유한 특성 중 잊을 수 있는 특성 하나를 선택해 영구 보존하세요. 선택하면 한 병이 소모돼요.</yexiaoyang.soldiers.potions.choose_trait>
+  <yexiaoyang.soldiers.potions.protected>구원자 슈냅스로 영구 보존된 특성이에요. 잊거나 초기화할 수 없어요.</yexiaoyang.soldiers.potions.protected>
+  <yexiaoyang.soldiers.potions.unavailable>이 병사는 지금 물약을 복용할 수 없어요.</yexiaoyang.soldiers.potions.unavailable>
+  <yexiaoyang.soldiers.potions.no_eligible_trait>구원자 슈냅스로 영구 보존할 수 있는 특성이 없어요.</yexiaoyang.soldiers.potions.no_eligible_trait>
+  <yexiaoyang.soldiers.potions.no_removable_trait>이 병사에게는 잊을 수 있는 특성이 없어요.</yexiaoyang.soldiers.potions.no_removable_trait>
+  <yexiaoyang.soldiers.potions.nothing_to_reset>초기화할 수 있는 특성이나 직업이 없어요.</yexiaoyang.soldiers.potions.nothing_to_reset>
+  <yexiaoyang.soldiers.potions.reset_done>초기화가 완료됐어요. 삭제된 특성과 직업을 다시 선택할 수 있어요.</yexiaoyang.soldiers.potions.reset_done>
+  <yexiaoyang.soldiers.potions.reset_done_manual>초기화가 완료됐어요. 특성 자동 선택이 꺼져 있어 직접 다시 선택할 수 있어요.</yexiaoyang.soldiers.potions.reset_done_manual>
+  <yexiaoyang.soldiers.potions.preserve_done>선택한 특성이 영구 보존됐어요.</yexiaoyang.soldiers.potions.preserve_done>
+</LanguageData>

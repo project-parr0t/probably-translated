@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <yexiaoyang.submission.rat.yanyan_role>흰쥐 학자</yexiaoyang.submission.rat.yanyan_role>
+  <yexiaoyang.submission.rat.yanyan_bio>우주 정거장에서 쥐 무리를 연구하던 흰쥐 학자예요. 흰눈쥐를 계속 기를 곳을 찾아 쥐 무리를 데리고 영지에 왔어요.</yexiaoyang.submission.rat.yanyan_bio>
+  <yexiaoyang.submission.rat.yanyan_name>흰쥐 옌옌</yexiaoyang.submission.rat.yanyan_name>
+  <yexiaoyang.submission.rat.white_eye>흰눈쥐</yexiaoyang.submission.rat.white_eye>
+  <yexiaoyang.submission.rat.hutch>쥐 전용 사육장</yexiaoyang.submission.rat.hutch>
+  <yexiaoyang.submission.rat.feeding_log>{soldier}: 식량 {food}포인트를 소모해 쥐 {rats}마리에게 먹이를 줬어요. 포만도가 총 {restored}포인트 회복됐어요.</yexiaoyang.submission.rat.feeding_log>
+  <yexiaoyang.submission.rat.research_log>{soldier}: {credits}크레딧, 식량 {food}포인트, 재료 {materials}포인트를 소모해 쥐 {rats}마리를 대상으로 {focus} 실험을 진행했어요. 그중 {improved}마리의 유전 형질이 개선됐어요. 개체별로 {focus} 관련 대립유전자 중 값이 낮은 쪽을 기준으로 계산한 무리 전체의 평균값이 {before}에서 {after}로 바뀌었어요.</yexiaoyang.submission.rat.research_log>
+  <yexiaoyang.submission.rat.research_focus.immunity>면역력</yexiaoyang.submission.rat.research_focus.immunity>
+  <yexiaoyang.submission.rat.research_focus.growth>성장 속도</yexiaoyang.submission.rat.research_focus.growth>
+  <yexiaoyang.submission.rat.research_focus.fertility>번식력</yexiaoyang.submission.rat.research_focus.fertility>
+  <yexiaoyang.submission.rat.research_focus.litter>한배당 새끼 수</yexiaoyang.submission.rat.research_focus.litter>
+  <yexiaoyang.submission.rat.research_focus.longevity>수명</yexiaoyang.submission.rat.research_focus.longevity>
+  <yexiaoyang.submission.rat.research_focus.hunger>허기 증가 속도</yexiaoyang.submission.rat.research_focus.hunger>
+  <yexiaoyang.submission.rat.research_focus.health>최대 체력</yexiaoyang.submission.rat.research_focus.health>
+  <yexiaoyang.submission.rat.summon>힘내요, 오빠!</yexiaoyang.submission.rat.summon>
+  <yexiaoyang.submission.rat.giant>거대 쥐</yexiaoyang.submission.rat.giant>
+  <yexiaoyang.submission.rat.console_help>지정한 크기의 흰눈쥐를 암수 한 마리씩 얻어요. 크기를 지정하지 않으면 다섯 쌍을 모두 얻어요.</yexiaoyang.submission.rat.console_help>
+</LanguageData>

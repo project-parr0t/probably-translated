@@ -1,4 +1,4 @@
-﻿ui_upper_mode,상층 구역 모드
+ui_upper_mode,상층 구역 모드
 ui_upper_mode_tooltip,"하층 구역 대신 정거장 상층 구역에 상점을 연다.
 부동산과 임대료가 더 비싸다. 상층 구역 고객은 더 자주 찾아오고 더 많이 쓴다.
 연락책은 조 와일드의 사촌인 카이 와일드다."
@@ -6776,3 +6776,4 @@ trait.ul_trait_auctioneer_p15.desc,레벨 4가 아닌 레벨 2부터 후원 세�
 trait.ul_trait_auctioneer_p15.name,후원사 명명권 조기 해금
 trait.ul_trait_auctioneer_u04.desc,경매 시작 시 모든 경매품이 무료로 밀봉 미확인 상품으로 자동 전환됩니다. 진품 포장을 마친 경매품과 세트 경매품도 포함됩니다. 낙찰가 범위가 72%부터 해당 경매의 상한까지 넓어져 가격 변동이 커집니다. 대신 현장 입찰 기술 네 가지와 외부 핫라인은 사용할 수 없습니다.
 trait.ul_trait_auctioneer_u04.name,밀봉 미확인 상품 열풍
+auc.side.on_counter,카운터
