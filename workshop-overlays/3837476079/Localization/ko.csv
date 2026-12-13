@@ -1,9 +1,9 @@
 appearance_and_event_settings_save_immediately,외관과 오늘의 이벤트 설정은 즉시 저장됩니다.
 apply_and_return,적용 후 돌아가기
 auto_expand,자동 펼치기
-base_profit,"기본 이익: "
-base_profit_per_cell,"칸당 기본 이익: "
-base_sale,"기본 판매가: "
+base_profit,기본 이익: 
+base_profit_per_cell,칸당 기본 이익: 
+base_sale,기본 판매가: 
 cancel,취소
 click_or_drag_on_the_wheel_to_change_the_housing_color_the_tube_follows_panel_colors,색상환을 클릭하거나 드래그해 외장 색을 바꾸세요. 표시등은 패널 색상을 따릅니다.
 click_or_drag_on_the_wheel_to_preview_the_background_and_text,색상환을 클릭하거나 드래그해 배경과 글자 색을 미리 보세요.
@@ -12,10 +12,10 @@ close_holographic_trading_panel_settings,홀로그램 거래 패널 설정 닫�
 color_management,색상 관리
 crime_and_reputation_changes,범죄·평판 변동
 criminal_record,범죄 기록
-current_profit,"현재 이익: "
-current_profit_per_cell,"칸당 현재 이익: "
-current_sale,"현재 판매가: "
-customer_inventory_paging,손님 보유 물품 페이지 나누기
+current_profit,현재 이익: 
+current_profit_per_cell,칸당 현재 이익: 
+current_sale,현재 판매가: 
+customer_inventory_paging,손님 보유 물품 페이지 넘기기
 customer_stock,손님 보유 물품
 decreases,하락
 display,표시 설정
@@ -47,17 +47,17 @@ open_holographic_trading_panel_settings,홀로그램 거래 패널 설정 열기
 operation_progress,작전 진행도
 order_profit,이번 거래 이익
 original,기본
-outer_cells,"외부 점유 칸: "
+outer_cells,외부 점유 칸: 
 panel_colors,패널 색상
 panel_style,패널 디자인
-panel_transparency,"패널 투명도  "
+panel_transparency,패널 투명도  
 press_a_key,키를 누르세요…
 projected_sentence,예상 형량
 projection,투영
-replicant_threat,오그의 위협
+replicant_threat,복제 인간의 위협
 reputation,평판
 reset,초기화
-scale,"크기  "
+scale,크기  
 set,설정
 show_bargain_buttons,흥정 버튼 표시
 show_criminal_activity,범죄 활동 표시
@@ -65,7 +65,7 @@ show_only_wanted_items,손님이 원하는 물품만 표시
 special_identities_and_bounties,특수 신분과 현상금
 suspected_criminal_activity,의심되는 범죄 활동
 tablet,태블릿
-text_and_button_transparency,"글자와 버튼 투명도  "
+text_and_button_transparency,글자와 버튼 투명도  
 today_s_events,오늘의 이벤트
 today_s_events_main_screen,오늘의 이벤트 (메인 화면)
 today_s_events_side_screen,오늘의 이벤트 (보조 화면)

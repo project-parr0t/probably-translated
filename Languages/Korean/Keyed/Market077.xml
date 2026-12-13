@@ -1,8 +1,8 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.soldier.ammo.missing>이 병사에게 탄약이 없습니다. 필요한 구경: {calibers}.</yexiaoyang.soldier.ammo.missing>
   <yexiaoyang.soldier.ammo.incompatible>탄약은 있지만 장착한 총기에 맞는 구경이 없습니다. 필요한 구경: {calibers}.</yexiaoyang.soldier.ammo.incompatible>
-  <yexiaoyang.soldier.ammo.other_calibers>이 병사는 다른 구경의 탄약도 들고 있습니다. 잘못된 구경은 발사하지 않습니다.</yexiaoyang.soldier.ammo.other_calibers>
+  <yexiaoyang.soldier.ammo.other_calibers>이 병사는 다른 구경의 탄약도 들고 있습니다. 구경이 맞지 않는 탄약은 발사하지 않습니다.</yexiaoyang.soldier.ammo.other_calibers>
   <yexiaoyang.soldier.ammo.unpack>탄약 상자를 열고 낱탄을 병사의 소지품에 넣으세요.</yexiaoyang.soldier.ammo.unpack>
   <yexiaoyang.soldier.ammo.gun_phobia>총기 공포증: 이 병사는 총기를 사용하지 않습니다.</yexiaoyang.soldier.ammo.gun_phobia>
   <yexiaoyang.market.ammo_crate.name>탄약 운송 상자</yexiaoyang.market.ammo_crate.name>

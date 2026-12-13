@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <gift_empty_water_jug>빈 6,000mL 물통</gift_empty_water_jug>
   <gift_none>없음</gift_none>
@@ -10,7 +10,7 @@
   <tutorial_renovation>개조</tutorial_renovation>
   <tutorial_storage>보관통</tutorial_storage>
   <tutorial_title>사용법</tutorial_title>
-  <yexiaoyang.ui.repository.gift_storage>일일 선물은 이곳에 보관합니다. 보관함이 가득 차도 찾아가지 않은 선물은 계속 쌓입니다.</yexiaoyang.ui.repository.gift_storage>
+  <yexiaoyang.ui.repository.gift_storage>일일 선물은 이곳에 보관합니다. 보관함이 가득 차도 아직 받지 않은 선물은 종류별로 계속 쌓입니다.</yexiaoyang.ui.repository.gift_storage>
   <yexiaoyang.ui.water.basic_name>기초 정수 구역</yexiaoyang.ui.water.basic_name>
   <yexiaoyang.ui.water.benefits_title>정수 용량 개선:</yexiaoyang.ui.water.benefits_title>
   <yexiaoyang.ui.water.capacity>총 정수 용량: 일반 정수기 {count}대 분량</yexiaoyang.ui.water.capacity>
@@ -20,36 +20,36 @@
 물 품질 상한: {quality}
 일일 선물: {gifts}
 전력 요금: 하루 {fee}크레딧</yexiaoyang.ui.water.card>
-  <yexiaoyang.ui.water.cluster_description>가게 전력이 연결된 정수기 집합 설비입니다. 밤사이에 물통의 물을 정수합니다.</yexiaoyang.ui.water.cluster_description>
-  <yexiaoyang.ui.water.cluster_flavor_1>겨우 돌아가는 정수기 집합 설비입니다.</yexiaoyang.ui.water.cluster_flavor_1>
-  <yexiaoyang.ui.water.cluster_flavor_2>확장하고 정비한 정수기 집합 설비입니다.</yexiaoyang.ui.water.cluster_flavor_2>
-  <yexiaoyang.ui.water.cluster_flavor_3>상층 구역의 정밀 정수기 집합 설비입니다.</yexiaoyang.ui.water.cluster_flavor_3>
-  <yexiaoyang.ui.water.cluster_flavor_4>물통 5개를 한 번에 처리하는 완전 확장형 정밀 정수기 집합 설비입니다.</yexiaoyang.ui.water.cluster_flavor_4>
+  <yexiaoyang.ui.water.cluster_description>가게 전원에 연결된 통합 정수 설비입니다. 밤사이에 물통에 담긴 물을 정수합니다.</yexiaoyang.ui.water.cluster_description>
+  <yexiaoyang.ui.water.cluster_flavor_1>간신히 돌아가는 통합 정수 설비입니다.</yexiaoyang.ui.water.cluster_flavor_1>
+  <yexiaoyang.ui.water.cluster_flavor_2>처리 용량을 늘리고 정비를 마친 통합 정수 설비입니다.</yexiaoyang.ui.water.cluster_flavor_2>
+  <yexiaoyang.ui.water.cluster_flavor_3>상층 구역에서 들여온 정밀형 통합 정수 설비입니다.</yexiaoyang.ui.water.cluster_flavor_3>
+  <yexiaoyang.ui.water.cluster_flavor_4>처리 용량을 최대로 늘린 정밀형 통합 정수 설비입니다. 물통 5개에 담긴 물을 한 번에 정수합니다.</yexiaoyang.ui.water.cluster_flavor_4>
   <yexiaoyang.ui.water.cluster_name>정수기 집합 설비 {tier}</yexiaoyang.ui.water.cluster_name>
-  <yexiaoyang.ui.water.construction_notice>개조 중에는 방이 닫힙니다. 정수, 선물 배송, 방 전력 요금 청구가 중단됩니다.</yexiaoyang.ui.water.construction_notice>
+  <yexiaoyang.ui.water.construction_notice>개조 중에는 방에 들어갈 수 없습니다. 정수와 선물 배송이 중단되며, 이 방의 추가 전기 요금은 청구되지 않습니다.</yexiaoyang.ui.water.construction_notice>
   <yexiaoyang.ui.water.container>물통 {number}</yexiaoyang.ui.water.container>
   <yexiaoyang.ui.water.drain_description>버릴 물은 여기에 따르세요.</yexiaoyang.ui.water.drain_description>
   <yexiaoyang.ui.water.drain_name>배수구</yexiaoyang.ui.water.drain_name>
   <yexiaoyang.ui.water.faucet_description>여기서 물통을 사용하면 물을 채울 수 있습니다.</yexiaoyang.ui.water.faucet_description>
   <yexiaoyang.ui.water.faucet_name>방 수도꼭지</yexiaoyang.ui.water.faucet_name>
   <yexiaoyang.ui.water.improved_name>개량 정수 구역</yexiaoyang.ui.water.improved_name>
-  <yexiaoyang.ui.water.manual_body>정수기 집합 설비 작동 및 모듈.
+  <yexiaoyang.ui.water.manual_body>통합 정수 설비 사용법 및 모듈 안내.
 
-이 기계는 일반 정수기 {equivalents}대 분량의 용량으로 물을 대량 정수합니다.
-물통 슬롯: {count}개. 모든 슬롯에서 정수 중이면 물통 하나당 일반 정수기 {perTank}대 분량을 배정합니다.
-물이 들어 있고 정수가 필요한 물통끼리 용량을 나눠 씁니다. 정수할 물통이 하나뿐이면 전체 용량을 쓰며 빈 물통은 계산에서 제외됩니다.
-품질 모듈 없이 밤사이에 {quality}까지 정수할 수 있습니다.</yexiaoyang.ui.water.manual_body>
+이 설비는 한 번에 일반 정수기 {equivalents}대 분량의 물을 정수합니다.
+물통 슬롯: {count}개. 모든 슬롯에서 정수할 때는 물통 하나당 일반 정수기 {perTank}대분의 처리 용량을 배정합니다.
+정수가 필요한 물이 담긴 물통끼리 처리 용량을 나눠 씁니다. 정수할 물통이 하나뿐이면 전체 처리 용량을 쓰며, 빈 물통은 계산에서 제외됩니다.
+품질 모듈이 없어도 매일 밤 정수를 거듭하면 수질을 {quality}까지 높일 수 있습니다.</yexiaoyang.ui.water.manual_body>
   <yexiaoyang.ui.water.manual_modules>모듈 효과:
 방의 일일 요금은 고정되어 있으며 효율 모듈의 영향을 받지 않습니다.
 성능은 하룻밤에 제거할 수 있는 오염물의 양에 영향을 줍니다.
-품질은 방의 물 품질 한도 안에서 순도 상한에 영향을 줍니다(계수: 0.5).
+품질은 순도 상한에 영향을 줍니다(계수: 0.5). 단, 순도 상한은 이 방의 수질 등급을 넘을 수 없습니다.
 정수는 밤사이에 진행됩니다.</yexiaoyang.ui.water.manual_modules>
   <yexiaoyang.ui.water.manual_title>{name} 안내서</yexiaoyang.ui.water.manual_title>
   <yexiaoyang.ui.water.night_gifts>{roomName}: 일일 선물: {gifts}.</yexiaoyang.ui.water.night_gifts>
-  <yexiaoyang.ui.water.night_gifts_pending>{roomName}: 일일 선물: {gifts}. 보관 공간 대기 중: {pending}.</yexiaoyang.ui.water.night_gifts_pending>
-  <yexiaoyang.ui.water.night_purification>{roomName}: 전력 요금 {fee}크레딧. 물통 {containers}개를 정수해 오염물 {removed}mL를 제거했습니다.</yexiaoyang.ui.water.night_purification>
-  <yexiaoyang.ui.water.night_unpowered>{roomName}: 전력이 없습니다. 정수와 일일 선물 배송이 중단됐습니다.</yexiaoyang.ui.water.night_unpowered>
-  <yexiaoyang.ui.water.power_hint>가게 전력을 사용하며 일일 방 요금이 고정됩니다. 배터리가 필요 없습니다.</yexiaoyang.ui.water.power_hint>
+  <yexiaoyang.ui.water.night_gifts_pending>{roomName}: 일일 선물 {gifts}. 보관 공간 부족으로 대기 중인 선물: {pending}.</yexiaoyang.ui.water.night_gifts_pending>
+  <yexiaoyang.ui.water.night_purification>{roomName}: 전기 요금 {fee}크레딧. 물통 {containers}개에 담긴 물을 정수해 오염물 {removed}mL를 제거했습니다.</yexiaoyang.ui.water.night_purification>
+  <yexiaoyang.ui.water.night_unpowered>{roomName}: 방 전원이 꺼져 있거나 가게가 정전 상태입니다. 정수와 일일 선물 배송이 중단됐습니다.</yexiaoyang.ui.water.night_unpowered>
+  <yexiaoyang.ui.water.power_hint>가게 전력을 사용하며 이 방의 일일 요금은 고정입니다. 배터리는 필요 없습니다.</yexiaoyang.ui.water.power_hint>
   <yexiaoyang.ui.water.purity_cap>순도 상한: {amount}%</yexiaoyang.ui.water.purity_cap>
   <yexiaoyang.ui.water.removed>지난밤에 제거한 오염물: {amount}mL</yexiaoyang.ui.water.removed>
   <yexiaoyang.ui.water.service_description>일일 정액 요금을 내고 {roomName}에 전력을 공급합니다. 전원을 끄면 정수와 일일 선물 배송이 멈춥니다.</yexiaoyang.ui.water.service_description>

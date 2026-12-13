@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <yexiaoyang.contact069.site.tonics.title>물약 배달 서비스</yexiaoyang.contact069.site.tonics.title>
   <yexiaoyang.contact069.site.tonics.desc>예샤오양이 주문 당일 레테의 물 3병과 구원자의 슈냅스 5병을 가게로 배달해요. 예샤오양이 떠난 뒤 다시 주문할 수 있어요.</yexiaoyang.contact069.site.tonics.desc>
@@ -10,34 +10,34 @@
   <yexiaoyang.tonic.delivery.purchase.failed>주문을 저장하지 못해 크레딧을 환불했어요.</yexiaoyang.tonic.delivery.purchase.failed>
   <yexiaoyang.tonic.delivery.purchase.queued>주문이 완료됐어요. 영업시간에 ‘다음 손님 호출’을 눌러 예샤오양을 불러 주세요.</yexiaoyang.tonic.delivery.purchase.queued>
   <yexiaoyang.tonic.delivery.purchase.delivering>예샤오양이 이미 배달 중이에요.</yexiaoyang.tonic.delivery.purchase.delivering>
-  <yexiaoyang.tonic.delivery.counter.full>카운터에 공간이 부족해요. 공간을 확보하면 예샤오양이 카운터에 물건을 올려놓을 거예요.</yexiaoyang.tonic.delivery.counter.full>
+  <yexiaoyang.tonic.delivery.counter.full>카운터에 공간이 부족해요. 자리를 좀 비워 주면 예샤오양이 물건을 올려놓을 거예요.</yexiaoyang.tonic.delivery.counter.full>
   <yexiaoyang.tonic.delivery.gift>최근에 물약을 좀 구했는데요,
 병사들을 키우는 데 필요할 것 같아서 가져왔어요.
-레테의 물을 쓰면 병사 한 명의 특성과 직업 중 초기화할 수 있는 항목을 다시 선택할 수 있어요.
+레테의 물을 쓰면 병사 한 명의 특성과 직업을 다시 고를 수 있어요. 물론 초기화할 수 있는 것만요.
 구원자의 슈냅스는 특성 하나를 고정해 줘서 레테의 물을 써도 그 특성이 사라지지 않아요.
 더 필요하면 전화 주세요. 그날 바로 날아올게요.
 왜 다음 날 오는 게 아니냐고요?
-에이, 제 날개가 괜히 달려 있는 줄 아세요?</yexiaoyang.tonic.delivery.gift>
+에이, 이 날개가 그냥 폼으로 달린 줄 아세요?</yexiaoyang.tonic.delivery.gift>
   <yexiaoyang.tonic.delivery.normal.1>주문하신 물건이에요. 순도 하나는 끝내주죠.
 자, 받으세요.</yexiaoyang.tonic.delivery.normal.1>
-  <yexiaoyang.tonic.delivery.normal.2>또 주문하신 물건이에요… 그런데 다음엔 한꺼번에 주문해 주시면 안 될까요?</yexiaoyang.tonic.delivery.normal.2>
-  <yexiaoyang.tonic.delivery.normal.3>또 주문하신 물건 가져왔어요.
+  <yexiaoyang.tonic.delivery.normal.2>추가로 주문하신 물건이에요… 그런데 다음엔 한꺼번에 주문해 주시면 안 될까요?</yexiaoyang.tonic.delivery.normal.2>
+  <yexiaoyang.tonic.delivery.normal.3>주문하신 물건 또 가져왔어요.
 있죠, 저한테 날개가 있어서 정말 다행이에요.
 보통 상인들은 저만큼 빨리 배달하지 못할걸요.</yexiaoyang.tonic.delivery.normal.3>
-  <yexiaoyang.tonic.delivery.normal.4>…어디 보자, 대체 왜 저한테 하루에 네 번이나 배달을 시키시는 걸까요?
+  <yexiaoyang.tonic.delivery.normal.4>…어디 보자. 하루에 네 번이나 배달을 시키시는 이유가 대체 뭘까요?
 (AAA 예샤오양 서비스 페이지를 연다)…
-아, 정말 제 잘못이었네요! 상위 등급 배달 옵션을 추가하는 걸 깜빡했어요!
-자, 그럼… 15,000크레딧짜리 옵션을 추가했어요.
+아, 정말 제 잘못이었네요! 대량 주문 옵션을 넣는 걸 깜빡했어요!
+자, 그럼… 15,000크레딧짜리 옵션도 추가했어요.
 다음엔 제발 그걸로 주문해 주세요.</yexiaoyang.tonic.delivery.normal.4>
   <yexiaoyang.tonic.delivery.normal.repeat>…아, 진짜 부탁이에요. 이제 특별 대사는 더 없어요. 이게 끝이라고요.
 여기 주문하신 물약이에요. 그럼 안녕~</yexiaoyang.tonic.delivery.normal.repeat>
-  <yexiaoyang.tonic.delivery.normal.7>…좋아요, 제가 졌어요! 어떻게든 제 대사를 더 끌어내고 싶으신 거죠?
-지금 이런 생각 하고 계시죠? ‘아~ 어디 보자, 계속 일반 서비스만 고르면
-또 어떤 새로운 대사가 나올까?’
+  <yexiaoyang.tonic.delivery.normal.7>…좋아요, 제가 졌어요! 어떻게든 저한테서 새 대사를 끌어내고 싶으신 거죠?
+지금 이런 생각 하고 계시죠? ‘아~ 어디 보자, 일반 서비스만 계속 고르면
+이번엔 또 무슨 대사가 나올까?’
 그래요, 제가 졌다니까요. 사실 저는요,
 이렇게 게임 구석구석을 파고드는 플레이어한테는 보상을 줘야 한다고 생각해요.
 이건 ‘호월’이라는 카타나예요. 숨겨진 무기인데, 선물로 드릴게요.
-이 무기가 있다는 건 다른 어디에서도 얘기하지 않을 거예요.
+이 무기 얘기는 여기서만 할 거예요.
 이걸 손에 넣으셨다면 게임을 정말 깊이 파고드셨다는 증거예요!
 마음껏 자랑하고 다니세요.</yexiaoyang.tonic.delivery.normal.7>
   <yexiaoyang.tonic.delivery.normal.after>여기 주문하신 물약이에요. 그럼 안녕~</yexiaoyang.tonic.delivery.normal.after>

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.market.finish_trade>거래 마치기</yexiaoyang.market.finish_trade>
   <yexiaoyang.market.reaction.residential>자, 잠깐! 쏘지 마! 원하는 거 다 가져가!</yexiaoyang.market.reaction.residential>
@@ -8,8 +8,8 @@
   <yexiaoyang.market.reaction.forge>쏘지 마! 금속이든 프린터 재료든 다 가져가! 제발 살려 줘!</yexiaoyang.market.reaction.forge>
   <yexiaoyang.market.reaction.ration>진정해! 식량 배급표랑 식량은 여기 있어. 죽이지만 마!</yexiaoyang.market.reaction.ration>
   <yexiaoyang.market.reaction.security>미쳤어? 난 보안대 소속이야! 총 내려놔!</yexiaoyang.market.reaction.security>
-  <yexiaoyang.market.voucher.food.short>식량 {points}포인트 교환권입니다. 소유한 뒤 더블클릭하면 교환할 수 있습니다. 거래가 끝날 때도 자동으로 교환됩니다.</yexiaoyang.market.voucher.food.short>
-  <yexiaoyang.market.voucher.material.short>자재 {points}포인트 교환권입니다. 소유한 뒤 더블클릭하면 교환할 수 있습니다. 거래가 끝날 때도 자동으로 교환됩니다.</yexiaoyang.market.voucher.material.short>
+  <yexiaoyang.market.voucher.food.short>식량 {points}포인트 교환권입니다. 획득 후 더블클릭하면 바로 교환할 수 있습니다. 거래가 끝날 때도 자동으로 교환됩니다.</yexiaoyang.market.voucher.food.short>
+  <yexiaoyang.market.voucher.material.short>자재 {points}포인트 교환권입니다. 획득 후 더블클릭하면 바로 교환할 수 있습니다. 거래가 끝날 때도 자동으로 교환됩니다.</yexiaoyang.market.voucher.material.short>
   <yexiaoyang.market.result.victory>승리!</yexiaoyang.market.result.victory>
   <yexiaoyang.market.result.defeat>패배!</yexiaoyang.market.result.defeat>
   <yexiaoyang.market.result.resources>획득 자원: {credits}크레딧, 식량 {food}, 자재 {materials}.</yexiaoyang.market.result.resources>

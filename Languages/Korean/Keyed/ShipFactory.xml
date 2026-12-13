@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.ship_factory.title>우주선 제작소</yexiaoyang.ship_factory.title>
   <yexiaoyang.ship_factory.assembly>우주선 조립</yexiaoyang.ship_factory.assembly>
@@ -27,7 +27,7 @@
   <yexiaoyang.ship_factory.jobs_full>모든 생산 슬롯을 사용 중입니다.</yexiaoyang.ship_factory.jobs_full>
   <yexiaoyang.ship_factory.insufficient>크레딧 또는 재료 포인트가 부족합니다.</yexiaoyang.ship_factory.insufficient>
   <yexiaoyang.ship_factory.order_started>주문을 생산 대기열에 추가했습니다.</yexiaoyang.ship_factory.order_started>
-  <yexiaoyang.ship_factory.upgraded>공장 업그레이드 공사를 시작했습니다.</yexiaoyang.ship_factory.upgraded>
+  <yexiaoyang.ship_factory.upgraded>우주선 제작소 업그레이드 공사를 시작했습니다.</yexiaoyang.ship_factory.upgraded>
   <yexiaoyang.ship_factory.bag_full>배낭에 공간이 부족합니다.</yexiaoyang.ship_factory.bag_full>
   <yexiaoyang.ship_factory.claimed>부품을 배낭에 넣었습니다.</yexiaoyang.ship_factory.claimed>
   <yexiaoyang.ship_factory.mount_hint>배낭에서 부품을 끌어다 놓으면 장착됩니다. 장착한 부품을 배낭으로 다시 끌어다 놓으면 분리됩니다.</yexiaoyang.ship_factory.mount_hint>
@@ -49,8 +49,8 @@
   <yexiaoyang.ship_factory.cost>{credits} 크레딧 · {materials} 재료 포인트 · {days}일</yexiaoyang.ship_factory.cost>
   <yexiaoyang.ship_factory.manufacture>생산 대기열에 추가</yexiaoyang.ship_factory.manufacture>
   <yexiaoyang.ship_factory.factory_level>제작소 {level}레벨</yexiaoyang.ship_factory.factory_level>
-  <yexiaoyang.ship_factory.upgrade_help>장비를 업그레이드하면 더 많은 주문을 동시에 처리할 수 있고 작업대별 일일 생산량도 늘어납니다.</yexiaoyang.ship_factory.upgrade_help>
-  <yexiaoyang.ship_factory.max_level>제조 공장이 최고 레벨에 도달했습니다.</yexiaoyang.ship_factory.max_level>
+  <yexiaoyang.ship_factory.upgrade_help>장비를 업그레이드하면 더 많은 주문을 동시에 처리할 수 있고 생산 슬롯당 일일 생산량도 늘어납니다.</yexiaoyang.ship_factory.upgrade_help>
+  <yexiaoyang.ship_factory.max_level>우주선 제작소가 최고 레벨에 도달했습니다.</yexiaoyang.ship_factory.max_level>
   <yexiaoyang.ship_factory.upgrade_effect>업그레이드 후: 작업대 {bays}개 동시 가동 · 작업 효율 {speed}%</yexiaoyang.ship_factory.upgrade_effect>
   <yexiaoyang.ship_factory.upgrade_cost>{credits} 크레딧 · {materials} 재료 포인트 · 공사 기간 {days}일</yexiaoyang.ship_factory.upgrade_cost>
   <yexiaoyang.ship_factory.upgrade_remaining>업그레이드 공사 중 · 남은 기간 {days}일</yexiaoyang.ship_factory.upgrade_remaining>
@@ -64,13 +64,13 @@
   <yexiaoyang.ship_factory.tooltip.mech>메크용:</yexiaoyang.ship_factory.tooltip.mech>
   <yexiaoyang.ship_factory.tooltip.ship>우주선:</yexiaoyang.ship_factory.tooltip.ship>
   <yexiaoyang.ship_factory.tooltip.fuel>우주선 연료</yexiaoyang.ship_factory.tooltip.fuel>
-  <yexiaoyang.ship_factory.tooltip.fuel_locked>행성 간 항해에 필요한 우주선 연료예요. 지금은 쓸 수 없으니 우주선을 갖게 될 때까지 보관해 두세요.</yexiaoyang.ship_factory.tooltip.fuel_locked>
-  <yexiaoyang.ship_factory.tooltip.fuel_unlocked>우주선 제작소에서 우주선 내부에 장착하세요.</yexiaoyang.ship_factory.tooltip.fuel_unlocked>
+  <yexiaoyang.ship_factory.tooltip.fuel_locked>행성 간 항해에 필요한 우주선 연료입니다. 지금은 쓸 수 없으니 우주선을 갖게 될 때까지 보관해 두세요.</yexiaoyang.ship_factory.tooltip.fuel_locked>
+  <yexiaoyang.ship_factory.tooltip.fuel_unlocked>우주선 제작소에서 기체에 장착하세요.</yexiaoyang.ship_factory.tooltip.fuel_unlocked>
   <yexiaoyang.ship_factory.tooltip.shield_note>행성 착륙 생존력은 우주선의 행성 착륙 판정에만 적용되며, 전투에는 영향을 주지 않습니다.</yexiaoyang.ship_factory.tooltip.shield_note>
   <yexiaoyang.ship_factory.route_ap>항로 이용 시 {cost} AP 소모</yexiaoyang.ship_factory.route_ap>
   <yexiaoyang.ship_factory.rename_button>이름 변경</yexiaoyang.ship_factory.rename_button>
-  <yexiaoyang.ship_factory.rename_hint>이름이나 ‘이름 변경’을 클릭하면 우주선 이름을 수정할 수 있어요. 이름을 지우면 기본 이름으로 돌아가요.</yexiaoyang.ship_factory.rename_hint>
-  <yexiaoyang.ship_factory.rename_unavailable>이제 여기서는 이 우주선의 이름을 변경할 수 없어요.</yexiaoyang.ship_factory.rename_unavailable>
-  <yexiaoyang.ship_factory.name_too_long>우주선 이름은 최대 {limit}자까지 입력할 수 있어요.</yexiaoyang.ship_factory.name_too_long>
-  <yexiaoyang.ship_factory.rename_failed>우주선 이름을 저장하지 못했어요.</yexiaoyang.ship_factory.rename_failed>
+  <yexiaoyang.ship_factory.rename_hint>우주선 이름이나 ‘이름 변경’을 클릭하면 이름을 수정할 수 있습니다. 입력란을 비우면 기본 이름으로 돌아갑니다.</yexiaoyang.ship_factory.rename_hint>
+  <yexiaoyang.ship_factory.rename_unavailable>이제 여기서는 이 우주선의 이름을 변경할 수 없습니다.</yexiaoyang.ship_factory.rename_unavailable>
+  <yexiaoyang.ship_factory.name_too_long>우주선 이름은 {limit}자까지 입력할 수 있습니다.</yexiaoyang.ship_factory.name_too_long>
+  <yexiaoyang.ship_factory.rename_failed>우주선 이름을 저장하지 못했습니다.</yexiaoyang.ship_factory.rename_failed>
 </LanguageData>

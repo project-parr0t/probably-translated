@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.traits.kind.positive>긍정</yexiaoyang.traits.kind.positive>
   <yexiaoyang.traits.kind.negative>부정</yexiaoyang.traits.kind.negative>
@@ -9,16 +9,16 @@
   <yexiaoyang.traits.choice.gain>특성 얻기</yexiaoyang.traits.choice.gain>
   <yexiaoyang.traits.choice.choose_one>아래에서 특성 하나를 고르세요. 마우스를 올리면 효과를 볼 수 있습니다.</yexiaoyang.traits.choice.choose_one>
   <yexiaoyang.traits.choice.refresh>다시 뽑기 ({count}/1)</yexiaoyang.traits.choice.refresh>
-  <yexiaoyang.traits.choice.no_refresh>다시 뽑을 수 있는 특성이 없습니다.</yexiaoyang.traits.choice.no_refresh>
+  <yexiaoyang.traits.choice.no_refresh>다시 뽑을 수 있는 다른 특성이 없습니다.</yexiaoyang.traits.choice.no_refresh>
   <yexiaoyang.traits.choice.back>뒤로</yexiaoyang.traits.choice.back>
-  <yexiaoyang.traits.choice.entry>레벨 상승 특성 선택 ({count})</yexiaoyang.traits.choice.entry>
+  <yexiaoyang.traits.choice.entry>레벨 상승 시 특성 선택 ({count})</yexiaoyang.traits.choice.entry>
   <yexiaoyang.traits.choice.pending>대기 중인 특성 ({count})</yexiaoyang.traits.choice.pending>
   <yexiaoyang.traits.choice.forget>잊을 특성 고르기</yexiaoyang.traits.choice.forget>
   <yexiaoyang.traits.choice.tomorrow>내일 결정</yexiaoyang.traits.choice.tomorrow>
-  <yexiaoyang.traits.choice.forget_hint>잊을 특성의 ×를 누르세요. 취소하려면 기록을 닫으세요.</yexiaoyang.traits.choice.forget_hint>
-  <yexiaoyang.traits.unavailable>지금은 이 병력의 특성을 바꿀 수 없습니다.</yexiaoyang.traits.unavailable>
-  <yexiaoyang.traits.no_eligible>새로 받을 특성이 없습니다. 잊을 특성을 고르거나 내일 결정하세요.</yexiaoyang.traits.no_eligible>
-  <yexiaoyang.traits.not_owned>이 병력에게는 잊을 해당 특성이 없습니다.</yexiaoyang.traits.not_owned>
+  <yexiaoyang.traits.choice.forget_hint>잊으려는 특성의 오른쪽 위에 있는 ×를 누르세요. 취소하려면 병사 기록을 닫으세요.</yexiaoyang.traits.choice.forget_hint>
+  <yexiaoyang.traits.unavailable>지금은 이 병사의 특성을 바꿀 수 없습니다.</yexiaoyang.traits.unavailable>
+  <yexiaoyang.traits.no_eligible>새로 얻을 수 있는 특성이 없습니다. 잊을 특성을 고르거나 내일 결정하세요.</yexiaoyang.traits.no_eligible>
+  <yexiaoyang.traits.not_owned>이 병사는 해당 특성을 보유하고 있지 않아 잊을 수 없습니다.</yexiaoyang.traits.not_owned>
   <yexiaoyang.traits.save_failed>특성 변경을 저장하지 못했습니다. 잠시 후 다시 시도하세요.</yexiaoyang.traits.save_failed>
   <yexiaoyang.traits.action_blocked>{soldier}: ‘{trait}’ 특성 때문에 이 행동을 할 수 없습니다.</yexiaoyang.traits.action_blocked>
   <yexiaoyang.traits.battle.permanent_death>{soldier}: 사망했습니다. 다시 돌아오지 않습니다.</yexiaoyang.traits.battle.permanent_death>

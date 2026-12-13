@@ -55,28 +55,28 @@ cup_empty_name,빈 커피잔
 cup_empty_desc,에스프레소용 잔입니다. 볶은 원두와 함께 커피 머신의 재료 칸에 넣어 에스프레소를 만드세요.
 status_no_empty_cup,재료가 부족합니다
 order_card_name,커피잔 주문 카드
-order_card_desc,빈 커피잔과 빈 유리잔을 주문할 수 있는 공급업체 카드입니다. 주문한 상품은 이후 영업일에 매장 앞 카운터로 배송됩니다.
+order_card_desc,공급업자의 명함입니다. 명함을 열면 빈 커피잔과 빈 유리잔을 주문할 수 있습니다. 주문한 물품은 다음 영업일에 문을 열면 매장 앞쪽 카운터로 배송됩니다.
 order_card_paper_title,커피잔 주문
-order_card_paper_body,커피잔과 유리잔을 주문하세요.\n다음 영업을 시작할 때 배달됩니다.
+order_card_paper_body,커피잔과 유리잔을 주문하세요.\n다음 영업일에 문을 열면 카운터로 배송됩니다.
 order_card_paper_btn,주문 창 열기
 order_ui_title,커피잔 주문
 order_ui_price_hint,클릭당 15크레딧으로 3개를 주문합니다. 배송 대기 중인 커피잔과 유리잔은 최대 18개입니다. 다음 영업일에 문을 연 뒤 배송됩니다.
 order_btn_close,닫기
 order_pending_none,배송 대기 중인 주문이 없습니다.
 order_pending_line,대기 중: 커피잔 {0}개(주문일: {1}일)
-order_msg_ok,커피잔 {0}개를 주문했습니다({1}크레딧). 이후 영업일에 문을 연 뒤 배송됩니다.
-order_msg_cap,3개 묶음을 주문할 공간이 부족합니다(커피잔과 유리잔 합계 최대 {0}개). 배송을 기다려 주세요.
+order_msg_ok,커피잔 {0}개를 주문했습니다({1}크레딧). 다음 영업일에 문을 열면 카운터로 배송됩니다.
+order_msg_cap,배송 대기 수량은 커피잔과 유리잔을 합쳐 최대 {0}개입니다. 3개 묶음을 주문하려면 기존 주문이 배송될 때까지 기다려 주세요.
 order_msg_fail,주문에 실패했습니다. F8 콘솔을 확인하세요.
 order_balance_line,보유 현금: {0}
 order_balance_unknown,보유 현금: (확인할 수 없음)
-order_msg_broke,"현금이 부족합니다({0} 필요, 보유액 {1}). 비용은 청구되지 않았습니다."
+order_msg_broke,"현금이 부족합니다(필요 금액: {0}, 보유 현금: {1}). 주문은 접수되지 않았으며 비용도 청구되지 않았습니다."
 order_msg_balance_error,현금 잔액을 확인할 수 없어 주문을 취소했습니다. 비용은 청구되지 않았습니다.
 cabinet_name,커피잔 수납장
 cabinet_desc,"커피잔, 원두, 기계와 각종 재료를 담을 수 있는 대형 수납장입니다."
 panel_cabinet,수납
 coffee_shop_title,딥 스페이스 커피 보급소
 coffee_shop_desc,야간에 이용할 수 있는 커피 보급소입니다. 진열대의 상품을 구매 구역으로 옮긴 뒤 셀프서비스 태블릿에서 결제하세요. 떠나기 전에 구매한 상품을 챙기세요.
-coffee_shop_leave_warning,바닥에 남긴 물품은 떠날 때 사라져 되찾을 수 없습니다. 구매한 물품을 모두 챙기셨나요?
+coffee_shop_leave_warning,매장을 나가면 바닥에 두고 간 물품은 사라져 되찾을 수 없습니다. 구매한 물품을 모두 챙기셨나요?
 glass_empty_name,빈 유리잔
 glass_empty_desc,아메리카노용 유리잔입니다. 에스프레소와 함께 커피 머신의 재료 칸에 넣고 물을 추가해 아메리카노를 만드세요.
 americano_name,아메리카노
@@ -88,9 +88,9 @@ status_need_maker_input,재료가 부족합니다
 status_no_empty_glass,재료가 부족합니다
 status_need_recipe_pair,재료가 부족합니다
 status_done_americano,완료
-order_pending_product,{0} 대기 중: {1}(주문일: {2}일)
+order_pending_product,{0} 배송 대기 수량: {1} (주문일: {2}일)
 order_pending_product_none,{0}: 배송 대기 중인 주문이 없습니다.
-order_msg_product_ok,{0} {1}개를 주문했습니다({2}크레딧). 이후 영업일에 문을 연 뒤 배송됩니다.
+order_msg_product_ok,{0} {1}개를 주문했습니다({2}크레딧). 다음 영업일에 문을 열면 카운터로 배송됩니다.
 order_btn_3,3개(15)
 latte_name,라테
 latte_desc,에스프레소와 필크로 만든 라테입니다.
@@ -114,7 +114,7 @@ recipe_note_line01,모든 재료와 빈 컵을 커피 머신 왼쪽의 재료 �
 recipe_note_line02,에스프레소: 볶은 원두 + 빈 커피잔 + 물.
 recipe_note_line03,아메리카노: 에스프레소 + 빈 유리잔 + 물.
 recipe_note_line04,라테: 에스프레소 + 필크.
-recipe_note_line05,아포가토: 에스프레소 또는 아메리카노 + 바닐라 아이스크림.
+recipe_note_line05,아포가토: (에스프레소 또는 아메리카노) + 바닐라 아이스크림.
 recipe_note_line06,주스 아메리카노: 아메리카노 + 퓨스.
 recipe_note_line07,모카: 라테 + 캣 초콜릿 바.
 recipe_note_line08,비엔나 커피: 라테 + 바닐라 아이스크림.

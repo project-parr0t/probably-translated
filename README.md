@@ -21,7 +21,7 @@ Probably Translated는 parr0t AI 번역 프레임워크를 통해 [Probably Stol
 다음 모드들을 지원합니다:
 - [Better Water Trading](https://steamcommunity.com/sharedfiles/filedetails/?id=3828878417) — v1.13.2
 - [GoFishing](https://steamcommunity.com/sharedfiles/filedetails/?id=3829110153) — v2.7.1
-- [Smart Inventory Arrange](https://steamcommunity.com/sharedfiles/filedetails/?id=3829206666) — v3.17.84
+- [Smart Inventory Arrange](https://steamcommunity.com/sharedfiles/filedetails/?id=3829206666) — v3.17.85
 - [Pen's Pipette](https://steamcommunity.com/sharedfiles/filedetails/?id=3829409725) — v1.2.3
 - [Duoji's Hotkey Manager](https://steamcommunity.com/sharedfiles/filedetails/?id=3829508405) — v1.2.3
 - [Brewing Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3829730904) — v3.6.8.8
@@ -36,12 +36,12 @@ Probably Translated는 parr0t AI 번역 프레임워크를 통해 [Probably Stol
 - [Vanilla Chemistry Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3832077837) — v1.12.0
 - [Probably a Farm Story](https://steamcommunity.com/sharedfiles/filedetails/?id=3832249311) — v2.3.8
 - [Tobacco Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3832840208) — v0.5.4.4
-- [Probably Regulars - AI Emporium](https://steamcommunity.com/sharedfiles/filedetails/?id=3832941698) — v1.3.93
+- [Probably Regulars - AI Emporium](https://steamcommunity.com/sharedfiles/filedetails/?id=3832941698) — v1.3.94
 - [Real Time Clock](https://steamcommunity.com/sharedfiles/filedetails/?id=3833083602) — v1.6.0
 - [Probably Flyers](https://steamcommunity.com/sharedfiles/filedetails/?id=3833522385) — v0.8.0
 - [Station Events](https://steamcommunity.com/sharedfiles/filedetails/?id=3833966506) — v1.4.1
 - [CS Weapon Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3834110482) — v0.5.53
-- [Perks: Probably Fun](https://steamcommunity.com/sharedfiles/filedetails/?id=3834226532) — v0.9.885
+- [Perks: Probably Fun](https://steamcommunity.com/sharedfiles/filedetails/?id=3834226532) — v0.9.889
 - [Combat Contract](https://steamcommunity.com/sharedfiles/filedetails/?id=3834364038) — v0.4.12
 - [In-Game Mod Settings](https://steamcommunity.com/sharedfiles/filedetails/?id=3834556946) — v1.0.2
 - [Vanilla Overhaul - Gunsmith](https://steamcommunity.com/sharedfiles/filedetails/?id=3834619049) — v3.0.2
@@ -62,7 +62,7 @@ Probably Translated는 parr0t AI 번역 프레임워크를 통해 [Probably Stol
 - [Brewing Expansion (Vanilla-Based)](https://steamcommunity.com/sharedfiles/filedetails/?id=3834547693) — v1.0.5
 - [Merchant Stock Pager](https://steamcommunity.com/sharedfiles/filedetails/?id=3835147893) — v0.2.1
 - [Probably Molly Guard](https://steamcommunity.com/sharedfiles/filedetails/?id=3849716547) — v1.1.0
-- [Probably Stolen: Fence Career Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3833407098) — v1.0.814
+- [Probably Stolen: Fence Career Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3833407098) — v1.0.817
 - [Probably Smokers](https://steamcommunity.com/sharedfiles/filedetails/?id=3847469289) — v0.6.31
 
 ## 다른 번역 모드들과 겹쳐도 작동하나요?

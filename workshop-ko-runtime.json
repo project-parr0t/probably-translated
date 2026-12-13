@@ -45,7 +45,7 @@
     "ai.emporium": {
       "workshop_item_id": "3832941698",
       "csv_path": "workshop-overlays/3832941698/Localization/ko.csv",
-      "entry_count": 2630
+      "entry_count": 2664
     },
     "gunsmith_expansion": {
       "workshop_item_id": "3834619049",
@@ -126,5 +126,5 @@
       "entry_count": 1471
     }
   },
-  "entry_count": 22692
+  "entry_count": 22726
 }

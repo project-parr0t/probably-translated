@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.hidden.command_one>선택한 숨겨진 인물을 지휘소 모집 명단에 즉시 추가합니다.</yexiaoyang.hidden.command_one>
   <yexiaoyang.hidden.command_all>조건을 충족한 숨겨진 인물을 모두 지휘소 모집 명단에 추가합니다.</yexiaoyang.hidden.command_all>
@@ -15,7 +15,7 @@
   <yexiaoyang.hidden.zhiling.bio>비카라는 주둔 임무나 구호 활동을 할 때 주민들이 자리를 잡도록 돕습니다. 위험이 닥치면 정면 대결은 되도록 피합니다.</yexiaoyang.hidden.zhiling.bio>
   <yexiaoyang.hidden.rongrong.name>투투성 룽룽</yexiaoyang.hidden.rongrong.name>
   <yexiaoyang.hidden.rongrong.role>도롱뇽 여행자</yexiaoyang.hidden.rongrong.role>
-  <yexiaoyang.hidden.rongrong.bio>최근 투투성에서 왔다는 외계 생명체 무리가 정거장에 나타났습니다. 온몸이 점액으로 뒤덮인 룽룽은 하루 중 많은 시간을 식수와 정수 용품을 찾아다니며 보냅니다.</yexiaoyang.hidden.rongrong.bio>
+  <yexiaoyang.hidden.rongrong.bio>최근 투투성에서 왔다는 외계 생명체 무리가 정거장에 나타났습니다. 온몸이 점액으로 뒤덮인 룽룽은 하루의 상당 부분을 식수와 정수 용품을 찾아다니는 데 씁니다.</yexiaoyang.hidden.rongrong.bio>
   <yexiaoyang.hidden.bigfish.name>뚱보물고기</yexiaoyang.hidden.bigfish.name>
   <yexiaoyang.hidden.bigfish.role>밥 먹기 전문가</yexiaoyang.hidden.bigfish.role>
   <yexiaoyang.hidden.bigfish.bio>뚱보물고기는 상층 구역 엔지니어의 집에서 일할 때 늘 배가 고팠다고 합니다. 여기서는 밥을 준다는 말을 듣자마자 지원하러 왔습니다. 먹성이 대단하고, 자기 말로는 고급 AI 모듈도 만들 줄 안다고 합니다.</yexiaoyang.hidden.bigfish.bio>
@@ -24,10 +24,10 @@
   <yexiaoyang.hidden.xiaoxi.bio>벚꽃과 딸기 향이 나는 여우입니다. ‘엄마’를 찾아 일본도를 들고 이 기묘한 정거장까지 왔습니다.</yexiaoyang.hidden.xiaoxi.bio>
   <yexiaoyang.hidden.changan.name>쥐 장안</yexiaoyang.hidden.changan.name>
   <yexiaoyang.hidden.changan.role>월도 사냥꾼</yexiaoyang.hidden.changan.role>
-  <yexiaoyang.hidden.changan.bio>내무림 출신의 쥐입니다. 곰도 닮고 토끼도 닮았는데, 어딘가 개를 닮은 구석도 있습니다. 아버지가 물려준 현서단월을 늘 지니고 다닙니다. 「강호에선 어디서 왔는지 묻지 않소. 이 장안은 다만 천하가 평안하기를 바랄 뿐이오.」</yexiaoyang.hidden.changan.bio>
+  <yexiaoyang.hidden.changan.bio>내무림 출신의 쥐입니다. 곰도 닮고 토끼도 닮았는데, 어딘가 개를 닮은 구석도 있습니다. 아버지에게 선물로 받은 현서단월을 늘 지니고 다닙니다. 「강호에선 어디서 왔는지 묻지 않소. 이 장안은 다만 천하가 평안하기를 바랄 뿐이오.」</yexiaoyang.hidden.changan.bio>
   <yexiaoyang.hidden.sterling.name>스털링 퀸</yexiaoyang.hidden.sterling.name>
   <yexiaoyang.hidden.sterling.role>지구 연방 부사관</yexiaoyang.hidden.sterling.role>
-  <yexiaoyang.hidden.sterling.bio>스털링은 이 정거장에 주둔한 지구 연방 함대의 부사관입니다. 평소에는 돌파조를 이끌고 선봉에서 장애물을 제거합니다. 부수입을 벌 일거리를 찾으러 지휘소에 오면서 자신의 돌파용 대검도 챙겨 왔습니다.</yexiaoyang.hidden.sterling.bio>
+  <yexiaoyang.hidden.sterling.bio>스털링은 이 정거장에 주둔한 지구 연방 함대의 부사관입니다. 평소에는 돌파조를 이끌고 선봉에서 장애물을 제거합니다. 부업을 구하러 지휘소에 오면서 돌파용 대검도 챙겨 왔습니다.</yexiaoyang.hidden.sterling.bio>
   <yexiaoyang.hidden.lufen.name>디스마스</yexiaoyang.hidden.lufen.name>
   <yexiaoyang.hidden.lufen.role>근접 전투원</yexiaoyang.hidden.lufen.role>
   <yexiaoyang.hidden.lufen.bio>디스마스는 근접전을 선호하며, 상황에 따라 권총과 칼을 능숙하게 바꿔 씁니다.</yexiaoyang.hidden.lufen.bio>
@@ -36,13 +36,13 @@
   <yexiaoyang.hidden.molan.bio>블루포이즌은 약제를 직접 조제하는 데 능숙합니다. 임무에서는 약제의 독성과 자신의 약물 내성을 모두 활용합니다.</yexiaoyang.hidden.molan.bio>
   <yexiaoyang.hidden.yaoxing.name>야오싱싱</yexiaoyang.hidden.yaoxing.name>
   <yexiaoyang.hidden.yaoxing.role>페르세우스자리 마법소녀</yexiaoyang.hidden.yaoxing.role>
-  <yexiaoyang.hidden.yaoxing.bio>페르세우스자리에서 온 마법소녀입니다. 전쟁이 끝난 뒤 뜻밖에 이 정거장에 오게 되었습니다. 말이 통하지 않아 마법을 쓰기 어려워진 탓에 지금은 용병으로 독자적으로 의뢰를 받아 일하며 별빛과 행운으로 동료들을 돕습니다.</yexiaoyang.hidden.yaoxing.bio>
+  <yexiaoyang.hidden.yaoxing.bio>페르세우스자리에서 온 마법소녀입니다. 전쟁이 끝난 뒤 뜻밖에 이 정거장에 오게 되었습니다. 말이 통하지 않아 마법을 쓰기 어려워지자 독립 용병으로 나섰습니다. 지금은 의뢰를 받아 일하며 별빛과 행운으로 동료들을 돕습니다.</yexiaoyang.hidden.yaoxing.bio>
   <yexiaoyang.hidden.luying.name>리예푸</yexiaoyang.hidden.luying.name>
   <yexiaoyang.hidden.luying.role>위상 전투원</yexiaoyang.hidden.luying.role>
-  <yexiaoyang.hidden.luying.bio>리예푸는 위상 이동으로 거리를 좁히고 적을 제자리에서 유인해 낸 뒤, 빈틈을 노려 공격합니다.</yexiaoyang.hidden.luying.bio>
+  <yexiaoyang.hidden.luying.bio>리예푸는 위상 이동으로 거리를 좁힌 뒤 적을 꾀어내 빈틈을 노려 공격합니다.</yexiaoyang.hidden.luying.bio>
   <yexiaoyang.hidden.disable_extra_item_production>추가 물품 제작 끄기</yexiaoyang.hidden.disable_extra_item_production>
-  <yexiaoyang.hidden.disable_extra_item_production_tooltip>이 설정을 켜면 이 병사는 매일 또는 행동이 끝날 때 추가 물품을 제작하지 않습니다.</yexiaoyang.hidden.disable_extra_item_production_tooltip>
-  <yexiaoyang.anna.report_charity>{anna} 기자가 {site}에서 펼친 자선 활동을 보도해 현지 우호도가 {amount}점 올랐어요.</yexiaoyang.anna.report_charity>
+  <yexiaoyang.hidden.disable_extra_item_production_tooltip>이 병사가 매일 또는 행동을 마칠 때마다 추가 물품을 제작하는 기능을 끕니다.</yexiaoyang.hidden.disable_extra_item_production_tooltip>
+  <yexiaoyang.anna.report_charity>{anna} 기자가 {site}에서 진행된 자선 활동을 보도해 현지 우호도가 {amount}점 올랐어요.</yexiaoyang.anna.report_charity>
   <yexiaoyang.anna.report_crime>{anna} 기자가 {site}에서 벌어진 {action} 사건을 보도해 현지 우호도가 {amount}점 떨어졌어요.</yexiaoyang.anna.report_crime>
   <yexiaoyang.traits.bribe_quoted>총비용에는 뇌물 {credits}크레딧이 포함돼 있어요.</yexiaoyang.traits.bribe_quoted>
   <yexiaoyang.heng.intro>어제 밀수품을 1,000크레딧어치 넘게 파셨다면서요? 저는 쉬룽 유통 조합의 헝 펑정이라고 해요. 저희와 손잡을 생각이 있으시면 지휘소에서 얘기하시죠.</yexiaoyang.heng.intro>
@@ -52,7 +52,7 @@
   <yexiaoyang.heng.declined>알겠어요. 장사에 방해가 되지 않게 이만 갈게요.</yexiaoyang.heng.declined>
   <yexiaoyang.heng.supply>이번 주 밀수품이 들어왔어요. 세 가지를 묶어서 500크레딧에 드릴게요. 사시겠어요?</yexiaoyang.heng.supply>
   <yexiaoyang.heng.buy>500크레딧에 구매</yexiaoyang.heng.buy>
-  <yexiaoyang.heng.supplied>물건은 이제 사장님 거예요. 가게에 도착하면 잊지 말고 물건을 둘 자리를 좀 비워 두세요.</yexiaoyang.heng.supplied>
+  <yexiaoyang.heng.supplied>물건은 이제 사장님 거예요. 가게에 도착하면 잊지 말고 놓을 자리 좀 비워 두세요.</yexiaoyang.heng.supplied>
   <yexiaoyang.heng.test_help>헝 펑정의 가게 방문을 예약해요. 계산대가 비면 만날 수 있어요.</yexiaoyang.heng.test_help>
   <yexiaoyang.heng.test_scheduled>헝 펑정의 방문을 예약했어요. 가게 문을 연 뒤 계산대가 비면 찾아올 거예요.</yexiaoyang.heng.test_scheduled>
   <yexiaoyang.heng.test_at_counter>헝 펑정이 가게에 도착했어요.</yexiaoyang.heng.test_at_counter>

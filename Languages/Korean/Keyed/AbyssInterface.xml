@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <yexiaoyang.abyss.ui.left_arm>왼팔</yexiaoyang.abyss.ui.left_arm>
   <yexiaoyang.abyss.ui.right_arm>오른팔</yexiaoyang.abyss.ui.right_arm>
@@ -6,7 +6,7 @@
   <yexiaoyang.abyss.ui.right_leg>오른쪽 다리</yexiaoyang.abyss.ui.right_leg>
   <yexiaoyang.abyss.ui.installed>장착됨  </yexiaoyang.abyss.ui.installed>
   <yexiaoyang.abyss.ui.empty>비어 있음</yexiaoyang.abyss.ui.empty>
-  <yexiaoyang.abyss.ui.no_matching_parts_in_this_backpack_or_on>개인 배낭과 심연 인벤토리의 현재 페이지에 교체할 수 있는 부품이 없어요.</yexiaoyang.abyss.ui.no_matching_parts_in_this_backpack_or_on>
+  <yexiaoyang.abyss.ui.no_matching_parts_in_this_backpack_or_on>개인 배낭에도 심연 인벤토리의 현재 페이지에도 호환되는 부품이 없어요.</yexiaoyang.abyss.ui.no_matching_parts_in_this_backpack_or_on>
   <yexiaoyang.abyss.ui.install>장착</yexiaoyang.abyss.ui.install>
   <yexiaoyang.abyss.ui.back>뒤로</yexiaoyang.abyss.ui.back>
   <yexiaoyang.abyss.ui.the_squad_fell_on_floor_the_trial_is>{floor}층에서 분대원이 모두 쓰러졌어요. 시련이 끝났어요.</yexiaoyang.abyss.ui.the_squad_fell_on_floor_the_trial_is>
@@ -42,7 +42,7 @@
   <yexiaoyang.abyss.ui.firepower>화력 </yexiaoyang.abyss.ui.firepower>
   <yexiaoyang.abyss.ui.abyss_inventory>심연 인벤토리</yexiaoyang.abyss.ui.abyss_inventory>
   <yexiaoyang.abyss.ui.pending>수령 대기 중</yexiaoyang.abyss.ui.pending>
-  <yexiaoyang.abyss.ui.drag_from_an_empty_slot_or_the_edge>빈칸이나 칸 가장자리에서 드래그해 여러 아이템을 한꺼번에 선택하세요. 선택한 아이템은 다시 드래그하면 옮길 수 있어요. 보급품은 더블 클릭하면 사용할 수 있어요.</yexiaoyang.abyss.ui.drag_from_an_empty_slot_or_the_edge>
+  <yexiaoyang.abyss.ui.drag_from_an_empty_slot_or_the_edge>빈칸이나 칸 가장자리에서 드래그해 여러 아이템을 한꺼번에 선택하세요. 선택한 아이템은 다시 드래그해 옮기고, 보급품은 더블 클릭해 사용하세요.</yexiaoyang.abyss.ui.drag_from_an_empty_slot_or_the_edge>
   <yexiaoyang.abyss.ui.replace_mech_part>메카 부품 교체</yexiaoyang.abyss.ui.replace_mech_part>
   <yexiaoyang.abyss.ui.the_old_part_goes_into_the_abyss_inventory>떼어 낸 부품은 심연 인벤토리에 보관돼요.</yexiaoyang.abyss.ui.the_old_part_goes_into_the_abyss_inventory>
   <yexiaoyang.abyss.ui.use>사용</yexiaoyang.abyss.ui.use>
@@ -51,7 +51,7 @@
   <yexiaoyang.abyss.ui.downed>쓰러짐</yexiaoyang.abyss.ui.downed>
   <yexiaoyang.abyss.ui.run_effects>이번 탐사 효과</yexiaoyang.abyss.ui.run_effects>
   <yexiaoyang.abyss.ui.items_at_this_node>현재 지점에서 획득 가능한 아이템</yexiaoyang.abyss.ui.items_at_this_node>
-  <yexiaoyang.abyss.ui.items_left_here_are_lost_when_you_leave>이 지점을 떠나면 남겨 둔 아이템은 사라져요.</yexiaoyang.abyss.ui.items_left_here_are_lost_when_you_leave>
+  <yexiaoyang.abyss.ui.items_left_here_are_lost_when_you_leave>이 노드를 떠나면 남겨 둔 아이템은 사라져요.</yexiaoyang.abyss.ui.items_left_here_are_lost_when_you_leave>
   <yexiaoyang.abyss.ui.pick_up>줍기</yexiaoyang.abyss.ui.pick_up>
   <yexiaoyang.abyss.ui.no_effects_acquired_yet>아직 획득한 효과가 없어요.</yexiaoyang.abyss.ui.no_effects_acquired_yet>
   <yexiaoyang.abyss.ui.previous>이전 페이지</yexiaoyang.abyss.ui.previous>
@@ -103,7 +103,7 @@
   <yexiaoyang.abyss.ui.unreachable>이동 불가</yexiaoyang.abyss.ui.unreachable>
   <yexiaoyang.abyss.ui.defeat_the_guards_to_open_the_next_route>경비병을 물리치면 다음 경로가 열려요.</yexiaoyang.abyss.ui.defeat_the_guards_to_open_the_next_route>
   <yexiaoyang.abyss.ui.choose_one_of_the_effects_on_offer>제시된 효과 중 하나를 선택하세요.</yexiaoyang.abyss.ui.choose_one_of_the_effects_on_offer>
-  <yexiaoyang.abyss.ui.revive_one_fallen_ally_if_all_are_standing>쓰러진 분대원 한 명을 부활시켜요. 쓰러진 분대원이 없으면 분대원 전원의 체력을 회복해요.</yexiaoyang.abyss.ui.revive_one_fallen_ally_if_all_are_standing>
+  <yexiaoyang.abyss.ui.revive_one_fallen_ally_if_all_are_standing>쓰러진 분대원 한 명을 부활시켜요. 쓰러진 대원이 없으면 분대 전체의 체력을 회복해요.</yexiaoyang.abyss.ui.revive_one_fallen_ally_if_all_are_standing>
   <yexiaoyang.abyss.ui.end_the_run_and_collect_your_loot>도전을 마치고 전리품을 정산해요.</yexiaoyang.abyss.ui.end_the_run_and_collect_your_loot>
   <yexiaoyang.abyss.ui.proceed_to_the_next_section>다음 구간으로 이동해요.</yexiaoyang.abyss.ui.proceed_to_the_next_section>
   <yexiaoyang.abyss.ui.select_a_connected_node_to_begin>연결된 노드를 선택해 탐험을 시작하세요.</yexiaoyang.abyss.ui.select_a_connected_node_to_begin>

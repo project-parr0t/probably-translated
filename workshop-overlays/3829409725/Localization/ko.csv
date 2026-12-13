@@ -2,8 +2,8 @@ pipette_name,실험실 피펫
 pipette_desc,"용량은 최대 100 ml이며 한 번에 흡입할 양을 자유롭게 정할 수 있습니다. 비어 있으면 액체를 흡입하고, 들어 있으면 전부 따릅니다."
 pipette_flavor,"오른쪽 클릭 후 열기를 선택해 보정하세요. 장착한 상태에서 왼쪽 클릭하면 흡입하거나 비우며, 빈 곳을 클릭하면 보정 창이 열립니다."
 pipette_tip_liquid,액체: {0} / {1}
-pipette_tip_dose,사용당 흡입량: {0} ({1}%)
-pipette_tip_hint,피펫을 왼쪽 클릭하여 조정 · 장착 중: 왼쪽 클릭 흡입 / 오른쪽 클릭 배출
+pipette_tip_dose,1회 흡입량: {0} ({1}%)
+pipette_tip_hint,피펫 왼쪽 클릭: 흡입량 조절 · 장착 중: 왼쪽 클릭으로 흡입 / 오른쪽 클릭으로 배출
 pipette_win_title,피펫 보정
 pipette_win_input_hint,상자를 클릭하고 1–100 mL를 입력하세요.
 pipette_win_confirm_hint,변경할 때마다 확인을 눌러 저장하세요.
@@ -29,7 +29,7 @@ hydra_need_acid,산 용액만 흡입할 수 있습니다 (산 함량 > 50%)
 hydra_need_base,염기 용액만 흡입할 수 있습니다 (염기 함량 > 50%)
 hydra_react,{0} 소모 ({1}) · {2}
 hydra_none,대상에 소모할 것이 없습니다
-hydra_tip_rule,흡입한 용액에 따라 모드를 자동으로 바꿉니다. 사용하면 균형을 자동으로 맞춰 반응을 즉시 끝냅니다. 반응 조건은 미리 갖춰야 합니다.
+hydra_tip_rule,흡입한 용액의 성분에 따라 모드가 자동으로 바뀝니다. 사용하면 반응식의 계수를 자동으로 맞춰 반응을 즉시 완료합니다. 반응 조건은 미리 갖춰야 합니다.
 hydra_stage_1,광물화
 hydra_stage_2,소독
 hydra_stage_3,안정제
@@ -37,7 +37,7 @@ hydra_stage_4,단백질
 hydra_stage_5,중화
 hydra_stage_none,없음
 hydra_stage_fmt,이번 클릭: {0} ({1}/{2})
-hydra_stage_6,꿈 제거
+hydra_stage_6,환각 성분 제거
 hydra_stage_7,메틸올화
 hydra_stage_8,지질 침전
 hydra_reason_temp,대상 온도 불일치
@@ -59,11 +59,11 @@ hydra_reason_no_alcohol,대상에 알코올이 없습니다
 hydra_extract_fmt,"{0} 추출 예정 ({1}, 원료의 {2}%가 전환됨) · {3}"
 hydra_extract_max,최대 추출 효율 도달
 hydra_extract_notmax,"추출 효율 {0}%, 최대치 미달"
-hydra_need_dream,드림 캡 용액만 흡입할 수 있습니다 (다른 모드 성분보다 함량이 높아야 함)
+hydra_need_dream,드림 캡 용액만 흡입할 수 있습니다 (모드별 성분 중 드림 캡 함량이 가장 높아야 함)
 hydra_need_coffee,커피 용액만 흡입할 수 있습니다 (다른 모드 성분보다 함량이 높아야 함)
 hydra_draw_mode,{0} 흡입 예정 · {1}
 hydra_stage_alcohol,드림 캡 추출 (알코올)
-hydra_stage_dream_lipobond,드림 캡 꿈 제거
+hydra_stage_dream_lipobond,드림 캡 환각 성분 제거
 hydra_extract_already,최대 효율에 이미 도달했습니다 — 더 옮길 필요가 없습니다
 hydra_extract_low_eff,최대 효율에 부족한 이동량 · 현재 효율 {0}%
 hydra_need_alcohol,알코올 용액만 흡입할 수 있습니다 (알코올 함량 > 50%)
@@ -78,7 +78,7 @@ hydra_stage_nightmare,나이트메어 더스트 추출
 hydra_stage_fanta,판타 합성
 hydra_stage_alcohol_nightmare,나이트메어 더스트 추출 (알코올)
 hydra_stage_alcohol_mixed,드림 캡 / 나이트메어 더스트 / 커피 추출 (알코올)
-hydra_need_nightmare,나이트메어 더스트 용액만 흡입할 수 있습니다 (다른 모드 성분보다 함량이 높아야 함)
+hydra_need_nightmare,나이트메어 더스트 용액만 흡입할 수 있습니다 (모드별 성분 중 나이트메어 더스트 함량이 가장 높아야 함)
 hydra_need_fanta,판타 전구체 용액만 흡입할 수 있습니다 (메틸올이 주성분)
 hydra_reason_reducing,대상에 환원제가 없습니다
 hydra_reason_methylol,대상에 메틸올이 부족하거나 안정제가 너무 많습니다
@@ -88,7 +88,7 @@ hydra_temp_dream,≥40°C
 hydra_temp_coffee,≥50°C
 hydra_temp_nomore,45–55°C
 hydra_temp_fanta,110–130°C
-hydra_reason_lipobond_first,리포본드제를 먼저 추가하세요 (꿈 제거에는 이 제제의 촉매 작용이 필요합니다)
+hydra_reason_lipobond_first,리포본드제를 먼저 추가하세요 (환각 성분 제거에는 이 제제의 촉매 작용이 필요합니다)
 hydra_stage_custom,사용자 지정 반응
 hydra_reason_missing_liquid,대상에 {0}이(가) 없습니다
 hydra_extract_detail_fmt,{0} {1}을(를) 추출하여 {2}을(를) 생성합니다.

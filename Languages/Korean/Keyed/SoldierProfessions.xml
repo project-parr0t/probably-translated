@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.soldier.profession.none.name>미지정</yexiaoyang.soldier.profession.none.name>
   <yexiaoyang.soldier.profession.choose>병과 선택</yexiaoyang.soldier.profession.choose>
@@ -16,7 +16,7 @@
   <yexiaoyang.soldier.profession.tank.summary>생존력 +200%
 피해 감소 +20%
 배낭 칸 수 −50%</yexiaoyang.soldier.profession.tank.summary>
-  <yexiaoyang.soldier.profession.tank.description>방호와 충격 흡수에 특화된 병과입니다. 중장갑과 휴대용 방패를 갖춰 최전선에 적합합니다.</yexiaoyang.soldier.profession.tank.description>
+  <yexiaoyang.soldier.profession.tank.description>방호와 충격 흡수에 특화된 병과입니다. 두꺼운 방탄복과 휴대용 방패를 갖춰 최전선에서 싸우기에 적합합니다.</yexiaoyang.soldier.profession.tank.description>
   <yexiaoyang.soldier.profession.tank.effects>생존력 +200%
 피해 감소 +20%
 배낭 칸 수 −50% (올림)</yexiaoyang.soldier.profession.tank.effects>
@@ -43,9 +43,9 @@
 생존력 +50%
 체력 흡수 +50%</yexiaoyang.soldier.profession.melee.summary>
   <yexiaoyang.soldier.profession.melee.description>적에게 바짝 다가가 싸우는 데 특화된 병과입니다. 난전에서 근접 무기를 씁니다.</yexiaoyang.soldier.profession.melee.description>
-  <yexiaoyang.soldier.profession.melee.effects>배낭 칸 수 +20%
+  <yexiaoyang.soldier.profession.melee.effects>가방 칸 수 +20%
 생존력 +50%
-체력 흡수: 적에게 준 피해의 50%만큼 체력을 회복합니다.</yexiaoyang.soldier.profession.melee.effects>
+체력 흡수: 적에게 실제로 준 피해의 50%만큼 체력을 회복합니다.</yexiaoyang.soldier.profession.melee.effects>
   <yexiaoyang.soldier.profession.melee.master_effects>생존력 +20%
 피해 감소 +10%
 행동력(AP) +20</yexiaoyang.soldier.profession.melee.master_effects>

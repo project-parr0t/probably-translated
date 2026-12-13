@@ -1,13 +1,13 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.mechshop.body.4>전술 대응형 메크</yexiaoyang.mechshop.body.4>
   <yexiaoyang.mechshop.grade.4>전술 대응형</yexiaoyang.mechshop.grade.4>
   <yexiaoyang.mechshop.sword.name>메크용 단분자 검</yexiaoyang.mechshop.sword.name>
-  <yexiaoyang.mechshop.sword.description>메크용으로 제작된 거대한 광검입니다. 사람은 휘두를 수 없습니다… 팔 힘이 아주 세지 않다면요. 주머니가 아주 크거나요.</yexiaoyang.mechshop.sword.description>
+  <yexiaoyang.mechshop.sword.description>메카용으로 만든 거대한 광검입니다. 사람은 휘두를 수 없습니다… 팔 힘이 남다르다면 몰라도요. 아니면 주머니가 아주 크거나요.</yexiaoyang.mechshop.sword.description>
   <yexiaoyang.mechshop.case.name>메크 칼날 운반함</yexiaoyang.mechshop.case.name>
-  <yexiaoyang.mechshop.case.description>흰색 외피 안쪽에 절연 패드가 덧대어져 있습니다. 걸쇠를 닫으면 칼날을 안전하게 운반할 수 있습니다.</yexiaoyang.mechshop.case.description>
-  <yexiaoyang.mechshop.sword.locker>포장한 칼날을 메크 공장 보관함으로 배송했습니다.</yexiaoyang.mechshop.sword.locker>
-  <yexiaoyang.mechshop.sword.counter>공장 보관함이 가득 차 포장한 칼날을 계산대로 배송했습니다.</yexiaoyang.mechshop.sword.counter>
+  <yexiaoyang.mechshop.case.description>흰색 운반함 안쪽에는 절연 패드가 덧대어져 있습니다. 걸쇠를 닫으면 운반 중에 손이 칼날에 닿을 염려가 없습니다.</yexiaoyang.mechshop.case.description>
+  <yexiaoyang.mechshop.sword.locker>운반함에 넣은 검을 메카 공장 보관함으로 배송했습니다.</yexiaoyang.mechshop.sword.locker>
+  <yexiaoyang.mechshop.sword.counter>공장 보관함이 가득 차서 운반함에 넣은 검을 계산대로 배송했습니다.</yexiaoyang.mechshop.sword.counter>
   <yexiaoyang.mechshop.sword.pending>배송 대기 중</yexiaoyang.mechshop.sword.pending>
   <yexiaoyang.mechshop.traits>기체 특성</yexiaoyang.mechshop.traits>
   <yexiaoyang.mechshop.trait.fire>기본 화력 +{value}</yexiaoyang.mechshop.trait.fire>
@@ -21,20 +21,20 @@
   <yexiaoyang.mechshop.trait.reinforced>보강 요크</yexiaoyang.mechshop.trait.reinforced>
   <yexiaoyang.mechshop.trait.feedback>힘 피드백 버스</yexiaoyang.mechshop.trait.feedback>
   <yexiaoyang.mechshop.trait.redundancy>이중 유압 장치</yexiaoyang.mechshop.trait.redundancy>
-  <yexiaoyang.mechshop.lore.1.arm>광산에서 쓰다 퇴역한 권양기입니다. 도장은 벗겨졌지만 하중 표지판은 아직 붙어 있습니다.</yexiaoyang.mechshop.lore.1.arm>
-  <yexiaoyang.mechshop.lore.1.leg>발바닥에 아직 자갈이 박혀 있습니다. 새 밀봉재 덕에 아직도 걸을 수 있습니다.</yexiaoyang.mechshop.lore.1.leg>
+  <yexiaoyang.mechshop.lore.1.arm>광산에서 쓰다 퇴역한 크레인 팔입니다. 칠은 벗겨졌지만 손목에 붙은 정격 하중 표지판은 아직 멀쩡합니다.</yexiaoyang.mechshop.lore.1.arm>
+  <yexiaoyang.mechshop.lore.1.leg>발바닥에는 아직도 철길 자갈이 박혀 있습니다. 오일 씰을 몇 번 갈아 주니 다시 잘도 걷습니다.</yexiaoyang.mechshop.lore.1.leg>
   <yexiaoyang.mechshop.lore.2.arm>육군용 어깨 조립체입니다. 야전 정비공은 눈을 감고도 점검구를 찾을 수 있습니다.</yexiaoyang.mechshop.lore.2.arm>
   <yexiaoyang.mechshop.lore.2.leg>밀폐형 피스톤이 화물 야적장에서 날리는 쇳가루를 막아 줍니다.</yexiaoyang.mechshop.lore.2.leg>
-  <yexiaoyang.mechshop.lore.3.arm>팔뚝 장갑판에는 오래된 용접 자국이 가득합니다. 돌입조는 장비에 광을 내는 일이 드뭅니다.</yexiaoyang.mechshop.lore.3.arm>
-  <yexiaoyang.mechshop.lore.3.leg>하중을 받치는 실린더 한 쌍이 골반 장갑을 지탱합니다. 조종사가 발걸음을 느끼기도 전에 바닥이 먼저 울립니다.</yexiaoyang.mechshop.lore.3.leg>
+  <yexiaoyang.mechshop.lore.3.arm>팔뚝 장갑판에는 오래된 용접 자국이 가득합니다. 돌입조에겐 장비에 광을 낼 틈이 좀처럼 없습니다.</yexiaoyang.mechshop.lore.3.arm>
+  <yexiaoyang.mechshop.lore.3.leg>실린더 한 쌍이 육중한 골반 장갑을 떠받칩니다. 발을 디딜 때마다 조종사가 진동을 느끼기도 전에 바닥부터 울립니다.</yexiaoyang.mechshop.lore.3.leg>
   <yexiaoyang.mechshop.lore.4.arm>칼날이 운반함에서 빠져나오는 순간 붉은 장갑판 아래의 손잡이 잠금장치가 작동합니다.</yexiaoyang.mechshop.lore.4.arm>
-  <yexiaoyang.mechshop.lore.4.leg>부두 경찰은 발목 장갑판 안쪽에 도장을 찍습니다. 봉쇄령이 내려지면 붉은 기체들이 승선 통로를 장악합니다.</yexiaoyang.mechshop.lore.4.leg>
+  <yexiaoyang.mechshop.lore.4.leg>부두 경찰은 발목 장갑판 안쪽에 식별 번호를 찍어 둡니다. 봉쇄령이 내려지면 붉은 기체들이 승선 통로를 장악합니다.</yexiaoyang.mechshop.lore.4.leg>
   <yexiaoyang.mechshop.sword.quote>제작 기간  {days}일
 자재  {cost}  /  재고 {stock}</yexiaoyang.mechshop.sword.quote>
-  <yexiaoyang.mechshop.sword.waiting>칼날을 포장했지만 보관함과 계산대가 모두 가득 찼습니다. 배송을 받으려면 4×2칸을 비우세요.</yexiaoyang.mechshop.sword.waiting>
-  <yexiaoyang.mechshop.part.locker>{part}: 메크 공장 왼쪽 부품 보관함에 넣었습니다.</yexiaoyang.mechshop.part.locker>
+  <yexiaoyang.mechshop.sword.waiting>검을 운반함에 넣었습니다. 보관함과 계산대가 모두 가득 찼습니다. 배송을 받으려면 4×2칸을 비우세요.</yexiaoyang.mechshop.sword.waiting>
+  <yexiaoyang.mechshop.part.locker>{part}: 메카 공장 왼쪽에 있는 부품 보관함에 넣었습니다.</yexiaoyang.mechshop.part.locker>
   <yexiaoyang.mechshop.part.counter>{part}: 계산대에 배송했습니다.</yexiaoyang.mechshop.part.counter>
-  <yexiaoyang.mechshop.part.waiting>{part}: 부품 보관함이나 계산대에 자리가 날 때까지 배송을 보류합니다.</yexiaoyang.mechshop.part.waiting>
+  <yexiaoyang.mechshop.part.waiting>{part}: 배송 대기 중입니다. 부품 보관함이나 계산대에 자리가 나면 자동으로 배송됩니다.</yexiaoyang.mechshop.part.waiting>
   <yexiaoyang.mechshop.abyss.5>공화국 스카이워커 메카</yexiaoyang.mechshop.abyss.5>
   <yexiaoyang.mechshop.abyss.5.body>공화국 스카이워커 메카 · 본체</yexiaoyang.mechshop.abyss.5.body>
   <yexiaoyang.mechshop.abyss.5.left_arm>공화국 스카이워커 메카 · 왼팔</yexiaoyang.mechshop.abyss.5.left_arm>
@@ -59,11 +59,11 @@
   <yexiaoyang.mechshop.abyss.8.right_arm>심연의 군주 메카 · 오른팔</yexiaoyang.mechshop.abyss.8.right_arm>
   <yexiaoyang.mechshop.abyss.8.left_leg>심연의 군주 메카 · 왼쪽 다리</yexiaoyang.mechshop.abyss.8.left_leg>
   <yexiaoyang.mechshop.abyss.8.right_leg>심연의 군주 메카 · 오른쪽 다리</yexiaoyang.mechshop.abyss.8.right_leg>
-  <yexiaoyang.mechshop.abyss.recover>메카 공장을 점령한 뒤 가게에서 이 본체를 더블 클릭해 등록하세요. 팔과 다리는 공장에서 장착할 수 있어요.</yexiaoyang.mechshop.abyss.recover>
-  <yexiaoyang.mechshop.abyss.install>메카 공장이나 심연 분대의 배낭에서 장착할 수 있어요.</yexiaoyang.mechshop.abyss.install>
-  <yexiaoyang.mechshop.abyss.granted>팔과 다리를 모두 장착한 심연 메카 4대가 공장에 등록됐어요.</yexiaoyang.mechshop.abyss.granted>
-  <yexiaoyang.mechshop.abyss.stored>팔과 다리를 모두 장착한 심연 메카 4대가 등록됐어요. 메카 공장을 점령하면 작업대를 이용할 수 있어요.</yexiaoyang.mechshop.abyss.stored>
-  <yexiaoyang.ui.console.mech.abyss>장비를 모두 갖춘 심연 메카 4대를 공장에 추가해요.</yexiaoyang.ui.console.mech.abyss>
+  <yexiaoyang.mechshop.abyss.recover>메카 공장을 점령한 뒤 가게에서 이 본체를 더블 클릭해 등록하세요. 팔과 다리는 공장에서 장착할 수 있습니다.</yexiaoyang.mechshop.abyss.recover>
+  <yexiaoyang.mechshop.abyss.install>메카 공장이나 심연 분대의 배낭에서 장착할 수 있습니다.</yexiaoyang.mechshop.abyss.install>
+  <yexiaoyang.mechshop.abyss.granted>팔과 다리를 모두 장착한 심연 메카 4대가 공장에 등록되었습니다.</yexiaoyang.mechshop.abyss.granted>
+  <yexiaoyang.mechshop.abyss.stored>팔과 다리를 모두 장착한 심연 메카 4대가 등록되었습니다. 메카 공장을 점령하면 작업대를 이용할 수 있습니다.</yexiaoyang.mechshop.abyss.stored>
+  <yexiaoyang.ui.console.mech.abyss>장비를 모두 갖춘 심연 메카 4대를 공장에 추가합니다.</yexiaoyang.ui.console.mech.abyss>
   <yexiaoyang.mechshop.recovery.custody>먼저 메카 본체를 우주 정거장으로 운송한 뒤 화물 창고에서 수령하세요.</yexiaoyang.mechshop.recovery.custody>
   <yexiaoyang.mechshop.recovery.drag>먼저 드래그 중인 아이템을 내려놓으세요.</yexiaoyang.mechshop.recovery.drag>
   <yexiaoyang.mechshop.recovery.duplicate>이미 등록된 메카이거나 등록 번호가 중복됩니다. 메카 본체는 소모되지 않았습니다.</yexiaoyang.mechshop.recovery.duplicate>
@@ -72,8 +72,8 @@
   <yexiaoyang.mechshop.recovery.invalid>인식할 수 없는 메카 본체입니다. 현재 등록할 수 없습니다.</yexiaoyang.mechshop.recovery.invalid>
   <yexiaoyang.mechshop.recovery.inventory>메카 본체를 배낭에 넣은 후 등록하세요.</yexiaoyang.mechshop.recovery.inventory>
   <yexiaoyang.mechshop.recovery.locked>현재 메카 본체를 꺼낼 수 없습니다. 인벤토리 잠금을 해제한 후 다시 시도하세요.</yexiaoyang.mechshop.recovery.locked>
-  <yexiaoyang.mechshop.recovery.owned>메카 본체와 본체가 들어 있는 보관함은 모두 본인 소유여야 합니다.</yexiaoyang.mechshop.recovery.owned>
-  <yexiaoyang.mechshop.recovery.shop>상점 카운터로 돌아가 메카 본체를 더블 클릭해 등록하세요.</yexiaoyang.mechshop.recovery.shop>
+  <yexiaoyang.mechshop.recovery.owned>메카 본체와 본체를 담은 모든 보관 용기는 본인 소유여야 합니다.</yexiaoyang.mechshop.recovery.owned>
+  <yexiaoyang.mechshop.recovery.shop>가게 계산대로 돌아가 메카 본체를 더블 클릭해 등록하세요.</yexiaoyang.mechshop.recovery.shop>
   <yexiaoyang.mechshop.recovery.stack>메카 본체는 한 번에 하나만 등록할 수 있습니다. 먼저 묶음을 나누세요.</yexiaoyang.mechshop.recovery.stack>
   <yexiaoyang.mechshop.recovery.star>성도를 닫은 후 메카 본체를 등록하세요.</yexiaoyang.mechshop.recovery.star>
   <yexiaoyang.mechshop.recovery.unavailable>현재 메카를 등록할 수 없습니다. 잠시 후 다시 시도하세요.</yexiaoyang.mechshop.recovery.unavailable>

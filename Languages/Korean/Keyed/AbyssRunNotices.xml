@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <yexiaoyang.abyss.notice.formation>5×5 편성 구역의 서로 다른 칸에 대원 6명을 배치해 주세요.</yexiaoyang.abyss.notice.formation>
   <yexiaoyang.abyss.notice.missing_member>현재 출전할 수 없는 대원이 있어요.</yexiaoyang.abyss.notice.missing_member>
@@ -16,7 +16,7 @@
   <yexiaoyang.abyss.notice.missing_item>해당 아이템이 더 이상 없어요.</yexiaoyang.abyss.notice.missing_item>
   <yexiaoyang.abyss.notice.voucher_after>철수에 성공하면 상점에서 교환할 수 있어요.</yexiaoyang.abyss.notice.voucher_after>
   <yexiaoyang.abyss.notice.equip_from_pack>아이템을 대원의 배낭에 끌어다 놓아 주세요.</yexiaoyang.abyss.notice.equip_from_pack>
-  <yexiaoyang.abyss.notice.heal_target>비전투 노드에서 부상을 입었지만 쓰러지지 않은 대원 한 명을 선택해 주세요.</yexiaoyang.abyss.notice.heal_target>
+  <yexiaoyang.abyss.notice.heal_target>비전투 노드에서 쓰러지지 않은 부상 대원 한 명을 선택해 주세요.</yexiaoyang.abyss.notice.heal_target>
   <yexiaoyang.abyss.notice.ration_limit>쓰러지지 않은 대원은 층마다 휴식 지점에서 식량을 1인분씩 먹을 수 있어요.</yexiaoyang.abyss.notice.ration_limit>
   <yexiaoyang.abyss.notice.combat_supply>이 아이템은 전투 중에 사용할 수 있어요.</yexiaoyang.abyss.notice.combat_supply>
   <yexiaoyang.abyss.notice.bag_node>정리 가방은 비전투 노드에서 사용해 주세요.</yexiaoyang.abyss.notice.bag_node>

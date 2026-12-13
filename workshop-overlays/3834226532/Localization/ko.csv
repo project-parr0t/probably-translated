@@ -1,30 +1,30 @@
 dsp_no_trash_description,쓰레기통이 밀수 은닉처로 개조되어 청소 서비스가 더 이상 비우지 않습니다. 폐점 전에 카운터 밖에 물건을 두면 그대로 가져갑니다.
 dsp_cellar_description,"양조 기간이 1일 줄고, 완성된 술은 3일 숙성됩니다."
-dsp_picky_customers_description,손님들이 더 특이한 요구를 내놓습니다.
+dsp_picky_customers_description,손님들이 특이한 요구를 더 자주 합니다.
 dsp_never_empty_handed_description,밤에 다른 장소에 다녀온 뒤 가게로 돌아왔을 때 주머니가 하나 이상 비어 있으면 15 크레딧을 얻습니다. 배낭 칸은 세지 않습니다.
 dsp_prohibition_description,모든 술이 저위험 밀수품으로 취급됩니다. 발효 중인 술은 50 크레딧에 팔리며 주류·담배류로 취급됩니다.
 dsp_tobacco_tax_description,담배에 소매가 50% 할증이 붙습니다. 다만 그 할증분의 20%만 받습니다.
 dsp_scav_drone_description,주머니가 두 개 늘어납니다. 탐색할 때 쓰레기를 얻을 확률이 낮아집니다.
 dsp_trust_fund_description,매주 목요일에 50 크레딧을 받습니다.
 dsp_snake_oil_description,전분 계열 드림 더스트 20병을 가지고 시작합니다. 이들은 밀수품으로 취급되지 않습니다.
-dsp_mutual_choice_description,"하루 2번, 거래 없이 떠난 손님 1명이 대기열에 1명을 추가합니다."
+dsp_mutual_choice_description,손님이 거래 없이 떠나면 대기열에 새 손님이 1명 추가됩니다(하루 최대 2번).
 dsp_watermelon_merge_description,"종류와 크기가 같은 작물 두 개를 합쳐 더 큰 하나를 만들 수 있습니다. 다만 블룸베리는 합치면 오히려 작아집니다. 두 작물의 가치, 열량, 성분은 합산됩니다."
 dsp_hydro_question_description,수도꼭지에서 식물 2그루를 기를 수 있습니다. 이 식물은 미네랄 농도의 영향을 받지 않습니다. 배관을 개조하면 최대 6그루까지 기를 수 있습니다. 시작할 때 필러위드 씨앗 2개를 받습니다.
-dsp_poet_admirer_description,흠모자의 쪽지는 가치 50 크레딧의 사치품이 됩니다.
+dsp_poet_admirer_description,흠모자의 쪽지는 50 크레딧 상당의 사치품이 됩니다.
 dsp_magician_piper_description,폐기장에 쥐를 데려가면 한 마리당 한 번 더 폐품을 수집할 수 있습니다. (최대 10회)
 dsp_careless_tutor_name,덜렁대는 멘토
 dsp_careless_tutor_description,"멘토는 신문을 사 주는 걸 잊었지만, 자신은 샀다고 믿습니다. 신문은 오지 않으며 이벤트는 일어나지만 달력에는 표시되지 않습니다. 야간 서비스에서 신문을 구독하면 이 특성이 해제됩니다."
-dsp_admirer_poem_28,"늙어 백발이 되고 졸음에 겨워 난롯가에서 꾸벅꾸벅 졸 때, 이 책을 펴 보아요. — 예이츠 「그대 늙었을 때」"
-dsp_admirer_poem_29,"그러나 한 사람은 그대 안의 순례자 영혼을 사랑했고, 변해가는 얼굴의 슬픔을 사랑했다. — 예이츠 「그대 늙었을 때」"
-dsp_admirer_poem_30,"그 놀라운 순간을 기억한다. 그대가 내 앞에 나타났다, 덧없는 환영, 순수한 아름다움의 정령. — 푸시킨 「케른에게」"
+dsp_admirer_poem_28,"그대 나이 들어 머리 희어지고 졸음에 겨워 난롯가에서 꾸벅일 때, 이 책을 꺼내 보아요. — 예이츠 「그대 늙었을 때」"
+dsp_admirer_poem_29,"그러나 단 한 사람은 그대 안에 깃든 순례자의 영혼을 사랑했고, 변해 가는 그대 얼굴에 어린 슬픔을 사랑했다. — 예이츠 「그대 늙었을 때」"
+dsp_admirer_poem_30,"그 놀라운 순간을 기억한다. 그대가 내 앞에 나타났다. 스쳐 가는 환영처럼, 순수한 아름다움의 정령처럼. — 푸시킨 「케른에게」"
 dsp_admirer_poem_31,한때 그대를 사랑했다. 그 사랑이 아직 내 영혼에서 다 꺼지지 않았는지도 모른다. — 푸시킨 「그대를 사랑했노라」
 dsp_admirer_poem_33,내 평생의 숨결과 미소와 눈물로 그대를 사랑한다. — 브라우닝 「포르투갈 소네트」
 dsp_admirer_poem_35,"노래의 날개를 타고, 그대여, 함께 가자. — 하이네 「노래의 날개 위에」"
-dsp_admirer_poem_36,"내 사랑은 빨갛고 빨간 장미, 유월에 막 피어난. — 번스 「빨간 빨간 장미」"
-dsp_admirer_poem_37,"그대는 웃으며 아무 말도 하지 않았고, 나는 이것을 오래 기다렸음을 느꼈다. — 타고르 「방랑의 새」"
-dsp_admirer_poem_38,나는 그대의 고요함을 좋아한다. 마치 그대가 없는 듯한 그 고요함을. — 네루다 「스무 편의 사랑의 시」
+dsp_admirer_poem_36,"아, 내 사랑은 유월에 갓 피어난 빨갛고 빨간 장미 같아라. — 번스 「빨간 빨간 장미」"
+dsp_admirer_poem_37,그대는 미소만 지을 뿐 아무 말도 하지 않았다. 그때 나는 느꼈다. 내가 이 순간을 얼마나 오래 기다려 왔는지. — 타고르 「방랑의 새」
+dsp_admirer_poem_38,나는 그대의 고요함을 좋아한다. 마치 그대가 없는 듯한 그 고요함을. — 네루다 「스무 편의 사랑의 시와 한 편의 절망의 노래」
 dsp_admirer_poem_39,"초록이여, 내가 그대를 얼마나 원하는지, 초록이여. — 로르카 「몽유의 로망스」"
-dsp_admirer_poem_40,"나는 급류가 되고 싶다, 산의 시내가 되어 험한 길과 바위를 넘어 흐르고 싶다. — 페퇴피 「강이 되고 싶다」"
+dsp_admirer_poem_40,나는 급류가 되고 싶다. 산골 시내가 되어 험한 길을 지나 바위를 넘어 흐르고 싶다. — 페퇴피 「나는 급류가 되고 싶다」
 dsp_buddy_end_choice_yes,"좋아, 내가 열게."
 dsp_preset_numeral_tooltip,"시작 프리셋 창의 슬롯 번호를 I, II, III…로 표시합니다. 끄면 1, 2, 3…으로 표시합니다."
 dsp_gathering_storm_description,수배범이 나타날 확률이 크게 높아집니다. 모든 수배범을 만나거나 그중 한 명을 신고하거나 쏘면 효과가 끝납니다.
@@ -94,7 +94,7 @@ dsp_built_on_dump_serpico,폐기장에서 먹을 걸 잔뜩 주웠어요. 무슨
 dsp_foreknowledge_log,정보통: 예정된 이벤트: X
 dsp_foreknowledge_none,정보통: 현재 예정된 이벤트가 없습니다.
 dsp_meeting_room_description,주 인벤토리가 두 줄 줄어듭니다.
-dsp_rat_infestation_description,청소 서비스 비용이 10 크레딧 늘어납니다. 매일 주 인벤토리에 잔뜩 나타납니다... 쥐똥이요. 야간 서비스에서 쥐잡이를 고용하면 이 특성이 제거됩니다.
+dsp_rat_infestation_description,청소 서비스 비용이 10 크레딧 늘어납니다. 매일 주 인벤토리가 가득 찹니다... 쥐똥으로요. 야간 서비스에서 쥐잡이를 고용하면 이 특성이 제거됩니다.
 dsp_godzilla_eaten,핵 폐기물 한 캔을 삼켰습니다. 오늘 밤은 유난히 기운이 넘칩니다.
 dsp_service_exterminator,쥐잡이
 dsp_rat_infestation_removed,쥐잡이가 쥐를 처리했습니다~ 어젯밤 날뛰던 쥐들이 깨뜨린 물컵은 애써 생각하지 않으려 합니다.
@@ -113,15 +113,15 @@ dsp_trust_fund_paid,신탁 기금: 목요일 지급액 {0} 크레딧이 입금�
 dsp_charm_mushroom_description,드림 캡과 나이트메어 캡에 식품과 마약 태그가 붙습니다. 드림 캡에 커피콩을 사용하면 나이트메어 캡으로 바뀝니다.
 dsp_hydro_need_tap,배관 수경재배: 식물은 슬롯에 있지만 수도관이 아직 연결되지 않아 자라지 않습니다. 수도관 업그레이드(거터플로 상시 공급 또는 러스트워터 상시 공급)를 해금하세요. 연결하면 다시 자랍니다.
 dsp_poet_admirer_name,시인 흠모자
-dsp_admirer_poem_1,물수리 한 쌍이 강 가운데 모래섬에서 정답게 운다. 아리따운 아가씨는 군자의 좋은 짝. — 시경 「관저」
+dsp_admirer_poem_1,물수리 한 쌍이 강 가운데 모래섬에서 정답게 운다. 참하고 고운 아가씨는 군자의 좋은 짝. — 시경 「관저」
 dsp_admirer_poem_3,"삶과 죽음, 만남과 이별에도 그대와 맺은 약속은 같으리. 그대의 손을 잡고 함께 늙어가리. — 시경 「격고」"
 dsp_admirer_poem_7,옷띠가 차츰 헐거워져도 끝내 후회 없으리. 그대를 위해 이 몸이 야위어도. — 유영 「접련화」
 dsp_admirer_poem_9,봄날의 연정이 꽃과 다투어 피어나게 하지 마라. 한 치 그리움은 한 치 재가 되나니. — 이상은 「무제」
 dsp_admirer_poem_10,"언제쯤 함께 서창의 촛불 심지를 다듬으며, 파산에 밤비 내리던 때를 이야기할까. — 이상은 「야우기북」"
 dsp_admirer_poem_12,이 정을 추억이 된 뒤에야 느끼겠는가. 그때도 이미 아득하고 서글펐거늘. — 이상은 「금슬」
-dsp_admirer_poem_16,봄밤의 한순간은 천금의 값. 꽃향기는 맑고 달빛에는 그늘이 진다. — 소식 「춘소」
+dsp_admirer_poem_16,봄밤의 한순간은 천금과도 같아라. 꽃향기는 맑고 달빛에는 그늘이 지네. — 소식 「춘소」
 dsp_admirer_poem_20,"그대 그리는 마음은 서강의 물과 같아, 밤낮없이 동쪽으로 흘러 멈출 때가 없네. — 어현기 「강릉수망기자안」"
-dsp_admirer_poem_22,꽃 피어 꺾을 만할 때 바로 꺾어라. 꽃 진 뒤 빈 가지만 꺾게 될 때까지 기다리지 마라. — 두추랑 「금루의」
+dsp_admirer_poem_22,꽃이 피어 꺾을 만하면 곧장 꺾어라. 꽃이 다 진 뒤에 빈 가지만 꺾지 마라. — 두추랑 「금루의」
 dsp_admirer_poem_24,"그대는 대나무 말을 타고 와, 걸상 둘레를 돌며 풋매실로 장난쳤지. — 이백 「장간행」"
 dsp_admirer_poem_25,"하늘에서는 비익조가 되고, 땅에서는 연리지가 되기를. — 백거이 「장한가」"
 dsp_hydro_manual_name,배관 수경재배의 비결
@@ -135,11 +135,11 @@ dsp_service_paid_training_tooltip,"유료 진학 비용: 매주 월요일 현금
 dsp_preset_default2,암시장 밀수
 dsp_preset_default3,야간 폐품 수집
 dsp_option_ui_scale_tooltip,특성 및 전문 분야 선택 화면을 15% 확대합니다. 끄면 원래 크기로 표시합니다.
-dsp_option_ui_scale_percent_tooltip,특성 및 전문 분야 선택 화면의 확대 비율입니다(100% = 원래 크기).
+dsp_option_ui_scale_percent_tooltip,특성 및 전문 분야 선택 화면의 배율입니다(100% = 원래 크기).
 dsp_service_underground_trade_tooltip,매일 밤 쓰레기통 안의 물건으로 지하 거래를 합니다. 청소 서비스가 켜져 있어야 사용할 수 있습니다.
 dsp_service_stable_partnership,안정적인 파트너십
 dsp_millions_event_name,오그 광풍
-dsp_millions_event_desc,"오그가 몰려옵니다. 무기·탄약·방어구 +25%, 모듈 +50%."
+dsp_millions_event_desc,"오그가 몰려옵니다. 무기·탄약·방어구 판매가 +25%, 모듈 판매가 +50%."
 dsp_tokyo_3_description,집세가 50% 오르고 가게 가격이 두 배가 됩니다. 총기 네온 간판을 가지고 시작합니다.
 dsp_tainted_witness_name,사법 거래 증인
 dsp_tainted_witness_description,오그를 처치하거나 유효한 신고를 하면 수사 진행도가 10 감소합니다.
@@ -151,7 +151,7 @@ dsp_opening_bonus_expired,개업 보너스: 거래 보너스가 모두 소진되
 dsp_charm_mushroom_menu,커피콩으로 숙성시키기
 dsp_hydro_alcohol_smooth_description,"배관 수경재배가 널리 퍼지면서 급수 시설이 하이드로리드, 뉴트리프루트, 발효된 블룸베리로 뒤덮였습니다. 수도관으로 공급되는 물의 불순물 대부분이 전분과 알코올로 바뀝니다."
 dsp_vampire_description,정기적으로 혈액 팩에 든 피를 마시지 않으면 거래 시 8%의 불이익을 받습니다. 푸른 피를 마시면 「개업 보너스」 특성을 얻습니다. 이 흡혈귀 특성은 치료할 수 없습니다.
-dsp_sp_caulson_hello,"여보슈, GP 광업이야."
+dsp_sp_caulson_hello,여긴 GP 광업이야.
 dsp_better_broker_description,장터 의뢰와 손님이 재고가 많이 쌓인 물건을 더 자주 찾습니다. 특히 집세를 내는 날에 그렇습니다.
 dsp_former_assistant_call_2,좋아요. 내일 봐요.
 dsp_cracker_supplies_1,추가 설비: 밀수꾼 보관함 (개조)
@@ -207,7 +207,7 @@ dsp_cartel_report_line,그래? 쓴맛을 좀 봐야 정신을 차리겠군.
 dsp_georgio_deliver_1,조르지오가 왔다!
 dsp_georgio_deliver_2,이 보물들 좀 봐!
 dsp_georgio_done,"또 보자고, 친구!"
-dsp_georgio_greet,"안녕, 친구! 오늘 자네 운이 아주 좋은데!"
+dsp_georgio_greet,"반갑네, 친구! 자네 오늘 운이 참 좋구먼!"
 dsp_georgio_ready,이 조르지오가 내일 가져다줄게!
 dsp_hydro_menu_row,수경 재배용 물
 dsp_job_phone_bye,필요하면 또 전화해.
@@ -237,9 +237,9 @@ dsp_ration_choice_none,"아뇨, 괜찮아요."
 dsp_ration_courier_again,더 필요하신가요? 식품 할당량이 아직 {0} 남아 있어요.
 dsp_ration_courier_hello,이번 주 배급 식품을 가져왔어요. 식품 할당량이 {0} 남아 있어요. 얼마나 구매하시겠어요?
 dsp_ration_donate,기부
-dsp_ration_recycler_intro,저는 식량 창고 책임자예요. 배급소 분소에서 남는 식품을 매입하고 있어요. 매입 예산이 다 떨어지면 기부도 환영해요. 기부하시면 식품 할당량을 늘리는 데도 도움이 돼요.
+dsp_ration_recycler_intro,저는 푸드뱅크를 맡고 있어요. 배급소 분소에 남는 식품을 사들이고 있어요. 매입 예산이 다 떨어지면 기부도 환영해요. 기부하시면 식품 할당량을 늘리는 데도 도움이 돼요.
 dsp_ration_week_log,"배급소 분소: 이번 주 할당량 +{0}, 현재 {1}."
 dsp_shutter_morning_failed,"오늘 아침 정산 중 오류가 발생했습니다. 배당금 지급, 감정서 발급 등 일부 정산 항목이 반영되지 않았을 수 있습니다. 상점은 정상적으로 열 수 있습니다."
 dsp_supplier_already_coming,이미 오는 중이야. 내일 도착해.
-dsp_supplier_order_line,"좋아, 내일 보자."
+dsp_supplier_order_line,"좋아요, 내일 뵐게요."
 dsp_trash_dump_menu,쏟아 버리기
