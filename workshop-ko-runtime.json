@@ -62,7 +62,7 @@
     "sfi.storageappearance": {
       "workshop_item_id": "3837983447",
       "csv_path": "workshop-overlays/3837983447/Localization/ko.csv",
-      "entry_count": 71,
+      "entry_count": 72,
       "manifest_name": "Storage Bay Appearance",
       "manifest_description": "지원하는 보관함 위에 마우스를 올리고 F7을 누르면 외관 창이 열립니다. 톱니바퀴 설정에서 단축키를 끄거나 바꿀 수 있습니다. 보관함, 기계 보관함, 하이퍼테크 보관함, 밀수꾼 보관함과 호환 변형을 지원합니다. Brewing Expansion을 활성화하면 xuxu 미니 저장고도 지원합니다. 게임의 인터페이스 언어 8종을 지원합니다."
     },
@@ -126,5 +126,5 @@
       "entry_count": 1471
     }
   },
-  "entry_count": 22691
+  "entry_count": 22692
 }

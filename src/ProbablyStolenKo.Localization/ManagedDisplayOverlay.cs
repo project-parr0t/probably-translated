@@ -159,8 +159,18 @@ namespace ProbablyStolenKo
                 throw new MissingMemberException("Unsupported native debug display contract.");
             _rebuildDebugPanels = ModReflect.StaticMethod<Action>(panel, "RebuildIfOpen");
             var patch = new HarmonyMethod(typeof(ManagedDisplayOverlay), nameof(ProjectDebugNames));
-            harmony.Patch(ModReflect.Target(panel, "BuildCategoryColumn",
-                new[] { typeof(CustomUIBuilder), definition, typeof(string) }), transpiler: patch);
+            MethodBase displayTarget;
+            try
+            {
+                displayTarget = ModReflect.Target(panel, "AddEntryButton",
+                    new[] { typeof(CustomUIBuilder), definition, _debugEntryType });
+            }
+            catch (ModReflectAccessException)
+            {
+                displayTarget = ModReflect.Target(panel, "BuildCategoryColumn",
+                    new[] { typeof(CustomUIBuilder), definition, typeof(string) });
+            }
+            harmony.Patch(displayTarget, transpiler: patch);
             harmony.Patch(ModReflect.Target(panel, "ApplySearch", new[] { definition }), transpiler: patch);
         }
 

@@ -1321,8 +1321,8 @@ namespace ProbablyStolenKo
             bindings.Add(new ManagedExactBinding(1068, 157, "Yexiaoyang.InteriorExpansion.AbyssRun", "Use", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_1068), "Transpiler", false, null));
             bindings.Add(new ManagedExactBinding(1069, 158, "Yexiaoyang.InteriorExpansion.AbyssRun", "UseFoldingBag", "Yexiaoyang.InteriorExpansion.AbyssRunState, System.Func`1<System.Boolean>", new Type[] { ModReflect.FindType("Yexiaoyang.InteriorExpansion.AbyssRunState"), (typeof(global::System.Func<>)).MakeGenericType(new Type[] { typeof(global::System.Boolean) }) }, typeof(GeneratedManagedPatch_1069), "Transpiler", false, null));
             bindings.Add(new ManagedExactBinding(1070, 159, "Yexiaoyang.InteriorExpansion.AbyssRun", "UseRevivalPotion", "System.String, System.Func`1<System.Boolean>", new Type[] { typeof(global::System.String), (typeof(global::System.Func<>)).MakeGenericType(new Type[] { typeof(global::System.Boolean) }) }, typeof(GeneratedManagedPatch_1070), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1071, 160, "Yexiaoyang.InteriorExpansion.AbyssRun+<>c", "<TickTestChest>b__90_0", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1071), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1072, 161, "Yexiaoyang.InteriorExpansion.AbyssRun+<>c", "<TickTestChest>b__90_1", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1072), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(1071, 160, "Yexiaoyang.InteriorExpansion.AbyssRun+<>c", "<TickTestChest>b__92_0", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1071), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(1072, 161, "Yexiaoyang.InteriorExpansion.AbyssRun+<>c", "<TickTestChest>b__92_1", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1072), "Transpiler", false, null));
             bindings.Add(new ManagedExactBinding(1073, 162, "Yexiaoyang.InteriorExpansion.AbyssRun+TestChestAssembly", "PackItem", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1073), "Transpiler", false, null));
             bindings.Add(new ManagedExactBinding(1074, 163, "Yexiaoyang.InteriorExpansion.AbyssVisit", ".cctor", "", null, typeof(GeneratedManagedPatch_1074), "Transpiler", true, null));
             bindings.Add(new ManagedExactBinding(1075, 164, "Yexiaoyang.InteriorExpansion.AbyssVisit", "AddIntroductionChoices", "Dialogue, System.Action", new Type[] { typeof(global::Dialogue), typeof(global::System.Action) }, typeof(GeneratedManagedPatch_1075), "Transpiler", false, null));
@@ -12165,7 +12165,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1071);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("Yexiaoyang.InteriorExpansion.AbyssRun+<>c", "<TickTestChest>b__90_0", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("Yexiaoyang.InteriorExpansion.AbyssRun+<>c", "<TickTestChest>b__92_0", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1071);
     }
@@ -12175,7 +12175,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1072);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("Yexiaoyang.InteriorExpansion.AbyssRun+<>c", "<TickTestChest>b__90_1", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("Yexiaoyang.InteriorExpansion.AbyssRun+<>c", "<TickTestChest>b__92_1", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1072);
     }

@@ -21,7 +21,7 @@ Probably Translated는 parr0t AI 번역 프레임워크를 통해 [Probably Stol
 다음 모드들을 지원합니다:
 - [Better Water Trading](https://steamcommunity.com/sharedfiles/filedetails/?id=3828878417) — v1.13.2
 - [GoFishing](https://steamcommunity.com/sharedfiles/filedetails/?id=3829110153) — v2.7.1
-- [Smart Inventory Arrange](https://steamcommunity.com/sharedfiles/filedetails/?id=3829206666) — v3.17.83
+- [Smart Inventory Arrange](https://steamcommunity.com/sharedfiles/filedetails/?id=3829206666) — v3.17.84
 - [Pen's Pipette](https://steamcommunity.com/sharedfiles/filedetails/?id=3829409725) — v1.2.3
 - [Duoji's Hotkey Manager](https://steamcommunity.com/sharedfiles/filedetails/?id=3829508405) — v1.2.3
 - [Brewing Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3829730904) — v3.6.8.8
@@ -47,7 +47,7 @@ Probably Translated는 parr0t AI 번역 프레임워크를 통해 [Probably Stol
 - [Vanilla Overhaul - Gunsmith](https://steamcommunity.com/sharedfiles/filedetails/?id=3834619049) — v3.0.2
 - [Dr Jojo's Containers](https://steamcommunity.com/sharedfiles/filedetails/?id=3837147782) — v1.0e
 - [Holographic Trading Panel](https://steamcommunity.com/sharedfiles/filedetails/?id=3837476079) — v1.3.3
-- [Storage Bay Appearance](https://steamcommunity.com/sharedfiles/filedetails/?id=3837983447) — v1.2.8H2
+- [Storage Bay Appearance](https://steamcommunity.com/sharedfiles/filedetails/?id=3837983447) — v1.2.9
 - [Upper Levels: Probably DLC](https://steamcommunity.com/sharedfiles/filedetails/?id=3838944803) — v0.9.37.1
 - [VA-11 Hall-A Fan MOD](https://steamcommunity.com/sharedfiles/filedetails/?id=3831732004) — v2.1.9
 - [Space Coffee](https://steamcommunity.com/sharedfiles/filedetails/?id=3834667583) — v4.3
@@ -57,7 +57,7 @@ Probably Translated는 parr0t AI 번역 프레임워크를 통해 [Probably Stol
 - [Probably Mined](https://steamcommunity.com/sharedfiles/filedetails/?id=3838151650) — v0.4.0
 - [Probably Helpful](https://steamcommunity.com/sharedfiles/filedetails/?id=3838230589) — v1.0a
 - [Deep Space Clinic 2077](https://steamcommunity.com/sharedfiles/filedetails/?id=3832819040) — v0.1.0-ui.227
-- [Probably Stolen: Claims & Uprisings](https://steamcommunity.com/sharedfiles/filedetails/?id=3841509159) — v1.21.13
+- [Probably Stolen: Claims & Uprisings](https://steamcommunity.com/sharedfiles/filedetails/?id=3841509159) — v1.21.14
 - [Purchase Stay Counter](https://steamcommunity.com/sharedfiles/filedetails/?id=3829360413) — v1.0.1
 - [Brewing Expansion (Vanilla-Based)](https://steamcommunity.com/sharedfiles/filedetails/?id=3834547693) — v1.0.5
 - [Merchant Stock Pager](https://steamcommunity.com/sharedfiles/filedetails/?id=3835147893) — v0.2.1

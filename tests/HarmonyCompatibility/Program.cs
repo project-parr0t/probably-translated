@@ -20,6 +20,8 @@ internal static class Program
             throw new InvalidOperationException($"Unexpected Harmony: {typeof(Harmony).Assembly.Location}");
         var mod = Assembly.LoadFrom(args[0]);
         Verify(mod, args[1]);
+        CheckManagedDisplayDebugProjection(mod, args[1]);
+        CheckRuntimeCatalogs(mod);
         if (args.Length >= 4) CheckScannerFormatting(mod, Assembly.LoadFrom(args[3]));
         if (args.Length == 5) CheckJoeCardNames(mod, Assembly.LoadFrom(args[4]));
     }
@@ -41,6 +43,92 @@ internal static class Program
         CheckTarget(mod, typeof(SmartInventoryArrange.UnifiedSettingsGui).GetConstructor(new[] { typeof(ModConfig) }));
         CheckTarget(mod, typeof(SmartInventoryArrange.RussianText).TypeInitializer);
         Console.WriteLine($"constructor-compatibility=ok harmony={typeof(Harmony).Assembly.GetName().Version}");
+    }
+
+    private static void CheckManagedDisplayDebugProjection(Assembly mod, string game)
+    {
+        const BindingFlags all = BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Static | BindingFlags.Instance;
+        var overlayType = mod.GetType("ProbablyStolenKo.ManagedDisplayOverlay", throwOnError: true);
+        var install = overlayType.GetMethod("InstallDebugProjection", BindingFlags.Instance | BindingFlags.NonPublic)
+            ?? throw new MissingMethodException(overlayType.FullName, "InstallDebugProjection");
+        var overlay = Activator.CreateInstance(overlayType, BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic, null, Array.Empty<object>(), null);
+
+        var mods = (List<LoadedMod>)typeof(ModLoader).GetField("mods", all).GetValue(null);
+        var savedMods = mods.ToArray();
+        var assemblies = (HashSet<string>)typeof(ModLoader).GetField("gameAssemblyNames", all).GetValue(null);
+        var savedAssemblies = assemblies.ToArray();
+        var harmony = new Harmony("probably-translated.debug-display-test");
+        try
+        {
+            mods.Clear();
+            mods.Add(new LoadedMod
+            {
+                Manifest = new ModManifest { ID = "probably-stolen-ko-localization", Name = "Probably Translated" },
+                Assembly = mod,
+                FolderPath = Path.GetDirectoryName(mod.Location),
+                DllPath = mod.Location,
+                IsEnabled = true
+            });
+            foreach (var path in System.IO.Directory.GetFiles(game, "*.dll"))
+                assemblies.Add(Path.GetFileNameWithoutExtension(path));
+
+            try { install.Invoke(overlay, new object[] { harmony }); }
+            catch (TargetInvocationException error) when (error.InnerException != null) { throw error.InnerException; }
+
+            var patched = harmony.GetPatchedMethods().Select(method => method.Name).ToList();
+            if (patched.Count != 2 || !patched.Contains("ApplySearch") ||
+                (!patched.Contains("AddEntryButton") && !patched.Contains("BuildCategoryColumn")))
+                throw new InvalidOperationException("Unexpected debug projection patched methods: " + string.Join(", ", patched));
+
+            Console.WriteLine("managed-display-debug-projection=ok patched=" + string.Join(",", patched));
+        }
+        finally
+        {
+            harmony.UnpatchAll(harmony.Id);
+            mods.Clear();
+            mods.AddRange(savedMods);
+            assemblies.Clear();
+            foreach (var name in savedAssemblies) assemblies.Add(name);
+        }
+    }
+
+    private static void CheckRuntimeCatalogs(Assembly mod)
+    {
+        const BindingFlags staticPrivate = BindingFlags.Static | BindingFlags.NonPublic | BindingFlags.Public;
+        const BindingFlags instanceAny = BindingFlags.Instance | BindingFlags.NonPublic | BindingFlags.Public;
+        var modDir = Path.GetDirectoryName(mod.Location);
+        var workshopJson = File.ReadAllText(Path.Combine(modDir, "workshop-ko-runtime.json"));
+        var managedJson = File.ReadAllText(Path.Combine(modDir, "managed-ko-runtime.json"));
+
+        var workshopType = mod.GetType("ProbablyStolenKo.WorkshopPayloadCatalog", throwOnError: true);
+        var managedType = mod.GetType("ProbablyStolenKo.ManagedLiteralCatalog", throwOnError: true);
+        var parseWorkshop = workshopType.GetMethod("Parse", staticPrivate)
+            ?? throw new MissingMethodException(workshopType.FullName, "Parse");
+        var parseManaged = managedType.GetMethod("Parse", staticPrivate)
+            ?? throw new MissingMethodException(managedType.FullName, "Parse");
+
+        object workshopCatalog;
+        object managedCatalog;
+        try
+        {
+            workshopCatalog = parseWorkshop.Invoke(null, new object[]
+            {
+                workshopJson,
+                (Func<string, string>)(rel => File.ReadAllText(Path.Combine(modDir, rel)))
+            });
+            managedCatalog = parseManaged.Invoke(null, new object[] { managedJson });
+        }
+        catch (TargetInvocationException error) when (error.InnerException != null)
+        {
+            throw error.InnerException;
+        }
+
+        var wCount = (int)workshopType.GetProperty("Count", instanceAny).GetValue(workshopCatalog, null);
+        var mTargets = ((IDictionary)managedType.GetProperty("Targets", instanceAny).GetValue(managedCatalog, null)).Count;
+        if (wCount <= 0 || mTargets <= 0)
+            throw new InvalidOperationException($"Unexpected catalog sizes: workshop={wCount}, managed_targets={mTargets}");
+
+        Console.WriteLine($"runtime-catalogs=ok workshop={wCount} managed_targets={mTargets}");
     }
 
     private static void CheckScannerFormatting(Assembly mod, Assembly scanner)
