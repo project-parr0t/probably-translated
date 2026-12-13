@@ -1,11 +1,11 @@
 {
   "artifacts": {
-    "CONTINUATION.md": "631c476d29f5acfae2bf3189d2348e50d17c90c032e3bb7c803786e12de41b43",
+    "CONTINUATION.md": "1ef32e8912989521a4d437fdaed5f6c4d54794706e953924e9c2ed90fb56b5c4",
     "KOREAN-LOCALIZATION.md": "c5e22ce2d41773f22ff1d6d610c2be2b09c25d01abe8dca651bb752625e341ce",
-    "ProbablyStolenKo.Localization.dll": "b5e105f39c34b9f95e5cb8882fbc5ef261b413d7c41dd270157e7873b61f9d6a",
-    "README.md": "4092ce2cafe3b595875ea9e3dafd830dc8c697751bdf92505000e5d38428f015",
-    "managed-ko-runtime.json": "1196257fbf4d024157566e2b7020642493f96c4b66607034582f35296d682f31",
-    "manifest.xml": "37a6a59ca3dea6b305f72e2928a8b7211d892b4f66d0e847a2e0982b14b63a14",
+    "ProbablyStolenKo.Localization.dll": "08b97be21063c22a9f915a84f1b168123454a0b86fdab918ce940d2e6e3fe8be",
+    "README.md": "890c071c1eb2a3696f0a8d7b289090145263cec25c776fd1e87669f082d99419",
+    "managed-ko-runtime.json": "42638a689b1669fde36e590a8da447f9e05a8d708f5a973441bd1a45bbb994a1",
+    "manifest.xml": "c19af816593cda264b93c9b0cabbdef354fc831498ff3f4ac270abb8493a876d",
     "parr0t-release-checkpoint.json": "d5a923685968c38aa823cb2c577038a31308d59b9b5ff1857b0d8f45a84fe012",
     "preview.png": "1f08108ba5776a36ad8a65998dad638bf21679f12ab766d796f4c8ccff995d39",
     "src/ProbablyStolenKo.Localization/AquaSenseCompositionOverlay.cs": "f6ea3166c205f599eb357f6ad763e00b866b61a8b6645ae7d2a3d611d2913a35",
@@ -15,7 +15,7 @@
     "src/ProbablyStolenKo.Localization/ClockDisplayOverlay.cs": "a6e8c1912f3d61a3b2c82be4a56c5d561f4cf3b694740348b7cbd5cfac685eb6",
     "src/ProbablyStolenKo.Localization/DisasterDialogueContextOverlay.cs": "81a3b06fcb60e320f5d2857165dfc5a065afd96f9c9d33e8a2776a296705d892",
     "src/ProbablyStolenKo.Localization/FishingDisplayOverlay.cs": "cc59314da0f22cbe3f37faa42e70f87e2500ea6fa202e157bc937773bb7a6972",
-    "src/ProbablyStolenKo.Localization/GeneratedManagedBindings.cs": "7945cd0e34b4146758de7b9a44e350c4b7bb64e5bf9847830ed074402abe7d2d",
+    "src/ProbablyStolenKo.Localization/GeneratedManagedBindings.cs": "5b0bd1663263c1a1d6de9f6d85fdca8494b8466540fe7c53a24203e1cb8c6168",
     "src/ProbablyStolenKo.Localization/GunsmithLanguageOverlay.cs": "ac1dccd8f365f4ca94447d0226694602abf218b7e4db3142ac56a5ea12584f8c",
     "src/ProbablyStolenKo.Localization/HologramPreferenceLayout.cs": "058b55182fb94d309d2068993a119dff3847fb2be24d850cbe6de2589c6863fc",
     "src/ProbablyStolenKo.Localization/KitchenLanguageOverlay.cs": "4d36ccf23d127604ee77f83086724ab8b20aa76a9df1e5b7b7b0038f81ffa43d",
@@ -39,25 +39,25 @@
     "src/ProbablyStolenKo.Localization/SpaceCoffeeSceneOverlay.cs": "fa4f8538a6b6aa17c9010c2b7ed3dad9b3ded3caad4bc73937459e42d5394bc6",
     "src/ProbablyStolenKo.Localization/UpperLanguageOverlay.cs": "59d654fc6764d8867260e8311d99d61586405ed4126a3537f2cbe3c9aca0c8b8",
     "src/ProbablyStolenKo.Localization/Va11RecipeOverlay.cs": "ee2a076aa8e028e2a39be8028e45288cac96f0c480fdbbee637133d097a62dbf",
-    "src/ProbablyStolenKo.Localization/WorkshopOverlay.cs": "6407df0cb3ee355aec8d92c49984d948080cfd43115121cd4b2cda57e9b1139c",
+    "src/ProbablyStolenKo.Localization/WorkshopOverlay.cs": "789f0b7128afb95290cfa710b919bbe8bc9139ca633cdefa4448af9901d8de69",
     "tests/HarmonyCompatibility/HarmonyCompatibility.csproj": "9e4a7148489e03fde3bbf7d5469711c59474997325a4ebd95f1ec216418efc51",
     "tests/HarmonyCompatibility/Program.cs": "3c32d257aecdc0a92b00cfe2b7d6826e3a3d8f2f674668f21f943fa4ea9e1e49",
     "tests/HarmonyCompatibility/run.py": "45d005983ccdb78d2824bf131b39fc684c434cfac45b17335ff12893220fce72",
     "tests/SmokersStartup/Program.cs": "ce0ce97f7a77b741174dbaba16854838978c98248d8d3edca9bf28327a16238f",
     "tests/SmokersStartup/SmokersStartup.csproj": "76f3e1c135f23669e7eb8af9ad894a194cd0461b409dbfd21d30750dd25e8ec5",
     "tools/Release-TestGate.ps1": "18408720a95323b4ef95d992e9d318f4ea09d4801f303d25d881e6307cb53af2",
-    "workshop-ko-runtime.json": "21211de9bdcda62a128f14ebd9059ebde237287b086aa4f9a320872aabaa7e5f",
+    "workshop-ko-runtime.json": "f8f9dfbd2ddb387d51db084f2ba23ef1de7c368ac44ed563f094e5e362b3195f",
     "workshop/description.bbcode.txt": "366810c4c2635a2ec8644f484be3aa3fea323eeb09466027d145127b012e009e"
   },
   "contracts": {
-    "generated_bindings": 1177,
+    "generated_bindings": 1198,
     "generated_refresh": 7,
     "generated_routes": 1958,
-    "generated_static_patches": 1177,
+    "generated_static_patches": 1198,
     "generated_unsupported": 0,
     "managed_entries": 33800,
     "managed_targets": 44,
-    "workshop_entries": 22692,
+    "workshop_entries": 22726,
     "workshop_mods": 22
   },
   "dependencies": {
@@ -676,20 +676,20 @@
     "commit": "5cc62680c02156b8487de6b306714b0064a260b4"
   },
   "release": {
-    "commit": "b31e8a2b8661b0390b061ca788f9b2448a12395e",
+    "commit": "61938483b2066da8029a82bddceab3d83388390b",
     "game_version": "0.46D",
     "game_versions": [
       "0.46D",
       "1.0.0",
       "1.0.1"
     ],
-    "version": "1.0.59"
+    "version": "1.0.60"
   },
   "schema": "probably-translated.continuation/v1",
   "trees": {
     "Languages": {
       "files": 153,
-      "sha256": "1defcebf783134bb88f93db961c0b32fb3a07b3fbda59737e06a2ae8b1fa5f6c"
+      "sha256": "1c5615d26d94f5aaf6896a373447b911a74106f98cef9979fd33f1940f9b137c"
     },
     "loading-ui": {
       "files": 2,
@@ -705,7 +705,7 @@
     },
     "workshop-overlays": {
       "files": 22,
-      "sha256": "d1cff964fc02053484a44757b8a9167417da6309f7ed00f8f264d103a2363a54"
+      "sha256": "f3cb41c75b5a93b8736676138c1530576561f583ec4c977f0dcf011557f07cfb"
     }
   }
 }
