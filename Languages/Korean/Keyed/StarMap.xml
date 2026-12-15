@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.star.map.title>성도</yexiaoyang.star.map.title>
   <yexiaoyang.star.map.back>지휘 기지로 복귀</yexiaoyang.star.map.back>
@@ -41,7 +41,7 @@
   <yexiaoyang.star.map.action_difficulty>난이도 {difficulty}　·　생존 능력 {current} / {required}　·　승무원 최소 {crew}명　·　함선 등급 {tier} 이상</yexiaoyang.star.map.action_difficulty>
   <yexiaoyang.star.map.action_days>항해 {travel}일　·　작업 {work}일　·　예상 소요 기간 {total}일</yexiaoyang.star.map.action_days>
   <yexiaoyang.star.map.action_cost>비용: 크레딧 {credits}　식량 {food}　자재 {materials}</yexiaoyang.star.map.action_cost>
-  <yexiaoyang.star.map.action_note>착륙 생존 능력은 임무 참여 가능 여부를 판단할 때만 쓰이며, 화력은 전투에 적용됩니다. 우주선의 일일 AP는 엔진과 연료에 따라 결정됩니다. 항로에 필요한 AP가 모두 차감되면 3초 후에 우주선이 도착합니다.</yexiaoyang.star.map.action_note>
+  <yexiaoyang.star.map.action_note>착륙 생존 능력은 임무 참여 가능 여부를 판단할 때만 쓰이며, 화력은 전투에 적용됩니다. 함선의 일일 AP는 엔진과 연료에 따라 결정됩니다. 항로에 필요한 AP가 모두 차감되면 3초 후에 함선이 도착합니다.</yexiaoyang.star.map.action_note>
   <yexiaoyang.star.map.launch>원정 시작</yexiaoyang.star.map.launch>
   <yexiaoyang.star.map.colony_stalled>자원이 부족해 식민지 생산이 중단되었습니다.</yexiaoyang.star.map.colony_stalled>
   <yexiaoyang.star.map.colony_population_prosperity>인구 {population}　·　번영도 {prosperity}</yexiaoyang.star.map.colony_population_prosperity>

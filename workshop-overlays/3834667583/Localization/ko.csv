@@ -88,7 +88,7 @@ status_need_maker_input,재료가 부족합니다
 status_no_empty_glass,재료가 부족합니다
 status_need_recipe_pair,재료가 부족합니다
 status_done_americano,완료
-order_pending_product,{0} 배송 대기 수량: {1} (주문일: {2}일)
+order_pending_product,{0} 배송 대기 수량: {1}개(주문일: {2}일)
 order_pending_product_none,{0}: 배송 대기 중인 주문이 없습니다.
 order_msg_product_ok,{0} {1}개를 주문했습니다({2}크레딧). 다음 영업일에 문을 열면 카운터로 배송됩니다.
 order_btn_3,3개(15)

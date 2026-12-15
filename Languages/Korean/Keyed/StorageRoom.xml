@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <room_storage_equipment>모든 보관장</room_storage_equipment>
   <yexiaoyang.ui.RoomRepository.room_stockpile>방 보관함</yexiaoyang.ui.RoomRepository.room_stockpile>
@@ -20,11 +20,11 @@
   <yexiaoyang.ui.storage.raw_window_title>{roomName} · 원료</yexiaoyang.ui.storage.raw_window_title>
   <yexiaoyang.ui.storage.room_stockpile>방 보관함</yexiaoyang.ui.storage.room_stockpile>
   <yexiaoyang.ui.storage.shared_modules>공용 모듈</yexiaoyang.ui.storage.shared_modules>
-  <yexiaoyang.ui.storage.stockpile_description>이 방의 재료와 생산품을 관리합니다. 보관할 곳이 모두 가득 차면 생산품은 회수 대기 상태로 남습니다. 공간을 확보하면 생산이 재개됩니다.</yexiaoyang.ui.storage.stockpile_description>
+  <yexiaoyang.ui.storage.stockpile_description>이 방의 원료와 생산품을 관리합니다. 보관 공간이 모두 차면 생산품은 회수 대기 상태로 남습니다. 공간을 확보하면 생산이 재개됩니다.</yexiaoyang.ui.storage.stockpile_description>
   <yexiaoyang.ui.warehouse.title>창고</yexiaoyang.ui.warehouse.title>
   <yexiaoyang.ui.warehouse.receiver_name>창고 수신기</yexiaoyang.ui.warehouse.receiver_name>
   <yexiaoyang.ui.warehouse.receiver_description>창고와 연결된 휴대용 단말기입니다. 더블클릭하면 창고가 열립니다. 물품을 하나 또는 여러 개 선택해 수신기 위에 끌어다 놓으면 바로 보관할 수 있습니다.</yexiaoyang.ui.warehouse.receiver_description>
-  <yexiaoyang.ui.warehouse.receiver_flavor>보관장은 멀어도 물자는 늘 손이 닿는 곳에 있습니다.</yexiaoyang.ui.warehouse.receiver_flavor>
+  <yexiaoyang.ui.warehouse.receiver_flavor>보관장은 멀어도 물자는 손 닿는 곳에 있습니다.</yexiaoyang.ui.warehouse.receiver_flavor>
   <yexiaoyang.ui.warehouse.unavailable>지금은 창고를 이용할 수 없습니다.</yexiaoyang.ui.warehouse.unavailable>
   <yexiaoyang.ui.warehouse.contents>창고 내용물</yexiaoyang.ui.warehouse.contents>
   <yexiaoyang.ui.warehouse.introduction>창고를 사용할 준비가 됐습니다. 아무 보관장이나 열고 창고에서 수신기를 꺼내세요. 수신기를 가지고 다니면 어디서든 더블클릭해 창고를 열 수 있습니다. 모든 보관장은 같은 창고로 연결됩니다. 방을 개조하면 보관 용량이 늘어납니다.</yexiaoyang.ui.warehouse.introduction>

@@ -15,7 +15,7 @@
     "Pen_mod_pipette": {
       "workshop_item_id": "3829409725",
       "csv_path": "workshop-overlays/3829409725/Localization/ko.csv",
-      "entry_count": 173
+      "entry_count": 175
     },
     "brewing_expansion": {
       "workshop_item_id": "3829730904",
@@ -69,12 +69,12 @@
     "upper_levels": {
       "workshop_item_id": "3838944803",
       "csv_path": "workshop-overlays/3838944803/Localization/ko.csv",
-      "entry_count": 6697
+      "entry_count": 8658
     },
     "traits_probably_fun": {
       "workshop_item_id": "3834226532",
       "csv_path": "workshop-overlays/3834226532/Localization/ko.csv",
-      "entry_count": 245
+      "entry_count": 253
     },
     "combat_contracts": {
       "workshop_item_id": "3834364038",
@@ -84,7 +84,7 @@
     "va11halla": {
       "workshop_item_id": "3831732004",
       "csv_path": "workshop-overlays/3831732004/Localization/ko.csv",
-      "entry_count": 304
+      "entry_count": 310
     },
     "space_coffee": {
       "workshop_item_id": "3834667583",
@@ -123,8 +123,8 @@
     "upper.blackglove": {
       "workshop_item_id": "3833407098",
       "csv_path": "workshop-overlays/3833407098/Localization/ko.csv",
-      "entry_count": 1471
+      "entry_count": 1537
     }
   },
-  "entry_count": 22726
+  "entry_count": 24769
 }

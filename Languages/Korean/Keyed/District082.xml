@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.district.security.requires_territories>보안대를 점령하거나 인수하려면 다른 모든 거점을 소유해야 합니다.</yexiaoyang.district.security.requires_territories>
   <yexiaoyang.district.security.purchase_cancelled>다른 거점 일부의 소유권을 잃어 보안대 인수가 취소됐습니다. 실제로 지불한 {0}크레딧을 돌려받았습니다.</yexiaoyang.district.security.purchase_cancelled>

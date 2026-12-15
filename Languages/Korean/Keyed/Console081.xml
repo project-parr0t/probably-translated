@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.console081.seller_help>다음 손님 뒤에 보안대 무기상을 배정합니다.</yexiaoyang.console081.seller_help>
   <yexiaoyang.console081.buyer_help>다음 손님 뒤에 식량과 의약품을 사는 보안대 조달관을 배정합니다.</yexiaoyang.console081.buyer_help>
@@ -14,7 +14,7 @@
   <yexiaoyang.console081.visitor.queued>다음 손님 뒤에 {role}을(를) 배정했습니다(대기 순번 {position}). 여러 번 실행하면 입력 순서대로 배정합니다.</yexiaoyang.console081.visitor.queued>
   <yexiaoyang.console081.occupy.unavailable>저장 파일을 불러오고 지휘소를 해금한 뒤 올바른 구역 ID를 입력하세요.</yexiaoyang.console081.occupy.unavailable>
   <yexiaoyang.console081.occupy.owned>이미 소유한 구역입니다.</yexiaoyang.console081.occupy.owned>
-  <yexiaoyang.console081.occupy.busy>이 구역에서 진행 중인 파견이나 주둔, 전투를 마치세요. 거래 중이라면 거래를 끝내고, 물품을 끌고 있다면 내려놓은 뒤 다시 시도하세요.</yexiaoyang.console081.occupy.busy>
+  <yexiaoyang.console081.occupy.busy>이 구역에서 진행 중인 파견이나 주둔, 전투를 마치세요. 거래 화면이 열려 있다면 닫고, 물품을 끌고 있다면 내려놓은 뒤 다시 시도하세요.</yexiaoyang.console081.occupy.busy>
   <yexiaoyang.console081.occupy.failed>점령 또는 저장을 완료하지 못했습니다. 로그에서 현재 상태를 확인하세요.</yexiaoyang.console081.occupy.failed>
   <yexiaoyang.console081.occupy.tutorial>점령 명령을 사용하기 전에 튜토리얼을 끝내세요.</yexiaoyang.console081.occupy.tutorial>
   <yexiaoyang.console081.occupy.done>{site}을(를) 점령하고 저장했습니다.</yexiaoyang.console081.occupy.done>

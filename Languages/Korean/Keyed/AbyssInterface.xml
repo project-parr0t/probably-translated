@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <yexiaoyang.abyss.ui.left_arm>왼팔</yexiaoyang.abyss.ui.left_arm>
   <yexiaoyang.abyss.ui.right_arm>오른팔</yexiaoyang.abyss.ui.right_arm>
@@ -51,7 +51,7 @@
   <yexiaoyang.abyss.ui.downed>쓰러짐</yexiaoyang.abyss.ui.downed>
   <yexiaoyang.abyss.ui.run_effects>이번 탐사 효과</yexiaoyang.abyss.ui.run_effects>
   <yexiaoyang.abyss.ui.items_at_this_node>현재 지점에서 획득 가능한 아이템</yexiaoyang.abyss.ui.items_at_this_node>
-  <yexiaoyang.abyss.ui.items_left_here_are_lost_when_you_leave>이 노드를 떠나면 남겨 둔 아이템은 사라져요.</yexiaoyang.abyss.ui.items_left_here_are_lost_when_you_leave>
+  <yexiaoyang.abyss.ui.items_left_here_are_lost_when_you_leave>이 지점을 떠나면 남겨 둔 아이템은 사라져요.</yexiaoyang.abyss.ui.items_left_here_are_lost_when_you_leave>
   <yexiaoyang.abyss.ui.pick_up>줍기</yexiaoyang.abyss.ui.pick_up>
   <yexiaoyang.abyss.ui.no_effects_acquired_yet>아직 획득한 효과가 없어요.</yexiaoyang.abyss.ui.no_effects_acquired_yet>
   <yexiaoyang.abyss.ui.previous>이전 페이지</yexiaoyang.abyss.ui.previous>

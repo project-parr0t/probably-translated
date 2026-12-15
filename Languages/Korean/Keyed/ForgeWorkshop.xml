@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.forge.status.select>먼저 배낭을 선택하고 확정하세요.</yexiaoyang.forge.status.select>
   <yexiaoyang.forge.status.output>계속하려면 완성품을 꺼내세요.</yexiaoyang.forge.status.output>
@@ -37,7 +37,7 @@
 제어 칩 없이 조립한 의수도 장착할 수 있습니다. 이 경우 제어 인터페이스는 미지정으로 표시됩니다. 장갑과 칼날은 동시에 사용할 수 있습니다. 완성된 의수의 상태는 골격의 상태를 따릅니다. 장착 보너스는 아이템 툴팁에서 확인하세요.</yexiaoyang.forge.manual.assembly.body>
   <yexiaoyang.forge.manual.backpacks.title>배낭 제작 설명서</yexiaoyang.forge.manual.backpacks.title>
   <yexiaoyang.forge.manual.backpacks.body>제작할 배낭을 선택하고 확정하세요. 투입구에 넣을 자재는 {material}입니다. 수납 공간 10칸당 {material} 1개가 필요하며, 30칸당 하룻밤이 걸립니다. 필요한 자재 수량과 제작 기간은 각각 소수점 이하를 올림합니다. 제작은 밤에 자동으로 진행됩니다.
-성능 모듈은 밤마다 작업 진척도를 높이고, 효율 모듈은 제작 시간을 줄입니다. 완성된 배낭을 꺼내면 자재가 충분한 경우 같은 모델을 다시 만들 수 있습니다. 제작 중에도 자재를 꺼낼 수 있지만, {material} 수량이 부족해지면 작업이 일시 중단됩니다. 작업실의 고정 전기료는 하룻밤에 100크레딧입니다.</yexiaoyang.forge.manual.backpacks.body>
+성능 모듈은 밤마다 작업 진척도를 높이고, 효율 모듈은 제작 시간을 줄입니다. 완성된 배낭을 꺼낸 뒤에도 자재가 충분하면 같은 모델을 다시 만들 수 있습니다. 제작 중에도 자재를 꺼낼 수 있지만, {material} 수량이 부족해지면 작업이 일시 중단됩니다. 작업실의 고정 전기료는 하룻밤에 100크레딧입니다.</yexiaoyang.forge.manual.backpacks.body>
   <yexiaoyang.ui.console.regression.forge_help>의수 제작과 조립, 배낭, 장비, 전투를 테스트하고 이번 저장 세션에서 작업실 활동을 기록합니다.</yexiaoyang.ui.console.regression.forge_help>
   <yexiaoyang.forge.status.hand_output>배출함에 골격 {frames}개와 부품 {count}개가 있습니다.</yexiaoyang.forge.status.hand_output>
   <yexiaoyang.forge.status.hand_pending>완성품 {count}개가 배출 대기 중입니다. 배출함에 공간을 확보하면 대기 중인 완성품이 자동으로 옮겨지고 생산이 재개됩니다.</yexiaoyang.forge.status.hand_pending>

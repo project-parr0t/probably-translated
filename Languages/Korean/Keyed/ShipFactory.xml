@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.ship_factory.title>우주선 제작소</yexiaoyang.ship_factory.title>
   <yexiaoyang.ship_factory.assembly>우주선 조립</yexiaoyang.ship_factory.assembly>
@@ -49,7 +49,7 @@
   <yexiaoyang.ship_factory.cost>{credits} 크레딧 · {materials} 재료 포인트 · {days}일</yexiaoyang.ship_factory.cost>
   <yexiaoyang.ship_factory.manufacture>생산 대기열에 추가</yexiaoyang.ship_factory.manufacture>
   <yexiaoyang.ship_factory.factory_level>제작소 {level}레벨</yexiaoyang.ship_factory.factory_level>
-  <yexiaoyang.ship_factory.upgrade_help>장비를 업그레이드하면 더 많은 주문을 동시에 처리할 수 있고 생산 슬롯당 일일 생산량도 늘어납니다.</yexiaoyang.ship_factory.upgrade_help>
+  <yexiaoyang.ship_factory.upgrade_help>장비를 업그레이드하면 더 많은 주문을 동시에 처리할 수 있고 작업대별 일일 생산량도 늘어납니다.</yexiaoyang.ship_factory.upgrade_help>
   <yexiaoyang.ship_factory.max_level>우주선 제작소가 최고 레벨에 도달했습니다.</yexiaoyang.ship_factory.max_level>
   <yexiaoyang.ship_factory.upgrade_effect>업그레이드 후: 작업대 {bays}개 동시 가동 · 작업 효율 {speed}%</yexiaoyang.ship_factory.upgrade_effect>
   <yexiaoyang.ship_factory.upgrade_cost>{credits} 크레딧 · {materials} 재료 포인트 · 공사 기간 {days}일</yexiaoyang.ship_factory.upgrade_cost>

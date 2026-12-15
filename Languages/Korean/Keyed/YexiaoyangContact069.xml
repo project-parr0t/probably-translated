@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.contact069.name>AAA예샤오양</yexiaoyang.contact069.name>
   <yexiaoyang.contact069.greeting>나 찾았어? 뭔데, 뭔데?</yexiaoyang.contact069.greeting>
@@ -8,7 +8,7 @@
   <yexiaoyang.contact069.phone.end>통화 종료</yexiaoyang.contact069.phone.end>
   <yexiaoyang.contact069.network.title>예샤오양의 인맥</yexiaoyang.contact069.network.title>
   <yexiaoyang.contact069.network.group>거래 소개</yexiaoyang.contact069.network.group>
-  <yexiaoyang.contact069.network.bought>상인 소개 서비스를 구매했습니다. 밤에 외출하면 해당 상인을 찾아갈 수 있습니다.</yexiaoyang.contact069.network.bought>
+  <yexiaoyang.contact069.network.bought>거래 소개 서비스를 구매했습니다. 밤에 외출하면 소개받은 곳을 찾아갈 수 있습니다.</yexiaoyang.contact069.network.bought>
   <yexiaoyang.contact069.network.error.unavailable>상인 소개망을 이용할 수 없습니다.</yexiaoyang.contact069.network.error.unavailable>
   <yexiaoyang.contact069.network.error.purchase>구매 내역을 저장하지 못했습니다. 크레딧은 차감하지 않았습니다. 다시 시도하세요.</yexiaoyang.contact069.network.error.purchase>
   <yexiaoyang.contact069.site.junkyard.title>폐품 처리장 거래 소개</yexiaoyang.contact069.site.junkyard.title>

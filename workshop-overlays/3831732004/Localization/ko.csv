@@ -59,7 +59,7 @@ item_drink_blue_fairy_name,블루 페어리
 item_drink_blue_fairy_quote,한 모금만 마셔도 이가 파래집니다. 다 마신 뒤엔 이를 꼼꼼히 닦으세요.
 item_drink_blue_fairy_tags,"달콤함, 여성적, 부드러움."
 item_drink_brandtini_name,브랜티니
-item_drink_brandtini_quote,잘난 척하는 인간 열 명 중 여덟은 이 술을 추천할 겁니다. 잘난 척하느라 그럴 틈이 없다는 게 문제지만요.
+item_drink_brandtini_quote,잘난 척하는 인간 열 명 중 여덟은 이 술을 추천할 겁니다. 잘난 척하느라 그럴 틈이 없다는 게 문제입니다.
 item_drink_brandtini_tags,"달콤함, 고급스러움, 편안함."
 item_drink_cobalt_velvet_name,코발트 벨벳
 item_drink_cobalt_velvet_quote,콜라가 조금 남은 잔에 샴페인을 부은 듯한 맛입니다.
@@ -77,7 +77,7 @@ item_drink_frothy_water_name,프로씨 워터
 item_drink_frothy_water_quote,2040년 이래 부모 지도 등급 프로그램에서 가장 애용하는 맥주 대용품입니다.
 item_drink_frothy_water_tags,"거품, 클래식, 담백함."
 item_drink_grizzly_temple_name,그리즐리 템플
-item_drink_grizzly_temple_quote,웬만해선 참고 마시기 힘든 맛입니다. 주문하는 손님은 대부분 이 술로 홍보한 영화의 팬이죠.
+item_drink_grizzly_temple_quote,웬만해선 참고 마시기 힘든 맛입니다. 주문하는 손님은 대부분 이 술로 홍보한 영화의 팬입니다.
 item_drink_grizzly_temple_tags,"씁쓸함, 선전용, 담백함."
 item_drink_gut_punch_name,거트 펀치
 item_drink_gut_punch_quote,"원래는 ‘내장으로 만든 펀치’라는 뜻이지만, 마시면 정말 배를 얻어맞은 듯한 느낌이 듭니다."
@@ -113,11 +113,11 @@ item_drink_suplex_name,수플렉스
 item_drink_suplex_quote,파일 드라이버를 살짝 조정해 매운맛이 목구멍 대신 혀에서 느껴지게 했습니다.
 item_drink_suplex_tags,"씁쓸함, 남성적, 화끈함."
 item_drink_zen_star_name,젠 스타
-item_drink_zen_star_quote,이렇게 균형 잡힌 레시피라면 맛도 좋을 것 같죠…… 천만의 말씀입니다.
+item_drink_zen_star_quote,이렇게 균형 잡힌 레시피라면 맛도 좋을 것 같겠지만…… 천만의 말씀입니다.
 item_drink_zen_star_tags,"시큼함, 선전용, 담백함."
 client_dorothy_name,도로시 헤이즈
 client_dorothy_arrival,"와아— | 방금 '손님' 한 분과 작별 인사를 했는데, 눈 깜짝할 새 여기 와 있네요. | 여긴 글리치 시티와는 다르군요. | (글리치 시티: 《VA-11 Hall-A》의 배경인 대도시. 네온사인이 가득하고 비가 그치지 않는다.) | 불빛도 적고 비도 덜 오네요. | 그래도 '전당포 겸 바'라니? 마음에 들어요."
-client_dorothy_order,{size} {drink} 한 잔 주세요. | 어떻게 만들지는 맡길게요. 인증까지 받은 솜씨니 믿어도 되겠죠.
+client_dorothy_order,{size} {drink} 한 잔 주세요. | 어떻게 만들지는 맡길게요. 인증받은 솜씨라면 믿을 만하죠.
 client_dorothy_correct,"맞아요, 딱 이 맛이에요. | 평소엔 단 걸 좋아하는데, 오늘은 이렇게 색다른 맛도 좋네요. | 자기, 가게만 봐선 몰랐는데 솜씨 하나는 믿을 만하네요."
 client_dorothy_wrong,"어머, 이게 아닌데요. | 한 번만 더 해봐요, 자기야. 물진 않을게요—아마도."
 client_dorothy_checkout,"고마워요, 자기. | 바텐더 솜씨는 어딜 가도 숨길 수 없네요."
@@ -126,9 +126,9 @@ client_stella_arrival,……여긴 어디죠? | 방금까지 집 정원에서 �
 client_stella_order,{size} {drink} 한 잔 부탁드려요. | 편하신 방식대로 만들어 주세요.
 client_stella_correct,"음, 역시 인증서를 받을 만한 솜씨군요. | 저 같은 사람은 이런 곳에 잘 안 와요. 전 '캣 부머'예요. 태어날 때부터 고양이 귀가 달려 있었죠. | (캣 부머: 《VA-11 Hall-A》 원작에서 '고양이화 수술'을 받아 고양이 귀가 생긴 사람.) | 여기서도 다들 빤히 쳐다보긴 하는데, 의외로 아무도 뒷말은 안 하는군요."
 client_stella_wrong,제가 주문한 게 아니에요. | 제 시간을 낭비하지 말아 주세요.
-client_stella_checkout,돈은 여기 있어요. 거스름돈은 됐어요. | 제 친구가 한 명 있는데요. | 그 친구는 무알코올 음료 중에서도 단 걸 좋아해요.
+client_stella_checkout,돈은 여기 있어요. 거스름돈은 됐어요. | 제 친구가 한 명 있는데요. | 그 친구는 술이 안 들어간 달콤한 음료를 좋아해요.
 client_alma_name,알마 아르마스
-client_alma_arrival,여기가 글리치 시티가 아닌 건 확실하네. | (글리치 시티: 《VA-11 Hall-A》의 배경인 대도시. 네온사인이 가득하고 비가 그치지 않는다.) | 방금까지 어느 회사 서버를 뚫고 있었거든. | ……솔직히 보안에 돈 아끼는 중소기업도 여기보단 방화벽이 튼튼하겠다.
+client_alma_arrival,여기가 글리치 시티가 아닌 건 확실하네. | (글리치 시티: 《VA-11 Hall-A》의 배경인 대도시. 네온사인이 가득하고 비가 그치지 않는다.) | 방금까지 어느 회사 서버를 뚫고 있었거든. | ……솔직히 여기 방화벽은 중소기업들이 돈 아끼려고 쓰는 싸구려만도 못하네.
 client_alma_order,{size} {drink} 한 잔 줘. | 솜씨 좀 볼까.
 client_alma_correct,"좋아, 인증서를 돈 주고 산 건 아닌가 보네. | 컨설턴트란 작자들을 많이 봤지. 자격증은 한 무더기인데 실력은 하나도 없어. | 넌 다르네. 그걸로 충분해."
 client_alma_wrong,"잠깐, 이건 주문한 게 아닌데. | 나더러 진지하게 나오라는 거야?"
@@ -136,7 +136,7 @@ client_alma_checkout,돈 받아. | 평소 있던 곳보다 조용하네.
 client_sei_name,세이 피 아사기리
 client_sei_arrival,"실례합니다. | 순찰 중에 길모퉁이를 돌았는데, 정신을 차려 보니 여기였습니다. | 여긴 절대 글리치 시티가 아닙니다. 그 도시의 거리라면 전부 알고 있으니까요. | (글리치 시티: 《VA-11 Hall-A》의 배경인 대도시. 네온사인이 가득하고 비가 그치지 않는다.) | 먼저 한 가지만 확인하겠습니다. 여기, 불법으로 영업하는 곳은 아니죠? | 죄송합니다, 직업병입니다."
 client_sei_order,{size} {drink} 한 잔 부탁드립니다. | 편하신 대로 만들어 주십시오. 인증까지 받으셨으니 믿고 맡기겠습니다.
-client_sei_correct,"감사합니다. | 저는…… 화이트 나이트 소속입니다. | (화이트 나이트: 《VA-11 Hall-A》 원작에서 글리치 시티의 치안을 유지하는 무장 조직.) | 도움이 필요한 사람을 보면 그냥 지나치기가 어렵습니다. | 하지만 때로는 아무것도 할 수 없다는 걸 배웠습니다...... | 어쩌면 그게 당연한 일이겠지요. | 저는 술이 안 들어간 달콤한 음료를 좋아하는데, 오늘 이 한 잔이 딱 제 취향입니다."
+client_sei_correct,"감사합니다. | 저는…… 화이트 나이트 쪽 사람입니다. | (화이트 나이트: 《VA-11 Hall-A》 원작에서 글리치 시티의 치안을 유지하는 무장 조직.) | 도움이 필요한 사람을 보면 그냥 지나치기가 어렵습니다. | 하지만 때로는 아무것도 할 수 없다는 걸 배웠습니다...... | 그것도 당연한 일이지요. | 저는 술이 안 들어간 달콤한 음료를 좋아하는데, 오늘 밤 이 한 잔은 제 취향에 딱 맞습니다."
 client_sei_wrong,죄송하지만 제가 주문한 게 아닙니다. | 다시 확인해 주세요.
 client_sei_checkout,돈은 여기 있습니다. | 근무를 마치고 이렇게 한숨 돌릴 만한 곳은 좀처럼 찾기 어렵습니다.
 client_kim_name,킴벌리 “킴” 라 발레트
@@ -149,7 +149,7 @@ client_kira_miki_name,*키라*미키
 client_kira_miki_arrival,"와아—! | 방금까지 공연장 뒤편에서 준비 중이었는데, 눈 깜짝할 새—여긴 어디야? | 그래도 '전당포 겸 바'라니, 설정 진짜 멋지다!"
 client_kira_miki_order,"{size} {drink} 한 잔 주세요! | 뭐든 좋아요, 사장님 특기인 걸로!"
 client_kira_miki_correct,맛있어! 사장님 진짜 솜씨 있는데요! | 무대에 오래 서다 보면 가끔 아무도 저를 알아보지 못하는 곳에서 쉬고 싶어져요.
-client_kira_miki_wrong,에이— 이게 아닌데요. | 한 번만 더 만들어 주시면 안 돼요? 부탁이에요. 저 웬만해선 이런 부탁 안 하는데.
+client_kira_miki_wrong,에이— 이게 아닌데요. | 한 번만 더 만들어 주시면 안 돼요? 네? 저 웬만해선 남한테 부탁 안 하는데.
 client_kira_miki_checkout,"돈 여기 있어요! | 다음 공연 때 사장님을 추천 목록에 올려둘게요! | '인증받은 전당포 바'라니, 듣기만 해도 멋지지 않아요?"
 client_jamie_name,제이미
 client_jamie_arrival,"여기 괜찮네. | 옆문은 튼튼해 보이고, 창문엔 잠금장치가 있고, 카운터도 보강했군. | ……긴장 풀어. 난 들어가면 먼저 그런 걸 살펴보는 버릇이 있어. | 방금 글리치 시티 교외에서 일하고 있었는데, 정신 차려 보니 여기 서 있더군. 이상한 일이야. | (글리치 시티: 《VA-11 Hall-A》의 배경인 대도시. 네온사인이 가득하고 비가 그치지 않는다.)"
@@ -174,10 +174,10 @@ client_deal_arrival,전 보통 이런 데 혼자 안 와요. | 방금까지 회�
 client_deal_order,{size} {drink} 한 잔 부탁드려요. | ……너무 독하지 않은 걸로요.
 client_deal_correct,"고마워요, 정말 맛있네요. | 전 릴림이에요. 장난감 회사에서 잡일을 해요. | (릴림: 《VA-11 Hall-A》에 등장하는 안드로이드의 일종.) | 직원 대부분이 코기예요. | 수의사 선생님 말고 두 발로 걷는 직원은 아마 저뿐일 거예요."
 client_deal_wrong,이건…… 제가 원한 게 아니에요. | 다시 만들어 주시겠어요? 감사합니다.
-client_deal_checkout,"여기 술값 받으세요.|감사합니다, 사장님. 여기 생각보다 훨씬 괜찮네요."
+client_deal_checkout,"술값은 여기 있습니다. 받아 주세요.|감사합니다, 사장님. 여기 생각보다 괜찮네요."
 client_virgilio_name,비르질리오 아르만디오
-client_virgilio_arrival,"전당포 겸 술집이여, 별과 별 사이의 여관이여. | 카운터 뒤에 선 그대가 손에 쥔 것은 술잔이 아니라 운명의 주사위 통이니— | —이런, 영 맞장구를 안 쳐 주는군. 애써 준비한 첫 대사가 무색하잖아. | 여기까지 걸어온 건 아니야. 글리치 시티의 어느 길모퉁이에서 시를 읊고 있었지. | (글리치 시티: 《VA-11 Hall-A》의 배경인 대도시. 네온사인이 가득하고 비가 그치지 않는다.) | 눈을 떠 보니 세상이 바뀌어 있더군."
-client_virgilio_order,{size} {drink} 한 잔 줘. | 오늘 밤은 수수께끼 안 낼 테니 그냥 이걸로 줘.
+client_virgilio_arrival,"전당포 겸 술집이여, 별과 별 사이의 역참이여. | 카운터 뒤에 선 그대가 손에 쥔 것은 술잔이 아니라 운명의 주사위 통이니— | —이런, 영 맞장구를 안 쳐 주는군. 애써 준비한 첫 대사가 무색하잖아. | 여기까지 걸어온 건 아니야. 글리치 시티의 어느 길모퉁이에서 시를 읊고 있었지. | (글리치 시티: 《VA-11 Hall-A》의 배경인 대도시. 네온사인이 가득하고 비가 그치지 않는다.) | 눈을 떠 보니 세상이 바뀌어 있더군."
+client_virgilio_order,{size} {drink} 한 잔 줘. | 오늘 밤엔 수수께끼 안 낼 테니 바로 부탁해.
 client_virgilio_correct,"좋아! 깔끔한 한 잔이군. | 아마 모르겠지만, 나도 한때 떳떳하지 못한 일을 했어. | 죄책감은 마음에 아물지 않는 상처를 남기지."
 client_virgilio_wrong,이게 아니야. | 내 첫 대사나 네 기억력이나 쓸모없긴 마찬가지군.
 client_virgilio_checkout,돈은 여기 있어. | 언젠가 여기서 카레를 팔면 매일 올게. | 내 꿈은 카레 가게를 여는 거야. | 바보 같은 소리 같지? 하지만 진심이야.
@@ -208,7 +208,7 @@ client_ingram_checkout,"여기, 술값. | 다시 올 거라 기대하지 마."
 client_gaby_name,가브리엘 “개비”
 client_gaby_arrival,여긴 어디지? 내가 아는 곳은 아닌 것 같은데. | 그런데 B․T․C 인증까지 받았네. 여기가 술집인가?
 client_gaby_order,{size} {drink} 한 잔 줘.
-client_gaby_correct,"……괜찮네. | 언니가 예전에 바텐더 한 명 얘길 해 줬어. 좋은 사람이었다고. | 그 바텐더랑 관련 있는 곳을 찾을 수 있을까 했는데…… 됐어, 못 들은 걸로 해."
+client_gaby_correct,"……괜찮네. | 언니가 예전에 어떤 바텐더 얘길 해 줬어. 좋은 사람이었다고. | 그 바텐더랑 관련 있는 곳을 찾을 수 있을까 했는데…… 됐어, 못 들은 걸로 해."
 client_gaby_wrong,내가 원한 게 아니야. | 일부러 그러는 거야?
 client_gaby_checkout,"여기, 술값. | 그런 눈으로 보지 마. | 넌 아무것도 몰라. 우리 언니에 대해선 정말 아무것도 몰라."
 client_streaming_chan_name,니콜 첸 / 스트리밍 짱
@@ -220,11 +220,11 @@ client_streaming_chan_checkout,"술값은 여기 둘게요. | 여러분, 이 가
 client_jess_name,제스
 client_jess_arrival,"……전당포 겸 술집이라니, 드문 조합이네. | 사장, 여기 별별 사람이 다 오나? | 여기저기 떠돌아다니다 보면 늘 조심해야 하거든. | 아, 난 '하이브리드'야. 몸에 부품을 꽤 많이 달았지. | (하이브리드: 《VA-11 Hall-A》에 등장하는 개조인. 기계 의체 이식이나 유전자 조작 등으로 신체를 대폭 개조한 사람을 통틀어 이른다.)"
 client_jess_order,{size} {drink} 한 잔 줘.
-client_jess_correct,"음, 괜찮네. | 이렇게 조용한 데서 술을 마셔 본 건 지난번에 지방 출장 갔을 때가 마지막이었어. | 거긴 여기보다 훨씬 시끄러웠지."
+client_jess_correct,"음, 괜찮네. | 이렇게 조용한 데서 술 마시는 건 지난번 지방 출장 이후로 처음이야. | 거긴 여기보다 훨씬 시끄러웠지."
 client_jess_wrong,내가 원한 게 아니야. | 다시 해줘.
 client_jess_checkout,"자, 술값. | 나중에 다른 데서 가게를 열게 되면 그 동네 규칙부터 알아 둬. | 난 그걸 깨닫는 데 몇 년이나 걸렸거든."
 client_tomcat_name,톰캣
-client_tomcat_arrival,……꽤 괜찮은 전당포군. | 카운터 뒤에 숨겨둔 게 꽤 많아 보이는데. | 방금 전까지 단서 하나를 쫓다 보니 어느새 이런 낯선 곳까지 왔더군. | 긴장하지 마. 지나가는 길에 몇 가지만 물어보려고.
+client_tomcat_arrival,……괜찮은 전당포군. | 카운터 뒤에 숨겨둔 게 꽤 많아 보이는데. | 단서 하나를 쫓다 보니 어느새 이런 낯선 곳까지 왔더군. | 긴장하지 마. 지나가는 길에 몇 가지만 물어보려고.
 client_tomcat_order,{size} {drink} 한 잔 줘.
 client_tomcat_correct,"좋군. | 사장, 요즘 '출신이 좀 특이한' 손님이 다녀간 적 있나? | '앨리스 래빗'이란 사람을 찾고 있어. | (앨리스 래빗: 《VA-11 Hall-A》의 도시 전설에 등장하는 정체불명의 해커가 쓰는 가명.) | ……됐어, 안 물어본 걸로 해."
 client_tomcat_wrong,내가 주문한 게 아니야. | 일부러 시간을 끄는 거야?
@@ -234,7 +234,7 @@ client_nacho_arrival,"……흥. | 여기가 술집이라고? 인간들은 참 �
 client_nacho_order,"{size} {drink} 한 잔 줘. 독하고 씁쓸하게, 남자다운 맛으로."
 client_nacho_correct,"……괜찮군. | 생각보다 맛은 없지만, 그래도 마실 만해. | 부하 녀석들이 내가 이런 데서 술 마시는 걸 알면 부러워 죽겠지."
 client_nacho_wrong,내가 원한 게 아니야. | 귀가 안 들리나?
-client_nacho_checkout,"여기, 술값. | 오래 기다렸겠군, 응? | 내가 왔다는 말은 아무한테도 하지 마."
+client_nacho_checkout,"여기, 술값. | 오래 기다렸나? 흥. | 내가 왔다는 말은 아무한테도 하지 마."
 client_rad_shiba_name,래드 시바
 client_rad_shiba_arrival,"멍. | 안녕하세요, 사장님. | 회사 심부름 가는 길에 골목으로 들어섰더니 여기가 나오더라고요.|B․T․C 인증도 있네요? 이왕 온 김에 한 잔 주문할게요."
 client_rad_shiba_order,{size} {drink} 한 잔 주세요. | 알아서 해주세요. 뭐든 마셔요.
@@ -250,23 +250,23 @@ client_anna_checkout,"거스름돈은 됐어. | 어차피 나한텐 돈도 없�
 client_gillian_name,길리언
 client_gillian_arrival,"음…… 전당포 안에 술집을 차리다니, 흥미롭군. | 면허 있는 바텐더에 무허가 상품이라. | 사장, 우리 둘이 꽤 닮았어."
 client_gillian_order,{size} {drink} 한 잔. | 이상한 건 넣지 마.
-client_gillian_correct,"좋군. | 솜씨가 제법이야. | 내가 예전에 일하던 바 이름은 ‘VA-11 Hall-A’였어. | (VA-11 Hall-A: 원작에서 다나가 운영하고 질이 일하는 바.) | 거기엔 이런 좌우명이 있었지. ‘술을 섞고, 인생을 바꾼다.’"
+client_gillian_correct,좋군. | 솜씨가 제법이야. | 내가 예전에 일하던 바 이름은 ‘VA-11 Hall-A’였어. | (VA-11 Hall-A: 원작에서 질이 일하는 바. 주인은 다나.) | 그 바의 좌우명은 이거였지. ‘술을 섞고 인생을 바꾼다.’
 client_gillian_wrong,"내가 주문한 게 아니야. | 사장, 딴생각했어? 아니면 정거장 중력이 머릿속까지 휘저어 놨나?"
 client_gillian_checkout,"술값은 여기 둘게. | 다음에 또 올게. 아무한테도 말하지 마. | 예전에 내가 만든 술만 마시던 오랜 친구가 하나 있었지. | 이젠 바텐더 일을 그만뒀지만, 가끔은 조용한 데서 좀 쉬고 싶어."
-story_jill_v1_day1,술을 섞고 인생을 바꾼다 | 여기 사장님이세요? | 여긴 글리치 시티 같진 않네요 | B․T․C에서 이 근처에 괜찮은 가게를 하나 골라 인증서를 발급하라고 했어요 | 여기라면…… 괜찮겠네요
+story_jill_v1_day1,"술을 섞고, 인생을 바꾼다 | 여기 사장님이세요? | 여긴 글리치 시티 같진 않네요 | B․T․C에서 이 근처에 적당한 가게를 하나 골라 인증서를 발급하라고 했어요 | 여기라면…… 괜찮겠네요"
 story_jill_v1_day7,다시 왔어요 | 다시 한번 여쭤볼게요 | B․T․C 인증을 받으시겠어요?
 story_jill_v1_s1_o1_label,B․T․C 인증이 뭐죠?
 story_jill_v1_s1_o1_lines,거대 기업 B․T․C가 바텐더와 바를 인증하는 제도예요 | 이게 있어야 정식으로 바텐딩을 할 자격이 생겨요 | 글리치 시티에선 이 인증 없이 가게를 열면 골치 아파져요
 story_jill_v1_s1_o2_label,글리치 시티요?
 story_jill_v1_s1_o2_lines,"글리치 시티 | 제가 온 곳이에요 | 네온사인도 많고, 비도 많이 오고, 골칫거리도 많은 도시죠 | 전 거기서 바텐더로 일했어요 | 바 이름은 VA-11 Hall-A예요"
 story_jill_v1_s1_o3_label,누구시죠?
-story_jill_v1_s1_o3_lines,질이라고 부르면 돼요 | 전 바텐더예요... 어... 이젠 바텐더였다고 해야 하나요? | 어쩌다 여기까지 끌려와서 어쩌다 보니 B․T․C 일까지 하게 됐다고 해 두죠
+story_jill_v1_s1_o3_lines,질이라고 부르면 돼요 | 전 바텐더예요... 어... 이젠 바텐더였다고 해야 하나? | 영문도 모르고 여기까지 끌려와서 어쩌다 보니 B․T․C 일까지 하게 됐다고 해 두죠
 story_jill_v1_s1_o4_label,더 물어볼 건 없어요
 story_jill_v1_s1_o4_lines,그럼 본론으로 갈게요 | B․T․C 인증을 받으면 정식으로 바텐딩을 할 수 있어요 | 바텐딩 스테이션도 드릴게요 | 인증서를 진열장에 올려두면 손님들이 알아서 찾아올 거예요 | ……인증을 받으시겠어요?
 story_jill_v1_s2_join_label,가입
 story_jill_v1_s2_join_lines,좋아요
 story_jill_v1_s2_join_tail,"여기 B․T․C 인증서예요 | 오늘부터 B․T․C 인증 바텐더예요 | 나중에 다시 들를게요 | 아, 제 보스인 다나를 만날 수도 있어요 | 다나가 가져오는 매운 닭 날개는 함부로 먹지 마세요 | 후회할 거예요"
-story_jill_tut_r1_arrival,이게 바텐딩 스테이션이에요. 솜씨를 한번 볼게요 | 우선 스테이션을 여세요 | 셰이커 주위에 다섯 가지 액상 재료가 있어요 | 왼쪽에는 얼음 추가와 숙성 옵션이 있어요 | 위쪽에 있는 레시피를 열어보세요 | 이 책에 모든 음료의 레시피가 나와 있어요 | 두 번째 페이지엔 설명이 있어요 | 가볍게 훑어보세요
+story_jill_tut_r1_arrival,이게 바텐딩 스테이션이에요. 솜씨를 한번 볼게요 | 우선 스테이션을 여세요 | 셰이커 주위에 보이는 게 다섯 가지 액상 재료예요 | 왼쪽에는 얼음 추가와 숙성 옵션이 있어요 | 위쪽에 있는 레시피를 열어보세요 | 이 책에서 모든 음료의 레시피를 찾아볼 수 있어요 | 두 번째 페이지엔 설명이 나와요 | 가볍게 훑어보세요
 story_jill_tut_r1_order,음... 먼저 {size} {drink} 한 잔 만들어 주세요.
 story_jill_tut_r1_correct,"좋아 보이네요, 마셔볼게요 | ...... | 괜찮네요. 기본기는 문제가 없어요."
 story_jill_tut_r1_wrong,어딘가 잘못됐어요. 제가 주문한 건 이게 아니에요 | 레시피와 설명을 다시 확인해 보세요
@@ -281,12 +281,12 @@ story_jill_v2_arrival,다시 왔어요. 여기서 한잔할게요.
 story_jill_v2_order,{size} {drink} 한 잔 주세요.
 story_jill_v2_correct,"좋아요, 딱 제가 원한 거예요."
 story_jill_v2_wrong,"아뇨, 제가 주문한 게 아니에요. B․T․C 바텐딩 안내서를 확인해 보세요."
-story_jill_v2_checkout,"음... 괜찮네요. 인증서가 아깝지 않네요 | 포어는 잘 지내려나... | 포어요? 아, 제가 키우는 털 짧은 고양이 이름이에요 | 그럼 갈게요"
+story_jill_v2_checkout,"음... 나쁘지 않아요. 역시 인증받은 바텐더답네요 | 포어는 잘 지내려나... | 포어요? 아, 제가 키우는 고양이 이름이에요. 털이 짧은 녀석이죠 | 그럼 갈게요"
 story_dana_v1_s1_lines,"안녕하세요 | 다나 제인이에요. 다나라고 부르면 돼요 | 우리 가게 모범 직원인 질이 여기 다녀갔다면서요 | 잘하고 계신가 해서 들렀어요 | 아, 매운 닭 날개 좀 가져왔는데 먹어볼래요?"
 story_dana_v1_s1_o1_label,먹어볼게요
 story_dana_v1_s1_o1_lines,...... | 하하하 >v< 이 정도도 매워서 못 먹어요? | 전 왜 멀쩡하냐고요?| 전 세 배속이거든요!
 story_dana_v1_s1_o2_label,사양할게요
-story_dana_v1_s1_o2_lines,"아, 아쉽네요! 질처럼 매운 닭 날개의 참맛을 모르시는군요"
+story_dana_v1_s1_o2_lines,"아, 아쉽네요! 매운 닭 날개의 참맛을 모르시는 건 질이랑 똑같군요"
 story_dana_v1_s2_lines,그럼 이만 갈게요. 나중에 또 보러 올게요.
 story_dana_v2_arrival,"안녕하세요, 또 왔어요 | 오늘은 매운 닭 날개를 안 가져왔어요. 이 동네에선 어디서 사도 글리치 시티에서 먹던 그 맛이 안 나더라고요 | 뭐라도 한잔할게요"
 story_dana_v2_order,음... {size} {drink} 한 잔 주세요.
@@ -296,7 +296,7 @@ story_dana_v2_checkout,음... 나쁘지 않네요. 그래도 질만큼은 아니
 client_collab_frieren_name,프리렌 (콜라보: Probably Warhammer 40K Frieren)
 client_collab_frieren_arrival,"직접 섞어 주는 술이지?|어디, 2천 년 전 그 맛이 떠오르는지 한번 볼까."
 client_collab_frieren_order,{size} {drink} 한 잔.
-client_collab_frieren_correct,"괜찮네.|‘블루 페어리’라…… 파란 요정이라고 할 만한 생물은 적어도 열 종류는 봤어.|날아다니는 귀여운 녀석들도 있고, 밤에 자는 사람을 덮치는 무서운 녀석들도 있어."
+client_collab_frieren_correct,"괜찮네.|‘파란 요정’이라고 할 만한 생물이라면 적어도 열 종류는 봤어.|날아다니는 귀여운 녀석들도 있고, 밤에 자는 사람을 덮치는 무서운 녀석들도 있어."
 client_collab_frieren_wrong,예상했던 것과는 조금 다르네.
 client_collab_frieren_checkout,다음에 또 올게. 여긴 좋은 곳이야. 10년쯤 머물러도 좋겠어.
 client_collab_fern_name,페른 (콜라보: Probably Warhammer 40K Frieren)
@@ -305,3 +305,9 @@ client_collab_fern_order,{size} {drink} 한 잔 주세요.|정말 폭발하면 �
 client_collab_fern_correct,생체 센서가 아주 괜찮다고 하네요.
 client_collab_fern_wrong,생체 센서에서 경보가 울렸어요. 좋은 징조가 아니네요.
 client_collab_fern_checkout,프리렌 님이 이 우주 정거장에 푹 빠지시기 전에 쓸 만한 걸 찾아야겠어요.|안 그러면 여기서 몇 년이나 발이 묶일지 몰라요.|안녕히 계세요.
+client_collab_aura_name,아우라 (콜라보: 아마도 워해머 40K 프리렌)
+client_collab_aura_arrival,"어머, 요즘 세상에도 이렇게 손수 칵테일을 만들어 주는 곳이 있네요."
+client_collab_aura_order,보기에도 예쁜 걸로 마시고 싶네요. {size} {drink} 한 잔 주세요.
+client_collab_aura_correct,"우주 정거장에서 보는 햇빛은 아무래도 ‘햇살’이라고 부르긴 좀 그렇죠.|뭐, 요즘 같은 세상에 너무 많은 걸 바랄 순 없지만요.|돈 좀 모이면 근처 행성의 해변에 꼭 한번 가 보세요."
+client_collab_aura_wrong,이 정도로는 별로 안 예쁜데요.
+client_collab_aura_checkout,또 올게요. 여기 참 좋네요. 다만 상층 구역에 있는 그 수영장은 사람이 너무 많더라고요.

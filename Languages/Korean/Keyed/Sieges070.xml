@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.district.action.defend>방어 편성</yexiaoyang.district.action.defend>
   <yexiaoyang.district.action.defend.desc>거점이 포위됐습니다. 주둔 병력은 자동으로 참전하며, 대기 중인 병력을 지원군으로 보낼 수 있습니다. 건물의 추가 화력은 지역 민병대가 제공합니다. 지원군은 1인당 식량 20포인트를 소모하고 전투 다음 날 복귀합니다. 주둔 병력은 현지에 남습니다. 기한 내에 방어하지 않으면 거점을 잃습니다.</yexiaoyang.district.action.defend.desc>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.district.ui.charity_reputation>하층 구역 평판 예상 상승치: +{reputation} (난이도와 평판 상한 반영)</yexiaoyang.district.ui.charity_reputation>
   <yexiaoyang.district.report.owned_market_robbery>일당이 {0}에서 상점을 털었습니다. 번영도 −20, 주민 관계 −150.</yexiaoyang.district.report.owned_market_robbery>

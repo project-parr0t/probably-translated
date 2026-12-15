@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.character.name>예샤오양</yexiaoyang.character.name>
   <yexiaoyang.character.intro.01>어머, 이 귀여운 전당포 좀 봐. 하층 구역에서도 제일 정신없는 곳에 쏙 숨어 있네.</yexiaoyang.character.intro.01>
@@ -15,7 +15,7 @@
   <yexiaoyang.character.branch.b.02>벌써 {roomName} 하나 지었네.</yexiaoyang.character.branch.b.02>
   <yexiaoyang.character.branch.b.03>{activity}해서 돈 벌 생각이지? 괜찮은데.</yexiaoyang.character.branch.b.03>
   <yexiaoyang.character.branch.warehouse.01>근데 보관실부터 지었다고?</yexiaoyang.character.branch.warehouse.01>
-  <yexiaoyang.character.branch.warehouse.02>그렇게 자리가 부족해? 뭐, 난 잘 이해가 안 가지만,</yexiaoyang.character.branch.warehouse.02>
+  <yexiaoyang.character.branch.warehouse.02>그렇게 자리가 부족해? 난 잘 이해가 안 가지만,</yexiaoyang.character.branch.warehouse.02>
   <yexiaoyang.character.branch.warehouse.03>뭐, 네 선택을 존중할게~</yexiaoyang.character.branch.warehouse.03>
   <yexiaoyang.character.branch.c.01>……오, 너 제법 행동이 빠른데?</yexiaoyang.character.branch.c.01>
   <yexiaoyang.character.branch.c.02>와, 근데 너 돈이 얼마나 많으면 방을 저렇게 많이 지어?</yexiaoyang.character.branch.c.02>
@@ -33,9 +33,9 @@
   <yexiaoyang.character.branch.d.08>……</yexiaoyang.character.branch.d.08>
   <yexiaoyang.character.branch.d.09>그게 나쁘다는 건 아니야. 네 게임이니까.</yexiaoyang.character.branch.d.09>
   <yexiaoyang.character.branch.d.10>그냥 내가 널 놀라게 해 주고 싶었거든.</yexiaoyang.character.branch.d.10>
-  <yexiaoyang.character.branch.d.11>이런 생각 했지? ‘아하! 방을 미리 다 지어 놓으면 어떻게 될까?’</yexiaoyang.character.branch.d.11>
+  <yexiaoyang.character.branch.d.11>이런 생각 했지? ‘아하! 방을 미리 다 지어 놓으면……’</yexiaoyang.character.branch.d.11>
   <yexiaoyang.character.branch.d.12>‘그럼 모드 만든 사람은 뭐라고 할까?’</yexiaoyang.character.branch.d.12>
-  <yexiaoyang.character.branch.d.13>하지만 네가 내 다음 말을 예상할 것까지 내가 예상했을 줄은 몰랐겠지.</yexiaoyang.character.branch.d.13>
+  <yexiaoyang.character.branch.d.13>하지만 내가 네 예상까지 예상했을 줄은 몰랐겠지?</yexiaoyang.character.branch.d.13>
   <yexiaoyang.character.branch.d.14>네가 방을 미리 지을 수도 있다는 건 벌써 생각해 뒀다고.</yexiaoyang.character.branch.d.14>
   <yexiaoyang.character.branch.d.15>아무튼, 방이 다 됐으니 내일 다시 와서 다른 재밌는 얘길 해 줄게.</yexiaoyang.character.branch.d.15>
   <yexiaoyang.character.branch.d.16>잘 있어, 꼬마 {fruitName}.</yexiaoyang.character.branch.d.16>
@@ -44,10 +44,10 @@
   <yexiaoyang.character.security.03>의회에서 오신……</yexiaoyang.character.security.03>
   <yexiaoyang.character.security.04>어쩐 일로 여기 계십니까? 이 전당포 주인과 잘 아시는 사이입니까?</yexiaoyang.character.security.04>
   <yexiaoyang.character.security.05>……아, 네. 이 가게가…… 참 흥미로워서요.</yexiaoyang.character.security.05>
-  <yexiaoyang.character.security.06>세상에, 이 가게가 눈에 드셨단 말입니까?</yexiaoyang.character.security.06>
+  <yexiaoyang.character.security.06>세상에, 이 가게를 눈여겨보셨단 말입니까?</yexiaoyang.character.security.06>
   <yexiaoyang.character.security.07>혹시 사인 한 장 받을 수 있겠습니까? 제가 정말, 정말 팬입니다.</yexiaoyang.character.security.07>
   <yexiaoyang.character.security.08>어, 고마워요. 그런데 저, 하던 얘기 좀 마저……</yexiaoyang.character.security.08>
-  <yexiaoyang.character.security.09>아, 예, 예! 물론입니다. 두 분 하시던 말씀 마저 나누십시오.</yexiaoyang.character.security.09>
+  <yexiaoyang.character.security.09>아, 예, 예! 물론입니다. 두 분 계속 말씀 나누십시오.</yexiaoyang.character.security.09>
   <yexiaoyang.character.security.after>자, 보안대는 끌어들이지 말고 제대로 이야기하자.</yexiaoyang.character.security.after>
   <yexiaoyang.character.weapon.threat>너 정말 이것저것 다 해 보고 싶은 거구나?</yexiaoyang.character.weapon.threat>
   <yexiaoyang.character.weapon.dodge>히히~ 빗나갔지~ (〃'▽'〃)</yexiaoyang.character.weapon.dodge>
@@ -80,7 +80,7 @@
   <yexiaoyang.character.minister.intro.13>군대까지 불러서 네 영토를 공격할 거야.</yexiaoyang.character.minister.intro.13>
   <yexiaoyang.character.minister.intro.14>뭐, 너라면 그 정도는 감당할 수 있겠지?</yexiaoyang.character.minister.intro.14>
   <yexiaoyang.character.minister.intro.15>또 하나, 이제 보안대 평판은 200으로 고정돼.</yexiaoyang.character.minister.intro.15>
-  <yexiaoyang.character.minister.intro.16>이젠 보안대 바로 앞에서 거래 금지품을 팔아도 다들 못 본 척할 거야.</yexiaoyang.character.minister.intro.16>
+  <yexiaoyang.character.minister.intro.16>보안대원들 눈앞에서 거래 금지품을 팔아도 다들 못 본 척할 거야.</yexiaoyang.character.minister.intro.16>
   <yexiaoyang.character.minister.intro.17>너에 대한 수사 진행도는 계속 0으로 남을 거고.</yexiaoyang.character.minister.intro.17>
   <yexiaoyang.character.minister.intro.18>그래도 그 종이 한 장은 필요해.</yexiaoyang.character.minister.intro.18>
   <yexiaoyang.character.minister.intro.19>절차를 밟는 시늉은 해야 하니까.</yexiaoyang.character.minister.intro.19>
@@ -105,7 +105,7 @@
   <yexiaoyang.character.minister.security.05>저희를 놀리지 말아 주십시오, 장관님.</yexiaoyang.character.minister.security.05>
   <yexiaoyang.character.minister.security.06>맞습니다. 두 분이 얼마나 가까우신지는 다 압니다.</yexiaoyang.character.minister.security.06>
   <yexiaoyang.character.minister.security.07>그건 또 모르지. 내가 지금 너희 상관을 협박하고 있을지도 모르잖아?</yexiaoyang.character.minister.security.07>
-  <yexiaoyang.character.minister.security.08>위협하셨습니까? 저는 아무것도 못 봤습니다. 자네는 뭐 본 게 있나?</yexiaoyang.character.minister.security.08>
+  <yexiaoyang.character.minister.security.08>그러셨습니까? 저는 못 봤습니다. 자네는 뭐 본 게 있나?</yexiaoyang.character.minister.security.08>
   <yexiaoyang.character.minister.security.09>아니요. 무슨 일이 있었는지 전혀 모르겠습니다.</yexiaoyang.character.minister.security.09>
   <yexiaoyang.character.minister.security.10>아무튼, 오래 사십시오.</yexiaoyang.character.minister.security.10>
   <yexiaoyang.character.minister.security.after>공공 자원 낭비하는 데는 너만 한 사람이 없다니까.</yexiaoyang.character.minister.security.after>
@@ -120,7 +120,7 @@
   <yexiaoyang.character.middle.loss.02>이젠 그쪽도 승강기 통로로 내려올 수 있어. 하층 구역에 있는 네 거점들이 다시 위험해진 거야.</yexiaoyang.character.middle.loss.02>
   <yexiaoyang.character.middle.loss.03>정거장 지도를 열고 중층 구역을 골라. 왼쪽 아래에 있는 승강기 요새부터 되찾아야 다른 거점도 공격할 수 있어.</yexiaoyang.character.middle.loss.03>
   <yexiaoyang.character.middle.loss.04>이번엔 문 지킬 사람을 남겨 둬. 다음에 너 보러 올 때 통행증까지 발급받고 싶진 않거든.</yexiaoyang.character.middle.loss.04>
-  <yexiaoyang.character.middle.retaken.01>승강기 요새를 뺏겼다길래 무슨 잔소리를 할지 다 생각해 뒀는데, 와 보니 우리 사람들이 다시 문을 지키고 있네.</yexiaoyang.character.middle.retaken.01>
+  <yexiaoyang.character.middle.retaken.01>승강기 요새를 뺏긴 걸 두고 한바탕 잔소리할 준비까지 했는데, 와 보니 문 앞에 다시 우리 사람들이 있네.</yexiaoyang.character.middle.retaken.01>
   <yexiaoyang.character.middle.retaken.02>빠르긴 하네. 승강기에 병력 좀 남겨 두고, 중층 구역 안쪽으로 계속 들어가자.</yexiaoyang.character.middle.retaken.02>
   <yexiaoyang.abyss.gear_type>심연</yexiaoyang.abyss.gear_type>
 </LanguageData>

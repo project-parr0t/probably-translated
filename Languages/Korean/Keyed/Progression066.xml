@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.progression.rank.1>신병</yexiaoyang.progression.rank.1>
   <yexiaoyang.progression.rank.2>상병</yexiaoyang.progression.rank.2>
@@ -21,13 +21,13 @@
   <yexiaoyang.progression.result.promoted>{soldier}: 경험치 +{experience}, {rank}({level}레벨) 진급.</yexiaoyang.progression.result.promoted>
   <yexiaoyang.progression.result.loss>{soldier}: 경험치 −{experience}, 현재 {rank}({level}레벨).</yexiaoyang.progression.result.loss>
   <yexiaoyang.progression.result.maximum>{soldier}: 최고 계급 {rank}({level}레벨)에 도달했습니다.</yexiaoyang.progression.result.maximum>
-  <yexiaoyang.progression.hostile_only_combat>이 세력과는 영구적인 적대 관계입니다. 습격과 점령만 가능하며 일반 거래나 작업은 할 수 없습니다.</yexiaoyang.progression.hostile_only_combat>
+  <yexiaoyang.progression.hostile_only_combat>이 세력과는 이제 철천지원수 사이입니다. 습격과 점령만 가능하며 일반 거래나 작업은 할 수 없습니다.</yexiaoyang.progression.hostile_only_combat>
   <yexiaoyang.progression.return_pending>인원이 {site}에 머물고 있습니다. 내일 복귀합니다.</yexiaoyang.progression.return_pending>
   <yexiaoyang.progression.report.returned>{site}에서 돌아온 인원: {soldiers}.</yexiaoyang.progression.report.returned>
   <yexiaoyang.progression.report.stolen>{site}에서 들키지 않고 절도에 성공했습니다. 획득한 자원은 {credits}크레딧, 식량 {food}, 자재 {materials}입니다. 계산대로 보낼 무작위 물품을 최대 {items}개까지 포장하고 있습니다.</yexiaoyang.progression.report.stolen>
   <yexiaoyang.progression.desc.raid>언제든 파견할 수 있습니다. 파견 즉시 습격을 시작하며 현장에서 승패를 가립니다. 1인당 식량 20포인트를 소모합니다. 인원은 현지에 머물다가 다음 날 복귀합니다. 상자에 든 물품의 총가치는 거점의 전체 추정 화력을 100 단위로 내림한 값입니다. 자원과 노획 장비는 별도로 계산합니다.</yexiaoyang.progression.desc.raid>
   <yexiaoyang.progression.desc.occupy>언제든 파견할 수 있습니다. 파견 즉시 점령전을 시작하며 현장에서 승패를 가립니다. 1인당 식량 20포인트를 소모합니다. 인원은 현지에 머물다가 다음 날 복귀합니다.
-승리하면 해당 세력이 사라지고, 패배하면 해당 세력과 영구적인 적대 관계가 됩니다.</yexiaoyang.progression.desc.occupy>
+승리하면 해당 세력이 사라지고, 패배하면 해당 세력과 철천지원수가 됩니다.</yexiaoyang.progression.desc.occupy>
   <yexiaoyang.progression.cost.combat>즉시 전투를 시작합니다. 비용: 식량 {food}, {credits}크레딧, 자재 {materials}. 부대는 내일 복귀합니다.</yexiaoyang.progression.cost.combat>
   <yexiaoyang.progression.battle.result.title>전투 정산</yexiaoyang.progression.battle.result.title>
   <yexiaoyang.progression.battle.result.victory>전투 승리</yexiaoyang.progression.battle.result.victory>
@@ -38,14 +38,14 @@
   <yexiaoyang.progression.battle.result.lower_city>하층 평판: {before} → {after}</yexiaoyang.progression.battle.result.lower_city>
   <yexiaoyang.progression.battle.result.return>전투 인원은 내일 복귀합니다.</yexiaoyang.progression.battle.result.return>
   <yexiaoyang.progression.battle.result.progression>병력 성장</yexiaoyang.progression.battle.result.progression>
-  <yexiaoyang.progression.battle.result.lost_equipment>전투에서 패한 병사들은 목숨은 건졌지만 착용한 장비를 모두 빼앗겼습니다.</yexiaoyang.progression.battle.result.lost_equipment>
+  <yexiaoyang.progression.battle.result.lost_equipment>전투에서 패한 병사들은 목숨을 건졌지만 착용한 장비를 모두 빼앗겼습니다.</yexiaoyang.progression.battle.result.lost_equipment>
   <yexiaoyang.progression.battle.result.continue>지도로 돌아가기</yexiaoyang.progression.battle.result.continue>
   <yexiaoyang.progression.battle.result.none>없음</yexiaoyang.progression.battle.result.none>
   <yexiaoyang.progression.rank.1.description>기초부터 배우는 신입이거나 강등된 베테랑입니다. 처음엔 화력과 생존력이 낮지만 꾸준히 훈련하면 크게 성장합니다.</yexiaoyang.progression.rank.1.description>
   <yexiaoyang.progression.rank.2.description>기초 훈련을 마쳐 이제 더 많은 장비를 휴대할 수 있습니다. 전술도 조금은 알고, 총을 쏠 때는 적어도 조준은 합니다. 총알받이보다는 조금 낫습니다.</yexiaoyang.progression.rank.2.description>
   <yexiaoyang.progression.rank.3.description>하층 구역의 위험한 거리에 점점 익숙해지고 있습니다. 총격전에서 엄폐물을 찾고 살아남는 데 능해졌습니다. 믿고 맡길 만한 전투원입니다.</yexiaoyang.progression.rank.3.description>
   <yexiaoyang.progression.rank.4.description>부대의 버팀목인 베테랑입니다. 거리에서 아무리 혼란스러운 총격전이 벌어져도 침착하게 대처합니다. 이제 하층 구역에서도 함부로 건드릴 수 없는 상대입니다.</yexiaoyang.progression.rank.4.description>
-  <yexiaoyang.progression.rank.5.description>슬슬 장교 티가 나지만 궂은일은 아직 직접 합니다. 화력이 크게 강해지고 더 많은 장비를 휴대할 수 있게 돼 거리에서도 함부로 건드리는 사람이 없습니다.</yexiaoyang.progression.rank.5.description>
+  <yexiaoyang.progression.rank.5.description>슬슬 장교 티가 나지만 궂은일은 여전히 직접 합니다. 화력이 한층 강해지고 더 많은 장비를 휴대할 수 있게 되어 거리에서는 경외의 대상이 됐습니다.</yexiaoyang.progression.rank.5.description>
   <yexiaoyang.progression.rank.6.description>임무를 믿고 맡길 수 있는 장교입니다. 풍부한 전투 경험 덕에 생존력이 뛰어나 전당포 경비에 없어서는 안 될 인력입니다.</yexiaoyang.progression.rank.6.description>
   <yexiaoyang.progression.rank.7.description>경험이 풍부한 베테랑입니다. 위험한 거리 싸움도 일상이라 상황을 통제하며 대량의 물자까지 챙겨 돌아올 수 있습니다.</yexiaoyang.progression.rank.7.description>
   <yexiaoyang.progression.rank.8.description>세력의 버팀목입니다. 풍부한 경험과 침착한 대처로 신뢰를 쌓았고, 화력과 생존력이 두루 뛰어납니다.</yexiaoyang.progression.rank.8.description>

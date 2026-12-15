@@ -1,7 +1,7 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.ui.cluster.nightly_smelting>야간 제련</yexiaoyang.ui.cluster.nightly_smelting>
-  <yexiaoyang.ui.manual.smelting.body>투입 칸에 원료를 넣으면 밤사이에 자동으로 제련해 주괴를 배출 칸에 놓습니다. 일반 용광로는 금속 2개로 주괴 1개를, 고로는 금속 3개로 주괴 2개를 만듭니다. 고철 대신 광석을 쓰면 주괴의 순도가 더 높아집니다. 융제나 품질 모듈을 쓰면 순도가 높아지고, 설비를 업그레이드하면 최소 순도를 완전 순도까지 높일 수 있습니다. 설비의 전기 요금은 방의 일일 정액 전기 요금에 포함됩니다.</yexiaoyang.ui.manual.smelting.body>
+  <yexiaoyang.ui.manual.smelting.body>투입 칸에 넣은 원료는 밤사이에 자동으로 제련되며, 완성된 주괴는 배출 칸에서 꺼낼 수 있습니다. 일반 용광로는 금속 2개로 주괴 1개를, 고로는 금속 3개로 주괴 2개를 만듭니다. 고철 대신 광석을 쓰면 주괴의 순도가 더 높아집니다. 융제나 품질 모듈을 사용해도 순도가 높아집니다. 설비를 업그레이드할수록 최소 순도가 높아지며, 최고 등급 설비로는 완전 순도의 주괴를 만들 수 있습니다. 방의 일일 정액 전기 요금에는 설비 사용분도 포함됩니다.</yexiaoyang.ui.manual.smelting.body>
   <yexiaoyang.ui.manual.smelting.title>제련 안내서</yexiaoyang.ui.manual.smelting.title>
   <yexiaoyang.ui.smelting.withdraw_flux>융제 꺼내기 ({count})</yexiaoyang.ui.smelting.withdraw_flux>
   <yexiaoyang.ui.smelting.withdraw_flux_tooltip>이 용광로에 들어 있는 융제의 양입니다. 클릭하면 융제가 기계 투입 칸으로 돌아갑니다. 고급 융제는 제련할 때 소모되지 않습니다.</yexiaoyang.ui.smelting.withdraw_flux_tooltip>

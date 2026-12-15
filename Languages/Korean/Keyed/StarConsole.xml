@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.ui.console.star_fuel_visitor_queued>다음 손님은 플라즈마 연료 셀을 감정받으러 옵니다.</yexiaoyang.ui.console.star_fuel_visitor_queued>
   <yexiaoyang.ui.console.star_fuel_appraisal_help>플라즈마 연료 셀 감정을 의뢰할 손님을 다음 방문자로 지정합니다. 연료 셀은 기본 게임에 등장하는 종류 중에서 무작위로 선택됩니다.</yexiaoyang.ui.console.star_fuel_appraisal_help>

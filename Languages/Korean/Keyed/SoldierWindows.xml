@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.soldiers.ui.recruit_title>병력 모집</yexiaoyang.soldiers.ui.recruit_title>
   <yexiaoyang.soldiers.ui.roster_title>병사 기록</yexiaoyang.soldiers.ui.roster_title>
@@ -27,9 +27,9 @@
   <yexiaoyang.soldiers.ui.recruited>병사를 모집했습니다.</yexiaoyang.soldiers.ui.recruited>
   <yexiaoyang.soldiers.ui.equipment>소지품</yexiaoyang.soldiers.ui.equipment>
   <yexiaoyang.soldiers.ui.dismiss>해고</yexiaoyang.soldiers.ui.dismiss>
-  <yexiaoyang.soldiers.ui.explanation>화력은 병사의 공격력을 나타내며, 소지한 무기에 따라 달라집니다. 총기의 스타일, 신뢰성, 반동 제어, 조작성, 명중률은 각 수치의 절반이 병사의 화력에 반영됩니다. 근접 무기는 무기별 고유 화력 수치가 그대로 반영됩니다.
-생존력은 병사의 체력으로, 공격을 얼마나 견딜 수 있는지 나타냅니다. 의료 물품을 휴대하면 생존력이 크게 높아집니다.
-가방 칸 수는 병사가 휴대할 수 있는 물품의 양을 나타냅니다.</yexiaoyang.soldiers.ui.explanation>
+  <yexiaoyang.soldiers.ui.explanation>화력은 병사의 공격력을 결정하며 소지한 무기에 따라 달라집니다. 총기는 스타일, 신뢰성, 반동 제어, 조작성, 명중률이 각각 절반씩 화력에 반영됩니다. 근접 무기는 무기별 고유 화력이 그대로 더해집니다.
+생존력은 병사의 체력으로, 공격을 몇 번까지 견딜 수 있는지를 결정합니다. 의료 물품을 휴대하면 생존력이 크게 높아집니다.
+가방 칸 수에 따라 병사가 휴대할 수 있는 물품의 양이 달라집니다.</yexiaoyang.soldiers.ui.explanation>
   <yexiaoyang.soldiers.ui.backpack_items_retained>가방에 있던 물품이 임시 보관되어 있습니다. 해당 물품을 추가한 모드를 복원하고 가방에 빈칸을 확보한 뒤 저장 파일을 다시 불러오세요.</yexiaoyang.soldiers.ui.backpack_items_retained>
   <yexiaoyang.soldiers.ui.recruit_hold>후보 고정</yexiaoyang.soldiers.ui.recruit_hold>
   <yexiaoyang.soldiers.ui.recruit_hold_tooltip>선택하면 이 후보자가 모집 명단에 고정됩니다. 후보자를 영입하거나 고정을 해제하기 전까지는 날짜가 바뀌거나 명단이 갱신되어도 그대로 남습니다.</yexiaoyang.soldiers.ui.recruit_hold_tooltip>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.command.resources.food_points_tooltip>식량 포인트: {points}</yexiaoyang.command.resources.food_points_tooltip>
   <yexiaoyang.command.resources.food_points_stack>식량 포인트: {points} (묶음 전체)</yexiaoyang.command.resources.food_points_stack>
@@ -16,7 +16,7 @@
   <yexiaoyang.command.resources.no_recipes>해당 물품을 변환하면 인출할 수 있습니다.</yexiaoyang.command.resources.no_recipes>
   <yexiaoyang.command.resources.no_space>자원이나 보관 공간이 부족합니다.</yexiaoyang.command.resources.no_space>
   <yexiaoyang.command.resources.converted>자원 포인트 {points}점을 얻었습니다.</yexiaoyang.command.resources.converted>
-  <yexiaoyang.command.resources.calories_carried>다음 식량 포인트 계산을 위해 이월된 열량: {calories} kcal</yexiaoyang.command.resources.calories_carried>
+  <yexiaoyang.command.resources.calories_carried>남은 열량 {calories} kcal는 다음에 식량을 포인트로 변환할 때 합산됩니다.</yexiaoyang.command.resources.calories_carried>
   <yexiaoyang.command.resources.bulk_result>물품 묶음 {count}개를 변환했습니다.</yexiaoyang.command.resources.bulk_result>
   <yexiaoyang.command.resources.bulk_food>식량</yexiaoyang.command.resources.bulk_food>
   <yexiaoyang.command.resources.bulk_material>재료</yexiaoyang.command.resources.bulk_material>
@@ -25,7 +25,7 @@
 변환 시 받을 포인트: {points}</yexiaoyang.command.resources.bulk_confirm>
   <yexiaoyang.command.resources.bulk_confirm_yes>전환</yexiaoyang.command.resources.bulk_confirm_yes>
   <yexiaoyang.command.resources.bulk_quote_changed>변환할 수 있는 물품이 달라졌습니다. 다시 확인하세요.</yexiaoyang.command.resources.bulk_quote_changed>
-  <yexiaoyang.command.resources.bulk_quote_unavailable>지금은 이번 변환으로 받을 포인트를 계산할 수 없습니다.</yexiaoyang.command.resources.bulk_quote_unavailable>
+  <yexiaoyang.command.resources.bulk_quote_unavailable>지금은 변환 시 받을 포인트를 계산할 수 없습니다.</yexiaoyang.command.resources.bulk_quote_unavailable>
   <yexiaoyang.command.resources.bulk_convert_failed>일괄 변환이 중단됐습니다. 남은 물품과 보유 자원 포인트를 확인하세요.</yexiaoyang.command.resources.bulk_convert_failed>
   <yexiaoyang.command.resources.extracted>물품 {count}개를 인출했습니다.</yexiaoyang.command.resources.extracted>
 </LanguageData>

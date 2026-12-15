@@ -103,7 +103,7 @@ namespace ProbablyStolenKo
         {
             var bytes = ModHelper.ReadModFileBytes(TargetModId, "UpperLevels.dll");
             if (bytes == null) return false;
-            const string expected = "e61e2758fd98ecb7baf6bf07949d22bb32ea54967ee9d9c65d561c6cf2a0653d";
+            const string expected = "d6accbbc9ed9d84e681b83508b39af8a50ec9dc5540b16d1a7b5100f091f2936";
             const string hex = "0123456789abcdef";
             using (var hash = SHA256.Create())
             {
@@ -971,6 +971,23 @@ namespace ProbablyStolenKo
                 new LabelRule("Page 4", "페이지 4"),
                 new LabelRule("Page 5", "페이지 5"),
             }),
+            new BookRule("ul_broker_guide", "e8abefa17267521806c538bfdb0b6227c41d7f16ff65cb21f53d6f14dc138d43", new LabelRule("中间客行规手册", "중개인 실무 안내서"), new[]
+            {
+                new LabelRule("Page 1", "페이지 1"),
+                new LabelRule("Page 2", "페이지 2"),
+                new LabelRule("Page 3", "페이지 3"),
+                new LabelRule("Page 4", "페이지 4"),
+                new LabelRule("Page 5", "페이지 5"),
+                new LabelRule("Page 6", "페이지 6"),
+                new LabelRule("Page 7", "페이지 7"),
+                new LabelRule("Page 8", "페이지 8"),
+                new LabelRule("Page 9", "페이지 9"),
+                new LabelRule("Page 10", "페이지 10"),
+                new LabelRule("Page 11", "페이지 11"),
+                new LabelRule("Page 12", "페이지 12"),
+                new LabelRule("Page 13", "페이지 13"),
+                new LabelRule("Page 14", "페이지 14"),
+            }),
             new BookRule("ul_newcomer_guide", "a135831f2f3a9c4199d3fcdeab38fefd67acdb922c90016defd3f444badbd490", new LabelRule("开店守则", "상점 운영 안내서"), new[]
             {
                 new LabelRule("Page 1", "페이지 1"),
@@ -1004,10 +1021,11 @@ namespace ProbablyStolenKo
                 new LabelRule("Page 9", "페이지 9"),
                 new LabelRule("Page 10", "페이지 10"),
             }),
-            new BookRule("ul_readme", "1ce2df54e7d0e00118dd45df9c1e810f82de3662e14f27cef3a8973b592b5f97", null, new[]
+            new BookRule("ul_readme", "c6ebbd9e0fca4934f1c4abddd2d65ab46c3cb79d3d83a1e5ea00a17583af5d49", null, new[]
             {
                 new LabelRule("Page 1", "페이지 1"),
                 new LabelRule("Page 2", "페이지 2"),
+                new LabelRule("Page 3", "페이지 3"),
                 new LabelRule("Page 4", "페이지 4"),
                 new LabelRule("Page 5", "페이지 5"),
                 new LabelRule("Page 6", "페이지 6"),

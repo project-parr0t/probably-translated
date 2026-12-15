@@ -14,7 +14,7 @@ dsp_poet_admirer_description,흠모자의 쪽지는 50 크레딧 상당의 사�
 dsp_magician_piper_description,폐기장에 쥐를 데려가면 한 마리당 한 번 더 폐품을 수집할 수 있습니다. (최대 10회)
 dsp_careless_tutor_name,덜렁대는 멘토
 dsp_careless_tutor_description,"멘토는 신문을 사 주는 걸 잊었지만, 자신은 샀다고 믿습니다. 신문은 오지 않으며 이벤트는 일어나지만 달력에는 표시되지 않습니다. 야간 서비스에서 신문을 구독하면 이 특성이 해제됩니다."
-dsp_admirer_poem_28,"그대 나이 들어 머리 희어지고 졸음에 겨워 난롯가에서 꾸벅일 때, 이 책을 꺼내 보아요. — 예이츠 「그대 늙었을 때」"
+dsp_admirer_poem_28,"그대 나이 들어 머리가 희어지고 난롯가에서 졸음에 겨워 고개를 떨굴 때, 이 책을 꺼내 보아요. — 예이츠 「그대 늙었을 때」"
 dsp_admirer_poem_29,"그러나 단 한 사람은 그대 안에 깃든 순례자의 영혼을 사랑했고, 변해 가는 그대 얼굴에 어린 슬픔을 사랑했다. — 예이츠 「그대 늙었을 때」"
 dsp_admirer_poem_30,"그 놀라운 순간을 기억한다. 그대가 내 앞에 나타났다. 스쳐 가는 환영처럼, 순수한 아름다움의 정령처럼. — 푸시킨 「케른에게」"
 dsp_admirer_poem_31,한때 그대를 사랑했다. 그 사랑이 아직 내 영혼에서 다 꺼지지 않았는지도 모른다. — 푸시킨 「그대를 사랑했노라」
@@ -121,7 +121,7 @@ dsp_admirer_poem_10,"언제쯤 함께 서창의 촛불 심지를 다듬으며, �
 dsp_admirer_poem_12,이 정을 추억이 된 뒤에야 느끼겠는가. 그때도 이미 아득하고 서글펐거늘. — 이상은 「금슬」
 dsp_admirer_poem_16,봄밤의 한순간은 천금과도 같아라. 꽃향기는 맑고 달빛에는 그늘이 지네. — 소식 「춘소」
 dsp_admirer_poem_20,"그대 그리는 마음은 서강의 물과 같아, 밤낮없이 동쪽으로 흘러 멈출 때가 없네. — 어현기 「강릉수망기자안」"
-dsp_admirer_poem_22,꽃이 피어 꺾을 만하면 곧장 꺾어라. 꽃이 다 진 뒤에 빈 가지만 꺾지 마라. — 두추랑 「금루의」
+dsp_admirer_poem_22,꽃이 피어 꺾을 만하면 곧장 꺾어라. 꽃이 다 져 빈 가지만 남을 때까지 기다리지 마라. — 두추랑 「금루의」
 dsp_admirer_poem_24,"그대는 대나무 말을 타고 와, 걸상 둘레를 돌며 풋매실로 장난쳤지. — 이백 「장간행」"
 dsp_admirer_poem_25,"하늘에서는 비익조가 되고, 땅에서는 연리지가 되기를. — 백거이 「장한가」"
 dsp_hydro_manual_name,배관 수경재배의 비결
@@ -207,7 +207,7 @@ dsp_cartel_report_line,그래? 쓴맛을 좀 봐야 정신을 차리겠군.
 dsp_georgio_deliver_1,조르지오가 왔다!
 dsp_georgio_deliver_2,이 보물들 좀 봐!
 dsp_georgio_done,"또 보자고, 친구!"
-dsp_georgio_greet,"반갑네, 친구! 자네 오늘 운이 참 좋구먼!"
+dsp_georgio_greet,"안녕, 친구! 오늘 자네 운이 아주 좋은데!"
 dsp_georgio_ready,이 조르지오가 내일 가져다줄게!
 dsp_hydro_menu_row,수경 재배용 물
 dsp_job_phone_bye,필요하면 또 전화해.
@@ -237,9 +237,17 @@ dsp_ration_choice_none,"아뇨, 괜찮아요."
 dsp_ration_courier_again,더 필요하신가요? 식품 할당량이 아직 {0} 남아 있어요.
 dsp_ration_courier_hello,이번 주 배급 식품을 가져왔어요. 식품 할당량이 {0} 남아 있어요. 얼마나 구매하시겠어요?
 dsp_ration_donate,기부
-dsp_ration_recycler_intro,저는 푸드뱅크를 맡고 있어요. 배급소 분소에 남는 식품을 사들이고 있어요. 매입 예산이 다 떨어지면 기부도 환영해요. 기부하시면 식품 할당량을 늘리는 데도 도움이 돼요.
+dsp_ration_recycler_intro,저는 푸드뱅크 책임자예요. 배급소 분소에 남은 식품을 다시 사들여요. 매입 예산이 다 떨어지면 기부도 환영해요. 기부하시면 식품 할당량을 늘리는 데도 도움이 돼요.
 dsp_ration_week_log,"배급소 분소: 이번 주 할당량 +{0}, 현재 {1}."
 dsp_shutter_morning_failed,"오늘 아침 정산 중 오류가 발생했습니다. 배당금 지급, 감정서 발급 등 일부 정산 항목이 반영되지 않았을 수 있습니다. 상점은 정상적으로 열 수 있습니다."
 dsp_supplier_already_coming,이미 오는 중이야. 내일 도착해.
-dsp_supplier_order_line,"좋아요, 내일 뵐게요."
+dsp_supplier_order_line,"좋아, 내일 보자."
 dsp_trash_dump_menu,쏟아 버리기
+dsp_jackie_no_candidate,이번에는 조건에 맞는 무기가 없어 아무것도 만들지 못했습니다.
+dsp_jackie_create_failed,무기를 생성할 수 없어 합성에 실패했습니다. 다른 모드에서 해당 무기를 변경했을 수 있습니다.
+dsp_jackie_merge_failed,이번 합성은 실패했습니다.
+dsp_trash_chute_no_stash,매립지의 비밀 보관함이 없거나 아직 수리가 끝나지 않아 아무것도 버리지 못했습니다.
+dsp_phone_frugal_description,"전화를 걸 때마다 10크레딧이 듭니다. 모든 전화 배달 서비스에서 상품 수량은 50%, 예산은 25% 늘어납니다. 소수점 이하는 올림합니다."
+dsp_share_cigarette_description,"손님과 담배 한 갑을 나눠 피우면 손님의 예산은 50+10%, 거래 평판 배율은 0.6 증가하며, 5%의 거래 보너스를 얻습니다. 정품 담배는 가짜 담배의 두 배 효과를 냅니다."
+dsp_opening_bonus_description,"7%의 거래 보너스를 얻습니다. 보너스는 매일 1%씩 줄어들며, 0이 되면 이 특성이 사라집니다."
+dsp_silvertongue_description,"가격 인상 성공률이 높아지고, 가격을 올릴 때 잃는 평판은 절반으로 줄어듭니다. 가격을 깎아 주면 평판을 평소보다 절반 더 얻습니다."

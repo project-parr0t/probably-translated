@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.soldier.candidate_missing>모집 후보 명단이 바뀌었습니다.</yexiaoyang.soldier.candidate_missing>
   <yexiaoyang.soldier.capacity_full>병력 한도에 도달했습니다.</yexiaoyang.soldier.capacity_full>
@@ -9,7 +9,7 @@
   <yexiaoyang.soldier.soldier_missing>병사 기록을 찾을 수 없습니다.</yexiaoyang.soldier.soldier_missing>
   <yexiaoyang.soldier.unavailable>이용 불가</yexiaoyang.soldier.unavailable>
   <yexiaoyang.soldier.identity.lower_thug>하층 불량배</yexiaoyang.soldier.identity.lower_thug>
-  <yexiaoyang.soldier.bio.lower_thug>흔한 길거리 불량배입니다. 몸도 약하고 겁도 많고, 총알이 표적에 맞을지는 하늘에 맡깁니다. 그래도 사람은 사람입니다. 사람이면 어디든 쓸 데가 있겠죠.</yexiaoyang.soldier.bio.lower_thug>
+  <yexiaoyang.soldier.bio.lower_thug>흔한 길거리 불량배입니다. 몸도 약하고 겁도 많고, 총알이 표적에 맞을지는 하늘에 맡깁니다. 그래도 사람은 사람입니다. 사람이라면 누구나 쓸 데가 있겠죠.</yexiaoyang.soldier.bio.lower_thug>
   <yexiaoyang.soldier.identity.lower_adventurer>하층 모험가</yexiaoyang.soldier.identity.lower_adventurer>
   <yexiaoyang.soldier.bio.lower_adventurer>이 모험가에겐 하층 구역의 골목길이 곧 황야입니다. 물자와 도주로를 찾는 데 능하며, 가끔은 부탁한 물건까지 찾아옵니다.</yexiaoyang.soldier.bio.lower_adventurer>
   <yexiaoyang.soldier.identity.lower_gangster>하층 갱단원</yexiaoyang.soldier.identity.lower_gangster>
@@ -23,7 +23,7 @@
   <yexiaoyang.soldier.identity.veteran_assassin>노련한 암살자</yexiaoyang.soldier.identity.veteran_assassin>
   <yexiaoyang.soldier.bio.veteran_assassin>몸값은 비싸고 말수는 적습니다. 당신이 아직 적을 찾고 있을 때 이쪽은 벌써 다음 일거리를 생각합니다.</yexiaoyang.soldier.bio.veteran_assassin>
   <yexiaoyang.soldier.identity.security_officer>보안대 대원</yexiaoyang.soldier.identity.security_officer>
-  <yexiaoyang.soldier.bio.security_officer>훈련도 받고 길목도 지키고 온갖 사고도 수습해 봤습니다. 이제는 이번 초과 근무 수당을 누가 주는지만 궁금합니다.</yexiaoyang.soldier.bio.security_officer>
+  <yexiaoyang.soldier.bio.security_officer>훈련도 받고 길목도 지키고 온갖 사고도 수습해 봤습니다. 지금 궁금한 건 이번 초과 근무 수당을 누가 주느냐는 것뿐입니다.</yexiaoyang.soldier.bio.security_officer>
   <yexiaoyang.soldier.identity.senior_security_officer>보안대 베테랑</yexiaoyang.soldier.identity.senior_security_officer>
   <yexiaoyang.soldier.bio.senior_security_officer>하층 구역에서 베테랑이 될 때까지 살아남았다는 것만으로도 훌륭한 이력입니다. 규정을 전부 꿰고 있지만, 다 지키겠다고 약속한 적은 없습니다.</yexiaoyang.soldier.bio.senior_security_officer>
   <yexiaoyang.soldier.identity.retired_army_officer>퇴역 장교</yexiaoyang.soldier.identity.retired_army_officer>

@@ -1,7 +1,7 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.dispatch.title>자동 임무 배정</yexiaoyang.dispatch.title>
-  <yexiaoyang.dispatch.rule>이 병사는 매일 정산 전에 지정한 장소에서 임무를 수행합니다. ‘무작위’를 선택하면 매일 임무를 수행할 수 있는 장소 중 한 곳을 고릅니다. 식량이 부족하면 그날은 임무를 건너뜁니다.</yexiaoyang.dispatch.rule>
+  <yexiaoyang.dispatch.rule>이 병사는 매일 정산 전에 지정된 장소에서 임무를 수행합니다. ‘무작위’를 선택하면 매일 임무를 수행할 수 있는 장소 중 한 곳이 자동으로 정해집니다. 식량이 부족하면 그날은 임무를 건너뜁니다.</yexiaoyang.dispatch.rule>
   <yexiaoyang.dispatch.action>자동 수행 임무</yexiaoyang.dispatch.action>
   <yexiaoyang.dispatch.destination>수행 장소</yexiaoyang.dispatch.destination>
   <yexiaoyang.dispatch.none>자동 배정 없음</yexiaoyang.dispatch.none>

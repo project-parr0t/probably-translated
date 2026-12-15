@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <gift_empty_water_jug>빈 6,000mL 물통</gift_empty_water_jug>
   <gift_none>없음</gift_none>
@@ -33,10 +33,10 @@
   <yexiaoyang.ui.water.faucet_description>여기서 물통을 사용하면 물을 채울 수 있습니다.</yexiaoyang.ui.water.faucet_description>
   <yexiaoyang.ui.water.faucet_name>방 수도꼭지</yexiaoyang.ui.water.faucet_name>
   <yexiaoyang.ui.water.improved_name>개량 정수 구역</yexiaoyang.ui.water.improved_name>
-  <yexiaoyang.ui.water.manual_body>통합 정수 설비 사용법 및 모듈 안내.
+  <yexiaoyang.ui.water.manual_body>통합 정수 설비 사용법 및 모듈 안내
 
-이 설비는 한 번에 일반 정수기 {equivalents}대 분량의 물을 정수합니다.
-물통 슬롯: {count}개. 모든 슬롯에서 정수할 때는 물통 하나당 일반 정수기 {perTank}대분의 처리 용량을 배정합니다.
+이 설비는 물을 대량으로 정수하며, 처리 용량은 일반 정수기 {equivalents}대와 같습니다.
+물통 슬롯: {count}개. 모든 슬롯에서 정수 중일 때는 물통 하나당 일반 정수기 {perTank}대 분량의 처리 용량이 배정됩니다.
 정수가 필요한 물이 담긴 물통끼리 처리 용량을 나눠 씁니다. 정수할 물통이 하나뿐이면 전체 처리 용량을 쓰며, 빈 물통은 계산에서 제외됩니다.
 품질 모듈이 없어도 매일 밤 정수를 거듭하면 수질을 {quality}까지 높일 수 있습니다.</yexiaoyang.ui.water.manual_body>
   <yexiaoyang.ui.water.manual_modules>모듈 효과:
@@ -47,7 +47,7 @@
   <yexiaoyang.ui.water.manual_title>{name} 안내서</yexiaoyang.ui.water.manual_title>
   <yexiaoyang.ui.water.night_gifts>{roomName}: 일일 선물: {gifts}.</yexiaoyang.ui.water.night_gifts>
   <yexiaoyang.ui.water.night_gifts_pending>{roomName}: 일일 선물 {gifts}. 보관 공간 부족으로 대기 중인 선물: {pending}.</yexiaoyang.ui.water.night_gifts_pending>
-  <yexiaoyang.ui.water.night_purification>{roomName}: 전기 요금 {fee}크레딧. 물통 {containers}개에 담긴 물을 정수해 오염물 {removed}mL를 제거했습니다.</yexiaoyang.ui.water.night_purification>
+  <yexiaoyang.ui.water.night_purification>{roomName}: 전력 요금 {fee}크레딧. 물통 {containers}개에 담긴 물을 정수해 오염물 {removed}mL를 제거했습니다.</yexiaoyang.ui.water.night_purification>
   <yexiaoyang.ui.water.night_unpowered>{roomName}: 방 전원이 꺼져 있거나 가게가 정전 상태입니다. 정수와 일일 선물 배송이 중단됐습니다.</yexiaoyang.ui.water.night_unpowered>
   <yexiaoyang.ui.water.power_hint>가게 전력을 사용하며 이 방의 일일 요금은 고정입니다. 배터리는 필요 없습니다.</yexiaoyang.ui.water.power_hint>
   <yexiaoyang.ui.water.purity_cap>순도 상한: {amount}%</yexiaoyang.ui.water.purity_cap>

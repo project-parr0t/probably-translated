@@ -45,7 +45,7 @@ calendar_attr,(전단 -{0})
 calendar_clean,"(가게 앞 청소 +{0}, {1}밤)"
 log_clean_streak_1,가게에 전단이 붙지 않은 밤이 {0}번 연속 이어졌습니다. 지나가던 사람들이 한 번 더 눈길을 줍니다. 매력도 +{1}.
 log_clean_streak_2,하층 구역에서는 보기 드물게 {0}밤 연속으로 가게 앞을 깨끗이 유지했습니다. 매력도 +{1}.
-log_clean_streak_lost,전단이 밤새 붙어 있었습니다. 가게 앞을 깨끗하게 유지한 연속 일수가 초기화됐습니다.
+log_clean_streak_lost,가게 앞에 전단이 밤새 붙어 있어 연속 청결 기록이 초기화됐습니다.
 feature_haggle_buy,지저분한 가게: 상대가 값을 높여 부름
 feature_haggle_sell,지저분한 가게: 상대가 값을 낮춰 부름
 loc_name,하층 구역 중앙 통로
@@ -55,7 +55,7 @@ loc_patrol_desc,오늘 밤 보안대가 중앙 통로를 순찰하며 벽을 감
 loc_patrol_effect,붙이다가 적발될 확률 2배
 loc_patrol_here,오늘 밤 보안대가 순찰 중입니다. 전단을 붙이다가 적발될 확률이 2배입니다.
 loc_post_cards,전단 카드 붙이기 (보유 {0}장)
-loc_post_spray,스프레이로 대형 광고 그리기 (남은 횟수 {0})
+loc_post_spray,스프레이로 대형 광고 그리기 ({0}회 남음)
 loc_posted_tonight,오늘 밤 광고는 이미 끝냈습니다
 loc_bring_tools,"전단 카드도 스프레이 도구도 챙겨 오지 않았습니다. 네트워크 단말기에서 주문한 뒤, 가게로 배달되면 주머니나 배낭에 넣어 오세요."
 loc_nothing_carried,그걸 가지고 있지 않습니다.
@@ -95,12 +95,12 @@ log_clean_neon_progress,"플러그를 뽑고 밤새 녹슨 나사와 씨름했�
 log_neon_stolen,밤사이 누군가 부품을 챙기려고 복도 벽에서 플러그가 뽑힌 네온 간판 {0}개를 떼어 갔습니다.
 log_neon_new_fallback,누군가 밤사이 가게 벽에 네온 간판을 붙였습니다. 아직 불이 켜져 있습니다.
 promo_item_name,홍보 전단
-promo_item_desc,"가게 이름과 전화번호, '다음에 이 전단을 가져오시면 {0}% 할인'이라는 문구가 인쇄된 반 페이지 크기의 전단 묶음입니다. 고객이 물건을 살 때 전단 묶음을 상품과 함께 카운터에 올려두면 거래가 성사될 때 고객이 한 장을 가져갑니다(0 크레딧). 나머지는 돌려받습니다. 물건을 사고 전단을 받아 간 고객은 며칠 뒤 다른 물건을 사러 다시 오거나(전단 제시 시 {0}% 할인) 친구에게 전단을 건넬 수 있습니다."
+promo_item_desc,"가게 이름과 전화번호, '다음에 이 전단을 가져오시면 {0}% 할인'이라는 문구가 인쇄된 반 페이지 크기의 전단 묶음입니다. 고객이 물건을 살 때 전단 묶음을 상품과 함께 카운터에 올려두세요. 거래가 성사되면 고객이 한 장을 가져갑니다(0 크레딧). 나머지는 돌려받습니다. 전단을 받아 간 고객은 며칠 뒤 다른 물건을 사러 다시 오거나(전단 제시 시 {0}% 할인) 친구에게 전단을 건넬 수 있습니다."
 promo_item_flavor,'5% 할인' 문구가 가게 이름보다 더 크게 인쇄되어 있다.
 promo_uses,남은 전단 {0}/{1}장
 promo_hint,상품과 함께 카운터에 올려두세요. 거래가 성사되면 고객이 한 장 가져갑니다(0 크레딧).
 promo_order_name,홍보 전단 인쇄 ({0})
-promo_order_desc,홍보 전단 {0}장을 인쇄해 가게로 배달합니다. 고객이 물건을 살 때 전단 묶음을 상품과 함께 카운터에 올려두면 거래가 성사될 때 고객이 한 장을 가져갑니다. 전단을 가지고 다시 온 고객은 {1}% 할인받습니다. 하루 한 번 주문할 수 있습니다.
+promo_order_desc,홍보 전단 {0}장을 인쇄해 가게로 배달합니다. 고객이 물건을 살 때 전단 묶음을 상품과 함께 카운터에 올려두세요. 거래가 성사되면 고객이 한 장을 가져갑니다. 전단을 가지고 다시 온 고객은 {1}% 할인받습니다. 하루 한 번 주문할 수 있습니다.
 promo_feature,홍보 전단: {0}% 할인
 promo_refuse_nodeal,아직 아무것도 안 샀는데요. 전단은 받아서 뭐 해요?
 promo_refuse_twice,아까 한 장 받았어요.
@@ -115,7 +115,7 @@ promo_return_a_1,지난번에 홍보 전단을 가방에 넣어주셨죠. 가져
 promo_return_a_2,"저 또 왔어요. 그때 주신 전단, 계속 가지고 다녔어요."
 promo_return_a_3,저 기억하세요? 지난번에 전단을 주셨잖아요.
 promo_return_b_1,"이번엔 다른 걸 좀 볼게요. 전단에 {0}% 할인이라고 쓰여 있던데, 말 바꾸기 없어요."
-promo_return_b_2,지난번에 산 거 말고 다른 걸 보여 주세요. 약속하신 대로 {0}% 할인해 주세요.
+promo_return_b_2,지난번에 산 거 말고 다른 걸 보여 주세요. 약속대로 {0}% 할인해 주실 거죠?
 promo_return_b_3,이번엔 다른 걸 사볼게요. 전단 있으면 {0}% 할인 맞죠?
 promo_referral_1,친구가 홍보 전단을 보여줘서 구경하러 왔어요.
 promo_referral_2,이웃이 여기 괜찮다고 하더라고요. 전단도 줬어요.
@@ -155,7 +155,7 @@ highlight_none,현재 전단 없음
 cfg_highlight_key,모든 전단 강조 표시
 cfg_highlight_key_tip,"한 번 누르면 시야에 있는 모든 전단에 윤곽선이 표시되고, 3일이 지나 평판을 떨어뜨리는 전단은 주황색으로 표시됩니다. 다시 누르면 끕니다. 화면 중앙에 전단 수와 위치를 알려주는 문구가 뜹니다."
 order_no_room,가게에 물건을 놓을 자리가 없습니다. 주문이 접수되지 않았고 요금도 청구되지 않았습니다. 공간을 비운 뒤 다시 주문하세요.
-highlight_rescue_hint,가려져 있거나 클릭이 안 되나요? {0}을(를) 눌러 보이는 곳으로 옮기세요
+highlight_rescue_hint,전단이 가려져 있거나 클릭이 안 되나요? {0} 키를 눌러 보이는 곳으로 옮기세요
 rescue_none,가려져 있거나 클릭할 수 없는 전단이 없습니다
 rescue_moved,가려진 전단 {0}장을 눈에 잘 띄고 클릭할 수 있는 곳으로 옮겼습니다
 rescue_removed,옮길 곳이 없는 전단 {0}장을 떼어냈습니다
@@ -168,7 +168,7 @@ ad_unclog_title_v2,파란 명함 왕 씨
 ad_unclog_title_v3,배수구 해결
 ad_unclog_body,환풍구 · 배수구 · 진공 변기\n고압 공기로 뚫습니다. 벽은 안 부숩니다.\n이 파란 카드 지참 시 20% 할인!
 ad_unclog_body_v2,20년 경력! 별걸 다 꺼내 봤습니다\n영양 페이스트 튜브 · 틀니 · 경쟁업체 전단\n<b>베이 번호가 43이나 44로 끝나면 사칭 업체입니다!</b>
-ad_unclog_body_v3,변기가 역류하나요? 환풍구가 덜컹거리나요?\n환풍기는 건드리지 말고 기다리세요!\n안에서 찾은 귀중품은 50:50으로 나눕니다
+ad_unclog_body_v3,변기가 역류하나요? 환풍구가 덜컹거리나요?\n환풍기는 건드리지 말고 제가 갈 때까지 기다리세요!\n안에서 찾은 귀중품은 50:50으로 나눕니다
 ad_unclog_phone,베이 71-3842 · 왕 씨를 찾으세요
 ad_unclog_flavor,환풍구를 막은 쓰레기의 절반이 이런 파란 카드다. 흠잡을 데 없는 사업 모델이군.
 ad_unclog_flavor_v2,카드 귀퉁이에 정체 모를 회색 점액이 조금 묻어 있다. 아무래도 집게를 써야겠군.
@@ -192,7 +192,7 @@ ad_loan_body,"ID 칩만 있으면, <b>몇 초 만에 크레딧 지급</b>\n신�
 ad_loan_body_v2,담보 불필요 · 보증인 불필요\n전화만 걸어도 서명한 것으로 간주\n<size=75%>통화가 연결되지 않아도 관리 수수료 청구</size>
 ad_loan_body_v3,"다음 달 산소 요금이 걱정되시나요?\n오늘 숨 쉬고, 다음 분기에 갚으세요!\n연체 시 폐는 일부만 압류됩니다"
 ad_loan_phone,내선 888-000 · 류 매니저
-ad_loan_flavor,"별표를 따라 뒷면을 보니 깨알 같은 글씨가 적혀 있다. 돋보기로 겨우 읽어 보니 ""*시간당."""
+ad_loan_flavor,"뒷면에 별표와 함께 깨알 같은 글씨가 적혀 있다. 돋보기를 대고 겨우 읽어 보니 ""*시간당."""
 ad_loan_flavor_v2,"번호를 3초 동안 바라보기만 했는데, 단말기가 울렸다. '대출금 지급 완료.'"
 ad_loan_flavor_v3,제법 두툼한 고급 용지에서 상층 구역 향수 냄새가 은은하게 난다. 역시 압류한 정장으로 만든 종이는 다르다.
 ad_repair_name,수리 명함
@@ -211,12 +211,12 @@ ad_tutor_title,시험 벼락치기 수업
 ad_tutor_title_v2,무중력 벼락치기
 ad_tutor_title_v3,상류층 입시 준비
 ad_tutor_body,"일대일 수업! 중력 제로, 방해 요소 제로\n상층 구역 명문학교에 진학하세요\n지난 학기 평균 200점 상승<size=75%> (만점 150점)</size>"
-ad_tutor_body_v2,거꾸로 매달려 복습하세요! 피가 머리로 쏠립니다!\n잠 한숨 안 자고 72시간 만에 우주법 암기\n배아 단계부터 수강 예약금 접수 중
+ad_tutor_body_v2,거꾸로 매달려 복습하세요! 피가 머리로 쏠려요!\n잠 한숨 안 자고 72시간 만에 우주법 암기\n배아 단계부터 수강 예약금 접수 중
 ad_tutor_body_v3,아이가 에어록 앞에서부터 뒤처지게 두지 마세요!\n상류층 말투부터 잔 들 때 새끼손가락 세우는 법까지\n<s>합격 보장</s> 은퇴할 때까지 재시험 무료
 ad_tutor_phone,지금 등록: 내선 985-211
 ad_tutor_strip,등록 985-211
 ad_tutor_flavor,아이는 없다. 그런데 벌써 애 성적이 걱정된다.
-ad_tutor_flavor_v2,뒷면에 수학 문제가 하나 있다. 풀어 보니 답이 수업료와 딱 맞아떨어진다.
+ad_tutor_flavor_v2,뒷면에 수학 예제가 하나 있다. 30분이나 걸려 풀었더니 답이 수업료와 딱 맞아떨어진다.
 ad_tutor_flavor_v3,교장이 전직 보안대 심문관이라는 소문이 있다. 합격률은 자백률과 똑같다.
 ad_lostpet_name,실종견 포스터
 ad_lostpet_title,실종: 로보견
@@ -235,7 +235,7 @@ ad_lostpet_strip_5,42-0770 멍멍
 ad_lostpet_strip_6,42-0770 제발
 ad_lostpet_flavor,연락처 쪽지가 벌써 몇 장 뜯겨 나갔다. 아무래도 볼츠가 돌아와서 물어뜯은 모양이다.
 ad_lostpet_flavor_v2,맨 아래에 진흙 발자국 하나가 꼭 승인 도장처럼 반듯하게 찍혀 있다.
-ad_lostpet_flavor_v3,어젯밤 두 베이 건너에서 중고 사이버네틱 안구를 팔던 개가 이 녀석이었던 것 같다.
+ad_lostpet_flavor_v3,어젯밤 두 베이 건너에서 중고 전자 의안을 팔던 개가 바로 이 녀석이었던 것 같다.
 ad_movers_name,이삿짐 업체 명함
 ad_movers_title,스타 이삿짐
 ad_movers_title_v2,15분 만에 싹 비움
@@ -252,13 +252,13 @@ ad_augs_name,의체 매입 카드
 ad_augs_title,최고가 매입
 ad_augs_title_v2,부품 출장 적출
 ad_augs_title_v3,남는 팔다리 삽니다
-ad_augs_body,"중고 팔다리 · 안구 · 신경 칩\n출처 불문, 대금은 현장에서 즉시 지급\n직접 찾아가 나사까지 풀어 드립니다"
+ad_augs_body,"중고 의수 · 의족 · 의안 · 신경 칩\n출처 불문, 대금은 현장에서 즉시 지급\n직접 찾아가 나사까지 풀어 드립니다"
 ad_augs_body_v2,쪼들리시나요? 남는 부품을 현금으로!\n무소음 전동 드릴로 단 3분 만에 분리 완료\n<size=75%>순정 장기도 매입합니다 (마취제는 직접 준비)</size>
 ad_augs_body_v3,전 애인의 사이버네틱 의수? 배수구에서 주운 눈?\n몸에 붙어 있는 부품도 감정해 드립니다!\n친구 소개 시 렌치 작업 공임 무료
 ad_augs_phone,매입 문의: 내선 2468-10
 ad_augs_flavor,손이 저절로 주머니로 들어간다.
 ad_augs_flavor_v2,"모서리에 묻은 건 고급 유압유일까, 아주 오래된 핏자국일까."
-ad_augs_flavor_v3,이걸 붙인 사내가 무릎뼈를 유심히 훑어봤다. 전당포 주인이 회중시계 값을 매길 때 딱 저런 눈빛이다.
+ad_augs_flavor_v3,이걸 붙인 사내는 전당포 주인이 회중시계 값을 매기듯 네 무릎뼈를 훑어봤다.
 ad_qrcode_name,QR 전단
 ad_qrcode_title,영양 페이스트 무료
 ad_qrcode_title_v2,페이스트 증정
@@ -266,7 +266,7 @@ ad_qrcode_title_v3,800겹 프로모션
 ad_qrcode_body,"지금 스캔하세요! 1인당 한 튜브\n맛: 오리지널, 엑스트라 오리지널\nID 칩 번호와 산소 PIN만 입력하세요"
 ad_qrcode_body_v2,상층 구역 잉여품! 진짜 영양소 12%!\n<s>유통기한 3년 지남</s> 숙성되어 풍미가 진해요!\n'유산 기부'에 체크하면 배송 무료
 ad_qrcode_body_v3,스캔해도 또 QR 코드가 뜬다고요?\n그게 바로 800겹 보안 암호화입니다!\n계속 스캔하면 녹슨 쇠 맛 한 튜브 더!
-ad_qrcode_phone,핫라인 10-10-10 (특가는 매주 이번 주까지만)
+ad_qrcode_phone,핫라인 10-10-10 (매주가 행사 마지막 주!)
 ad_qrcode_flavor,QR 코드는 또 다른 QR 코드로 이어진다. 그건 또 다른 코드로 이어진다.
 ad_qrcode_flavor_v2,예비 단말기로 스캔하자마자 대출 계좌 세 개가 개설되고 단말기에 불이 붙었다.
 ad_qrcode_flavor_v3,대체 '엑스트라 오리지널'이 뭐지? 알루미늄 튜브까지 페이스트에 갈아 넣나?
@@ -291,7 +291,7 @@ ad_bullish_body_v3,크레딧을 잃으셨나요? 특급 정보로 만회하세�
 ad_bullish_phone,미스터 불: 888-888
 ad_bullish_flavor,차트가 종이 끝을 뚫고 치솟아 옆에 붙은 대출 명함까지 이어진다.
 ad_bullish_flavor_v2,미납 산소 요금 최종 독촉장 뒷면에 인쇄됐다. 수신인은 미스터 불 본인.
-ad_bullish_flavor_v3,잉크에서 값싼 영양 페이스트 냄새가 희미하게 난다. 프린터는 아직 경제적 자유를 못 누리는 모양이다.
+ad_bullish_flavor_v3,잉크에서 값싼 영양 페이스트 냄새가 희미하게 난다. 인쇄소 사장은 아직 경제적 자유를 못 누리는 모양이다.
 ad_counterfeit_name,복제품 카드
 ad_counterfeit_title,1:1 복제품
 ad_counterfeit_title_v2,공장 불량품
@@ -323,7 +323,7 @@ ad_ink_red_body_v2,칙령에 따른 우선 흡입
 ad_ink_red_body_v3,도장 찍으면 원격 물내림
 ad_ink_red_phone,523-336
 ad_ink_red_flavor,도장이 공문서에 찍힌 것처럼 반듯하다. 덕분에 가게 벽도 제법 공문서 티가 난다.
-ad_ink_red_flavor_v2,인주에 산업용 탈취제를 섞었다. 벽 2제곱미터에서 관공서 특유의 장뇌 냄새가 난다.
+ad_ink_red_flavor_v2,인주에 산업용 탈취제를 섞었다. 이제 벽면 2제곱미터에 걸쳐 관공서 특유의 장뇌 냄새가 풍긴다.
 ad_ink_red_flavor_v3,모서리에 일련번호가 있다. 다 허물어져 가는 이 벽이 오늘 저녁 204번째로 접수된 모양이다.
 ad_ink_docs_name,스프레이: 허가증 및 인장
 ad_ink_docs_title,허가증 및 인장
@@ -340,7 +340,7 @@ ad_ink_phone_name,낙서: 번호 하나
 ad_ink_phone_title,전화해
 ad_ink_phone_title_v2,해결 완료
 ad_ink_phone_title_v3,잡일
-ad_ink_phone_body,뭐든 해 드립니다
+ad_ink_phone_body,뭐든지
 ad_ink_phone_body_v2,페인트 사는 것만 빼고
 ad_ink_phone_body_v3,마지막 숫자를 맞혀봐
 ad_ink_phone_phone,4-7190-3
@@ -353,7 +353,7 @@ complain_3,"여기가 가게예요, 게시판이에요?"
 complain_4,하나만 물을게요. 배수관도 뚫어 주나요?
 complain_5,"사장님, 벽에 광고 붙인 열쇠공이랑 친척이세요?"
 complain_6,정비 통로에 잘못 들어온 줄 알았어요.
-complain_7,여기 벽이 하층 구역 저희 집 계단 벽이랑 똑같네요.
+complain_7,전단 붙여 놓은 게 꼭 하층 구역에 있는 저희 집 계단 같네요.
 complain_8,보안대가 이 벽만 보고도 벌금 물리겠어요.
 complain_9,"잠깐, 번호 좀 적을게요. 대출 광고 번호요."
 complain_10,"가격표를 한참 찾았는데, 눈에 띄는 건 전단뿐이네요."
@@ -373,7 +373,7 @@ complain_gum_3,카운터에 껌이 붙었네요. 모르실까 봐요.
 complain_spill_1,여기 다 젖었는데요. 물건은 어디에 놓죠?
 complain_spill_2,저거 누구 음료예요? 저한테 청구하진 마세요.
 complain_spill_3,저기 흘린 음료에 벌써 결정이 맺히네요. 안 닦으세요?
-praise_clean_1,이 거리에서 가게 앞이 깨끗한 건 여기뿐이네요.
+praise_clean_1,이 근처에선 여기만 가게 앞이 깨끗하네요.
 praise_clean_2,가게에 전단이 한 장도 안 붙어 있네요. 왠지 믿음이 가요.
 praise_clean_3,"옆 가게는 전단에 가려서 벽이 안 보일 지경인데, 여긴 반짝반짝하네."
 praise_clean_4,깔끔한 입구. 솔직히 그게 발길을 끌었어.
@@ -401,7 +401,7 @@ post_caught_3,번호까지 남겨 줘서 고맙군. 덕분에 서류 쓸 일이 
 post_log_caught,어젯밤 광고를 붙이다 보안대에 적발됐습니다. 벌금 {0}크레딧을 냈습니다. 보안대 평판이 하락했습니다.
 post_log_success,어젯밤 붙인 '{0}' 광고가 아직 남아 있습니다. 오늘 하층 구역 고객이 {0}을(를) 찾을 가능성이 높아집니다.
 post_customer_saw_1,복도에서 전단 봤어요. {0} 있어요?
-post_customer_saw_2,"벽에 적힌 번호 보고 찾아왔어요. 그래서 {0}, 어디 있죠?"
+post_customer_saw_2,"벽에 적힌 번호 보고 찾아왔어요. 그래서, {0} 어디 있죠?"
 post_customer_saw_3,이 집 광고가 하수구 뚫어 준다는 광고보다 더 요란하네. {0} 줘.
 post_customer_saw_4,"배관공 번호는 기억도 안 나는데, 여기서 {0} 판다는 건 기억나더라."
 ad_ct_wild_name,보험 전단
@@ -410,9 +410,9 @@ ad_ct_wild_title_v2,와일드 보험
 ad_ct_wild_title_v3,와일드 보험
 ad_ct_wild_body,작은 가게를 꾸려 가는 사장님을 위해\n보험료는 매일 청구됩니다. <b>도둑맞은 물건은 아침까지 돌려드립니다</b>\n잠들기 전에 가입하고 언제든 해지하세요
 ad_ct_wild_body_v2,"사장님, 밤에 도둑이 들까 걱정되시나요?\n매일 보험료만 내시면 저희가 직접 도둑네 집 문을 두드려 드립니다\n<size=75%>참고: 도둑의 이빨은 보상 대상이 아닙니다</size>"
-ad_ct_wild_body_v3,하층 구역에서 유일하게 <b>진짜로 물건을 찾아 드리는</b> 보험\n도둑맞은 물건을 어떻게 그렇게 빨리 되찾는지는 묻지 마세요\n도둑이 마음을 고쳐먹었다고만 해 두죠
+ad_ct_wild_body_v3,하층 구역에서 <b>진짜로 제값을 하는</b> 유일한 보험\n도둑맞은 물건을 어떻게 그렇게 빨리 되찾는지는 묻지 마세요\n도둑이 마음을 고쳐먹었다고만 해 두죠
 ad_ct_wild_phone,사무실 전화 {0} (응대 담당: {1})
-ad_ct_wild_flavor,이 번호로 전화하면 정말로 받는다. 맨 아래에 작은 글씨로 적혀 있다. “벽에 붙은 전단은 저희가 직접 붙였더라도 보장 대상에서 제외됩니다.”
+ad_ct_wild_flavor,이 번호로 전화하면 정말 연결됩니다. 맨 아래에는 작은 글씨로 이렇게 적혀 있습니다. “벽에 붙은 전단은 저희가 직접 붙였더라도 보장 대상에서 제외됩니다.”
 ad_ct_wild_flavor_v2,도난품을 저렇게 빨리 되찾아 주는 걸 보니 도둑들도 같은 회사에서 월급을 받는 게 아닌가 싶습니다.
 ad_ct_wild_flavor_v3,요금을 하루 단위로 낼 수 있다니 꽤 편해 보이죠. 깜빡하고 요금을 안 낸 날 밤에 도둑이 들기 전까진요. 아침에 보니 솜씨가 수상할 만큼 깔끔합니다.
 ad_ct_redimp_name,레드 임프 맥주 전단
@@ -430,9 +430,9 @@ ad_ct_mining_name,광업 협동조합 전단
 ad_ct_mining_title,GP 광업 협동조합
 ad_ct_mining_title_v2,GP 광업 협동조합
 ad_ct_mining_title_v3,GP 광업 협동조합
-ad_ct_mining_body,"광석 대량 판매, <b>톤 단위로 사면 더 싸요</b>\n오늘 주문하면 내일 우리 작업반이 찾아갑니다\n그게 다예요."
+ad_ct_mining_body,"원광 대량 판매, <b>톤 단위로 사면 더 싸요</b>\n오늘 주문하면 내일 우리 작업반이 직접 실어다 드립니다\n그게 다예요."
 ad_ct_mining_body_v2,"소행성대에서 갓 캐낸 따끈따끈한 원광\n슬래그 안 섞고, 저울 안 속이고, 꾸물대지 않습니다\n가게 바닥이 버틸 것 같으면 전화 주세요"
-ad_ct_mining_body_v3,"원광 살 때마다 중개상한테 웃돈 주기 지겨우시죠?\n에어록에서 매장까지 곧장 실어 나릅니다\n정량 보장, 크레딧은 딱 제값만, 다음 날 배송"
+ad_ct_mining_body_v3,"원광 살 때마다 중개상한테 웃돈 주기 지겨우시죠?\n에어록에서 매장까지 곧장 실어 나릅니다\n무게는 정확히, 크레딧은 양심껏, 배송은 다음 날"
 ad_ct_mining_phone,전화 {0} · {1} 찾으쇼
 ad_ct_mining_flavor,전단에도 GP가 무슨 약자인지는 안 적혀 있습니다. 그래도 번호는 진짜입니다. 전화를 걸면 수화기 너머로 귀를 찢을 듯한 착암기 소리가 들립니다.
 ad_ct_mining_flavor_v2,전단을 집어 드니 엄지에 까끌까끌한 회색 가루가 묻습니다. 전단을 살짝 흔들자 진짜 철광석 조각이 두 개 떨어집니다. 아마 무료 샘플이겠죠.
@@ -441,9 +441,9 @@ ad_ct_pharma_name,무지 전단
 ad_ct_pharma_title,상층 구역 의약품
 ad_ct_pharma_title_v2,상층 구역 의약품
 ad_ct_pharma_title_v3,상층 구역 의약품
-ad_ct_pharma_body,<b>합법 의약품</b> 중에서도 구하기 힘든 약만 취급\n크레딧만 받습니다. 기록은 남기지 않습니다\n전화하기 전에 혼자인지 확인하세요
+ad_ct_pharma_body,구하기 힘든 <b>합법 의약품</b> 취급\n크레딧만 받습니다. 기록은 남기지 않습니다\n전화하기 전에 혼자인지 확인하세요
 ad_ct_pharma_body_v2,"상층 구역에서 들여온 정품\n진통제, 방사선 피폭 치료제, 진정제\n단골만 상대합니다"
-ad_ct_pharma_body_v3,"하층 구역 진료소에선 처방받을 수 없는 약\n밀봉 상태, 사용 기한 이내, 분필 가루로 만든 가짜 아님\n공용 단말기에서 전화하지 마세요"
+ad_ct_pharma_body_v3,"하층 구역 진료소에선 처방해 주지 않는 약\n밀봉 상태, 사용 기한 이내, 분필 같은 가짜 약 아님\n공용 단말기에서 전화하지 마세요"
 ad_ct_pharma_phone,{1}: {0}
 ad_ct_pharma_flavor,"딴 데선 자기 이름을 절대 입에 올리지 말라더니, 지금 그 이름이 가게 벽에 떡하니 붙어 있습니다. 그래도 전화는 통합니다."
 ad_ct_pharma_flavor_v2,아무 표시도 없는 흰 종이에 처방전처럼 딱딱한 글씨체. 로고 하나 없습니다. 누가 엿듣고 있진 않은지 확인하라는 걸 보니 '백 퍼센트 합법 의약품'이 틀림없군요.
@@ -475,8 +475,8 @@ ad_w_rent_title,침상 임대
 ad_w_rent_title_v2,아늑한 침상 임대
 ad_w_rent_title_v3,명당 캡슐
 ad_w_rent_body,"하층 구역 1인용 침상, <b>오늘 입주 가능</b>\n승강기, 환풍구, 배수구 근처\n반려 로봇 금지. 수배자 입주 불가."
-ad_w_rent_body_v2,전 세입자 퇴거 완료<s>라고 해 두죠</s>\n전용 에어록 걸쇠. 귀마개 권장\n실내 사망 시 보증금 환불 불가
-ad_w_rent_body_v3,침대에 누워서도 사방 벽에 손이 닿습니다!\n옆집 공기 정화기의 웅웅 소리는 무료 제공\n자정 이후 용접 금지
+ad_w_rent_body_v2,전 세입자 퇴거 완료<s>라고 해 두겠습니다</s>\n전용 에어록 걸쇠. 귀마개 권장\n실내 사망 시 보증금 환불 불가
+ad_w_rent_body_v3,침대에 누워서도 사방의 벽에 손이 닿습니다!\n옆집 공기 정화기의 웅웅거림은 무료 제공\n자정 이후 용접 금지
 ad_w_rent_phone,전화 52-0131 · 집주인
 ad_w_rent_flavor,"서명은 달랑 '집주인'입니다. 잉크 한 방울도 아까워하는 듯한 저 글씨체를 보니, 혹시 우리 집주인이 아닐까 하는 불길한 예감이 듭니다."
 ad_w_rent_flavor_v2,"부동산 광고에서 '승강기, 환풍구, 배수구 근처'란 귀가 멀 만큼 시끄럽고 얼어 죽을 만큼 추운 데다 어제 먹다 남긴 양배추 냄새까지 난다는 뜻입니다."
@@ -488,11 +488,11 @@ ad_w_job_title_v2,잡일 · 현금 지급
 ad_w_job_title_v3,임시 인력 모집
 ad_w_job_body,"화물 적재, 운반, 선체 창문 청소 <size=75%>(우주복 지참)</size>\n<b>당일 지급.</b> 영양 페이스트 한 끼 포함"
 ad_w_job_body_v2,통풍관 안쪽 녹 긁어내기. 마른 체형 우대\n10시간 근무 후 지급. <b>관에 끼어도 농땡이로 간주</b>
-ad_w_job_body_v3,사장 대신 보안대 창구에 줄 서서 욕먹기\n시급은 크레딧으로 지급. <b>멍이 들면 초과 근무 수당 추가</b>
+ad_w_job_body_v3,사장 대신 보안대 창구에 줄 서서 욕먹기\n시급은 크레딧으로 지급. <b>멍이 들면 초과 근무 요율 적용</b>
 ad_w_job_phone,채용 문의 300-300
-ad_w_job_flavor,영양 페이스트를 공짜로 준다는 굵은 글씨 바로 옆에 '우주복 지참'이 깨알만 하게 적혀 있다.
-ad_w_job_flavor_v2,계산해 보니 중고 우주복 한 벌 값을 벌려면 선체 창문을 300년쯤 닦아야 한다.
-ad_w_job_flavor_v3,마지막으로 창문을 닦으러 나간 사내는 끝내 돌아오지 않았다. 덕분에 여긴 늘 사람을 뽑는다.
+ad_w_job_flavor,영양 페이스트를 공짜로 준다는 굵은 글씨 바로 옆에 '우주복 지참'이 깨알만 한 글씨로 끼어 있습니다.
+ad_w_job_flavor_v2,계산해 보니 중고 우주복 한 벌 값을 뽑으려면 선체 창문을 300년쯤 닦아야 합니다.
+ad_w_job_flavor_v3,마지막으로 창문을 닦으러 나간 사내는 끝내 돌아오지 않았습니다. 덕분에 여긴 늘 사람을 뽑겠네요.
 ad_w_buy_name,고철 매입 쪽지
 ad_w_buy_title,고철 삽니다
 ad_w_buy_title_v2,고철 현금 매입
@@ -503,7 +503,7 @@ ad_w_buy_body_v3,창고에 쌓인 잡동사니를 팔고 바로 크레딧을 받
 ad_w_buy_phone,구매자: 258-258
 ad_w_buy_flavor,저울은 자기들이 가져온다. 그 저울도 폐기물 더미에서 건져 온 물건이다. 한눈에 봐도 왼쪽으로 기울어 있다.
 ad_w_buy_flavor_v2,이들이 말하는 '고장 난 로봇'의 기준은 놀라울 만큼 유연하다. 저울 위에서 얌전히 있기만 하면 돈을 내준다.
-ad_w_buy_flavor_v3,"지난 화요일, 이웃이 이들에게 녹슨 의수를 팔았다. 목요일에 보니 그 의수가 시장 좌판에 '상층 구역 빈티지 크롬'이란 딱지를 달고 나와 있었다."
+ad_w_buy_flavor_v3,지난 화요일에 이들에게 녹슨 의수를 판 이웃이 목요일에 시장 좌판에서 그 의수를 다시 봤다. '상층 구역 빈티지 크롬'이란 딱지가 붙어 있었다.
 ad_w_tiny_name,작은 종잇조각
 ad_w_tiny_title,긴급
 ad_w_tiny_title_v2,급구
@@ -520,7 +520,7 @@ ad_w_note_title,전문 운반꾼
 ad_w_note_title_v2,탱크의 운반 서비스
 ad_w_note_title_v3,무거운 짐 운반
 ad_w_note_body,힘 아주 셈. 냉동고도 들 수 있음\n<s>저렴</s> 가격 협의 가능\n오후엔 한가함 (아침엔 잠)
-ad_w_note_body_v2,"이사, 짐 나르기, 꽉 낀 에어록 문 열기\n영양 페이스트만 주면 일함\n수학은 못 함. 돈 계산은 엄마가 함"
+ad_w_note_body_v2,"이사, 짐 나르기, 걸린 에어록 문 열기\n영양 페이스트만 주면 일함\n수학은 못 함. 돈 계산은 엄마 담당"
 ad_w_note_body_v3,한 손으로 100kg 들 수 있음\n상자 안에 뭐 들었는지 안 물어봄\n순찰 시간에는 일 못 함
 ad_w_note_phone,탱크를 찾으세요 777-123
 ad_w_note_flavor,뒷면은 하다 만 수학 숙제다. 3 곱하기 8은 분명 14가 아니다.
@@ -590,7 +590,7 @@ ad_sc_tutor_body_v2,2학년 수학까지. 분수는 안 됨
 ad_sc_tutor_body_v3,어른들 병가용 진단서랑 차용증도 위조해 드림
 ad_sc_tutor_phone,135-790
 ad_sc_tutor_flavor,수정액으로 썼다. 유일한 실수는 수정액을 더 발라 고쳤다.
-ad_sc_tutor_flavor_v2,낙서는 바닥에서 겨우 3피트 높이에 있다. 이 재계의 거물은 아직 클 날이 한참 남은 모양이다.
+ad_sc_tutor_flavor_v2,낙서는 바닥에서 겨우 3피트 높이에 있다. 이 재계의 거물은 아직 급성장기를 맞지 못한 모양이다.
 ad_sc_tutor_flavor_v3,'보장'은 어떻게 쓰는지 몰랐나 보다. 수정액으로 쓱 지우고 그 자리에 아주 자신 있게 체크 표시를 해 놨다.
 ad_sc_arrow_name,휘갈긴 글씨: 배수구 화살표
 ad_sc_arrow_title,막힘 뚫음
@@ -608,7 +608,7 @@ ad_neon_capsule_title,시간제 수면실
 ad_neon_capsule_title_v2,수면 캡슐
 ad_neon_capsule_title_v3,저렴한 침대
 ad_neon_capsule_body,시간 단위. 신분 확인 없음
-ad_neon_capsule_body_v2,돌아누울 수 있을 만큼 넓습니다. 거의요!
+ad_neon_capsule_body_v2,거의 돌아누울 수 있을 만큼 넉넉한 폭!
 ad_neon_capsule_body_v3,귀마개 무료. 공기도 포함.
 ad_neon_capsule_phone,데스크 24-00-24
 ad_neon_capsule_flavor,화살표가 네 가게 문을 가리킨다. 침대는 없는데 말이다. 누군가 이미 시간당 요금을 물으러 찾아왔다.
@@ -619,12 +619,12 @@ ad_neon_noodle_title,밤새 국수
 ad_neon_noodle_title_v2,우주 국수
 ad_neon_noodle_title_v3,구역 육수
 ad_neon_noodle_body,합성 달걀은 추가 요금
-ad_neon_noodle_body_v2,국물 쏟으면 공짜
+ad_neon_noodle_body_v2,국물 쏟았나요? 그럼 공짜!
 ad_neon_noodle_body_v3,90% 진짜 전분!
 ad_neon_noodle_phone,배달 886-688
-ad_neon_noodle_flavor,그릇 위로 피어오르는 세 줄기 김은 네온관을 구부려 만든 거다. 밤새 김이 모락모락 피어올랐다. 보고 있자니 배가 고파진다.
+ad_neon_noodle_flavor,그릇 위의 김 세 줄기는 네온관을 구부려 만든 거다. 밤새 모락모락 피어오르는 걸 보고 있자니 배가 고파진다.
 ad_neon_noodle_flavor_v2,달아오른 네온관이 벽에 찌든 기름때를 굽는 통에 희미하게 로스트비프 냄새가 난다.
-ad_neon_noodle_flavor_v3,한 번 시켜 봤다. 면발을 씹는 느낌이 에어록 고무 패킹을 씹는 것과 똑같았다. 더는 생각하지 않는 게 좋겠다.
+ad_neon_noodle_flavor_v3,한 번 시켜 봤다. 면발의 식감이 에어록 고무 패킹과 똑같았다. 더는 생각하지 않는 게 좋겠다.
 ad_neon_loan_name,즉시 대출 간판
 ad_neon_loan_title,승인 완료
 ad_neon_loan_title_v2,빠른 현금
@@ -655,7 +655,7 @@ ad_neon_ktv_body,음정이 틀려도 괜찮아요
 ad_neon_ktv_body_v2,에어록급 방음
 ad_neon_ktv_body_v3,떠다니는 토사물 조심
 ad_neon_ktv_phone,룸 예약 66-77-88
-ad_neon_ktv_flavor,음표 하나에 불이 나갔다. 이제 간판 전체가 음정이 나간 것처럼 보인다.
+ad_neon_ktv_flavor,음표 하나의 네온관이 나갔다. 이젠 간판 전체의 음정까지 나간 것 같다.
 ad_neon_ktv_flavor_v2,간판 안에서 윙윙대는 변압기가 여기 오는 손님들보다 박자를 더 잘 맞춘다.
 ad_neon_ktv_flavor_v3,문 닫을 때면 끝까지 마이크를 안 놓는 손님들을 바닥에 떨어뜨리려고 중력을 다시 켠다는 소문이 있다.
 ad_neon_eye_name,모든 것을 보는 눈 간판
@@ -668,13 +668,13 @@ ad_neon_eye_body_v3,원주율 한 자리당 요금 부과
 ad_neon_eye_phone,눈 3-14159
 ad_neon_eye_flavor,전화번호는 원주율의 앞 여섯 자리다. 예언자는 나머지를 알려면 돈을 더 내란다.
 ad_neon_eye_flavor_v2,네온으로 그린 눈동자 한가운데 작은 핀홀 카메라가 박혀 있다. 전선이 어디로 이어지는지는 아무도 모른다.
-ad_neon_eye_flavor_v3,보안대 순찰조가 복도를 지날 때마다 '모든 것을 보는 눈'은 눈치껏 알아서 꺼진다.
+ad_neon_eye_flavor_v3,보안대 순찰조가 복도를 지날 때마다 '모든 것을 보는 눈'은 눈치껏 꺼진다.
 fake_call_unclog_name,왕 씨
 fake_call_unclog_1,막힌 배관은 왕 씨한테! 가짜에 속지 마세요. 파란 카드에 끝자리 42!
 fake_call_unclog_2,>우리 가게 환기구가 그쪽 파란 카드로 꽉 막혔어.
 fake_call_unclog_3,잘됐네요! 제가 가서 꺼내 드리죠. 20퍼센트 할인해 드릴게요.
 fake_call_ink_drain_name,진짜 왕 씨
-fake_call_ink_drain_1,배수구가 막혔다고요? 끝자리 43으로 전화하길 잘하셨어요. 42는 왕 씨를 사칭하는 사기꾼이에요!
+fake_call_ink_drain_1,배수구가 막혔다고요? 43번으로 전화하길 잘하셨어요. 42번 그 사람은 왕 씨를 사칭하는 사기꾼이에요!
 fake_call_ink_drain_2,>그 사람 말로는 그쪽 카드 때문에 배수구가 막혔다던데.
 fake_call_ink_drain_3,무슨 소리예요! 배수구를 막은 건 제 카드라고요. 그 사람 카드는 환기구밖에 못 막아요.
 fake_call_sc_arrow_name,원조 왕 씨
@@ -686,7 +686,7 @@ fake_call_locksmith_1,저우입니다. 뒷문에 달린 마크 III 자물쇠 때
 fake_call_locksmith_2,>우리 가게 뒷문에 무슨 자물쇠가 달렸는지 어떻게 알아?
 fake_call_locksmith_3,어젯밤에 봤죠. 광고지 붙이러 몰래 들어갔다가요.
 fake_call_loan_name,류 지배인
-fake_call_loan_1,축하합니다! 발신자 정보와 고객님의 신원 칩 정보가 일치해 대출이 승인됐습니다!
+fake_call_loan_1,축하합니다! 발신자 정보와 고객님의 신분 칩 정보가 일치해 대출이 승인됐습니다!
 fake_call_loan_2,">잠깐, 난 대출 신청 안 했는데!"
 fake_call_loan_3,송금이 완료됐습니다. 이자는 한 시간 단위로 계산됩니다. 바로 지금부터입니다.
 fake_call_repair_name,오류 404
@@ -720,7 +720,7 @@ fake_call_blackmarket_2,>벽에 붙은 카드에 적혀 있던데...
 fake_call_blackmarket_3,보안대가 유선 전화를 도청해. 단말기에서 F4를 눌러. 다시 전화하지 마.
 fake_call_bullish_name,불 씨
 fake_call_bullish_1,전화 끊고 단말기에서 F3 눌러! 냥코인이 곧 떡상한다고!
-fake_call_bullish_2,>전단지에 그려 놓은 차트가 옆에 붙은 대출 광고까지 넘어갔던데.
+fake_call_bullish_2,>전단지에 그려 놓은 차트가 옆에 붙은 대출 광고 카드까지 넘어갔던데.
 fake_call_bullish_3,시너지야! 저쪽에서 돈 빌려서 나한테 몰빵해 봐. 자고 일어나면 상층 구역이야!
 fake_call_counterfeit_name,보안대 데스크
 fake_call_counterfeit_1,하층 구역 보안대 핫라인입니다. 통화는 녹음됩니다.
@@ -737,14 +737,14 @@ fake_call_ink_docs_3,"그 공지에 찍힌 도장, 누가 팠을 것 같아요?"
 fake_call_sc_docs_name,옆집 허가증
 fake_call_sc_docs_1,허가증? 번호 끝자리가 70인 데는 걸러. 거긴 도장이 죄다 삐뚤어!
 fake_call_sc_docs_2,>너희 건 진짜야?
-fake_call_sc_docs_3,그럴 리가. 그래도 저쪽 가짜보단 20크레딧 싸!
+fake_call_sc_docs_3,그럴 리가. 그래도 저쪽 가짜보단 20 크레딧 싸!
 fake_call_ink_phone_name,자동 안내
-fake_call_ink_phone_1,죄송합니다. 지금 거신 번호는 아직 마지막 한 자리가 완성되지 않았습니다.
+fake_call_ink_phone_1,죄송합니다. 지금 거신 번호는 마지막 한 자리가 아직 그려지지 않았습니다.
 fake_call_ink_phone_2,낙서범이 페인트를 더 살 때까지 기다렸다가 다시 시도해 주세요.
 fake_call_w_rent_name,집주인
 fake_call_w_rent_1,그 침상 말이야? 아늑하지. 배수구와 환기구 사이에 있어.
 fake_call_w_rent_2,>잠깐... 우리 가게 집주인 목소리 같은데.
-fake_call_w_rent_3,"아, 너였구나. 마침 잘됐네. 다음 달부터 월세 20% 올릴 거야."
+fake_call_w_rent_3,"아, 누군가 했더니. 마침 잘됐네. 다음 달부터 월세 20% 올릴 거야."
 fake_call_w_job_name,교대반장
 fake_call_w_job_1,"선체 바깥쪽 창문 청소, 일당은 당일 지급, 영양 페이스트 한 끼 제공. 우주복은 있나?"
 fake_call_w_job_2,>우주복이 없으면요?
@@ -779,11 +779,11 @@ fake_call_sc_tutor_2,>몇 학년인데?
 fake_call_sc_tutor_3,"2학년이요. 쉿, 엄마가 숙제 검사해요! 끊을게요!"
 fake_call_neon_capsule_name,캡슐 숙소 안내
 fake_call_neon_capsule_1,시간제 캡슐은 만실입니다. 복도 접이식 의자는 반값이에요.
-fake_call_neon_capsule_2,>화살표가 우리 가게 문을 가리키잖아요! 자꾸들 와서 빈방 있냐고 물어봐요!
+fake_call_neon_capsule_2,>그쪽 화살표가 우리 가게 문을 가리키잖아요! 사람들이 자꾸 들어와서 빈방 있냐고 물어봐요!
 fake_call_neon_capsule_3,잘됐네요. 카운터 밑에 한 사람 누울 자리는 있어요? 반반 나누죠.
 fake_call_neon_noodle_name,밤샘 국수
 fake_call_neon_noodle_1,배달원이 방금 에어록 밖으로 나갔어요. 면이 앞에서 둥둥 떠가고 국물이 뒤를 쫓네요.
-fake_call_neon_noodle_2,>간판에 국물을 쏟으면 환불해 준다고 쓰여 있지 않아요?
+fake_call_neon_noodle_2,>간판에 ‘국물 쏟으면 환불’이라고 쓰여 있지 않아요?
 fake_call_neon_noodle_3,무중력이라고요! 바닥에 닿기 전까진 쏟은 게 아니죠!
 fake_call_neon_loan_name,이지-168 대출
 fake_call_neon_loan_1,안녕하세요. 간판을 10초 넘게 보셨죠. 그럼 서명하신 겁니다.
@@ -791,7 +791,7 @@ fake_call_neon_loan_2,>간판을 보기만 해도 대출이라고요?!
 fake_call_neon_loan_3,즉시 승인입니다. 내일부터 산소 할당량에서 상환금이 차감됩니다.
 fake_call_neon_dating_name,베이 중매소
 fake_call_neon_dating_1,띵동! 베이에 있는 외로운 싱글이나 안드로이드와 연결해 드립니다...
-fake_call_neon_dating_2,매칭 성공! 옆집 용접기가 고객님을 보자마자 사랑의 불꽃을 튀겼답니다.
+fake_call_neon_dating_2,매칭 성공! 옆집 용접기가 고객님께 반해 불꽃을 살짝 튀겼답니다.
 fake_call_neon_dating_3,지지직. 펑! (네온관이 합선된다. 통화가 끊긴다.)
 fake_call_neon_ktv_name,무중력 노래방
 fake_call_neon_ktv_1,뭐라고요?! 크게 말해요! 여기 다들 천장까지 둥둥 떠서 노래하고 있다고요!
@@ -800,7 +800,7 @@ fake_call_neon_ktv_3,"뭐라고요?! 잠깐만요, 누가 무중력 상태에서
 fake_call_neon_eye_name,눈
 fake_call_neon_eye_1,원주율을 여섯 자리만 누르셨으니 예언도 반쪽만 드리죠.
 fake_call_neon_eye_2,>그 반쪽이 뭔데요?
-fake_call_neon_eye_3,오늘 밤 밖에 나가서 밟게 될 것은... 다음 자리부터는 추가 요금이 붙습니다.
+fake_call_neon_eye_3,오늘 밤 밖에 나가서 밟게 될 것은... 다음 자리부터는 추가 요금이 붙어요.
 ad_st_lock_name,열쇠공 스티커 삼총사
 ad_st_lock_title,자물쇠
 ad_st_lock_title_v2,키 교체
@@ -829,7 +829,7 @@ ad_st_mix_title_v2,아주 오래전 개업
 ad_st_mix_title_v3,유일무이
 ad_st_mix_body,이 밑에 붙은 건 전부 가짜입니다.
 ad_st_mix_body_v2,3대째 이어온 가게. 지점은 없습니다.
-ad_st_mix_body_v3,이 밑에 광고 붙인 업체는 망했습니다.
+ad_st_mix_body_v3,바로 밑 스티커에 나온 업체는 망했습니다.
 ad_st_mix_phone,432-110
 ad_st_mix_flavor,스티커가 적어도 다섯 겹이다. 맨 위에는 '유일무이'라고 쓰여 있다. 그 아래도 전부 똑같다.
 ad_st_mix_flavor_v2,세어 보니 이 벽 한쪽에 광고를 붙인 열쇠공이 복도에 달린 자물쇠보다 더 많다.
@@ -881,7 +881,7 @@ ad_tv_pills_flavor_v3,사람들이 TV를 믿으니 전단도 TV 화면처럼 인
 ad_gum_name,씹다 뱉은 껌
 ad_gum_flavor,누가 껌을 다 씹고는 카운터에 꾹 눌러 붙였다. 서명이라도 남긴 듯 이빨 자국까지 선명하다.
 ad_gum_flavor_v2,분홍색 껌이 반쯤 굳었다. 손톱으로는 꿈쩍도 안 한다. 스크레이퍼가 필요하다.
-ad_gum_flavor_v3,씹다 뱉은 영양 껌. 하층 구역 사람들은 단물이 다 빠질 때까지 씹고는 나머지를 네 몫으로 남겨 둔다.
+ad_gum_flavor_v3,씹다 뱉은 영양 껌. 하층 구역 사람들은 단물이 다 빠질 때까지 씹고는 뒤처리를 가게 주인에게 맡긴다.
 ad_spill_name,쏟은 음료
 ad_spill_flavor,누가 쏟은 탄산음료에 아직 거품이 인다. 한 시간이면 풀이 되겠다.
 ad_spill_flavor_v2,손님이 물건을 내려놓다 컵을 넘어뜨렸다. 미안하다는 말만 남기고 가 버렸다.
@@ -895,14 +895,14 @@ ad_sc_bignum_body_v2,무슨 번호인지는 묻지 마
 ad_sc_bignum_body_v3,번호는 이거야
 ad_sc_bignum_phone,594-146
 ad_sc_bignum_flavor,숫자 하나하나가 네 머리만 하다. 무슨 용도인지는 안 써 있다. 쓴 사람은 그럴 필요가 없다고 여긴 모양이다.
-ad_sc_bignum_flavor_v2,굵은 펜으로 한 획 한 획을 거침없이 그었다. 이렇게 확신에 찬 사람은 좀처럼 못 봤다.
+ad_sc_bignum_flavor_v2,굵은 매직펜으로 한 치의 흔들림도 없이 단숨에 써 내려갔다. 이렇게 확신에 찬 사람은 좀처럼 못 봤다.
 ad_sc_bignum_flavor_v3,손님 셋에게 무슨 번호냐고 물었다. 아무도 몰랐다. 셋 다 번호를 저장했다.
 fake_call_st_lock_name,열쇠공
 fake_call_st_lock_1,"자물쇠, 자물쇠, 자물쇠! 죄송해요. 버릇이라서요. 뭐든 세 번씩 말하거든요."
 fake_call_st_lock_2,>왜 제 벽에 똑같은 스티커가 세 장이나 붙어 있죠?
 fake_call_st_lock_3,"하나만 붙이면 전화가 안 오거든요. 세 장 붙였더니, 이렇게 전화 주셨네요."
 fake_call_st_lock_4,>정말 보안대에 등록된 업체인가요?
-fake_call_st_lock_5,세 번이나 등록했죠. 보안대에 제 이름으로 사건 기록이 세 건이나 있거든요.
+fake_call_st_lock_5,세 번이나 등록됐죠. 보안대에서 사건마다 제 이름으로 기록을 따로 남겨 뒀거든요.
 fake_call_st_pc_name,단말기 아저씨
 fake_call_st_pc_1,단말기 문제요? 설명하지 마세요. 재설치면 해결돼요.
 fake_call_st_pc_2,>제 단말기는 멀쩡해요. 제 가게 벽에 그쪽 스티커가 덕지덕지 붙어 있잖아요.
@@ -912,7 +912,7 @@ fake_call_st_pc_5,제가 도착하기 전에 백업해 두세요. 출장비는 5
 fake_call_st_mix_name,원조
 fake_call_st_mix_1,원조 열쇠공! 유일무이! 내 전단 밑에 붙은 건 전부 가짜야!
 fake_call_st_mix_2,>다들 한 장씩 붙여 주신 덕에 제 가게 벽이 아주 천 겹짜리 파이가 됐네요.
-fake_call_st_mix_3,잠깐만요. 야! 거기 스티커 붙이는 양반! 내 거 위에 붙이지 마!
+fake_call_st_mix_3,잠깐만. 야! 거기 스티커 붙이는 양반! 내 거 위에 붙이지 마!
 fake_call_st_mix_4,(몸싸움 소리. 다른 사람이 수화기를 든다.)
 fake_call_st_mix_5,"여보세요? 원조 열쇠공, 유일무이! 아까 그놈은 가짜였어요!"
 fake_call_ag_shop_name,부동산 중개인
@@ -928,7 +928,7 @@ fake_call_ag_prime_3,"고객님, 저희는 그걸 누수라고 하지 않습니�
 fake_call_ag_prime_4,>그래서 가격은요?
 fake_call_ag_prime_5,가격을 물으시는 고객님께는 보통 옆에 붙은 노란 포스터를 추천해 드립니다.
 fake_call_ag_stack_name,우 중개인
-fake_call_ag_stack_1,매물 보시려고요? 마침 잘됐네요. 오늘은 포스터에 적힌 가격보다도 더 싸요!
+fake_call_ag_stack_1,매물 보시려고요? 좋은 소식입니다! 오늘 가격은 벌써 포스터에 적힌 것보다 낮아요!
 fake_call_ag_stack_2,>제 가게 벽에 그쪽 포스터가 세 장이나 겹쳐 붙어 있어요. 새로 붙인 것일수록 더 싸던데요.
 fake_call_ag_stack_3,"맞아요, 시장이 안정되는 중이죠. 한 주 더 기다리시면..."
 fake_call_ag_stack_4,>더 싸져요?

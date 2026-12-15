@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.hidden.command_one>선택한 숨겨진 인물을 지휘소 모집 명단에 즉시 추가합니다.</yexiaoyang.hidden.command_one>
   <yexiaoyang.hidden.command_all>조건을 충족한 숨겨진 인물을 모두 지휘소 모집 명단에 추가합니다.</yexiaoyang.hidden.command_all>
@@ -15,7 +15,7 @@
   <yexiaoyang.hidden.zhiling.bio>비카라는 주둔 임무나 구호 활동을 할 때 주민들이 자리를 잡도록 돕습니다. 위험이 닥치면 정면 대결은 되도록 피합니다.</yexiaoyang.hidden.zhiling.bio>
   <yexiaoyang.hidden.rongrong.name>투투성 룽룽</yexiaoyang.hidden.rongrong.name>
   <yexiaoyang.hidden.rongrong.role>도롱뇽 여행자</yexiaoyang.hidden.rongrong.role>
-  <yexiaoyang.hidden.rongrong.bio>최근 투투성에서 왔다는 외계 생명체 무리가 정거장에 나타났습니다. 온몸이 점액으로 뒤덮인 룽룽은 하루의 상당 부분을 식수와 정수 용품을 찾아다니는 데 씁니다.</yexiaoyang.hidden.rongrong.bio>
+  <yexiaoyang.hidden.rongrong.bio>최근 투투성에서 왔다는 외계 생명체 무리가 정거장에 나타났습니다. 온몸이 점액으로 뒤덮인 룽룽은 하루 중 많은 시간을 식수와 정수 용품을 찾아다니며 보냅니다.</yexiaoyang.hidden.rongrong.bio>
   <yexiaoyang.hidden.bigfish.name>뚱보물고기</yexiaoyang.hidden.bigfish.name>
   <yexiaoyang.hidden.bigfish.role>밥 먹기 전문가</yexiaoyang.hidden.bigfish.role>
   <yexiaoyang.hidden.bigfish.bio>뚱보물고기는 상층 구역 엔지니어의 집에서 일할 때 늘 배가 고팠다고 합니다. 여기서는 밥을 준다는 말을 듣자마자 지원하러 왔습니다. 먹성이 대단하고, 자기 말로는 고급 AI 모듈도 만들 줄 안다고 합니다.</yexiaoyang.hidden.bigfish.bio>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.star.map.local_enemy_force>적 함선 {ships}척 · 병력 {crew}명 · 화력 {fire} · 생존력 {survival} · 난이도 {difficulty}/14</yexiaoyang.star.map.local_enemy_force>
   <yexiaoyang.star.map.local_captives>포로가 된 승무원 {count}명</yexiaoyang.star.map.local_captives>

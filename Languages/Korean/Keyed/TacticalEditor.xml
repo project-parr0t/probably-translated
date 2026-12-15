@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.tactical.editor.title>전투 지도 편집기</yexiaoyang.tactical.editor.title>
   <yexiaoyang.tactical.editor.map_id>지도 ID</yexiaoyang.tactical.editor.map_id>
@@ -47,7 +47,7 @@
   <yexiaoyang.tactical.editor.saved>초안 저장 위치: {path}</yexiaoyang.tactical.editor.saved>
   <yexiaoyang.tactical.editor.exported>Def XML을 내보낸 위치: {path}</yexiaoyang.tactical.editor.exported>
   <yexiaoyang.tactical.editor.export_folder_copied>{path} 경로를 복사했습니다. 지도를 내보낸 뒤 파일 탐색기 주소 표시줄에 붙여 넣으세요.</yexiaoyang.tactical.editor.export_folder_copied>
-  <yexiaoyang.tactical.editor.discard>저장하지 않은 변경 사항이 있습니다. 변경 사항을 버리려면 같은 작업을 한 번 더 수행하세요.</yexiaoyang.tactical.editor.discard>
+  <yexiaoyang.tactical.editor.discard>같은 작업을 한 번 더 하면 저장하지 않은 변경 사항이 사라집니다.</yexiaoyang.tactical.editor.discard>
   <yexiaoyang.tactical.editor.file_error>지도를 읽거나 쓸 수 없습니다. {error}</yexiaoyang.tactical.editor.file_error>
   <yexiaoyang.tactical.editor.facing>방향 {facing}</yexiaoyang.tactical.editor.facing>
   <yexiaoyang.tactical.editor.ownership>소유 · {side}</yexiaoyang.tactical.editor.ownership>
@@ -87,7 +87,7 @@
   <yexiaoyang.tactical.battle.forecast_hit>명중률</yexiaoyang.tactical.battle.forecast_hit>
   <yexiaoyang.tactical.battle.auto_error_unavailable>자동 전투를 완료하지 못했습니다. 직접 전투를 진행할 수 있습니다.</yexiaoyang.tactical.battle.auto_error_unavailable>
   <yexiaoyang.tactical.battle.auto_error_changed>전장이나 장비가 변경되었습니다. 미리보기를 다시 실행하세요.</yexiaoyang.tactical.battle.auto_error_changed>
-  <yexiaoyang.tactical.battle.auto_error_stalled>승패가 나지 않은 채 자동 전투 진행 한도에 도달했습니다. 계속하려면 수동으로 전투를 진행하세요.</yexiaoyang.tactical.battle.auto_error_stalled>
+  <yexiaoyang.tactical.battle.auto_error_stalled>자동 전투가 최대 진행 횟수에 도달했지만 승패가 나지 않았습니다. 계속하려면 수동으로 전투를 진행하세요.</yexiaoyang.tactical.battle.auto_error_stalled>
   <yexiaoyang.tactical.battle.auto_error_settlement>전투 결과가 적용되었습니다. 정산을 마치려면 결과창을 다시 여세요.</yexiaoyang.tactical.battle.auto_error_settlement>
   <yexiaoyang.ui.console.recruit_diagnostics_help>대원 진단을 실행하고 결과를 Player.log에 기록해요. 명령어 뒤에 battle을 붙이면 조작 내역이 기록되는 테스트 전투를 시작할 수 있어요.</yexiaoyang.ui.console.recruit_diagnostics_help>
   <yexiaoyang.tactical.battle.attack_retry>공격이 실행되지 않았어요. 자세한 내용은 게임 로그에 기록됐어요.</yexiaoyang.tactical.battle.attack_retry>

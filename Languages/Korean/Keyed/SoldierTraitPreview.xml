@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <yexiaoyang.soldiers.trait_preview.name>테스트용 병사</yexiaoyang.soldiers.trait_preview.name>
   <yexiaoyang.soldiers.trait_preview.instructions>새로 추가된 특성은 총 {count}개입니다. 마우스 휠로 목록을 둘러보고 특성에 커서를 올려 설명과 효과를 확인하세요.</yexiaoyang.soldiers.trait_preview.instructions>

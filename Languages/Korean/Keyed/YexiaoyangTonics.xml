@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <yexiaoyang.contact069.site.tonics.title>물약 배달 서비스</yexiaoyang.contact069.site.tonics.title>
   <yexiaoyang.contact069.site.tonics.desc>예샤오양이 주문 당일 레테의 물 3병과 구원자의 슈냅스 5병을 가게로 배달해요. 예샤오양이 떠난 뒤 다시 주문할 수 있어요.</yexiaoyang.contact069.site.tonics.desc>
@@ -20,7 +20,7 @@
 에이, 이 날개가 그냥 폼으로 달린 줄 아세요?</yexiaoyang.tonic.delivery.gift>
   <yexiaoyang.tonic.delivery.normal.1>주문하신 물건이에요. 순도 하나는 끝내주죠.
 자, 받으세요.</yexiaoyang.tonic.delivery.normal.1>
-  <yexiaoyang.tonic.delivery.normal.2>추가로 주문하신 물건이에요… 그런데 다음엔 한꺼번에 주문해 주시면 안 될까요?</yexiaoyang.tonic.delivery.normal.2>
+  <yexiaoyang.tonic.delivery.normal.2>추가로 주문하신 건 여기 있어요… 그런데 다음엔 한꺼번에 주문해 주시면 안 될까요?</yexiaoyang.tonic.delivery.normal.2>
   <yexiaoyang.tonic.delivery.normal.3>주문하신 물건 또 가져왔어요.
 있죠, 저한테 날개가 있어서 정말 다행이에요.
 보통 상인들은 저만큼 빨리 배달하지 못할걸요.</yexiaoyang.tonic.delivery.normal.3>

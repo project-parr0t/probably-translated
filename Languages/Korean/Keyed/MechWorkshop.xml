@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.mechshop.tab.0>조립</yexiaoyang.mechshop.tab.0>
   <yexiaoyang.mechshop.tab.1>기체</yexiaoyang.mechshop.tab.1>
@@ -38,13 +38,13 @@
   <yexiaoyang.mechshop.cargo.right>우현 적재대</yexiaoyang.mechshop.cargo.right>
   <yexiaoyang.mechshop.noarm>팔을 장착하면 적재 공간을 확보할 수 있습니다.</yexiaoyang.mechshop.noarm>
   <yexiaoyang.mechshop.openpack>화물 적재</yexiaoyang.mechshop.openpack>
-  <yexiaoyang.mechshop.noparts>보관함에 장착할 수 있는 부품이 없습니다. 부품 제작 탭에서 새로 만들거나 기존 부품을 보관함에 돌려놓으세요.</yexiaoyang.mechshop.noparts>
+  <yexiaoyang.mechshop.noparts>이 장착 칸에 맞는 부품이 보관함에 없습니다. 부품 제작 탭에서 새로 만들거나 기존 부품을 보관함에 돌려놓으세요.</yexiaoyang.mechshop.noparts>
   <yexiaoyang.mechshop.calibration>공장 보정 {quality}</yexiaoyang.mechshop.calibration>
   <yexiaoyang.mechshop.calibration.body>기본 화력 +{bonus}% · 내구도 +{hp}%</yexiaoyang.mechshop.calibration.body>
   <yexiaoyang.mechshop.calibration.arm>적재 공간 +{bonus}칸 · 근접 화력 +{bonus}%</yexiaoyang.mechshop.calibration.arm>
   <yexiaoyang.mechshop.calibration.leg>AP +{bonus} · 내구도 +{bonus}%</yexiaoyang.mechshop.calibration.leg>
   <yexiaoyang.mechshop.remove>분리하여 보관함으로 보내기</yexiaoyang.mechshop.remove>
-  <yexiaoyang.mechshop.bodyspec>기체 기본 성능: 화력 {fire}, 내구도 {hp}. 출격하려면 조립 탭에서 기체를 선택하고 양팔과 양다리를 모두 장착하세요.</yexiaoyang.mechshop.bodyspec>
+  <yexiaoyang.mechshop.bodyspec>기체 기본 성능: 화력 {fire}, 내구도 {hp}. 제작이 끝나면 조립 탭에서 기체를 선택하세요. 양팔과 양다리를 모두 장착해야 부대에 편성할 수 있습니다.</yexiaoyang.mechshop.bodyspec>
   <yexiaoyang.mechshop.quote>제작 기간  {days}일</yexiaoyang.mechshop.quote>
   <yexiaoyang.mechshop.start>제작 시작</yexiaoyang.mechshop.start>
   <yexiaoyang.mechshop.bays>작업 공간 {working} / {total}</yexiaoyang.mechshop.bays>
@@ -54,7 +54,7 @@
 
 병사 화면에서 메크의 인벤토리를 열어 화물을 싣거나 내리세요. 양다리는 AP를 제공합니다. 원거리 사격을 하려면 총기와 그에 맞는 탄약을 실으세요. 팔다리를 모두 장착한 메크는 지휘소에서 병사들과 함께 공격 부대나 방어 부대에 편성할 수 있습니다.
 
-기체와 부품은 같은 작업대에서 제작합니다. 시설을 업그레이드하면 제작 속도가 빨라지고 완성품의 성능이 향상되며 동시에 처리할 수 있는 주문 수도 늘어납니다. 승강기 요새나 메크 공장을 빼앗기면 되찾을 때까지 생산이 중단됩니다.</yexiaoyang.mechshop.instructions>
+기체 제작과 부품 제작에는 같은 작업 공간을 사용합니다. 시설을 업그레이드하면 제작 속도가 빨라지고 완성품의 성능이 향상되며 작업 공간이 늘어나 여러 주문을 동시에 처리할 수 있습니다. 승강기 요새나 메크 공장을 빼앗기면 되찾을 때까지 생산이 중단됩니다.</yexiaoyang.mechshop.instructions>
   <yexiaoyang.mechshop.mismatch>기체 등급이 너무 낮아 부품 성능이 {percent}% 감소합니다.</yexiaoyang.mechshop.mismatch>
   <yexiaoyang.mechshop.loss.arm>근접 화력 −{melee} · 내구도 −{hp}</yexiaoyang.mechshop.loss.arm>
   <yexiaoyang.mechshop.loss.leg>AP −{ap} · 내구도 −{hp}</yexiaoyang.mechshop.loss.leg>

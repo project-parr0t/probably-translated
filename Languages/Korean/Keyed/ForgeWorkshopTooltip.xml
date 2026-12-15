@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.forge.tooltip.hand.input>투입된 철괴 {units}/{cost} | 회차당 골격 1~3개와 부품 1~10개 생산</yexiaoyang.forge.tooltip.hand.input>
   <yexiaoyang.forge.tooltip.hand.duration>기본 소요 기간 {base}박 | 현재 모듈 적용 시 한 회차에 {current}박 소요</yexiaoyang.forge.tooltip.hand.duration>

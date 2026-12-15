@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.soldier.equipment.slot.0>배낭</yexiaoyang.soldier.equipment.slot.0>
   <yexiaoyang.soldier.equipment.slot.1>사이버네틱 의수 1</yexiaoyang.soldier.equipment.slot.1>
@@ -27,7 +27,7 @@
   <yexiaoyang.soldier.hand.purchase.quote>{name}: {price}크레딧에 매입할까요?</yexiaoyang.soldier.hand.purchase.quote>
   <yexiaoyang.soldier.hand.purchase.buy>매입</yexiaoyang.soldier.hand.purchase.buy>
   <yexiaoyang.soldier.hand.purchase.queued>사이버네틱 의수를 감정받으려는 손님이 다음 차례입니다.</yexiaoyang.soldier.hand.purchase.queued>
-  <yexiaoyang.ui.console.hand_appraisal_help>사이버네틱 의수를 가져오는 기본 게임의 감정 손님을 대기열 맨 앞에 추가합니다.</yexiaoyang.ui.console.hand_appraisal_help>
+  <yexiaoyang.ui.console.hand_appraisal_help>기본 게임에서 사이버네틱 의수 감정을 의뢰하는 손님을 대기열 맨 앞에 추가합니다.</yexiaoyang.ui.console.hand_appraisal_help>
   <yexiaoyang.soldier.hand.inspect.purchase>매입 가능</yexiaoyang.soldier.hand.inspect.purchase>
   <yexiaoyang.soldier.hand.inspect.equip>병사 장착 가능</yexiaoyang.soldier.hand.inspect.equip>
   <yexiaoyang.soldier.hand.purchase.premium_feature>매입 할증</yexiaoyang.soldier.hand.purchase.premium_feature>

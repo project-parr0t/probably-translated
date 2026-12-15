@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.soldiers.ui.column_width>열 수</yexiaoyang.soldiers.ui.column_width>
   <yexiaoyang.soldiers.ui.column_width_failed>현재 장비가 새 배치에 맞지 않습니다. 장비 위치를 조정한 뒤 다시 시도하세요.</yexiaoyang.soldiers.ui.column_width_failed>

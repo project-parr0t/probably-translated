@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.star.map.flight_view_destination>목적지</yexiaoyang.star.map.flight_view_destination>
   <yexiaoyang.star.map.flight_view_faction>현지 세력　{faction}</yexiaoyang.star.map.flight_view_faction>
@@ -9,6 +9,6 @@
   <yexiaoyang.star.map.flight_view_tier>{tier}단계</yexiaoyang.star.map.flight_view_tier>
   <yexiaoyang.star.map.flight_view_crew_stats>승무원 화력 {fire}　·　착륙 후 생존력 {survival}</yexiaoyang.star.map.flight_view_crew_stats>
   <yexiaoyang.star.map.flight_view_transfer>우주선 운송</yexiaoyang.star.map.flight_view_transfer>
-  <yexiaoyang.star.map.flight_view_landing_note>우주선은 도착한 곳에 남습니다. 「우주선 보기」에서 승무원을 현지 보관 칸으로 옮기면 현지 임무를 맡길 수 있습니다.</yexiaoyang.star.map.flight_view_landing_note>
+  <yexiaoyang.star.map.flight_view_landing_note>우주선은 도착한 곳에 남습니다. 「우주선 보기」에서 승무원을 현지 칸으로 옮기면 현지 임무를 맡길 수 있습니다.</yexiaoyang.star.map.flight_view_landing_note>
   <yexiaoyang.star.map.flight_view_station_note>도착하면 승무원은 정거장으로 복귀해 인원 명단에 다시 포함되고, 싣고 온 물자는 상점 입고 대기열에 추가됩니다.</yexiaoyang.star.map.flight_view_station_note>
 </LanguageData>

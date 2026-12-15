@@ -29,7 +29,7 @@ hydra_need_acid,산 용액만 흡입할 수 있습니다 (산 함량 > 50%)
 hydra_need_base,염기 용액만 흡입할 수 있습니다 (염기 함량 > 50%)
 hydra_react,{0} 소모 ({1}) · {2}
 hydra_none,대상에 소모할 것이 없습니다
-hydra_tip_rule,흡입한 용액의 성분에 따라 모드가 자동으로 바뀝니다. 사용하면 반응식의 계수를 자동으로 맞춰 반응을 즉시 완료합니다. 반응 조건은 미리 갖춰야 합니다.
+hydra_tip_rule,흡입한 용액의 성분에 따라 모드가 자동으로 바뀝니다. 사용하면 반응물의 비율을 자동으로 맞춰 반응을 즉시 완료합니다. 반응 조건은 미리 갖춰야 합니다.
 hydra_stage_1,광물화
 hydra_stage_2,소독
 hydra_stage_3,안정제
@@ -171,3 +171,5 @@ hydra_stage_topup_saltpeter_from_char,초석 보충(목탄 기준)
 hydra_stage_topup_saltpeter_from_sulfur,초석 보충(유황 기준)
 hydra_stage_topup_sulfur_from_char,유황 보충(목탄 기준)
 hydra_stage_topup_sulfur_from_saltpeter,유황 보충(초석 기준)
+hydra_stage_alcohol_dream,알코올 보충 (드림 캡)
+hydra_stage_alcohol_coffee,알코올 보충 (커피 매시)

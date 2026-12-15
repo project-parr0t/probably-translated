@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.star.scrap.button>우주선 해체</yexiaoyang.star.scrap.button>
   <yexiaoyang.star.scrap.confirm>‘{ship}’ 우주선을 해체하시겠습니까? 해체하면 부품이 분리되고 판매할 수 있는 우주선 폐자재를 얻습니다.</yexiaoyang.star.scrap.confirm>

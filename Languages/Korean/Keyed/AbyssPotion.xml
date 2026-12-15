@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <yexiaoyang.abyss.catalog.I06.name>부활 물약</yexiaoyang.abyss.catalog.I06.name>
   <yexiaoyang.abyss.catalog.I06.description>전투 중에는 35 AP를 소모해 자신이나 인접한 대원 한 명의 체력을 최대 체력의 50%만큼 회복해요. 이때 쓰러진 대원은 대상에서 제외돼요. 전투 중이 아닐 때는 이미 완료한 노드에서 이 물약을 사용하면 쓰러진 대원 한 명을 부활시키고 체력을 모두 회복해요. 사용할 때마다 한 병씩 소모해요.</yexiaoyang.abyss.catalog.I06.description>

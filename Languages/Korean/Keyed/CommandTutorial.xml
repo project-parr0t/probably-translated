@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.command.tutorial.intro.01>짜잔!!!</yexiaoyang.command.tutorial.intro.01>
   <yexiaoyang.command.tutorial.intro.02>……</yexiaoyang.command.tutorial.intro.02>
@@ -21,7 +21,7 @@
   <yexiaoyang.command.tutorial.intro.19>자, 위를 봐.</yexiaoyang.command.tutorial.intro.19>
   <yexiaoyang.command.tutorial.intro.20>위쪽에 표시창이 네 개 있지?</yexiaoyang.command.tutorial.intro.20>
   <yexiaoyang.command.tutorial.intro.21>네 자원 포인트를 보여 주는 창이야.</yexiaoyang.command.tutorial.intro.21>
-  <yexiaoyang.command.tutorial.intro.22>이제 넌 그냥 전당포 주인이 아니야.</yexiaoyang.command.tutorial.intro.22>
+  <yexiaoyang.command.tutorial.intro.22>넌 더 이상 평범한 전당포 주인이 아니야.</yexiaoyang.command.tutorial.intro.22>
   <yexiaoyang.command.tutorial.intro.23>이제 군벌이야.</yexiaoyang.command.tutorial.intro.23>
   <yexiaoyang.command.tutorial.intro.24>언젠가 대통령이 될 수도 있지.</yexiaoyang.command.tutorial.intro.24>
   <yexiaoyang.command.tutorial.intro.25>아니면 왕이라든가. 아무렴 어때.</yexiaoyang.command.tutorial.intro.25>
@@ -38,7 +38,7 @@
   <yexiaoyang.command.tutorial.intro.29>내가 하는 말은 녹음기에도 남을 거야.</yexiaoyang.command.tutorial.intro.29>
   <yexiaoyang.command.tutorial.intro.30>자, 위쪽의 검은 화면을 눌러 봐.</yexiaoyang.command.tutorial.intro.30>
   <yexiaoyang.command.tutorial.resources.01>여긴 자원 관리 화면이야.</yexiaoyang.command.tutorial.resources.01>
-  <yexiaoyang.command.tutorial.resources.02>네 비서가 가게에 있는 모든 식량과</yexiaoyang.command.tutorial.resources.02>
+  <yexiaoyang.command.tutorial.resources.02>네 비서가 가게의 식량과</yexiaoyang.command.tutorial.resources.02>
   <yexiaoyang.command.tutorial.resources.03>자재를 전부</yexiaoyang.command.tutorial.resources.03>
   <yexiaoyang.command.tutorial.resources.04>국가 자산으로 등록해 줘.</yexiaoyang.command.tutorial.resources.04>
   <yexiaoyang.command.tutorial.resources.05>그래! 네가 이 나라의 왕이란 말씀!</yexiaoyang.command.tutorial.resources.05>
@@ -52,7 +52,7 @@
   <yexiaoyang.command.tutorial.resources.13>이제 이 화면을 닫고 오른쪽에 있는 전화기를 눌러 봐.</yexiaoyang.command.tutorial.resources.13>
   <yexiaoyang.command.tutorial.recruit_right.01>언제까지고 혼자서 다 할 순 없잖아.</yexiaoyang.command.tutorial.recruit_right.01>
   <yexiaoyang.command.tutorial.recruit_right.02>네 대신 일해 줄 부하를 뽑아야지.</yexiaoyang.command.tutorial.recruit_right.02>
-  <yexiaoyang.command.tutorial.recruit_right.03>훔치고, 빼앗고, 다른 범죄자들까지 털고,</yexiaoyang.command.tutorial.recruit_right.03>
+  <yexiaoyang.command.tutorial.recruit_right.03>훔치고, 빼앗고, 다른 범죄자들을 털고,</yexiaoyang.command.tutorial.recruit_right.03>
   <yexiaoyang.command.tutorial.recruit_right.04>거점을 점령하는 일까지.</yexiaoyang.command.tutorial.recruit_right.04>
   <yexiaoyang.command.tutorial.recruit_right.05>넌 지휘관이야. 네 목숨은 소중하다고.</yexiaoyang.command.tutorial.recruit_right.05>
   <yexiaoyang.command.tutorial.recruit_right.06>부하들 목숨은 어떠냐고?</yexiaoyang.command.tutorial.recruit_right.06>
@@ -111,7 +111,7 @@
   <yexiaoyang.command.tutorial.map_intro.06>아니, 정확히는 전 주인의 가게 덕에……</yexiaoyang.command.tutorial.map_intro.06>
   <yexiaoyang.command.tutorial.map_intro.07>이 동네를 맡게 된 거야.</yexiaoyang.command.tutorial.map_intro.07>
   <yexiaoyang.command.tutorial.map_intro.08>여긴 보안대 땅 아니냐고?</yexiaoyang.command.tutorial.map_intro.08>
-  <yexiaoyang.command.tutorial.map_intro.09>아니, 아니, 아니. 하층 구역에선 갱단이 다 해 먹어.</yexiaoyang.command.tutorial.map_intro.09>
+  <yexiaoyang.command.tutorial.map_intro.09>아니, 아니, 아니. 하층 구역을 쥐락펴락하는 건 갱단이야.</yexiaoyang.command.tutorial.map_intro.09>
   <yexiaoyang.command.tutorial.map_intro.10>보안대도 갱단과 거래해야 한다고.</yexiaoyang.command.tutorial.map_intro.10>
   <yexiaoyang.command.tutorial.map_intro.11>전에는 네가 그저 작은 전당포 주인이었지.</yexiaoyang.command.tutorial.map_intro.11>
   <yexiaoyang.command.tutorial.map_intro.12>가게 대금도 다 못 치렀잖아.</yexiaoyang.command.tutorial.map_intro.12>
@@ -142,7 +142,7 @@
   <yexiaoyang.command.tutorial.owned_intro.02>이 영토에서는 매일 자원이 들어와.</yexiaoyang.command.tutorial.owned_intro.02>
   <yexiaoyang.command.tutorial.owned_intro.03>얼마나 들어오는지는 번영도와 건물에 따라 달라.</yexiaoyang.command.tutorial.owned_intro.03>
   <yexiaoyang.command.tutorial.owned_intro.04>주민들을 쥐어짜기만 하면……</yexiaoyang.command.tutorial.owned_intro.04>
-  <yexiaoyang.command.tutorial.owned_intro.05>주민들은 하루하루가 고역일 거야. 그러다 널 끌어내릴지도 몰라.</yexiaoyang.command.tutorial.owned_intro.05>
+  <yexiaoyang.command.tutorial.owned_intro.05>다들 하루하루가 고역일 거야. 그러다 널 끌어내릴지도 몰라.</yexiaoyang.command.tutorial.owned_intro.05>
   <yexiaoyang.command.tutorial.owned_intro.06>반대로 주민들에게 조금 투자하면……</yexiaoyang.command.tutorial.owned_intro.06>
   <yexiaoyang.command.tutorial.owned_intro.07>몇 배로 돌려줄 거야.</yexiaoyang.command.tutorial.owned_intro.07>
   <yexiaoyang.command.tutorial.owned_intro.08>우선 한 명을 보내서 청소를 시켜 봐.</yexiaoyang.command.tutorial.owned_intro.08>
@@ -157,7 +157,7 @@
   <yexiaoyang.command.tutorial.district_farewell.01>식비는 네가 대 줘야 해.</yexiaoyang.command.tutorial.district_farewell.01>
   <yexiaoyang.command.tutorial.district_farewell.02>나 같은 안드로이드가 아니니까. 난 안 먹어도 되거든!</yexiaoyang.command.tutorial.district_farewell.02>
   <yexiaoyang.command.tutorial.district_farewell.03>마지막으로 하나 더. 정말 준비되기 전에는 아무도 공격하지 마.</yexiaoyang.command.tutorial.district_farewell.03>
-  <yexiaoyang.command.tutorial.district_farewell.04>한 번이라도 공격하면 철천지원수가 될 테니까.</yexiaoyang.command.tutorial.district_farewell.04>
+  <yexiaoyang.command.tutorial.district_farewell.04>한 번이라도 싸움을 걸면 철천지원수가 될 테니까.</yexiaoyang.command.tutorial.district_farewell.04>
   <yexiaoyang.command.tutorial.district_farewell.05>네 영토를 공격하려 들 거야.</yexiaoyang.command.tutorial.district_farewell.05>
   <yexiaoyang.command.tutorial.district_farewell.06>그리고 보안대 말인데……</yexiaoyang.command.tutorial.district_farewell.06>
   <yexiaoyang.command.tutorial.district_farewell.07>보안대를 장악하면 다시 찾아와서 또 재밌는 얘기를 해 줄게.</yexiaoyang.command.tutorial.district_farewell.07>

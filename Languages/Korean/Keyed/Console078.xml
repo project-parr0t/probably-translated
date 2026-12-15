@@ -1,7 +1,7 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.ui.console.item_usage>player.additem &lt;code&gt; [amount]</yexiaoyang.ui.console.item_usage>
-  <yexiaoyang.ui.console.item_help>크레딧, 지휘소 식량·자재 포인트 또는 병력 상한을 늘립니다.</yexiaoyang.ui.console.item_help>
+  <yexiaoyang.ui.console.item_help>크레딧이나 지휘소의 식량·자재 포인트를 추가하거나 최대 병력을 늘립니다.</yexiaoyang.ui.console.item_help>
   <yexiaoyang.ui.console.usage_food>player.additem food [amount]</yexiaoyang.ui.console.usage_food>
   <yexiaoyang.ui.console.usage_material>player.additem material [amount]</yexiaoyang.ui.console.usage_material>
   <yexiaoyang.ui.console.usage_capacity>player.additem capacity [amount]</yexiaoyang.ui.console.usage_capacity>

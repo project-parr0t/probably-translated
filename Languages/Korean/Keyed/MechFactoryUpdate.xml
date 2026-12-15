@@ -1,9 +1,9 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.mechshop.body.4>전술 대응형 메크</yexiaoyang.mechshop.body.4>
   <yexiaoyang.mechshop.grade.4>전술 대응형</yexiaoyang.mechshop.grade.4>
   <yexiaoyang.mechshop.sword.name>메크용 단분자 검</yexiaoyang.mechshop.sword.name>
-  <yexiaoyang.mechshop.sword.description>메카용으로 만든 거대한 광검입니다. 사람은 휘두를 수 없습니다… 팔 힘이 남다르다면 몰라도요. 아니면 주머니가 아주 크거나요.</yexiaoyang.mechshop.sword.description>
+  <yexiaoyang.mechshop.sword.description>메크용으로 만든 거대한 광검입니다. 사람은 휘두를 수 없습니다… 물론 팔힘이 남다르거나 주머니가 유난히 크다면 얘기가 달라집니다.</yexiaoyang.mechshop.sword.description>
   <yexiaoyang.mechshop.case.name>메크 칼날 운반함</yexiaoyang.mechshop.case.name>
   <yexiaoyang.mechshop.case.description>흰색 운반함 안쪽에는 절연 패드가 덧대어져 있습니다. 걸쇠를 닫으면 운반 중에 손이 칼날에 닿을 염려가 없습니다.</yexiaoyang.mechshop.case.description>
   <yexiaoyang.mechshop.sword.locker>운반함에 넣은 검을 메카 공장 보관함으로 배송했습니다.</yexiaoyang.mechshop.sword.locker>

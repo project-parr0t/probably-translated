@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.middle_response.arrest.resident.01>대통령님이 비상 버튼을 누르셨습니다. 신호 확인.</yexiaoyang.middle_response.arrest.resident.01>
   <yexiaoyang.middle_response.arrest.resident.02>확인 완료. 대상은 수배 명단에 없습니다.</yexiaoyang.middle_response.arrest.resident.02>
@@ -8,7 +8,7 @@
   <yexiaoyang.middle_response.arrest.wanted.03>체포 명령을 확인했습니다. 협조하십시오. 굳이 추격 절차까지 밟게 하지 마십시오.</yexiaoyang.middle_response.arrest.wanted.03>
   <yexiaoyang.middle_response.arrest.goods.01>대통령님, 물품 이상 신고를 접수했습니다.</yexiaoyang.middle_response.arrest.goods.01>
   <yexiaoyang.middle_response.arrest.goods.02>문제의 물품을 등록 중입니다…… 등록 완료.</yexiaoyang.middle_response.arrest.goods.02>
-  <yexiaoyang.middle_response.arrest.goods.03>검사를 위해 동행해 주십시오. 같은 해명은 한 번만 하셔도 됩니다.</yexiaoyang.middle_response.arrest.goods.03>
+  <yexiaoyang.middle_response.arrest.goods.03>검사를 위해 저희와 동행해 주십시오. 같은 해명은 한 번만 기록하면 됩니다.</yexiaoyang.middle_response.arrest.goods.03>
   <yexiaoyang.middle_response.report.aug.01>대통령님의 오그 경보를 접수했습니다.</yexiaoyang.middle_response.report.aug.01>
   <yexiaoyang.middle_response.report.aug.02>현장 재확인 중…… 대상은 이미 떠났습니다.</yexiaoyang.middle_response.report.aug.02>
   <yexiaoyang.middle_response.report.aug.03>추적 요청을 등록했습니다. 버튼을 다시 눌러도 처리 우선순위는 올라가지 않습니다.</yexiaoyang.middle_response.report.aug.03>
@@ -30,5 +30,5 @@
   <yexiaoyang.middle_response.arrest.merchant.01>대통령님, 명령을 접수했습니다.</yexiaoyang.middle_response.arrest.merchant.01>
   <yexiaoyang.middle_response.arrest.merchant.02>상인이 대통령님의 심기를 거슬렀을 가능성이 감지됐습니다. 해명하십시오.</yexiaoyang.middle_response.arrest.merchant.02>
   <yexiaoyang.middle_response.arrest.merchant.03>해명을 기록했습니다. 이제 내무부의 조사를 받으셔야 합니다.</yexiaoyang.middle_response.arrest.merchant.03>
-  <yexiaoyang.middle_response.arrest.merchant.04>협조하십시오. 저희에게는 이런 일을 눈감아 주는 기능이 없습니다.</yexiaoyang.middle_response.arrest.merchant.04>
+  <yexiaoyang.middle_response.arrest.merchant.04>협조하십시오. 저희에게는 일을 원만히 수습하는 기능이 없습니다.</yexiaoyang.middle_response.arrest.merchant.04>
 </LanguageData>

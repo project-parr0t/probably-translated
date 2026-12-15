@@ -1,10 +1,10 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData targetMod="yexiaoyang.InteriorExpansion">
   <yexiaoyang.council.treaty.marshal>마셜 의원</yexiaoyang.council.treaty.marshal>
   <yexiaoyang.council.treaty.ye>예샤오양</yexiaoyang.council.treaty.ye>
   <yexiaoyang.council.treaty.fuel_name>의회 연료 공급업자</yexiaoyang.council.treaty.fuel_name>
-  <yexiaoyang.council.treaty.fuel_arrival>대통령님, 플라즈마 연료 탱크를 몇 개 가져왔어요. 필요하신 걸로 직접 고르세요.</yexiaoyang.council.treaty.fuel_arrival>
-  <yexiaoyang.council.treaty.fuel_done>이용해 주셔서 감사해요. 사흘 뒤에 연료를 더 가져올게요.</yexiaoyang.council.treaty.fuel_done>
+  <yexiaoyang.council.treaty.fuel_arrival>대통령님, 플라즈마 연료 탱크를 몇 개 가져왔습니다. 필요하신 걸 직접 고르시면 됩니다.</yexiaoyang.council.treaty.fuel_arrival>
+  <yexiaoyang.council.treaty.fuel_done>이용해 주셔서 감사합니다. 사흘 후에 연료를 더 가져오겠습니다.</yexiaoyang.council.treaty.fuel_done>
   <yexiaoyang.council.treaty.construction_locked>우주 정거장 최고 의회와의 평화 회담을 마쳐야 군사 지휘 기지를 건설할 수 있습니다.</yexiaoyang.council.treaty.construction_locked>
   <yexiaoyang.council.treaty.construction_cost>{cost}크레딧 (무료, 의회 부담)</yexiaoyang.council.treaty.construction_cost>
   <yexiaoyang.council.treaty.construction_confirm>{nextRoomName}(으)로 개조할까요?
@@ -57,7 +57,7 @@
   <yexiaoyang.council.treaty.line.45>저희가 부탁드릴 것은 하나뿐입니다. 정거장장의 권위를 지켜 주시고, </yexiaoyang.council.treaty.line.45>
   <yexiaoyang.council.treaty.line.46>정거장 최고 의회의 통치를 지지해 주십시오.</yexiaoyang.council.treaty.line.46>
   <yexiaoyang.council.treaty.line.47>겉으로만이라도 말입니다.</yexiaoyang.council.treaty.line.47>
-  <yexiaoyang.council.treaty.line.48>여기 행성 탐사와 건설에 관한 안내서도 있습니다.</yexiaoyang.council.treaty.line.48>
+  <yexiaoyang.council.treaty.line.48>다른 행성에서 탐사와 건설을 할 때 참고하실 안내서도 가져왔습니다.</yexiaoyang.council.treaty.line.48>
   <yexiaoyang.council.treaty.line.49>이것도 받아 주십시오.</yexiaoyang.council.treaty.line.49>
   <yexiaoyang.council.treaty.line.50>지휘기에 대해서도 말씀드리겠습니다. 대통령님께서는 워낙 바쁘시지요.</yexiaoyang.council.treaty.line.50>
   <yexiaoyang.council.treaty.line.51>왜 이 전당포에 그토록 애착을 갖고 계신지는 모르겠습니다만, </yexiaoyang.council.treaty.line.51>
