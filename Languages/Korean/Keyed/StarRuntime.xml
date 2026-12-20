@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.star.runtime.planet.cinder>잿바다</yexiaoyang.star.runtime.planet.cinder>
+  <yexiaoyang.star.runtime.planet.leyline>하얀 만</yexiaoyang.star.runtime.planet.leyline>
+  <yexiaoyang.star.runtime.planet.carapace>이끼 고리</yexiaoyang.star.runtime.planet.carapace>
+  <yexiaoyang.star.runtime.planet.rime>서리 거울</yexiaoyang.star.runtime.planet.rime>
+  <yexiaoyang.star.runtime.planet.brass>구리 모래</yexiaoyang.star.runtime.planet.brass>
+  <yexiaoyang.star.runtime.planet.tempest>떠도는 물결</yexiaoyang.star.runtime.planet.tempest>
+  <yexiaoyang.star.runtime.planet.umbra>황혼의 왕관</yexiaoyang.star.runtime.planet.umbra>
+  <yexiaoyang.star.runtime.region.cinder_vane>플레어 관측 구역</yexiaoyang.star.runtime.region.cinder_vane>
+  <yexiaoyang.star.runtime.region.cinder_wind>항성풍 채집 지대</yexiaoyang.star.runtime.region.cinder_wind>
+  <yexiaoyang.star.runtime.region.leyline_basin>하얀 만 분지</yexiaoyang.star.runtime.region.leyline_basin>
+  <yexiaoyang.star.runtime.region.leyline_rift>잿빛 능선 열곡</yexiaoyang.star.runtime.region.leyline_rift>
+  <yexiaoyang.star.runtime.region.carapace_field>옛 전장 평원</yexiaoyang.star.runtime.region.carapace_field>
+  <yexiaoyang.star.runtime.region.carapace_fall>호박석 착륙지</yexiaoyang.star.runtime.region.carapace_fall>
+  <yexiaoyang.star.runtime.region.rime_cleft>푸른 얼음 열곡</yexiaoyang.star.runtime.region.rime_cleft>
+  <yexiaoyang.star.runtime.region.rime_shelf>서극 빙붕</yexiaoyang.star.runtime.region.rime_shelf>
+  <yexiaoyang.star.runtime.region.brass_pit>적철석 분지</yexiaoyang.star.runtime.region.brass_pit>
+  <yexiaoyang.star.runtime.region.brass_fall>여명 착륙지</yexiaoyang.star.runtime.region.brass_fall>
+  <yexiaoyang.star.runtime.region.tempest_crown>상층 구름 정박지</yexiaoyang.star.runtime.region.tempest_crown>
+  <yexiaoyang.star.runtime.region.tempest_storm>거대 폭풍 채집 구역</yexiaoyang.star.runtime.region.tempest_storm>
+  <yexiaoyang.star.runtime.region.umbra_jet>어둠의 고리 제트 기류대</yexiaoyang.star.runtime.region.umbra_jet>
+  <yexiaoyang.star.runtime.region.umbra_cloud>극관 구름항</yexiaoyang.star.runtime.region.umbra_cloud>
+  <yexiaoyang.star.runtime.build.dome.name>대기 차단 돔</yexiaoyang.star.runtime.build.dome.name>
+  <yexiaoyang.star.runtime.build.dome.description>밀폐형 돔을 설치해 정착지를 외부 대기와 차단합니다. 전력 공급과 유지보수에 매일 크레딧, 식량, 자재가 소모됩니다.</yexiaoyang.star.runtime.build.dome.description>
+  <yexiaoyang.star.runtime.build.life_support.name>생명 유지 장치</yexiaoyang.star.runtime.build.life_support.name>
+  <yexiaoyang.star.runtime.build.life_support.description>생명 유지 장치를 완공하면 해당 구역이 정식 식민지로 등록되고 민간 시설을 건설할 수 있습니다.</yexiaoyang.star.runtime.build.life_support.description>
+  <yexiaoyang.star.runtime.build.housing.name>주거용 포드</yexiaoyang.star.runtime.build.housing.name>
+  <yexiaoyang.star.runtime.build.housing.description>포드 하나당 주민이 즉시 500명 늘어납니다. 주민 100명당 매일 100크레딧의 수입이 발생하며, 식량 100과 자재 100이 소모됩니다.</yexiaoyang.star.runtime.build.housing.description>
+  <yexiaoyang.star.runtime.build.farm.name>수경 재배 농장</yexiaoyang.star.runtime.build.farm.name>
+  <yexiaoyang.star.runtime.build.farm.description>농장마다 하루에 식량 1,000을 생산하고 유지에 자재 50을 소모합니다.</yexiaoyang.star.runtime.build.farm.description>
+  <yexiaoyang.star.runtime.build.workshop.name>수리 및 자재 공방</yexiaoyang.star.runtime.build.workshop.name>
+  <yexiaoyang.star.runtime.build.workshop.description>공방마다 하루에 자재 1,000을 생산하고 유지에 550크레딧과 식량 80을 소모합니다.</yexiaoyang.star.runtime.build.workshop.description>
+  <yexiaoyang.star.runtime.build.market.name>식민지 시장</yexiaoyang.star.runtime.build.market.name>
+  <yexiaoyang.star.runtime.build.market.description>시장마다 하루에 1,500크레딧을 벌어들이고 번영도를 10 높이며, 유지에 식량 120과 자재 90을 소모합니다.</yexiaoyang.star.runtime.build.market.description>
+  <yexiaoyang.star.runtime.build.survey_hub.name>탐사 관측소</yexiaoyang.star.runtime.build.survey_hub.name>
+  <yexiaoyang.star.runtime.build.survey_hub.description>지형과 이상 신호를 분석합니다. 이 지역의 관심 지점을 조사할 때 성공률이 10%포인트, 물자 보상 배율이 25%포인트 증가합니다.</yexiaoyang.star.runtime.build.survey_hub.description>
+  <yexiaoyang.star.runtime.build.expedition_lab.name>유물 회수 센터</yexiaoyang.star.runtime.build.expedition_lab.name>
+  <yexiaoyang.star.runtime.build.expedition_lab.description>회수한 물품을 복원하고 감정합니다. 이 지역의 관심 지점을 조사할 때 성공률이 10%포인트, 물자 보상 배율이 25%포인트 증가합니다.</yexiaoyang.star.runtime.build.expedition_lab.description>
+  <yexiaoyang.star.runtime.build.stellar_vanes.name>항성 에너지 집광 구역</yexiaoyang.star.runtime.build.stellar_vanes.name>
+  <yexiaoyang.star.runtime.build.stellar_vanes.description>다이슨 어레이로 수집한 항성 에너지를 판매합니다. 구역마다 하루에 23,000크레딧을 벌어들이고 식량 50과 자재 240을 소모합니다.</yexiaoyang.star.runtime.build.stellar_vanes.description>
+  <yexiaoyang.star.runtime.build.stellar_matter.name>항성풍 포집기</yexiaoyang.star.runtime.build.stellar_matter.name>
+  <yexiaoyang.star.runtime.build.stellar_matter.description>항성풍에서 이온을 회수합니다. 포집기마다 하루에 자재 3,900을 생산하고 700크레딧과 식량 50을 소모합니다.</yexiaoyang.star.runtime.build.stellar_matter.description>
+  <yexiaoyang.star.runtime.build.gas_harvester.name>상층 대기 가스 채집항</yexiaoyang.star.runtime.build.gas_harvester.name>
+  <yexiaoyang.star.runtime.build.gas_harvester.description>가스형 거대 행성의 상층 대기에서 헬륨과 수소를 채집합니다. 채집항마다 하루에 3,800크레딧과 자재 2,600을 얻고 식량 60을 소모합니다.</yexiaoyang.star.runtime.build.gas_harvester.description>
+  <yexiaoyang.star.runtime.build.water.name>물 재활용 시설(구버전)</yexiaoyang.star.runtime.build.water.name>
+  <yexiaoyang.star.runtime.build.water.description>이 시설의 건설 비용은 이전 버전에서 이미 지불했습니다. 완공되면 건설 기록은 남지만, 이제 식민지에서는 이 시설로 물을 생산하지 않습니다.</yexiaoyang.star.runtime.build.water.description>
+  <yexiaoyang.star.runtime.mine.wreck.name>메크 무덤</yexiaoyang.star.runtime.mine.wreck.name>
+  <yexiaoyang.star.runtime.mine.wreck.description>불에 타버린 메크를 해체하면 온전한 메크 부품 하나를 회수할 수도 있습니다.</yexiaoyang.star.runtime.mine.wreck.description>
+  <yexiaoyang.star.runtime.mine.ore.name>노출된 광맥</yexiaoyang.star.runtime.mine.ore.name>
+  <yexiaoyang.star.runtime.mine.ore.description>품위가 다양한 광석을 채굴하고 쓸 만한 자재를 회수합니다.</yexiaoyang.star.runtime.mine.ore.description>
+  <yexiaoyang.star.runtime.mine.ice.name>고순도 빙층</yexiaoyang.star.runtime.mine.ice.name>
+  <yexiaoyang.star.runtime.mine.ice.description>오염이 덜한 깊은 층의 얼음을 잘라냅니다. 순수한 물 20,000단위를 표준 물통에 담아 현지에 보관합니다.</yexiaoyang.star.runtime.mine.ice.description>
+  <yexiaoyang.star.runtime.mine.battlefield.name>버려진 전장</yexiaoyang.star.runtime.mine.battlefield.name>
+  <yexiaoyang.star.runtime.mine.battlefield.description>유실된 장비나 아직 감정할 수 있는 생체공학 의수 한 개를 찾습니다.</yexiaoyang.star.runtime.mine.battlefield.description>
+  <yexiaoyang.star.runtime.mine.wreckage.name>낡은 화물선 잔해</yexiaoyang.star.runtime.mine.wreckage.name>
+  <yexiaoyang.star.runtime.mine.wreckage.description>잠긴 화물칸에서 쓸 만한 금속과 장비를 회수합니다.</yexiaoyang.star.runtime.mine.wreckage.description>
+  <yexiaoyang.star.runtime.mine.crystals.name>결정 군집 단층</yexiaoyang.star.runtime.mine.crystals.name>
+  <yexiaoyang.star.runtime.mine.crystals.description>주변 암석에서 온전한 결정과 산업용 광물을 채취합니다.</yexiaoyang.star.runtime.mine.crystals.description>
+  <yexiaoyang.star.runtime.mine.solar_dust.name>항성풍 먼지띠</yexiaoyang.star.runtime.mine.solar_dust.name>
+  <yexiaoyang.star.runtime.mine.solar_dust.description>고온 지대 가장자리에서 이온화된 먼지와 내열 금속 퇴적물을 채취합니다.</yexiaoyang.star.runtime.mine.solar_dust.description>
+  <yexiaoyang.star.runtime.poi.sword_cache.name>봉인된 검 상자</yexiaoyang.star.runtime.poi.sword_cache.name>
+  <yexiaoyang.star.runtime.poi.sword_cache.description>오래된 창고에 온전한 단분자 검이 봉인되어 있습니다. 보관실의 봉인을 해제하고 검을 상자째 회수해 현지 창고에 보관하세요.</yexiaoyang.star.runtime.poi.sword_cache.description>
+  <yexiaoyang.star.runtime.poi.ranged_cache.name>분실된 무기 거치대</yexiaoyang.star.runtime.poi.ranged_cache.name>
+  <yexiaoyang.star.runtime.poi.ranged_cache.description>버려진 경비 초소에 종합 화력이 800인 바운더리-8 시제 소총이 남아 있습니다. 무기 거치대의 잠금을 해제하면 회수할 수 있습니다.</yexiaoyang.star.runtime.poi.ranged_cache.description>
+  <yexiaoyang.star.runtime.poi.food_cache.name>비상 식량 교환권 보관함</yexiaoyang.star.runtime.poi.food_cache.name>
+  <yexiaoyang.star.runtime.poi.food_cache.description>대피소의 보급품 보관함에 식량 10,000포인트로 교환할 수 있는 식량 교환권이 들어 있습니다.</yexiaoyang.star.runtime.poi.food_cache.description>
+  <yexiaoyang.star.runtime.poi.material_cache.name>건설 자재 교환권 보관소</yexiaoyang.star.runtime.poi.material_cache.name>
+  <yexiaoyang.star.runtime.poi.material_cache.description>봉인된 건설 자재 창고에 자재 10,000포인트로 교환할 수 있는 자재 교환권이 보관되어 있습니다.</yexiaoyang.star.runtime.poi.material_cache.description>
+  <yexiaoyang.star.runtime.poi.supply_cache.name>분실된 전리품 상자</yexiaoyang.star.runtime.poi.supply_cache.name>
+  <yexiaoyang.star.runtime.poi.supply_cache.description>분실된 전리품 상자를 회수하세요. 상자 하나당 가치는 5,000크레딧이며, 내용물은 상자를 열어야 확인할 수 있습니다.</yexiaoyang.star.runtime.poi.supply_cache.description>
+  <yexiaoyang.star.runtime.poi.abandoned_ship.description>승무원을 1명 이상 파견해 연락이 끊긴 우주선을 수색하세요. 수색에 성공하면 우주선이 이곳에 정박합니다. 파견한 승무원 수에 따라 선체 등급과 온전한 부품 수가 결정되며, 최대 {crew}명까지만 반영됩니다.</yexiaoyang.star.runtime.poi.abandoned_ship.description>
+  <yexiaoyang.star.runtime.name_locked>이 지역에는 이름을 지을 수 없습니다.</yexiaoyang.star.runtime.name_locked>
+  <yexiaoyang.star.runtime.name_life_support>생명 유지 설비를 건설해야 식민지에 이름을 지을 수 있습니다.</yexiaoyang.star.runtime.name_life_support>
+  <yexiaoyang.star.runtime.name_ownership>이 지역을 점령해야 식민지에 이름을 지을 수 있습니다.</yexiaoyang.star.runtime.name_ownership>
+  <yexiaoyang.star.runtime.name_length>식민지 이름은 화면에 표시되는 문자로 1~24자 이내로 입력하세요.</yexiaoyang.star.runtime.name_length>
+  <yexiaoyang.star.runtime.recall_locked>현재 이 우주선을 귀환시킬 수 없습니다.</yexiaoyang.star.runtime.recall_locked>
+  <yexiaoyang.star.runtime.hold_locked>현재 이 우주선의 화물칸을 변경할 수 없습니다.</yexiaoyang.star.runtime.hold_locked>
+  <yexiaoyang.star.runtime.garrison_locked>이 지역의 주둔 인원을 변경할 수 없습니다.</yexiaoyang.star.runtime.garrison_locked>
+  <yexiaoyang.star.runtime.crew_idle>현지에서 대기 중인 승무원만 재배치할 수 있습니다.</yexiaoyang.star.runtime.crew_idle>
+  <yexiaoyang.star.runtime.crew_position>승무원의 배치 위치가 격자 범위를 벗어났습니다.</yexiaoyang.star.runtime.crew_position>
+  <yexiaoyang.star.runtime.crew_assignment>유효하지 않은 선실 칸이 있거나 아직 건설 작업에 배정된 승무원이 있는지 확인하세요.</yexiaoyang.star.runtime.crew_assignment>
+  <yexiaoyang.star.runtime.crew_overlap>선택한 승무원의 배치 위치가 화물이나 다른 승무원의 위치와 겹칩니다.</yexiaoyang.star.runtime.crew_overlap>
+  <yexiaoyang.star.runtime.plan_unavailable>현재 이 지역에서는 건설 계획을 세울 수 없습니다.</yexiaoyang.star.runtime.plan_unavailable>
+  <yexiaoyang.star.runtime.no_project>이 지역에서는 해당 건설 사업을 진행할 수 없습니다.</yexiaoyang.star.runtime.no_project>
+  <yexiaoyang.star.runtime.need_workers>현지에서 대기 중인 승무원이 부족합니다. 먼저 승무원을 하선시키고 다른 작업 배정을 해제하세요.</yexiaoyang.star.runtime.need_workers>
+  <yexiaoyang.star.runtime.project_locked>이 건설 계획은 변경할 수 없습니다.</yexiaoyang.star.runtime.project_locked>
+  <yexiaoyang.star.runtime.workers_busy>다른 공사에 참여하지 않는 현지 인원만 투입할 수 있습니다.</yexiaoyang.star.runtime.workers_busy>
+  <yexiaoyang.star.runtime.chart_locked>군사 지휘 기지를 건설하면 항성 지도를 사용할 수 있습니다.</yexiaoyang.star.runtime.chart_locked>
+  <yexiaoyang.star.runtime.route_same>다른 목적지를 선택하세요.</yexiaoyang.star.runtime.route_same>
+  <yexiaoyang.star.runtime.route_unknown>선택한 착륙 구역이 존재하지 않습니다.</yexiaoyang.star.runtime.route_unknown>
+  <yexiaoyang.star.runtime.route_ship>우주선에 모든 부품이 장착되어 있고 출발지에 정박해 있어야 합니다.</yexiaoyang.star.runtime.route_ship>
+  <yexiaoyang.star.runtime.route_idle>승무원이 출발지에서 대기 중이어야 합니다.</yexiaoyang.star.runtime.route_idle>
+  <yexiaoyang.star.runtime.route_manifest>출발 전에 현지 화물칸에서 탑승자 전원을 확인하세요.</yexiaoyang.star.runtime.route_manifest>
+  <yexiaoyang.star.runtime.route_capacity>화물칸에 이 유닛들을 모두 실을 수 없습니다.</yexiaoyang.star.runtime.route_capacity>
+  <yexiaoyang.star.runtime.route_admission>우주선 등급 또는 승무원 전체의 생존력 합계가 착륙 요건에 미달합니다.</yexiaoyang.star.runtime.route_admission>
+  <yexiaoyang.star.runtime.region_unavailable>현재 이 지역을 이용할 수 없습니다.</yexiaoyang.star.runtime.region_unavailable>
+  <yexiaoyang.star.runtime.work_unavailable>현재 이 지역에서는 이 행동을 수행할 수 없습니다.</yexiaoyang.star.runtime.work_unavailable>
+  <yexiaoyang.star.runtime.work_conflict>이 지역에서는 이미 같은 임무나 전투가 진행 중입니다.</yexiaoyang.star.runtime.work_conflict>
+  <yexiaoyang.star.runtime.work_deposit>이 지역에는 채굴할 수 있는 해당 유형의 광산이 없습니다.</yexiaoyang.star.runtime.work_deposit>
+  <yexiaoyang.star.runtime.work_select>우주선에서 내려 대기 중인 현지 인원을 선택하세요.</yexiaoyang.star.runtime.work_select>
+  <yexiaoyang.star.runtime.work_idle>우주선에서 내린 현지 인원 중 다른 작업을 수행하지 않는 인원만 배정할 수 있습니다.</yexiaoyang.star.runtime.work_idle>
+  <yexiaoyang.star.runtime.discovery_limit>이 지역의 일일 발견 한도에 도달했습니다.</yexiaoyang.star.runtime.discovery_limit>
+  <yexiaoyang.star.runtime.discovery_empty>현재 이 지역에는 새로 발견할 수 있는 장소가 없습니다.</yexiaoyang.star.runtime.discovery_empty>
+  <yexiaoyang.star.runtime.battle_unavailable>현재 이 지역에서는 전투를 진행할 수 없습니다.</yexiaoyang.star.runtime.battle_unavailable>
+  <yexiaoyang.star.runtime.crew_minimum>이 조사에는 현지에서 대기 중인 인원이 최소 {count}명 필요합니다.</yexiaoyang.star.runtime.crew_minimum>
+  <yexiaoyang.star.runtime.fleet_attack>{faction} 소속 함대가 {region} 지역을 공격하고 있습니다. 현지 수비대가 교전할 수 있습니다.</yexiaoyang.star.runtime.fleet_attack>
+  <yexiaoyang.star.runtime.pirate_raid>{faction}의 약탈로 {region} 지역의 번영도가 하락했습니다.</yexiaoyang.star.runtime.pirate_raid>
+  <yexiaoyang.star.runtime.pirate_damage>{faction}의 약탈로 {region} 지역의 번영도가 하락했습니다. 파괴된 시설: {lost}.</yexiaoyang.star.runtime.pirate_damage>
+  <yexiaoyang.star.runtime.rebel_capture>{faction} 측이 {region} 지역을 점령했습니다. 이 행성에 있던 인원 {count}명이 포로로 잡혔습니다. 지역을 탈환하면 이들을 구출할 수 있습니다.</yexiaoyang.star.runtime.rebel_capture>
+  <yexiaoyang.star.runtime.built_batch>{region} 지역 건설 완료: {building} ×{count}.</yexiaoyang.star.runtime.built_batch>
+  <yexiaoyang.star.runtime.investigate_failed>{site} 조사에 실패했습니다. 조사대가 대기 상태로 돌아와 다시 조사할 수 있습니다.</yexiaoyang.star.runtime.investigate_failed>
+  <yexiaoyang.star.runtime.ship_recovered>조사에 성공했습니다. 회수한 우주선은 현지 정박장에 있습니다.</yexiaoyang.star.runtime.ship_recovered>
+  <yexiaoyang.star.runtime.investigate_success>{site} 조사에 성공했습니다. 보상은 현지 창고에 보관했습니다.</yexiaoyang.star.runtime.investigate_success>
+  <yexiaoyang.star.runtime.local_clear>{region}에 더 이상 적대 세력의 거점이 없습니다. 임무에 투입된 대원들은 다시 대기 상태로 돌아갔습니다.</yexiaoyang.star.runtime.local_clear>
+  <yexiaoyang.star.runtime.crew_returned>{name} 대원이 우주 정거장으로 복귀했습니다.</yexiaoyang.star.runtime.crew_returned>
+  <yexiaoyang.star.runtime.ship_returned>우주선이 우주 정거장으로 귀환했습니다.</yexiaoyang.star.runtime.ship_returned>
+  <yexiaoyang.star.runtime.ship_arrived>우주선이 {region}에 도착했습니다.</yexiaoyang.star.runtime.ship_arrived>
+  <yexiaoyang.star.runtime.await_orders>원정대가 {region}에 도착해 전투 명령을 기다리고 있습니다.</yexiaoyang.star.runtime.await_orders>
+  <yexiaoyang.star.runtime.team_arrived>원정대가 {region}에 도착했습니다.</yexiaoyang.star.runtime.team_arrived>
+  <yexiaoyang.star.runtime.team_returned>원정선이 우주 정거장으로 귀환했습니다.</yexiaoyang.star.runtime.team_returned>
+  <yexiaoyang.star.runtime.team_back>원정선이 기지로 귀환했습니다.</yexiaoyang.star.runtime.team_back>
+  <yexiaoyang.star.runtime.team_clear>{region}에 더 이상 적대 세력의 거점이 없습니다. 원정대가 귀환을 시작했습니다.</yexiaoyang.star.runtime.team_clear>
+  <yexiaoyang.star.runtime.survey_empty>{region} 탐사를 완료했습니다. 새로 발견한 지점은 없습니다.</yexiaoyang.star.runtime.survey_empty>
+  <yexiaoyang.star.runtime.survey_found>{region}에서 발견한 지점: {sites}.</yexiaoyang.star.runtime.survey_found>
+  <yexiaoyang.star.runtime.built>{region}에 {building} 건설이 완료되었습니다.</yexiaoyang.star.runtime.built>
+  <yexiaoyang.star.runtime.mining_failed>{region}의 {site}에서 채집에 실패했습니다. 해당 지점에서 다시 채집할 수 있습니다.</yexiaoyang.star.runtime.mining_failed>
+  <yexiaoyang.star.runtime.mining_local>{region}에서 채굴을 완료했습니다. 채굴한 물품은 현지 창고에 보관했으며, 자재 {materials}포인트를 획득했습니다.</yexiaoyang.star.runtime.mining_local>
+  <yexiaoyang.star.runtime.mining_local_frame>{region}에서 채굴을 완료했습니다. 채굴한 물품은 현지 창고에 보관했으며, 자재 {materials}포인트를 획득했습니다. 온전한 메카 동체는 우주선에 실어 우주 정거장으로 운송할 수 있습니다.</yexiaoyang.star.runtime.mining_local_frame>
+  <yexiaoyang.star.runtime.mining_return>{region}에서 채굴을 완료했습니다. 우주선이 자재 {materials}포인트를 싣고 귀환 중입니다.</yexiaoyang.star.runtime.mining_return>
+  <yexiaoyang.star.runtime.mining_return_frame>{region}에서 채굴을 완료했습니다. 우주선이 자재 {materials}포인트와 온전한 메카 동체 한 개를 싣고 귀환 중입니다.</yexiaoyang.star.runtime.mining_return_frame>
+  <yexiaoyang.star.runtime.defended>{region}의 식민지를 지켜냈습니다. 적 우주선 {ships}척을 나포했습니다.</yexiaoyang.star.runtime.defended>
+  <yexiaoyang.star.runtime.liberated>{region} 지역을 확보했습니다. 우주선 {ships}척을 나포하고 인원 {crew}명을 구출했습니다.</yexiaoyang.star.runtime.liberated>
+</LanguageData>

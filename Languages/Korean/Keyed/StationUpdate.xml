@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.roster.ally> · 아군</yexiaoyang.roster.ally>
+  <yexiaoyang.roster.attack>공격</yexiaoyang.roster.attack>
+  <yexiaoyang.roster.bin>차원 쓰레기통 · 넣는 즉시 소멸</yexiaoyang.roster.bin>
+  <yexiaoyang.roster.binProgress>누적 +{hp} · {credits}/{cost} 크레딧</yexiaoyang.roster.binProgress>
+  <yexiaoyang.roster.bless>가호</yexiaoyang.roster.bless>
+  <yexiaoyang.roster.break>파괴</yexiaoyang.roster.break>
+  <yexiaoyang.roster.confirm>아군에게 피해를 줍니다! 계속하려면 같은 대상을 다시 우클릭하세요.</yexiaoyang.roster.confirm>
+  <yexiaoyang.roster.furyDetail>가호 9중첩이 필요합니다. 순간이동하며 무작위 적을 8회 공격해 매회 쌍사장 최대 화력의 150%에 해당하는 피해를 줍니다. 가호와 업이 모두 사라지며, 이번 턴에는 더 이상 중첩되지 않습니다.</yexiaoyang.roster.furyDetail>
+  <yexiaoyang.roster.guard>수비 · 해방</yexiaoyang.roster.guard>
+  <yexiaoyang.roster.guardDetail>받는 피해가 70% 감소하고 가호와 업을 각각 3중첩 얻습니다. 지시 페널티를 무시하고 이번 턴을 종료합니다.</yexiaoyang.roster.guardDetail>
+  <yexiaoyang.roster.karma>업</yexiaoyang.roster.karma>
+  <yexiaoyang.roster.material>재료</yexiaoyang.roster.material>
+  <yexiaoyang.roster.mentor>마법 수업</yexiaoyang.roster.mentor>
+  <yexiaoyang.roster.move>이동</yexiaoyang.roster.move>
+  <yexiaoyang.roster.portal>차원 통로</yexiaoyang.roster.portal>
+  <yexiaoyang.roster.skill>스킬 사용</yexiaoyang.roster.skill>
+  <yexiaoyang.roster.stars>사이오닉 투사</yexiaoyang.roster.stars>
+  <yexiaoyang.roster.starsDetail>장애물을 무시합니다. 6칸 이내의 대상 칸과 그에 인접한 모든 칸에 있는 적에게 자신의 화력의 50%에 해당하는 피해를 줍니다.</yexiaoyang.roster.starsDetail>
+  <yexiaoyang.roster.task>오늘의 지시</yexiaoyang.roster.task>
+  <yexiaoyang.crew.pieces>졸|상|포|차|마|사|장</yexiaoyang.crew.pieces>
+  <yexiaoyang.ui.console.regression.update_help>압축 재료, 모집, 진로, 특성을 점검한 뒤 임시 전술 전투 테스트장을 엽니다. 결과는 Player.log에 기록됩니다.</yexiaoyang.ui.console.regression.update_help>
+</LanguageData>

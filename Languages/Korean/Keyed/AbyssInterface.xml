@@ -113,4 +113,15 @@
   <yexiaoyang.abyss.ui.extraction_ends_this_trial>철수하면 이번 시련이 종료돼요.</yexiaoyang.abyss.ui.extraction_ends_this_trial>
   <yexiaoyang.abyss.ui.end_this_run_and_bring_the_loot_in>분대가 이번 도전을 마치고 배낭에 담긴 전리품을 가져와요.</yexiaoyang.abyss.ui.end_this_run_and_bring_the_loot_in>
   <yexiaoyang.abyss.ui.extract>철수 확정</yexiaoyang.abyss.ui.extract>
+  <yexiaoyang.abyss.ui.fit_between>전투가 끝나고 다음 전투가 시작되기 전에 배낭에서 호환되는 메카 부품을 선택하세요.</yexiaoyang.abyss.ui.fit_between>
+  <yexiaoyang.abyss.ui.fit_frame>이 메카의 제조 기록을 찾을 수 없어요.</yexiaoyang.abyss.ui.fit_frame>
+  <yexiaoyang.abyss.ui.fit_moved>이 부품은 이미 다른 곳으로 옮겨졌어요.</yexiaoyang.abyss.ui.fit_moved>
+  <yexiaoyang.abyss.ui.fit_capacity>부품을 교체하면 적재 칸 수가 허용 범위를 벗어나요.</yexiaoyang.abyss.ui.fit_capacity>
+  <yexiaoyang.abyss.ui.fit_repack>새 부품을 장착하면 배낭 칸이 줄어들어요. 먼저 배낭 뒤쪽 칸에 있는 아이템을 심연 인벤토리로 옮기세요.</yexiaoyang.abyss.ui.fit_repack>
+  <yexiaoyang.abyss.ui.fit_space>심연 인벤토리에 떼어 낸 부품을 보관할 공간이 부족해요.</yexiaoyang.abyss.ui.fit_space>
+  <yexiaoyang.abyss.ui.fit_save>부품을 저장하지 못했어요. 다시 시도해 주세요.</yexiaoyang.abyss.ui.fit_save>
+  <yexiaoyang.abyss.ui.redeemed>{amount} {resource} 수령 완료</yexiaoyang.abyss.ui.redeemed>
+  <yexiaoyang.abyss.ui.attack_range>공격 시 {ap} AP 소모 · 심연 내 사거리 {range}칸</yexiaoyang.abyss.ui.attack_range>
+  <yexiaoyang.abyss.ui.test_console>무한 심연 테스트</yexiaoyang.abyss.ui.test_console>
+  <yexiaoyang.abyss.ui.empty_extraction>분대가 철수했어요. 이번에는 가져온 전리품이 없어요.</yexiaoyang.abyss.ui.empty_extraction>
 </LanguageData>

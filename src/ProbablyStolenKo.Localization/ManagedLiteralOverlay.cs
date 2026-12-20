@@ -88,7 +88,7 @@ namespace ProbablyStolenKo
     internal sealed class ManagedLiteralCatalog
     {
         private const string ExpectedFingerprint = "f0e2d9122014e1e523329411c863c182753b9e9e5c588189699f8bda7e921ea7";
-        private const int ExpectedEntries = 34137;
+        private const int ExpectedEntries = 33901;
         private static readonly IReadOnlyDictionary<string, string> ExpectedWorkshopItems =
             new Dictionary<string, string>(StringComparer.Ordinal)
             {
@@ -136,8 +136,9 @@ namespace ProbablyStolenKo
                 ["probably-doubleclicked"] = "3849716547",
                 ["upper.blackglove"] = "3833407098",
                 ["ProbablySmokers"] = "3847469289",
+                ["containers_plus"] = "3837147782",
             };
-        private const int ExpectedTargets = 44;
+        private const int ExpectedTargets = 45;
 
         private ManagedLiteralCatalog(IReadOnlyDictionary<string, ManagedTarget> targets, IReadOnlyDictionary<string, string> kitchenKorean)
         {

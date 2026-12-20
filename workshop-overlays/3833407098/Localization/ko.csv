@@ -1538,3 +1538,32 @@ bg_cfg_dev_stone_sword,개발자: 바위에 꽂힌 검 지급
 bg_cfg_dev_stone_sword_tip,앞쪽 카운터에 바위에 꽂힌 검 한 자루를 놓습니다. 공간이 부족하면 가방에 넣습니다. 사용 후 자동으로 해제됩니다.
 bg_cfg_dev_jade_sword,개발자: 옥검 지급
 bg_cfg_dev_jade_sword_tip,앞쪽 카운터에 옥검 한 자루를 놓습니다. 공간이 부족하면 가방에 넣습니다. 사용 후 자동으로 해제됩니다.
+bg_item_golden_pearl_toggle_on,"더블 클릭하면 기능이 꺼지고, 다시 더블 클릭하면 기능이 켜집니다. 현재: 켜짐"
+bg_item_golden_pearl_toggle_off,"더블 클릭하면 기능이 꺼지고, 다시 더블 클릭하면 기능이 켜집니다. 현재: 꺼짐"
+bg_item_black_star_name,흑성
+bg_item_black_star_desc,오그가 아닌 사람 5명을 처치하면 변이합니다.
+bg_item_white_star_name,백성
+bg_item_white_star_desc,"매일 가게를 열 때 한 명을 처치할 수 있으며, 처치한 사람은 오그로 간주됩니다."
+bg_item_gambling_chip_name,도박 칩
+bg_item_gambling_chip_desc,동전 던지기: [앞면] → 다음 날 모든 손님의 예산 +10%; [뒷면] → 다음 날 모든 손님의 예산 -20%. 10일이 지나면 변이합니다.
+bg_item_gambling_chip_heads,앞면
+bg_item_gambling_chip_none,아직 던지지 않음
+bg_item_gambling_chip_tails,뒷면
+bg_item_gambling_chip_progress,"({0}, {1}/{2})"
+bg_item_gambling_chip2_name,변이한 도박 칩
+bg_item_gambling_chip2_desc,매일 모든 손님의 예산이 10% 증가하는 효과가 영구적으로 적용됩니다.
+bg_cfg_dev_black_star,개발자: 흑성 지급
+bg_cfg_dev_black_star_tip,흑성 하나를 앞쪽 카운터에 놓습니다. 자리가 없으면 인벤토리에 넣습니다. 한 번 사용하면 자동으로 해제됩니다.
+bg_cfg_dev_white_star,개발자: 백성 지급
+bg_cfg_dev_white_star_tip,백성 하나를 앞쪽 카운터에 놓습니다. 자리가 없으면 인벤토리에 넣습니다. 한 번 사용하면 자동으로 해제됩니다.
+bg_cfg_dev_gambling_chip,개발자: 도박 칩 지급
+bg_cfg_dev_gambling_chip_tip,도박 칩 하나를 앞쪽 카운터에 놓습니다. 자리가 없으면 인벤토리에 넣습니다. 한 번 사용하면 자동으로 해제됩니다.
+bg_cfg_dev_gambling_chip2,개발자: 변이한 도박 칩 지급
+bg_cfg_dev_gambling_chip2_tip,변이한 도박 칩 하나를 앞쪽 카운터에 놓습니다. 자리가 없으면 인벤토리에 넣습니다. 한 번 사용하면 자동으로 해제됩니다.
+bg_target_20,상층 구역에서 고리대금업을 하는 은행장
+bg_target_21,상층 구역 의원들의 돈을 세탁하는 경매장 주인
+bg_target_22,상층 구역 귀족들의 회계 장부를 조작하는 회계사
+bg_target_23,상층 구역에서 장기를 밀매하는 병원장
+bg_target_24,상층 구역의 민간 경비 사업을 독점한 퇴역 대령
+bg_target_25,상층 구역 나이트클럽에서 몽진 가루를 파는 매니저
+bg_gang_faction_name,하층 구역 갱단

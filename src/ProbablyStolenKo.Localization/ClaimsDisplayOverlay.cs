@@ -574,15 +574,16 @@ namespace ProbablyStolenKo
                 if (instruction.Calls(replace)) { count++; instruction.opcode = OpCodes.Call; instruction.operand = AccessTools.Method(typeof(ClaimsDisplayOverlay), nameof(ReplaceMarker)); }
                 yield return instruction;
             }
-            if (count != 4) throw new InvalidOperationException("Unsupported Claims trait marker contract.");
+            if (count != 5) throw new InvalidOperationException("Unsupported Claims trait marker contract.");
         }
         private static string ReplaceMarker(string text, string marker, string pronoun)
         {
             if (Korean)
             {
                 bool female = pronoun == "she" || pronoun == "She" || pronoun == "her";
-                if (marker == "{subject}" || marker == "{Subject}" || marker == "{object}") pronoun = female ? "그녀" : "그";
-                else if (marker == "{possessive}") pronoun = female ? "그녀의" : "그의";
+                bool neutral = pronoun == "they" || pronoun == "They" || pronoun == "them" || pronoun == "their";
+                if (marker == "{subject}" || marker == "{Subject}" || marker == "{object}") pronoun = neutral ? "이 대원" : female ? "그녀" : "그";
+                else if (marker == "{possessive}") pronoun = neutral ? "이 대원의" : female ? "그녀의" : "그의";
             }
             return text.Replace(marker, pronoun);
         }
@@ -1087,8 +1088,8 @@ namespace ProbablyStolenKo
             "Yexiaoyang.InteriorExpansion.DistrictService|CreateTacticalTest",
             "Yexiaoyang.InteriorExpansion.DistrictService|EnsureBattleHydrated",
             "Yexiaoyang.InteriorExpansion.DistrictService|GrantExperience",
-            "Yexiaoyang.InteriorExpansion.DistrictService+<>c|<ReportReturn>b__275_0",
-            "Yexiaoyang.InteriorExpansion.DistrictService+<>c|<StartBattle>b__107_4",
+            "Yexiaoyang.InteriorExpansion.DistrictService+<>c|<ReportReturn>b__285_0",
+            "Yexiaoyang.InteriorExpansion.DistrictService+<>c|<StartBattle>b__112_4",
             "Yexiaoyang.InteriorExpansion.DistrictUI|AddAssignmentTooltip",
             "Yexiaoyang.InteriorExpansion.FactoryFirstVisit|Queue",
             "Yexiaoyang.InteriorExpansion.MechCombat|EquipGuard",
@@ -1131,8 +1132,8 @@ namespace ProbablyStolenKo
             "Yexiaoyang.InteriorExpansion.DistrictService|Format",
             "Yexiaoyang.InteriorExpansion.DistrictService|GrantExperience",
             "Yexiaoyang.InteriorExpansion.DistrictService|ReportReturn",
-            "Yexiaoyang.InteriorExpansion.DistrictService+<>c|<ReportReturn>b__275_0",
-            "Yexiaoyang.InteriorExpansion.DistrictService+<>c|<StartBattle>b__107_4",
+            "Yexiaoyang.InteriorExpansion.DistrictService+<>c|<ReportReturn>b__285_0",
+            "Yexiaoyang.InteriorExpansion.DistrictService+<>c|<StartBattle>b__112_4",
             "Yexiaoyang.InteriorExpansion.DistrictUI|AddAssignmentTooltip",
             "Yexiaoyang.InteriorExpansion.DistrictUI|F",
             "Yexiaoyang.InteriorExpansion.FactoryFirstVisit|IntroductionLines",
@@ -1157,9 +1158,9 @@ namespace ProbablyStolenKo
             "Yexiaoyang.InteriorExpansion.TacticalBattleBriefing|BuildTeam",
             "Yexiaoyang.InteriorExpansion.TacticalBattleBriefing|Format",
             "Yexiaoyang.InteriorExpansion.TacticalBattleJournal|Name",
-            "Yexiaoyang.InteriorExpansion.TacticalBattleView|<BuildPersonalSkillButton>b__163_2",
-            "Yexiaoyang.InteriorExpansion.TacticalBattleView|<BuildPersonalSkillButton>b__163_5",
-            "Yexiaoyang.InteriorExpansion.TacticalBattleView|<BuildSupportSkillButton>b__165_2",
+            "Yexiaoyang.InteriorExpansion.TacticalBattleView|<BuildPersonalSkillButton>b__177_2",
+            "Yexiaoyang.InteriorExpansion.TacticalBattleView|<BuildPersonalSkillButton>b__177_5",
+            "Yexiaoyang.InteriorExpansion.TacticalBattleView|<BuildSupportSkillButton>b__179_2",
             "Yexiaoyang.InteriorExpansion.TacticalBattleView|BattleUnitName",
             "Yexiaoyang.InteriorExpansion.TacticalBattleView|Format",
             "Yexiaoyang.InteriorExpansion.TacticalBattleView|Impact",

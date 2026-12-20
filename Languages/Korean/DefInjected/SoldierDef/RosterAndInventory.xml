@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.Soldier.submission_anna.label>바이오닉 기자</yexiaoyang.Soldier.submission_anna.label>
+  <yexiaoyang.Soldier.submission_anna.description>생체공학 기술로 신체를 개조한 프리랜서 작가로, 한때 보안대에서 호신술 교관으로 일했습니다. 새 일자리를 찾아 당신의 영지에 왔습니다.</yexiaoyang.Soldier.submission_anna.description>
+  <yexiaoyang.Soldier.submission_heng.label>인수 조합 특사</yexiaoyang.Soldier.submission_heng.label>
+  <yexiaoyang.Soldier.submission_heng.description>공허룡 인수 조합 유광파의 일원입니다. 신뢰할 만한 협력자에게 외교적 지원과 신변 보호를 제공하고 밀수에 관한 조언도 해 줍니다.</yexiaoyang.Soldier.submission_heng.description>
+  <yexiaoyang.Soldier.submission_alice.label>이상한 나라의 여행자</yexiaoyang.Soldier.submission_alice.label>
+  <yexiaoyang.Soldier.submission_alice.description>이상한 나라에서 온 여행자로, 우주 정거장에 떨어진 뒤 집으로 돌아갈 길을 찾고 있습니다.</yexiaoyang.Soldier.submission_alice.description>
+</LanguageData>

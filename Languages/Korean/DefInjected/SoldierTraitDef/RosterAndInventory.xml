@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.trait.submission_coward.label>겁쟁이</yexiaoyang.trait.submission_coward.label>
+  <yexiaoyang.trait.submission_coward.description>방금 내 옷장이 움직였어. 나 안 해!</yexiaoyang.trait.submission_coward.description>
+  <yexiaoyang.trait.submission_coward.effect>적에게 피해를 받아 체력이 처음으로 20% 미만이 되었을 때 살아 있으면 철수합니다.</yexiaoyang.trait.submission_coward.effect>
+  <yexiaoyang.trait.submission_boot.label>부팅</yexiaoyang.trait.submission_boot.label>
+  <yexiaoyang.trait.submission_boot.description>시스템 다운. 재부팅 중. 가동 완료!</yexiaoyang.trait.submission_boot.description>
+  <yexiaoyang.trait.submission_boot.effect>전투에 진입한 후 처음 두 번의 정규 턴에는 능동적으로 행동할 수 없습니다.</yexiaoyang.trait.submission_boot.effect>
+  <yexiaoyang.trait.submission_wallflower.label>기회주의자</yexiaoyang.trait.submission_wallflower.label>
+  <yexiaoyang.trait.submission_wallflower.description>믿고 기댈 녀석은 못 돼.</yexiaoyang.trait.submission_wallflower.description>
+  <yexiaoyang.trait.submission_wallflower.effect>전장 가장자리, 장애물, 메카 중 어느 것과도 인접하지 않으면 능동 공격 시 30% 확률로 피해량이 절반으로 감소합니다.</yexiaoyang.trait.submission_wallflower.effect>
+  <yexiaoyang.trait.submission_spectator.label>구경꾼</yexiaoyang.trait.submission_spectator.label>
+  <yexiaoyang.trait.submission_spectator.description>땅콩이요! 팝콘이요! 맨 앞자리 있어요!</yexiaoyang.trait.submission_spectator.description>
+  <yexiaoyang.trait.submission_spectator.effect>능동 공격 후 이동할 수 있는 빈칸이 있으면 공격 대상 쪽으로 한 칸 이동을 시도합니다.</yexiaoyang.trait.submission_spectator.effect>
+  <yexiaoyang.trait.submission_frail.label>허약체질</yexiaoyang.trait.submission_frail.label>
+  <yexiaoyang.trait.submission_frail.description>닭 한 마리도 못 잡을 만큼 힘이 없다.</yexiaoyang.trait.submission_frail.description>
+  <yexiaoyang.trait.submission_frail.effect>행동력을 소모하는 전술 행동의 행동력 소모량이 50% 증가합니다.</yexiaoyang.trait.submission_frail.effect>
+  <yexiaoyang.trait.submission_share.label>팀을 위한 희생</yexiaoyang.trait.submission_share.label>
+  <yexiaoyang.trait.submission_share.description>사랑은 한 줄기 빛이라던데, 왜 점점 초록색으로 변하지?</yexiaoyang.trait.submission_share.description>
+  <yexiaoyang.trait.submission_share.effect>인접한 아군이 적의 직접 공격으로 받을 피해의 30%를 대신 받습니다. 피해는 타격당 한 번만 분담할 수 있습니다.</yexiaoyang.trait.submission_share.effect>
+  <yexiaoyang.trait.submission_gunkata.label>건 카타</yexiaoyang.trait.submission_gunkata.label>
+  <yexiaoyang.trait.submission_gunkata.description>내 개머리판 맛 좀 봐라!</yexiaoyang.trait.submission_gunkata.description>
+  <yexiaoyang.trait.submission_gunkata.effect>총기를 장비한 상태에서 개머리판으로 총기 화력의 30%에 해당하는 근접 공격을 할 수 있습니다. 탄약은 소모하지 않습니다.</yexiaoyang.trait.submission_gunkata.effect>
+  <yexiaoyang.trait.submission_sustain.label>전투광</yexiaoyang.trait.submission_sustain.label>
+  <yexiaoyang.trait.submission_sustain.description>전투의 영광을 온몸으로 받아들여라!</yexiaoyang.trait.submission_sustain.description>
+  <yexiaoyang.trait.submission_sustain.effect>적에게 실제로 입힌 피해의 20%만큼 체력을 회복합니다.</yexiaoyang.trait.submission_sustain.effect>
+  <yexiaoyang.trait.submission_back.label>가시멧돼지</yexiaoyang.trait.submission_back.label>
+  <yexiaoyang.trait.submission_back.description>월급을 두둑이 받는다는, 가르마를 한쪽으로 탄 수수께끼의 남자에게 가르침을 받았다.</yexiaoyang.trait.submission_back.description>
+  <yexiaoyang.trait.submission_back.effect>정후방에서 받는 피해가 30%, 측면에서 받는 피해가 10% 감소합니다.</yexiaoyang.trait.submission_back.effect>
+  <yexiaoyang.trait.submission_burst.label>한계 돌파</yexiaoyang.trait.submission_burst.label>
+  <yexiaoyang.trait.submission_burst.description>왜 이런 짓을 하는 거지? 또 전쟁을 일으키고 싶은 거냐?</yexiaoyang.trait.submission_burst.description>
+  <yexiaoyang.trait.submission_burst.effect>현재 체력이 최대 체력의 40% 미만이면 전술 전투에서 화력이 30% 증가하고 받는 피해가 15% 감소합니다.</yexiaoyang.trait.submission_burst.effect>
+  <yexiaoyang.trait.submission_legacy.label>최후의 파문</yexiaoyang.trait.submission_legacy.label>
+  <yexiaoyang.trait.submission_legacy.description>시이이이저어어어!</yexiaoyang.trait.submission_legacy.description>
+  <yexiaoyang.trait.submission_legacy.effect>처음 쓰러질 때 생존한 아군 한 명이 전투가 끝날 때까지 자신이 쓰러지기 직전의 화력과 최대 체력을 각각 5%씩 물려받습니다.</yexiaoyang.trait.submission_legacy.effect>
+  <yexiaoyang.trait.submission_pilot.label>뉴타입</yexiaoyang.trait.submission_pilot.label>
+  <yexiaoyang.trait.submission_pilot.description>메카는 그냥 폼으로 있는 게 아니라고!</yexiaoyang.trait.submission_pilot.description>
+  <yexiaoyang.trait.submission_pilot.effect>인접한 칸에 있는 아군의 빈 메카에 탑승할 수 있습니다. 탑승한 메카는 탑승 전 자신의 화력, 생존력, 턴당 AP 회복량을 각각 50%씩 추가로 얻습니다.</yexiaoyang.trait.submission_pilot.effect>
+  <yexiaoyang.trait.submission_bully.label>강약약강</yexiaoyang.trait.submission_bully.label>
+  <yexiaoyang.trait.submission_bully.description>동네 경로당과 유치원에서는 무패를 자랑한다.</yexiaoyang.trait.submission_bully.description>
+  <yexiaoyang.trait.submission_bully.effect>최대 체력이 자신보다 낮은 적에게 주는 피해가 15% 증가하고, 그 외의 대상에게 주는 피해는 15% 감소합니다.</yexiaoyang.trait.submission_bully.effect>
+  <yexiaoyang.trait.submission_last_blast.label>너도 같이 가자</yexiaoyang.trait.submission_last_blast.label>
+  <yexiaoyang.trait.submission_last_blast.description>날 자석봉이라 불러라!</yexiaoyang.trait.submission_last_blast.description>
+  <yexiaoyang.trait.submission_last_blast.effect>받는 피해가 20% 증가합니다. 처음 쓰러질 때 3칸 이내의 무작위 적 한 명에게 자신의 화력의 5배에 해당하는 공격 피해를 줍니다.</yexiaoyang.trait.submission_last_blast.effect>
+  <yexiaoyang.trait.submission_drunk_fist.label>취권</yexiaoyang.trait.submission_drunk_fist.label>
+  <yexiaoyang.trait.submission_drunk_fist.description>비틀비틀 휘청휘청, 마치 넘실대는 파도처럼!</yexiaoyang.trait.submission_drunk_fist.description>
+  <yexiaoyang.trait.submission_drunk_fist.effect>피해량이 기존 피해량의 80%에서 120% 사이로 변동합니다.</yexiaoyang.trait.submission_drunk_fist.effect>
+  <yexiaoyang.trait.submission_first_attack.label>선공</yexiaoyang.trait.submission_first_attack.label>
+  <yexiaoyang.trait.submission_first_attack.description>내 동료 둘을 쓰러뜨리다니, 너도 어엿한 전사로군. 하지만 놀이는 여기까지다. 이 자리에서 내 손으로 직접 끝장내 주마!</yexiaoyang.trait.submission_first_attack.description>
+  <yexiaoyang.trait.submission_first_attack.effect>서로 다른 정규 분대원 두 명이 쓰러진 후부터 매 턴 자신의 첫 번째 능동 공격이 반드시 명중하고 피해량이 50% 증가합니다.</yexiaoyang.trait.submission_first_attack.effect>
+  <yexiaoyang.trait.submission_lonely.label>바다보다 깊은 푸른빛</yexiaoyang.trait.submission_lonely.label>
+  <yexiaoyang.trait.submission_lonely.description>바다보다 더 깊은 푸른빛을 본 적 있나? 자리에 앉아. 이제부터 내가 제대로 폼 좀 잡아 볼 테니!</yexiaoyang.trait.submission_lonely.description>
+  <yexiaoyang.trait.submission_lonely.effect>인접한 칸에 생존한 정규 분대원이 없으면 주는 피해가 25% 증가하고 받는 피해가 25% 감소합니다. 있으면 주는 피해가 25% 감소하고 받는 피해가 25% 증가합니다.</yexiaoyang.trait.submission_lonely.effect>
+  <yexiaoyang.trait.submission_food_heal.label>식도락가</yexiaoyang.trait.submission_food_heal.label>
+  <yexiaoyang.trait.submission_food_heal.description>선생님, 전 식이 요법으로 할게요.</yexiaoyang.trait.submission_food_heal.description>
+  <yexiaoyang.trait.submission_food_heal.effect>인벤토리에 직접 소지한 음식이 생존력을 제공합니다. 매 턴 시작 시 최대 체력의 10%를 회복합니다. 의료용품이 제공하는 생존력은 80% 감소합니다.</yexiaoyang.trait.submission_food_heal.effect>
+  <yexiaoyang.trait.submission_rapid.label>난사광</yexiaoyang.trait.submission_rapid.label>
+  <yexiaoyang.trait.submission_rapid.description>총 쏘는 건 무척 좋아하지만, 조준은 영 소질이 없다.</yexiaoyang.trait.submission_rapid.description>
+  <yexiaoyang.trait.submission_rapid.effect>원거리 명중률이 15%p 감소합니다. 매 턴 탄약을 소모하는 일반 사격은 처음 두 번까지 각각 AP를 5만큼 적게 소모합니다.</yexiaoyang.trait.submission_rapid.effect>
+  <yexiaoyang.trait.submission_mind.label>정신의 힘</yexiaoyang.trait.submission_mind.label>
+  <yexiaoyang.trait.submission_mind.description>검을 뽑기도 전에 이미 마음속으로 결투에서 승리했습니다.</yexiaoyang.trait.submission_mind.description>
+  <yexiaoyang.trait.submission_mind.effect>매 턴 체력이 25% 이하인 적에게 일반 근접 공격을 처음 명중시키면 해당 공격의 피해량이 35% 증가합니다.</yexiaoyang.trait.submission_mind.effect>
+  <yexiaoyang.trait.submission_huddle.label>등을 맞대고</yexiaoyang.trait.submission_huddle.label>
+  <yexiaoyang.trait.submission_huddle.description>믿음직한 동료에게 등을 맡겨야만 안심합니다.</yexiaoyang.trait.submission_huddle.description>
+  <yexiaoyang.trait.submission_huddle.effect>정규 분대원과 인접해 있으면 화력이 15% 증가하고 받는 피해가 15% 감소합니다. 고립되면 화력이 10% 감소하고 받는 피해가 10% 증가합니다.</yexiaoyang.trait.submission_huddle.effect>
+  <yexiaoyang.trait.submission_group_warm.label>뭉치면 산다</yexiaoyang.trait.submission_group_warm.label>
+  <yexiaoyang.trait.submission_group_warm.description>주변에 동료가 많을수록 좋습니다.</yexiaoyang.trait.submission_group_warm.description>
+  <yexiaoyang.trait.submission_group_warm.effect>인접한 정규 분대원 한 명당 화력이 8% 증가하고 받는 피해가 8% 감소합니다. 최대 3명까지 적용됩니다.</yexiaoyang.trait.submission_group_warm.effect>
+  <yexiaoyang.trait.submission_changshan.label>상산 조자룡</yexiaoyang.trait.submission_changshan.label>
+  <yexiaoyang.trait.submission_changshan.description>일대일 결투의 달인으로, 적이 많을수록 더 강해집니다.</yexiaoyang.trait.submission_changshan.description>
+  <yexiaoyang.trait.submission_changshan.effect>매 턴 시작 시 전장의 적군이 아군보다 많을수록 화력과 피해 감소율이 증가합니다.</yexiaoyang.trait.submission_changshan.effect>
+  <yexiaoyang.trait.submission_timid.label>수적 열세</yexiaoyang.trait.submission_timid.label>
+  <yexiaoyang.trait.submission_timid.description>주변에 적이 동료보다 많아지면 곧바로 당황합니다.</yexiaoyang.trait.submission_timid.description>
+  <yexiaoyang.trait.submission_timid.effect>인접한 적군이 인접한 아군보다 1명, 3명, 5명 더 많으면 화력이 각각 10%, 20%, 30% 감소합니다.</yexiaoyang.trait.submission_timid.effect>
+  <yexiaoyang.trait.submission_spooked.label>귀신 들림</yexiaoyang.trait.submission_spooked.label>
+  <yexiaoyang.trait.submission_spooked.description>어릴 때부터 뭔가가 따라다닌다고 합니다. 곁을 지켜 줄 동료가 절실합니다.</yexiaoyang.trait.submission_spooked.description>
+  <yexiaoyang.trait.submission_spooked.effect>턴 시작 시 고립된 상태면 AP를 10 잃고 해당 턴 동안 원거리 명중률이 10%p 감소합니다.</yexiaoyang.trait.submission_spooked.effect>
+  <yexiaoyang.trait.submission_tipsy.label>알딸딸한 취기</yexiaoyang.trait.submission_tipsy.label>
+  <yexiaoyang.trait.submission_tipsy.description>술을 마시면 확실히 배짱이 두둑해집니다. 한 잔 더 마시기에도 딱 좋은 핑계죠.</yexiaoyang.trait.submission_tipsy.description>
+  <yexiaoyang.trait.submission_tipsy.effect>술이나 담배를 소지하면 화력과 생존력이 증가하지만 명중률이 감소합니다. 소지품 10칸을 모두 채우면 걸어서 한 칸 이동할 때마다 AP를 1만큼 추가로 소모합니다. 파견 임무에 성공하면 현지 관계도가 추가로 5 감소합니다.</yexiaoyang.trait.submission_tipsy.effect>
+  <yexiaoyang.trait.submission_toenail.label>내성 발톱</yexiaoyang.trait.submission_toenail.label>
+  <yexiaoyang.trait.submission_toenail.description>한 걸음 한 걸음이 도박입니다.</yexiaoyang.trait.submission_toenail.description>
+  <yexiaoyang.trait.submission_toenail.effect>매 턴 처음으로 자발적 이동에 성공하면 10% 확률로 다음 턴의 AP가 10 감소합니다.</yexiaoyang.trait.submission_toenail.effect>
+  <yexiaoyang.trait.submission_overwork.label>기력 고갈</yexiaoyang.trait.submission_overwork.label>
+  <yexiaoyang.trait.submission_overwork.description>2000년 무렵 성인 남성에게 흔히 나타나던 증상입니다.</yexiaoyang.trait.submission_overwork.description>
+  <yexiaoyang.trait.submission_overwork.effect>기본 생존력이 15% 감소하고 기본 화력이 10% 감소합니다.</yexiaoyang.trait.submission_overwork.effect>
+  <yexiaoyang.trait.submission_backstrike.label>천년 죽이기</yexiaoyang.trait.submission_backstrike.label>
+  <yexiaoyang.trait.submission_backstrike.description>인간에게만 효과가 있습니다.</yexiaoyang.trait.submission_backstrike.description>
+  <yexiaoyang.trait.submission_backstrike.effect>일반 인간형 적의 바로 뒤 칸에서 맨손 공격을 명중시키면 피해량이 50% 증가하고 대상의 다음 턴 AP가 15 감소합니다. 전투마다 대상별로 한 번만 발동합니다.</yexiaoyang.trait.submission_backstrike.effect>
+  <yexiaoyang.trait.submission_missill.label>숨은 지병</yexiaoyang.trait.submission_missill.label>
+  <yexiaoyang.trait.submission_missill.description>이 병사는 평소에 절대 약을 먹지 않습니다.</yexiaoyang.trait.submission_missill.description>
+  <yexiaoyang.trait.submission_missill.effect>일반 공격이 한 발도 명중하지 않고 완전히 빗나간 횟수가 누적 3회에 도달하면 다음 정규 턴의 AP가 20 감소합니다. 전투당 한 번만 발동합니다.</yexiaoyang.trait.submission_missill.effect>
+  <yexiaoyang.trait.submission_lottery.label>베테랑 복권꾼</yexiaoyang.trait.submission_lottery.label>
+  <yexiaoyang.trait.submission_lottery.description>행운의 번호야, 나와라!</yexiaoyang.trait.submission_lottery.description>
+  <yexiaoyang.trait.submission_lottery.effect>추첨이 끝난 복권을 소지하면 당첨 번호와 일치하는 번호가 1개, 2개, 3개, 4개, 5개, 6개일 때 화력과 생존력이 각각 1%, 5%, 30%, 100%, 200%, 500% 증가합니다. 유효 기간이 지난 복권도 효과가 있습니다. 모두 긁은 즉석복권이 당첨된 경우 5% 증가합니다. 소지한 복권 중 효과가 가장 큰 한 장만 적용됩니다.</yexiaoyang.trait.submission_lottery.effect>
+  <yexiaoyang.trait.anna_unarmed.label>격투 전문가</yexiaoyang.trait.anna_unarmed.label>
+  <yexiaoyang.trait.anna_unarmed.description>안나의 두 손은 호신술 수업 밖에서도 제법 쓸모가 있습니다.</yexiaoyang.trait.anna_unarmed.description>
+  <yexiaoyang.trait.anna_unarmed.effect>전술 전투에서 사용 가능한 무기를 소지하지 않은 경우 영구 최대 생존력의 10%만큼 맨손 화력이 추가로 증가합니다. 최대 500까지 증가합니다.</yexiaoyang.trait.anna_unarmed.effect>
+  <yexiaoyang.trait.anna_mobility.label>날랜 발놀림</yexiaoyang.trait.anna_mobility.label>
+  <yexiaoyang.trait.anna_mobility.description>총성이 울리기도 전에 사수의 움직임을 읽어 냅니다.</yexiaoyang.trait.anna_mobility.description>
+  <yexiaoyang.trait.anna_mobility.effect>일반 보행 시 칸당 AP 소모량이 2 감소합니다. 원거리 공격 회피율이 레벨당 5%p씩, 최대 20%p까지 증가합니다.</yexiaoyang.trait.anna_mobility.effect>
+  <yexiaoyang.trait.anna_report.label>기자</yexiaoyang.trait.anna_report.label>
+  <yexiaoyang.trait.anna_report.description>안나는 직접 보고 들은 일을 기사로 씁니다.</yexiaoyang.trait.anna_report.description>
+  <yexiaoyang.trait.anna_report.effect>안나가 부대에 소속된 동안 어느 병사든 자선 활동을 완료하면 현지 관계도가 10 추가로 증가합니다. 지도에서 강도질이나 세금 징수를 완료하면 현지 관계도가 20 추가로 감소합니다. 긍정적인 보도와 부정적인 보도는 매일 밤 각각 한 번씩 적용됩니다.</yexiaoyang.trait.anna_report.effect>
+  <yexiaoyang.trait.submission_lost.label>길치</yexiaoyang.trait.submission_lost.label>
+  <yexiaoyang.trait.submission_lost.description>이 병사에게는 지도를 주나 수수께끼 책을 주나 마찬가지입니다.</yexiaoyang.trait.submission_lost.description>
+  <yexiaoyang.trait.submission_lost.effect>출동하려면 정식 분대원이 최소 한 명 동행해야 합니다. 긴급 대피, 소환 및 이미 시작된 방어전은 정상적으로 진행됩니다.</yexiaoyang.trait.submission_lost.effect>
+  <yexiaoyang.trait.submission_vain.label>허영심</yexiaoyang.trait.submission_vain.label>
+  <yexiaoyang.trait.submission_vain.description>사진 자체보다 누구와 함께 찍었느냐가 더 중요합니다.</yexiaoyang.trait.submission_vain.description>
+  <yexiaoyang.trait.submission_vain.effect>새 분대를 편성하거나 주둔군에 새로 합류할 때 '추함' 또는 '형언할 수 없이 추함' 특성을 가진 병사와 같은 부대에 배치할 수 없습니다.</yexiaoyang.trait.submission_vain.effect>
+  <yexiaoyang.trait.submission_bribe.label>뇌물의 달인</yexiaoyang.trait.submission_bribe.label>
+  <yexiaoyang.trait.submission_bribe.description>이 일대에서 누가 뒷돈을 받고 일을 처리해 주는지 훤히 꿰고 있습니다.</yexiaoyang.trait.submission_bribe.description>
+  <yexiaoyang.trait.submission_bribe.effect>파견 시 선택에 따라 크레딧을 추가로 지불할 수 있습니다. 건설 시 500크레딧을 지불하면 기본 자재 소모량이 25% 감소하고 공사 기간이 1일 단축됩니다. 단, 최소 1일은 소요됩니다. 점령 시 1,500크레딧을 지불하면 5레벨 임시 치안관 한 명을 확보합니다. 포위 방어전에서 1,000크레딧을 지불하면 방어 화력이 15% 증가합니다.</yexiaoyang.trait.submission_bribe.effect>
+  <yexiaoyang.trait.submission_flawless.label>무피해 승리</yexiaoyang.trait.submission_flawless.label>
+  <yexiaoyang.trait.submission_flawless.description>모두가 제 발로 돌아왔다. 모두가 교훈을 얻었다.</yexiaoyang.trait.submission_flawless.description>
+  <yexiaoyang.trait.submission_flawless.effect>이 병사가 참여한 점령전에서 참전한 정규 병사가 한 명도 쓰러지지 않고 승리하면 분대 전체가 경험치를 20% 더 획득합니다. 전투당 한 번만 적용되며, 다시 일어선 병사도 쓰러진 것으로 간주합니다.</yexiaoyang.trait.submission_flawless.effect>
+  <yexiaoyang.trait.heng_contraband.label>은하 범죄 조직</yexiaoyang.trait.heng_contraband.label>
+  <yexiaoyang.trait.heng_contraband.description>이 조직은 장물을 팔기 쉬운 물건으로 바꾸는 법을 안다.</yexiaoyang.trait.heng_contraband.description>
+  <yexiaoyang.trait.heng_contraband.effect>이 병사가 참여한 지도상의 절도 및 강도 행위로 얻는 기본 전리품이 15% 증가합니다. 창안이 함께 참여하면 두 절도 보너스 중 더 높은 쪽만 적용됩니다. 매주 월요일에 한 번씩 한정 수량의 밀수품을 구매할 수 있습니다.</yexiaoyang.trait.heng_contraband.effect>
+  <yexiaoyang.trait.heng_dragon_supply.label>용과 함께 춤을</yexiaoyang.trait.heng_dragon_supply.label>
+  <yexiaoyang.trait.heng_dragon_supply.description>조직의 수익 중 일부는 고향 성계의 우주 용들을 먹여 살리는 데 써야 한다.</yexiaoyang.trait.heng_dragon_supply.description>
+  <yexiaoyang.trait.heng_dragon_supply.effect>헝 펑정을 점령, 강도 행위 또는 거점 방어에 파견하면 해당 작전에서 그의 식비로 식량이 총 500 소모됩니다.</yexiaoyang.trait.heng_dragon_supply.effect>
+  <yexiaoyang.trait.alice_range.label>이상한 나라의 앨리스</yexiaoyang.trait.alice_range.label>
+  <yexiaoyang.trait.alice_range.description>앨리스에게 거리는 아무 의미가 없다.</yexiaoyang.trait.alice_range.description>
+  <yexiaoyang.trait.alice_range.effect>전술 전투에서 직접 공격할 때마다 AP를 40 소모하며, 사거리를 무시하고 공격 가능한 적 중 하나를 무작위로 다시 선택합니다.</yexiaoyang.trait.alice_range.effect>
+  <yexiaoyang.trait.alice_tea.label>다과회</yexiaoyang.trait.alice_tea.label>
+  <yexiaoyang.trait.alice_tea.description>차 한잔하고 가도 늦지 않아요.</yexiaoyang.trait.alice_tea.description>
+  <yexiaoyang.trait.alice_tea.effect>AP를 25 소모해 3칸 이내의 아군 최대 2명에게 각자 최대 체력의 10%를 회복시킵니다. 다과회로 처음 치료받은 아군은 다음 정규 턴에 AP를 20 추가로 회복합니다. 추가 AP 회복은 아군 한 명당 전투 중 한 번만 적용되며, 재사용 대기시간이 끝나면 다시 치료할 수 있습니다.</yexiaoyang.trait.alice_tea.effect>
+  <yexiaoyang.trait.alice_favor.label>이상한 나라의 총애</yexiaoyang.trait.alice_favor.label>
+  <yexiaoyang.trait.alice_favor.description>이상한 나라는 언제나 앨리스에게 약간의 시간을 더 마련해 준다.</yexiaoyang.trait.alice_favor.description>
+  <yexiaoyang.trait.alice_favor.effect>자신의 턴이 끝난 뒤 다음 턴이 시작되기 전까지 처음으로 자신에게 직접 피해를 준 적은 다음 턴에 AP를 5만큼 덜 회복합니다.</yexiaoyang.trait.alice_favor.effect>
+  <yexiaoyang.trait.alice_copy.label>대체품</yexiaoyang.trait.alice_copy.label>
+  <yexiaoyang.trait.alice_copy.description>이상한 나라는 가끔 배낭에 없던 물건을 슬쩍 넣어 준다.</yexiaoyang.trait.alice_copy.description>
+  <yexiaoyang.trait.alice_copy.effect>임무를 완료하면 소지품 중 복제 가능한 일반 아이템 하나를 복제합니다. 복제품의 가치는 원본의 절반입니다. 복제한 무기와 의약품은 전투 성능이 절반으로 줄어들며, 복제한 낱개 탄약은 두 번 사용할 수 있습니다.</yexiaoyang.trait.alice_copy.effect>
+  <yexiaoyang.trait.submission_rat_infestation.label>쥐 떼의 습격</yexiaoyang.trait.submission_rat_infestation.label>
+  <yexiaoyang.trait.submission_rat_infestation.description>어째서인지 이 병사가 가는 곳마다 쥐가 들끓는다.</yexiaoyang.trait.submission_rat_infestation.description>
+  <yexiaoyang.trait.submission_rat_infestation.effect>이 병사의 식량 소모량이 25% 증가합니다. 아군 거점에 주둔하는 동안 매일 번영도가 2 감소합니다. 같은 거점에서는 효과가 중첩되지 않습니다.</yexiaoyang.trait.submission_rat_infestation.effect>
+  <yexiaoyang.trait.submission_rat_caretaker.label>쥐 사육사</yexiaoyang.trait.submission_rat_caretaker.label>
+  <yexiaoyang.trait.submission_rat_caretaker.description>이 작은 녀석들을 위해 자리를 좀 마련해 주자.</yexiaoyang.trait.submission_rat_caretaker.description>
+  <yexiaoyang.trait.submission_rat_caretaker.effect>살아 있는 쥐를 최대 6마리까지 수용할 수 있는 전용 우리를 획득하고 배낭 용량이 12칸 늘어납니다. 우리 안의 쥐들은 자리가 비좁아도 서로 싸우지 않습니다. 병사 프로필에서 비축 식량으로 먹이를 주는 기능을 켤 수 있습니다.</yexiaoyang.trait.submission_rat_caretaker.effect>
+  <yexiaoyang.trait.submission_rat_friend.label>쥐들의 친구</yexiaoyang.trait.submission_rat_friend.label>
+  <yexiaoyang.trait.submission_rat_friend.description>이 작은 녀석들은 우주 정거장의 낯선 이들보다 그를 더 신뢰한다.</yexiaoyang.trait.submission_rat_friend.description>
+  <yexiaoyang.trait.submission_rat_friend.effect>전용 쥐 사육장에 있는 살아 있는 쥐 한 마리당 면역력과 체중에 따라 화력이 최대 20, 생존력이 최대 60 증가하며, 외근 임무마다 식량을 10씩 추가로 소모합니다. 5마리 이상이면 자신의 '쥐 떼 창궐'로 인한 번영도 감소 효과가 상쇄됩니다.</yexiaoyang.trait.submission_rat_friend.effect>
+  <yexiaoyang.trait.submission_rat_piper.label>피리 부는 사나이</yexiaoyang.trait.submission_rat_piper.label>
+  <yexiaoyang.trait.submission_rat_piper.description>쥐들이 생각지도 못한 곳에서 물건을 가져옵니다.</yexiaoyang.trait.submission_rat_piper.description>
+  <yexiaoyang.trait.submission_rat_piper.effect>폐품 수집 시 본인 몫의 전리품이 25% 증가하고 절도 발각 확률이 10%포인트 감소합니다. 살아 있는 쥐를 5마리 이상 데리고 있으면 매일 첫 외근 임무를 완료했을 때 15% 확률로 쥐들이 물자를 가져옵니다. 이 중 5%는 희귀 물자입니다. 병사 프로필에서 쥐들의 물자 수집 기능을 끌 수 있습니다.</yexiaoyang.trait.submission_rat_piper.effect>
+  <yexiaoyang.trait.yanyan_research.label>쥐 유전학자</yexiaoyang.trait.yanyan_research.label>
+  <yexiaoyang.trait.yanyan_research.description>옌옌은 전용 쥐 사육장에서 형질을 하나씩 개량해 흰눈쥐를 길러냅니다.</yexiaoyang.trait.yanyan_research.description>
+  <yexiaoyang.trait.yanyan_research.effect>병사 프로필에서 연구를 켤 수 있습니다. 살아 있는 쥐가 있고 자원이 충분할 때만 매일 500크레딧, 식량 500, 자재 200을 소모합니다. 목표치에 도달하지 않은 형질 중 우선순위가 높은 형질 하나를 3%, 나머지 형질을 1%씩 개량합니다. 목표를 달성하면 자원 소모가 중단되며, 목표를 달성한 개체는 흰눈쥐로 표시됩니다.</yexiaoyang.trait.yanyan_research.effect>
+  <yexiaoyang.trait.submission_single.description>한 번에 한 가지 생각만 할 수 있습니다. 두 번째 생각이 들어갈 자리는 없습니다.</yexiaoyang.trait.submission_single.description>
+  <yexiaoyang.trait.submission_single.effect>매 턴 처음 사용한 능동 명령과 같은 유형의 명령만 해당 턴이 끝날 때까지 사용할 수 있습니다.</yexiaoyang.trait.submission_single.effect>
+  <yexiaoyang.trait.submission_adrenaline.description>위기의 순간에 아드레날린이 대량으로 분비되어 몸을 억지로라도 계속 움직이게 합니다.</yexiaoyang.trait.submission_adrenaline.description>
+</LanguageData>

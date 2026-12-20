@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.prestige.grant>명성 부여</yexiaoyang.prestige.grant>
+  <yexiaoyang.prestige.confirm>부여 확인</yexiaoyang.prestige.confirm>
+  <yexiaoyang.prestige.warning>1레벨로 돌아갑니다. 선택한 일반 특성은 유지되지만 일부 전용 특성은 교체될 수 있습니다. 이후 레벨이 올라도 특성 포인트를 얻을 수 없습니다. 이 선택은 되돌릴 수 없습니다.</yexiaoyang.prestige.warning>
+  <yexiaoyang.prestige.locked>획득 완료</yexiaoyang.prestige.locked>
+  <yexiaoyang.prestige.modules>기함 모듈</yexiaoyang.prestige.modules>
+  <yexiaoyang.prestige.title>명성 선택</yexiaoyang.prestige.title>
+  <yexiaoyang.prestige.learned>획득한 명성</yexiaoyang.prestige.learned>
+  <yexiaoyang.prestige.none>명성을 부여할 수 없습니다.</yexiaoyang.prestige.none>
+  <yexiaoyang.prestige.test_result>병사 {count}명의 20레벨 명성 테스트 준비를 마쳤습니다. {failed}명은 준비에 실패했습니다.</yexiaoyang.prestige.test_result>
+  <yexiaoyang.ui.console.prestige_test_help>예샤오위, 다람쥐 노노, 아르타니스를 무료로 모집하고 20레벨까지 올립니다. 아직 선택하지 않은 직업과 특성은 무작위로 배정되며, 부정적인 특성이 나올 수도 있습니다.</yexiaoyang.ui.console.prestige_test_help>
+</LanguageData>

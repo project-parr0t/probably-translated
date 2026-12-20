@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.album.itemName>특수 병사 카드 앨범</yexiaoyang.album.itemName>
+  <yexiaoyang.album.title>특수 병사 카드 앨범</yexiaoyang.album.title>
+  <yexiaoyang.album.itemDescription>특수 병사들의 카드를 모으는 앨범입니다. 지금까지 수집한 병사와 아직 만나지 못한 병사를 모두 확인할 수 있습니다.</yexiaoyang.album.itemDescription>
+  <yexiaoyang.album.visit.line.1>안녕하세요, 대장님. 누가 이걸 대장님께 전해 달라고 부탁했어요.</yexiaoyang.album.visit.line.1>
+  <yexiaoyang.album.visit.line.2>저도 이게 뭔지는 모르겠어요. 제 눈엔 그냥 백지 한 장인데, 그 사람 말로는 대장님께 아주 중요한 물건이라더군요.</yexiaoyang.album.visit.line.2>
+  <yexiaoyang.album.collected>수집 완료</yexiaoyang.album.collected>
+  <yexiaoyang.album.day>{day}일 차에 모집</yexiaoyang.album.day>
+  <yexiaoyang.album.unknown_day>모집 완료 · 날짜 불명</yexiaoyang.album.unknown_day>
+  <yexiaoyang.album.listed>이미 모집 목록에 있음</yexiaoyang.album.listed>
+  <yexiaoyang.album.recruit>목록에 추가  10,000크레딧</yexiaoyang.album.recruit>
+  <yexiaoyang.album.confirm>10,000크레딧을 지불하고 이 병사를 ‘병사 모집’ 목록에 추가하시겠습니까? 이 비용은 목록에 추가하는 데만 사용됩니다. 실제로 모집하려면 원래 모집 비용을 전액 별도로 지불하고 필요한 재료도 제공해야 합니다.</yexiaoyang.album.confirm>
+  <yexiaoyang.album.yes>목록에 추가</yexiaoyang.album.yes>
+  <yexiaoyang.album.no>취소</yexiaoyang.album.no>
+  <yexiaoyang.album.success>‘병사 모집’ 목록에 {name}의 이름이 추가되었습니다.</yexiaoyang.album.success>
+  <yexiaoyang.album.already_collected>이미 수집한 캐릭터이므로 다시 모집할 수 없습니다.</yexiaoyang.album.already_collected>
+  <yexiaoyang.album.story_pending>이 캐릭터의 진행 중인 스토리 이벤트를 먼저 완료하세요.</yexiaoyang.album.story_pending>
+  <yexiaoyang.album.yexiaoyang_vip.bio>보안대조차 두려워하는 거물. 모험의 짜릿함을 즐기려고 굳이 1레벨부터 시작한다.</yexiaoyang.album.yexiaoyang_vip.bio>
+  <yexiaoyang.album.yexiaoyang_vip.recruit>매일 5% 확률로 등장</yexiaoyang.album.yexiaoyang_vip.recruit>
+  <yexiaoyang.album.yexiaoyu.bio>상층 구역에서 온 작고 호전적인 방문객. 자신이 젤나가의 후계자라고 주장한다.</yexiaoyang.album.yexiaoyu.bio>
+  <yexiaoyang.album.yexiaoyu.recruit>매일 5% 확률로 등장</yexiaoyang.album.yexiaoyu.recruit>
+  <yexiaoyang.album.squirrel_nuonuo.bio>다람쥐 화학자. 이 다람쥐가 조제한 약에서는 언제나 고소한 견과류 향이 난다.</yexiaoyang.album.squirrel_nuonuo.bio>
+  <yexiaoyang.album.squirrel_nuonuo.recruit>매일 5% 확률로 등장</yexiaoyang.album.squirrel_nuonuo.recruit>
+  <yexiaoyang.album.zhao_agent.bio>정거장 밖에서 온 요원. 키가 1.1미터밖에 안 되지만 거대한 칼을 휘두른다.</yexiaoyang.album.zhao_agent.bio>
+  <yexiaoyang.album.zhao_agent.recruit>지휘소 건설 완료 3일 후 등장</yexiaoyang.album.zhao_agent.recruit>
+  <yexiaoyang.album.hengyan.bio>병력 집결을 즐기는 댈람의 대주교. 정작 본인은 절대 함선에서 내리지 않겠다고 장담한다.</yexiaoyang.album.hengyan.bio>
+  <yexiaoyang.album.hengyan.recruit>매일 5% 확률로 등장</yexiaoyang.album.hengyan.recruit>
+  <yexiaoyang.album.zhiling.bio>주민들에게 안식처를 마련해 주고 정면 공격을 피하는 데 능한 전초기지 조정관.</yexiaoyang.album.zhiling.bio>
+  <yexiaoyang.album.zhiling.recruit>매일 5% 확률로 등장</yexiaoyang.album.zhiling.recruit>
+  <yexiaoyang.album.rongrong.bio>투투별에서 온 도롱뇽 여행자. 정수용품을 찾아 이곳저곳을 돌아다닌다.</yexiaoyang.album.rongrong.bio>
+  <yexiaoyang.album.rongrong.recruit>매일 5% 확률로 등장</yexiaoyang.album.rongrong.recruit>
+  <yexiaoyang.album.bigfish.bio>공짜로 밥을 준다는 말에 찾아온 먹보. 고급 AI 모듈도 만들 줄 안다.</yexiaoyang.album.bigfish.bio>
+  <yexiaoyang.album.bigfish.recruit>매일 5% 확률로 등장</yexiaoyang.album.bigfish.recruit>
+  <yexiaoyang.album.xiaoxi.bio>벚꽃과 딸기 향이 나는 여우. 태도를 차고 ‘엄마’를 찾아다닌다.</yexiaoyang.album.xiaoxi.bio>
+  <yexiaoyang.album.xiaoxi.recruit>매일 5% 확률로 등장</yexiaoyang.album.xiaoxi.recruit>
+  <yexiaoyang.album.changan.bio>이면 무림에서 온 생쥐. 아버지가 선물한 현서단월을 지니고 있다.</yexiaoyang.album.changan.bio>
+  <yexiaoyang.album.changan.recruit>매일 5% 확률로 등장</yexiaoyang.album.changan.recruit>
+  <yexiaoyang.album.sterling.bio>지구 연방 함대의 부사관. 부수입을 벌려고 장애물 돌파용 대검을 들고 찾아왔다.</yexiaoyang.album.sterling.bio>
+  <yexiaoyang.album.sterling.recruit>매일 5% 확률로 등장</yexiaoyang.album.sterling.recruit>
+  <yexiaoyang.album.lufen.bio>근접전의 달인. 총과 칼을 자유자재로 바꿔 가며 싸운다.</yexiaoyang.album.lufen.bio>
+  <yexiaoyang.album.lufen.recruit>지휘소가 2레벨에 도달하면 매일 5% 확률로 등장</yexiaoyang.album.lufen.recruit>
+  <yexiaoyang.album.molan.bio>약물의 독성과 자신의 약물 내성을 능숙하게 활용하는 약사.</yexiaoyang.album.molan.bio>
+  <yexiaoyang.album.molan.recruit>매일 5% 확률로 등장</yexiaoyang.album.molan.recruit>
+  <yexiaoyang.album.yaoxing.bio>페르세우스자리에서 온 마법소녀. 별빛과 행운으로 동료들을 돕는다.</yexiaoyang.album.yaoxing.bio>
+  <yexiaoyang.album.yaoxing.recruit>매일 5% 확률로 등장</yexiaoyang.album.yaoxing.recruit>
+  <yexiaoyang.album.luying.bio>위상 이동에 능한 전사. 적을 유인한 뒤 기회를 엿봐 공격한다.</yexiaoyang.album.luying.bio>
+  <yexiaoyang.album.luying.recruit>매일 5% 확률로 등장</yexiaoyang.album.luying.recruit>
+  <yexiaoyang.album.submission_anna.bio>생체공학적 신체 개조를 받은 기자. 한때 보안대에서 호신술을 가르쳤다.</yexiaoyang.album.submission_anna.bio>
+  <yexiaoyang.album.submission_anna.recruit>매일 5% 확률로 등장</yexiaoyang.album.submission_anna.recruit>
+  <yexiaoyang.album.submission_heng.bio>허룡유통회 특파원. 호위 서비스를 제공하고 밀수 요령을 알려 준다.</yexiaoyang.album.submission_heng.bio>
+  <yexiaoyang.album.submission_heng.recruit>지휘소 건설 후 하루 동안 밀수품을 판매해 실제로 받은 금액이 1,000크레딧을 넘으면 다음 날 방문객과 대화</yexiaoyang.album.submission_heng.recruit>
+  <yexiaoyang.album.submission_alice.bio>우주 정거장에 떨어진 이상한 나라의 여행자. 집으로 돌아갈 길을 찾고 있다.</yexiaoyang.album.submission_alice.bio>
+  <yexiaoyang.album.submission_alice.recruit>매일 8% 확률로 등장</yexiaoyang.album.submission_alice.recruit>
+  <yexiaoyang.album.oldhuang.bio>마음씨 따뜻한 은퇴 노인. 앞날을 따지지 않고 묵묵히 선행을 베푼다.</yexiaoyang.album.oldhuang.bio>
+  <yexiaoyang.album.oldhuang.recruit>10일 연속으로 병사를 자선 또는 청소 임무에 파견하면 다음 날 등장</yexiaoyang.album.oldhuang.recruit>
+  <yexiaoyang.album.submission_yanyan.bio>쥐 떼를 이끌고 새 보금자리를 찾아다니는 학자. 흰눈쥐를 기르는 데 힘쓰고 있다.</yexiaoyang.album.submission_yanyan.bio>
+  <yexiaoyang.album.submission_yanyan.recruit>매일 5% 확률로 등장</yexiaoyang.album.submission_yanyan.recruit>
+  <yexiaoyang.album.rien.bio>지령에 따라 우주 정거장에 온 헤르메스의 신탁 대행자.</yexiaoyang.album.rien.bio>
+  <yexiaoyang.album.rien.recruit>매일 5% 확률로 등장</yexiaoyang.album.rien.recruit>
+  <yexiaoyang.album.muvanel.bio>사이오닉 능력을 ‘마법’이라 부르며 하층 구역에서 자주 무료 강의를 하는 교수.</yexiaoyang.album.muvanel.bio>
+  <yexiaoyang.album.muvanel.recruit>매일 5% 확률로 등장</yexiaoyang.album.muvanel.recruit>
+  <yexiaoyang.album.yulia.bio>고물을 사러 왔다가 월급을 준다는 말에 눌러앉은 공방 주인.</yexiaoyang.album.yulia.bio>
+  <yexiaoyang.album.yulia.recruit>매일 5% 확률로 등장</yexiaoyang.album.yulia.recruit>
+  <yexiaoyang.album.dimensional_bin.bio>버려진 물건을 생존력으로 바꾸는 거대한 천둥 쓰레기통.</yexiaoyang.album.dimensional_bin.bio>
+  <yexiaoyang.album.dimensional_bin.recruit>매일 5% 확률로 등장</yexiaoyang.album.dimensional_bin.recruit>
+  <yexiaoyang.album.reynauld.bio>하층 구역 주민들을 위해 강제 징세를 막아선 기사.</yexiaoyang.album.reynauld.bio>
+  <yexiaoyang.album.reynauld.recruit>하층 구역에서 강제 징세 1회 실시</yexiaoyang.album.reynauld.recruit>
+</LanguageData>

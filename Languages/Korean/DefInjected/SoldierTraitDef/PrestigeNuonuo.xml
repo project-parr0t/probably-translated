@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.trait.prestige_n1_1.label>극도로 불안정한 화합물</yexiaoyang.trait.prestige_n1_1.label>
+  <yexiaoyang.trait.prestige_n1_1.description>노노가 윤리의 선을 몇 번이나 넘어서 개발한 화학 물질입니다. 독성이 가장 치명적인 하수구 물 정제물 못지않습니다. 사실 그런 정제물이 몇 종류나 들어갔거든요.</yexiaoyang.trait.prestige_n1_1.description>
+  <yexiaoyang.trait.prestige_n1_1.effect>전투 시작 시 빨간색, 노란색, 파란색 기본 약제를 각각 1개씩 획득합니다. 빨간 약제는 적에게 노노의 화력 2배만큼 피해를 주거나 아군의 HP를 그만큼 회복합니다. 노란 약제는 적이 받는 피해를 25% 증가시키거나 화력을 25% 감소시키는 효과 중 하나를 무작위로 적용합니다. 아군에게는 주는 피해를 25% 증가시키고 받는 피해를 25% 감소시킵니다. 파란 약제는 적의 AP 소모량을 25% 증가시키고 아군의 AP 소모량을 25% 감소시킵니다. 노란 약제와 파란 약제의 효과는 2턴 동안 지속됩니다.</yexiaoyang.trait.prestige_n1_1.effect>
+  <yexiaoyang.trait.prestige_n1_2.label>생체 재활용</yexiaoyang.trait.prestige_n1_2.label>
+  <yexiaoyang.trait.prestige_n1_2.description>쓰러진 전투원은 노노에게 더없이 훌륭한 원료 공급원입니다. 어떻게 채취하는지는 아무에게도 알려 주지 않습니다.</yexiaoyang.trait.prestige_n1_2.description>
+  <yexiaoyang.trait.prestige_n1_2.effect>반경 5칸 이내에서 적이나 아군이 하나 쓰러질 때마다 무작위 기본 약제 2개를 획득합니다. 색상별로 최대 3개까지 보유할 수 있습니다.</yexiaoyang.trait.prestige_n1_2.effect>
+  <yexiaoyang.trait.prestige_n1_3.label>약제 혼합</yexiaoyang.trait.prestige_n1_3.label>
+  <yexiaoyang.trait.prestige_n1_3.description>두 종류의 약제를 섞어 지독하기 짝이 없는 새 약제를 만듭니다. 피부에 단 한 방울도 묻히고 싶지 않을 겁니다.</yexiaoyang.trait.prestige_n1_3.description>
+  <yexiaoyang.trait.prestige_n1_3.effect>20 AP를 소모해 서로 다른 색상의 기본 약제 2개를 혼합합니다. 모든 혼합 약제는 적과 아군을 가리지 않고 3턴 동안 중독시킵니다. 빨간색과 노란색을 섞으면 부심서수산이 만들어지며, 매턴 최대 HP의 25%를 잃습니다. 빨간색과 파란색을 섞으면 단근절맥식이 만들어지며, 3 AP를 소모할 때마다 최대 HP의 1%를 잃습니다. 노란색과 파란색을 섞으면 간장촌단환이 만들어지며, 받는 피해가 30% 증가하고 주는 피해가 30% 감소합니다. 또한 피해를 주거나 받을 때마다 최대 AP의 25%를 잃습니다. 혼합 약제는 정제할 수 없습니다.</yexiaoyang.trait.prestige_n1_3.effect>
+  <yexiaoyang.trait.prestige_n1_4.label>약제 정제</yexiaoyang.trait.prestige_n1_4.label>
+  <yexiaoyang.trait.prestige_n1_4.description>노노의 휴대용 증류기는 약제의 농도를 높이는 김에 도덕적 기준도 살짝 낮춰 줍니다.</yexiaoyang.trait.prestige_n1_4.description>
+  <yexiaoyang.trait.prestige_n1_4.effect>정제할 때마다 20 AP를 소모합니다. 1차 정제에는 같은 색상의 기본 약제 2개가 필요하며, 2차 정제에는 같은 색상의 기본 약제 1개만 더 넣으면 됩니다. 빨간 약제의 피해량 또는 회복량은 정제 단계에 따라 화력의 4배, 6배로 증가합니다. 노란 약제와 파란 약제의 효과는 각각 50%, 75%로 증가합니다. 정제한 약제는 혼합할 수 없습니다.</yexiaoyang.trait.prestige_n1_4.effect>
+  <yexiaoyang.trait.prestige_n1_5.label>약제 투척</yexiaoyang.trait.prestige_n1_5.label>
+  <yexiaoyang.trait.prestige_n1_5.description>사람들이 모인 곳에 병을 힘껏 던지세요. 혼란과 절망을 최대한 널리 퍼뜨리는 겁니다.</yexiaoyang.trait.prestige_n1_5.description>
+  <yexiaoyang.trait.prestige_n1_5.effect>10 AP를 소모해 9칸 이내의 원하는 위치에 약제를 던집니다. 기본 약제, 1차 정제 약제, 2차 정제 약제는 목표 칸을 포함해 그 주변으로 각각 1칸, 2칸, 3칸까지 영향을 미칩니다. 혼합 약제는 목표 칸과 주변 2칸 이내의 적과 아군 모두에게 영향을 미칩니다. 빈 병을 던질 수도 있으며, 이 경우 목표 칸에 있는 유닛에게만 피해를 5 줍니다.</yexiaoyang.trait.prestige_n1_5.effect>
+  <yexiaoyang.trait.prestige_n2_1.label>짬짬이 조제</yexiaoyang.trait.prestige_n2_1.label>
+  <yexiaoyang.trait.prestige_n2_1.description>노노는 총탄이 빗발치는 전장에서도 틈틈이 상층 구역 최고급 병원의 의약품에 버금가는 약을 조제합니다.</yexiaoyang.trait.prestige_n2_1.description>
+  <yexiaoyang.trait.prestige_n2_1.effect>전투 중 100 AP를 소모할 때마다 배낭에 무작위 의료용품 1개가 생성됩니다. 전투당 획득할 수 있는 의료용품의 총가치는 최대 3,000크레딧입니다. 단가가 상한을 초과하는 의료용품도 나올 수 있지만, 이 경우 해당 의료용품 1개만 획득합니다.</yexiaoyang.trait.prestige_n2_1.effect>
+  <yexiaoyang.trait.prestige_n2_2.label>순도 향상 프로 맥스</yexiaoyang.trait.prestige_n2_2.label>
+  <yexiaoyang.trait.prestige_n2_2.description>하이젠베르크는 노노가 작업하는 모습을 딱 한 번 훔쳐보고도 온 세상에 이름을 떨치는 결정의 마법사가 되었습니다. 그렇다면 스승인 노노 본인의 실력은 과연 어느 정도일까요?</yexiaoyang.trait.prestige_n2_2.description>
+  <yexiaoyang.trait.prestige_n2_2.effect>임무를 완료할 때마다 배낭에 있는 의약품 중 무작위로 최대 10개를 개량합니다. 가짜이거나 사용할 수 없는 이뮤니백스는 정품으로 바뀌고, 꿈가루는 실험실 등급의 순도로 정제되며, 일반 혈액 팩은 푸른 혈액 팩으로 바뀝니다.</yexiaoyang.trait.prestige_n2_2.effect>
+  <yexiaoyang.trait.prestige_n2_3.label>차원의 꼬리</yexiaoyang.trait.prestige_n2_3.label>
+  <yexiaoyang.trait.prestige_n2_3.description>화학 원료와 탄약, 예샤오양과 예샤오위의 사진, 거기에 솔방울 몇 개까지. 노노가 이걸 어떻게 전부 꼬리 속에 집어넣는지는 아무도 모릅니다.</yexiaoyang.trait.prestige_n2_3.description>
+  <yexiaoyang.trait.prestige_n2_3.effect>배낭 용량이 32칸 증가합니다.</yexiaoyang.trait.prestige_n2_3.effect>
+  <yexiaoyang.trait.prestige_n2_4.label>무엇보다 해를 끼치지 말 것</yexiaoyang.trait.prestige_n2_4.label>
+  <yexiaoyang.trait.prestige_n2_4.description>화학자이자 약학자인 노노는 당연히 안전한 후방에 있어야죠! 노노는 전투원이 아니니 잘 지켜 주세요.</yexiaoyang.trait.prestige_n2_4.description>
+  <yexiaoyang.trait.prestige_n2_4.effect>노노가 먼저 공격하거나 다른 아군이 모두 쓰러지기 전까지 적은 노노를 공격 대상으로 삼지 않습니다. 배낭에 있는 의약품이 더 이상 추가 HP를 제공하지 않습니다. 모든 행동의 AP 소모량이 50% 증가합니다.</yexiaoyang.trait.prestige_n2_4.effect>
+  <yexiaoyang.trait.prestige_n2_5.label>덜렁이 다람쥐</yexiaoyang.trait.prestige_n2_5.label>
+  <yexiaoyang.trait.prestige_n2_5.description>노노는 순도 100%의 약도 조제할 수 있지만, 평소엔 툭하면 물건을 잃어버려요. 그럴 때마다 무척 자책하죠.</yexiaoyang.trait.prestige_n2_5.description>
+  <yexiaoyang.trait.prestige_n2_5.effect>임무를 마칠 때마다 노노의 배낭에 든 의료용품이 각각 10% 확률로 사라집니다. 이틀 후 노노가 잃어버린 의료용품 하나당 같은 물품 두 개를 카운터로 가져옵니다.</yexiaoyang.trait.prestige_n2_5.effect>
+</LanguageData>

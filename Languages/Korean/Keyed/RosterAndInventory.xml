@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.roster.fury>푸리오소 복제판</yexiaoyang.roster.fury>
+  <yexiaoyang.roster.done>완료</yexiaoyang.roster.done>
+  <yexiaoyang.roster.pilot>탑승 / 하차</yexiaoyang.roster.pilot>
+  <yexiaoyang.alice.copy_prefix>열화된 </yexiaoyang.alice.copy_prefix>
+  <yexiaoyang.settlement.toggle.rat_research>야간에 쥐 무리 연구에 자원 투입</yexiaoyang.settlement.toggle.rat_research>
+  <yexiaoyang.settlement.toggle.rat_husbandry>야간에 쥐에게 자동으로 먹이 주기</yexiaoyang.settlement.toggle.rat_husbandry>
+  <yexiaoyang.settlement.toggle.rat_gift>임무 후 쥐 무리의 선물 받기</yexiaoyang.settlement.toggle.rat_gift>
+  <yexiaoyang.settlement.toggle.alice_copy>임무 후 열화된 복제품 생성</yexiaoyang.settlement.toggle.alice_copy>
+  <yexiaoyang.settlement.toggle.anna_report>자선 활동, 강도 사건 및 세금 징수 관련 보도 기록</yexiaoyang.settlement.toggle.anna_report>
+  <yexiaoyang.settlement.toggle.submission_bribe>파견 시 뇌물 지급 허용</yexiaoyang.settlement.toggle.submission_bribe>
+  <yexiaoyang.settlement.toggle.heng_supply>주간 밀수품 공급 활성화</yexiaoyang.settlement.toggle.heng_supply>
+  <yexiaoyang.settlement.toggle.xiaoxi_petals>임무 후 벚꽃 수집</yexiaoyang.settlement.toggle.xiaoxi_petals>
+  <yexiaoyang.settlement.toggle.xiaoxi_gifts>임무 후 선물 받기</yexiaoyang.settlement.toggle.xiaoxi_gifts>
+  <yexiaoyang.settlement.toggle.yaoxing_gifts>임무 후 팬들의 선물 받기</yexiaoyang.settlement.toggle.yaoxing_gifts>
+  <yexiaoyang.settlement.toggle.bigfish_eat>임무 후 밥그릇에 담긴 음식 먹기</yexiaoyang.settlement.toggle.bigfish_eat>
+  <yexiaoyang.traits.battle.missing>{soldier} 대원과 연락이 끊겼습니다. 구조대가 3일 후에 데려올 예정입니다.</yexiaoyang.traits.battle.missing>
+  <yexiaoyang.traits.battle.replacement>{soldier} 대원이 전사했습니다. 내일 같은 레벨의 투탄이 보충됩니다.</yexiaoyang.traits.battle.replacement>
+  <yexiaoyang.tactical.enemy_cost>소모 AP {ap} · 재사용 대기시간 {turns}턴</yexiaoyang.tactical.enemy_cost>
+  <yexiaoyang.abyss.result.continue>전투가 종료되었습니다. 경로 지도로 돌아가 도전을 계속하세요.</yexiaoyang.abyss.result.continue>
+  <yexiaoyang.abyss.result.end>이번 심연 탐사가 종료되었습니다.</yexiaoyang.abyss.result.end>
+  <yexiaoyang.abyss.result.back>심연으로 돌아가기</yexiaoyang.abyss.result.back>
+  <yexiaoyang.abyss.result.experience>{floor}층  ·  기본 경험치 +{experience}  ·  전투당 최대 4레벨 상승</yexiaoyang.abyss.result.experience>
+  <yexiaoyang.abyss.result.level>{level}레벨</yexiaoyang.abyss.result.level>
+  <yexiaoyang.abyss.result.gain>경험치 +{amount}</yexiaoyang.abyss.result.gain>
+  <yexiaoyang.abyss.result.maximum>최고 레벨 달성</yexiaoyang.abyss.result.maximum>
+</LanguageData>

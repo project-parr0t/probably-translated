@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.RienStaff.label>카두케우스</yexiaoyang.RienStaff.label>
+  <yexiaoyang.RienStaff.description>기본 화력은 700입니다. 매 턴 화력을 50~500만큼 무작위로 추가 획득하며, 근접 형태와 원거리 형태 중 하나로 무작위 전환됩니다.</yexiaoyang.RienStaff.description>
+  <yexiaoyang.RienPager.label>무선 호출기</yexiaoyang.RienPager.label>
+  <yexiaoyang.RienPager.description>소지자에게 명령을 전달합니다.</yexiaoyang.RienPager.description>
+  <yexiaoyang.MuvanelAstrolabe.label>아스트롤라베</yexiaoyang.MuvanelAstrolabe.label>
+  <yexiaoyang.MuvanelAstrolabe.description>사이오닉 투사는 20 AP를 소모하며, 6칸 이내의 대상 칸과 그에 인접한 6칸에 있는 적에게 자신의 화력 50%에 해당하는 피해를 줍니다. 엄폐물을 무시하며 탄약을 소모하지 않습니다.</yexiaoyang.MuvanelAstrolabe.description>
+  <yexiaoyang.YuliaToolbox.label>율리아의 공구함</yexiaoyang.YuliaToolbox.label>
+  <yexiaoyang.YuliaToolbox.description>공구를 넣으면 율리아의 생존력이 증가하고 물자 회수 확률이 달라집니다.</yexiaoyang.YuliaToolbox.description>
+  <yexiaoyang.ReynauldBroadsword.label>날이 넓은 양손검</yexiaoyang.ReynauldBroadsword.label>
+  <yexiaoyang.ReynauldBroadsword.description>레이널드의 검입니다. ‘성창’ 특성을 지닌 병사만 사용할 수 있습니다. 검의 화력은 하층 구역 내 모든 영지의 번영도를 합한 값과 같으며, 화력 1당 2크레딧의 가치를 지닙니다. 화력이 800과 1600에 도달할 때마다 검의 외형이 한층 더 화려해집니다.</yexiaoyang.ReynauldBroadsword.description>
+</LanguageData>

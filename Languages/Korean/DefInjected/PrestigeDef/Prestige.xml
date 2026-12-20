@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.prestige.y1.label>인간의 어리석음</yexiaoyang.prestige.y1.label>
+  <yexiaoyang.prestige.y1.description>뼈 날개에 사이오닉 에너지를 주입합니다. 기본 공격으로 광분을 쌓고, 광분을 소모해 강화된 도약 공격을 펼칩니다. 이동 비용 감소 효과를 잃는 대신 더 유리한 가격으로 거래할 수 있으며, 임무를 마치면 선물을 받습니다.</yexiaoyang.prestige.y1.description>
+  <yexiaoyang.prestige.y2.label>적막의 여왕</yexiaoyang.prestige.y2.label>
+  <yexiaoyang.prestige.y2.description>파괴의 도약과 이동 비용 절반 감소 효과를 포기하는 대신 네 가지 원거리 사이오닉 기술로 전장을 지배합니다. 대재앙은 전투당 한 번만 사용할 수 있으며, 사용 후에는 전투가 끝날 때까지 약화 상태에 빠집니다.</yexiaoyang.prestige.y2.description>
+  <yexiaoyang.prestige.n1.label>하층 구역의 화공 남작</yexiaoyang.prestige.n1.label>
+  <yexiaoyang.prestige.n1.description>노노가 도덕적 거리낌을 떨쳐냅니다. 순도 향상, 다람쥐의 본능, 실험용 시약을 포기하는 대신 전투 중에 물약을 혼합하고 정제해 던질 수 있습니다.</yexiaoyang.prestige.n1.description>
+  <yexiaoyang.prestige.n2.label>다람쥐 약사</yexiaoyang.prestige.n2.label>
+  <yexiaoyang.prestige.n2.description>수많은 희생을 목격한 노노가 약 제조에 전념하기로 합니다. 더 많은 의약품의 품질을 높일 수 있고 가방 용량도 늘어납니다. 대신 행동에 더 많은 행동력이 소모되며, 가방에 든 의약품이 더 이상 체력을 증가시키지 않습니다.</yexiaoyang.prestige.n2.description>
+  <yexiaoyang.prestige.a1.label>방주 사령관</yexiaoyang.prestige.a1.label>
+  <yexiaoyang.prestige.a1.description>우주 정거장 밖에 아둔의 창의 투영체가 나타납니다. 아르타니스는 기존의 고유 전투 특성 세 가지를 모두 잃고 이동과 기본 공격을 할 수 없게 되는 대신, 기함인 아둔의 창을 지휘합니다.</yexiaoyang.prestige.a1.description>
+  <yexiaoyang.prestige.a2.label>용맹한 격려자</yexiaoyang.prestige.a2.label>
+  <yexiaoyang.prestige.a2.description>아르타니스가 직접 돌격을 이끕니다. 수호 보호막과 신속한 정의를 잃지만 댈람의 영광은 유지하며, 강력한 근접 전사로 거듭납니다.</yexiaoyang.prestige.a2.description>
+  <yexiaoyang.prestige.fire.label>돌파 선봉대</yexiaoyang.prestige.fire.label>
+  <yexiaoyang.prestige.fire.description>강력한 화력으로 적의 첫 방어선을 돌파한 뒤, 주변 아군과 함께 잔적을 추격해 섬멸합니다. 피해를 입지 않은 적과 부상당한 적 모두에게 강합니다.</yexiaoyang.prestige.fire.description>
+  <yexiaoyang.prestige.aid.label>전장의 수호자</yexiaoyang.prestige.aid.label>
+  <yexiaoyang.prestige.aid.description>적의 집중 포화를 견디며 교전이 잠시 소강상태에 접어들 때마다 자신과 부상이 가장 심한 아군의 출혈을 멎게 합니다. 돌파 선봉대와 동시에 효과를 발휘할 수 있습니다.</yexiaoyang.prestige.aid.description>
+</LanguageData>

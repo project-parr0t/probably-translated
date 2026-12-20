@@ -1042,3 +1042,38 @@ guide_credits_intro,"플레이하고, 의견을 나누고, 새 장비를 제안�
 guide_credits_supporters,후원자
 guide_credits_supporters_v,"Bangles, Mike g"
 guide_credits_note,언제나 100% 무료입니다. 모드를 후원하고 여기에 이름을 남기세요: ko-fi.com/probablymazz
+config_section_finish,도색
+config_finish_notice,해금 알림
+config_finish_notice_tip,무기 도색이 해금될 때 배너와 효과음으로 알립니다. 꺼짐으로 설정해도 도색은 정상적으로 해금됩니다.
+patron_from,취급 모델: {0}.
+appraisal_guide_numeral,로마 숫자
+guide_5_example,예시: 바이퍼 한 정을 벡스의 구매자에게 팔면 150을 받습니다.
+guide_1_example,예시: II급 허가증이 있거나 암시장 평판이 40이면 II급 계약 조건을 충족합니다.
+guide_2_example,예시: 보안대 평판 50 = II급 허가증. 센티널을 팔아도 증거가 남지 않습니다.
+guide_4_example,예시: 모든 보너스 조건을 충족한 II급 주문을 납품하면 주문 장부 점수 3점을 얻습니다.
+guide_3_example,"예시: 양산형 CNC 모듈은 한 번에 프레임 2개, 총기 부품 2개, 총기 2정을 출력합니다."
+guide_9_example,예시: .22구경 탄약 재장전기: 고철 1개 = 탄약 3발.
+guide_8_example,예시: 상태가 '보통'인 총기는 3일 밤이 지나면 '신품'이 됩니다.
+guide_7_example,"예시: 가치가 200인 물품 묶음을 낱개로 구매하면 240, 일괄 구매하면 170이 듭니다."
+guide_ammochips_example,"예시: 플레셰트탄 판매가는 허가증이 없으면 +100%, III급 허가증이 있으면 +50%입니다."
+guide_explo_example,예시: 미가공 폭약 6개로 사제 폭약 6개 또는 플라스틱 폭약 2개를 만듭니다.
+guide_rare_example,예시: 벡스의 추적기가 달린 소포에는 완벽한 금속 주괴 4개가 들어 있습니다. 소포를 개봉하면 범죄가 됩니다.
+guide_chem_example,%는 용기 안의 전체 액체에서 차지하는 비율입니다. 25mL = 탄약 5발.
+guide_arms_example,"예시: 가치가 1,000인 총기를 팔면 600을 받습니다."
+guide_6_example,예시: 고철 2개 + 필라멘트 1개 = 코브라 탄약 4발.
+guide_gloss_rank,"등급(I~III): 총기의 등급으로, 해당 총기의 밀수품 등급과 허가증 및 계약 등급도 결정합니다."
+guide_gloss_contraband,밀수품: 해당 등급의 허가증 없이 판매하면 증거 수치가 증가합니다.
+guide_gloss_evidence,증거: 수치가 100에 도달하면 보안대가 벌금을 부과하거나 체포합니다.
+guide_gloss_permit,무기 허가증(I~III급): 같은 등급의 총기에만 적용됩니다.
+guide_gloss_condition,"상태: '불량'부터 '신품'까지 있으며, 상태가 좋을수록 가치가 높습니다."
+guide_gloss_purity,순도: 금속 주괴가 얼마나 순수한지를 나타냅니다. 순도가 높을수록 더 강력한 총기를 출력할 수 있습니다.
+guide_gloss_durability,내구도: 출력 횟수가 제한된 복사본의 남은 출력 횟수입니다.
+guide_gloss_proof,"검증 각인: 사격장에서 받는 동, 은 또는 금 등급의 각인입니다."
+guide_gloss_book,주문 장부 점수: 주문을 납품할 때마다 얻습니다. 10점당 벡스에게서 5% 할인을 받습니다(최대 20%).
+guide_gloss_heat,"적발 위험도: 보안대가 장물을 발견할 확률로, 매일 밤 낮아집니다."
+guide_gloss_h,용어집
+ponder_bench_1,왼쪽 쟁반에 마모된 총기를 놓고 전원 슬롯에 충전된 배터리를 넣으세요.
+ponder_bench_2,오른쪽 쟁반에 총기 부품이나 금속 주괴를 채워 넣으세요.
+ponder_bench_3,매일 밤 총기 상태가 나쁨 → 보통 → 양호 → 최상 → 새것 순으로 한 단계씩 올라갑니다.
+ponder_bench_4,"한 단계 올라갈 때마다 총기 가치 {1}크레딧당 총기 부품 {0}개가 소모되며(소수점 이하 올림), 새것으로 올릴 때는 {2}개가 더 필요합니다. 금속 주괴 1개는 부품 {3}개로 계산하며, 순도가 높을수록 더 많은 부품을 대체합니다."
+ponder_bench_close,클릭하면 닫힙니다.

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.Soldier.rien.label>신탁의 대행자</yexiaoyang.Soldier.rien.label>
+  <yexiaoyang.Soldier.rien.description>리엔은 다섯 손가락 중 하나인 검지의 대행자들 가운데서도 특별한 인물이다. 헤르메스의 신탁을 대행하며, 거미집을 세운 장본인이기도 하다. 지령의 뜻에 따라 당신을 위해 일하러 우주 정거장에 왔다. 도시의 별답게 전투력이 상당하다.</yexiaoyang.Soldier.rien.description>
+  <yexiaoyang.Soldier.muvanel.label>초능력학 교수</yexiaoyang.Soldier.muvanel.label>
+  <yexiaoyang.Soldier.muvanel.description>베스퍼–아이돌른 고등 초능력학원의 종신 교수인 무바넬은 오랫동안 초능력 간섭과 공명 증폭 이론을 연구하고 실천해 왔다. 자신이 정립한 복잡한 이론을 흔히 ‘마법’이라 부른다. 배움에는 끝이 없다고 믿으며, 학생들과 깊이 있는 토론을 즐기고 제자들이 자신을 뛰어넘기를 바란다. 덕분에 여러 해 연속 학생들이 뽑은 우주 정거장 최고의 인기 교수로 선정되었다. 누구나 차별 없이 배울 수 있어야 한다는 신념으로 하층 구역에서도 출신을 가리지 않고 무료 공개 강좌를 자주 열어 수많은 하층 구역 청년들을 학문의 길로 이끌었다.</yexiaoyang.Soldier.muvanel.description>
+  <yexiaoyang.Soldier.yulia.label>고급 공방주</yexiaoyang.Soldier.yulia.label>
+  <yexiaoyang.Soldier.yulia.description>고급 공방을 운영하는 율리아는 고물을 사들이러 왔다가 당신이 쓸 만한 물건을 잔뜩 갖고 있는 데다 월급까지 준다는 말을 듣고 눌러앉기로 했다. 영입하려면 재료 포인트 1,000점과 2,000크레딧이 필요하다.</yexiaoyang.Soldier.yulia.description>
+  <yexiaoyang.Soldier.dimensional_bin.label>차원 쓰레기통</yexiaoyang.Soldier.dimensional_bin.label>
+  <yexiaoyang.Soldier.dimensional_bin.description>그저 천둥 같은 소리를 내는 거대한 쓰레기통일 뿐이다.</yexiaoyang.Soldier.dimensional_bin.description>
+  <yexiaoyang.Soldier.reynauld.label>성전사</yexiaoyang.Soldier.reynauld.label>
+  <yexiaoyang.Soldier.reynauld.description>한때 거리에서 강제로 세금을 걷는 징세관을 막기 위해 용감히 나선 기사다.</yexiaoyang.Soldier.reynauld.description>
+  <yexiaoyang.Soldier.oldhuang.label>마음씨 좋은 은퇴 노인</yexiaoyang.Soldier.oldhuang.label>
+  <yexiaoyang.Soldier.oldhuang.description>그저 선행을 베풀고 앞날은 묻지 말라.</yexiaoyang.Soldier.oldhuang.description>
+</LanguageData>

@@ -28,4 +28,5 @@
   <yexiaoyang.command.resources.bulk_quote_unavailable>지금은 변환 시 받을 포인트를 계산할 수 없습니다.</yexiaoyang.command.resources.bulk_quote_unavailable>
   <yexiaoyang.command.resources.bulk_convert_failed>일괄 변환이 중단됐습니다. 남은 물품과 보유 자원 포인트를 확인하세요.</yexiaoyang.command.resources.bulk_convert_failed>
   <yexiaoyang.command.resources.extracted>물품 {count}개를 인출했습니다.</yexiaoyang.command.resources.extracted>
+  <yexiaoyang.command.resources.counter_full>카운터 아래 공간이 부족해 아무것도 인출하지 못했습니다.</yexiaoyang.command.resources.counter_full>
 </LanguageData>

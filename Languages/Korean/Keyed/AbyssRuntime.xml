@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.abyss.runtime.visit.noticed>아주 강한 병사를 키워 내셨더군요.</yexiaoyang.abyss.runtime.visit.noticed>
+  <yexiaoyang.abyss.runtime.visit.survival>{name}의 생존력이 무려 {value}! 정말 대단하네요!</yexiaoyang.abyss.runtime.visit.survival>
+  <yexiaoyang.abyss.runtime.visit.firepower>{name}의 화력이 무려 {value}! 정말 놀라워요!</yexiaoyang.abyss.runtime.visit.firepower>
+  <yexiaoyang.abyss.runtime.visit.time>그럼 이제 준비가 되신 것 같네요.</yexiaoyang.abyss.runtime.visit.time>
+  <yexiaoyang.abyss.runtime.visit.pass>여기 무한 심연으로 가는 통행증이 있어요.</yexiaoyang.abyss.runtime.visit.pass>
+  <yexiaoyang.abyss.runtime.visit.menu>무한 심연에 대해 설명해 드릴게요. 자세히 들으시겠어요, 아니면 간단히 들으시겠어요?</yexiaoyang.abyss.runtime.visit.menu>
+  <yexiaoyang.abyss.runtime.visit.simple>끝없이 탑을 오르는 로그라이크예요. …이게 다예요.</yexiaoyang.abyss.runtime.visit.simple>
+  <yexiaoyang.abyss.runtime.visit.again>왜요? 간단히 설명해 달라고 하셨잖아요.</yexiaoyang.abyss.runtime.visit.again>
+  <yexiaoyang.abyss.runtime.choice.detail>자세히 설명해 주세요.</yexiaoyang.abyss.runtime.choice.detail>
+  <yexiaoyang.abyss.runtime.choice.simple>짧고 간단하게 알려 주세요.</yexiaoyang.abyss.runtime.choice.simple>
+  <yexiaoyang.abyss.runtime.choice.more>생각해 보니 그냥 자세히 듣는 게 낫겠어요.</yexiaoyang.abyss.runtime.choice.more>
+  <yexiaoyang.abyss.runtime.choice.rules>알겠어요. 그다음은요?</yexiaoyang.abyss.runtime.choice.rules>
+  <yexiaoyang.abyss.runtime.history.1>100년 전, 공화국은 어느 블랙홀의 사건의 지평선 바로 바깥에서 거대한 탑 하나를 발견했어요.</yexiaoyang.abyss.runtime.history.1>
+  <yexiaoyang.abyss.runtime.history.2>신기하게도 탑은 블랙홀에 빨려 들어가지도, 멀리 떠내려가지도 않았어요. 마치 시공간에 못으로 고정해 놓은 것처럼 블랙홀 가장자리에 꼼짝도 않고 떠 있었죠.</yexiaoyang.abyss.runtime.history.2>
+  <yexiaoyang.abyss.runtime.history.3>탑의 상당 부분은 사건의 지평선 위로 길게 솟아 있고, 나머지는 그 안쪽 깊숙이 뻗어 있어요. 얼마나 깊이 뻗어 있냐고요? 그건 아무도 몰라요.</yexiaoyang.abyss.runtime.history.3>
+  <yexiaoyang.abyss.runtime.history.4>과학자들도 탑의 전체 길이를 측정하지 못했어요. 그저 탑이 발을 디딜 땅조차 없는 블랙홀 내부의 심연으로 이어진다는 사실만 알아냈죠.</yexiaoyang.abyss.runtime.history.4>
+  <yexiaoyang.abyss.runtime.history.5>아시다시피 사건의 지평선 안에서는 어떤 빛도, 어떤 정보도 빠져나올 수 없어요. 그러니 공화국도 탑이 얼마나 깊이 이어지는지 알아낼 방법이 없죠.</yexiaoyang.abyss.runtime.history.5>
+  <yexiaoyang.abyss.runtime.history.6>일부 학자들은 더 대담한 가설을 내놓기도 했어요. 누군가 바깥에서 안쪽으로 탑을 지은 게 아니라, 블랙홀 중심의 특이점에서 탑이 ‘위로’ 자라난 게 아니냐는 거죠.</yexiaoyang.abyss.runtime.history.6>
+  <yexiaoyang.abyss.runtime.history.7>탑이 대체 무엇으로 만들어졌는지는 몰라도, 그 어떤 물리적인 힘으로도 파괴할 수 없어요. 블랙홀 가장자리의 엄청난 중력과 조석력에도 끄떡없을 정도니까요.</yexiaoyang.abyss.runtime.history.7>
+  <yexiaoyang.abyss.runtime.history.8>공화국을 더욱 놀라게 한 건 탑 내부였어요. 탑의 벽이 바깥의 뒤틀린 시공간을 차단하는 모양이에요. 덕분에 내부 공간은 평탄하게 유지되고, 몸을 갈기갈기 찢어 놓을 만한 조석력에도 안전하죠.</yexiaoyang.abyss.runtime.history.8>
+  <yexiaoyang.abyss.runtime.history.9>그러니까 탑 꼭대기에서부터 한 걸음씩 걸어 내려갈 수 있다는 거예요. 블랙홀에 몸이 찢길 걱정도 없고, 발밑에는 언제나 단단한 바닥이 있으니까요.</yexiaoyang.abyss.runtime.history.9>
+  <yexiaoyang.abyss.runtime.history.10>심지어 탑 안에서는 극심한 시간 지연과 인과관계의 왜곡도 피할 수 있어요. 고향에서 까마득한 세월이 흘러 버릴 걱정 없이 사건의 지평선을 넘어 블랙홀 깊숙이 들어갈 수 있는 길은 인류가 아는 한 이 탑뿐이죠.</yexiaoyang.abyss.runtime.history.10>
+  <yexiaoyang.abyss.runtime.rules.1>공화국은 그때부터 줄곧 탑 내부를 탐사해 왔어요. 곳곳에 위험이 도사리고 있지만, 그만큼 보상도 푸짐하죠.</yexiaoyang.abyss.runtime.rules.1>
+  <yexiaoyang.abyss.runtime.rules.2>병사나 메크로 6인 분대를 꾸려 1층부터 올라가세요. 전투에서 승리할 때마다 보상을 하나씩 고를 수 있어요.</yexiaoyang.abyss.runtime.rules.2>
+  <yexiaoyang.abyss.runtime.rules.3>발견한 물품은 분대 배낭에 들어가고, 탐사 도중에도 바로 쓸 수 있어요. 전리품을 상점으로 가져가려면 파란색으로 표시된 갈림길을 따라 철수하세요.</yexiaoyang.abyss.runtime.rules.3>
+  <yexiaoyang.abyss.runtime.rules.4>계속 전진하면 다음 철수 지점까지 기다려야 해요. 일단 철수하면 다음 탐사는 다시 1층부터 시작하죠.</yexiaoyang.abyss.runtime.rules.4>
+  <yexiaoyang.abyss.runtime.rules.5>쓰러진 분대원은 더 이상 전투에 참여할 수 없어요. 전투가 끝난 뒤 물약을 쓰거나 휴식 지점에서 되살릴 수 있죠.</yexiaoyang.abyss.runtime.rules.5>
+  <yexiaoyang.abyss.runtime.rules.6>분대가 전멸해도 모두 무사히 돌아와요. 다만 전용 무기만 남고, 나머지 소지품과 탑에서 얻은 전리품은 전부 잃게 돼요.</yexiaoyang.abyss.runtime.rules.6>
+  <yexiaoyang.abyss.runtime.rules.7>100만 크레딧어치의 전리품을 챙겨 탈출하시겠어요, 아니면 운을 믿고 더 나아가시겠어요? 선택은 당신 몫이에요. 나머지 규칙은 탑 안에서 확인하세요. 행운을 빌어요!</yexiaoyang.abyss.runtime.rules.7>
+  <yexiaoyang.abyss.runtime.visit.open_shop>먼저 상점 문을 여세요.</yexiaoyang.abyss.runtime.visit.open_shop>
+  <yexiaoyang.abyss.runtime.visit.waiting>예샤오양은 이미 카운터에 있거나 줄을 서서 기다리고 있습니다.</yexiaoyang.abyss.runtime.visit.waiting>
+  <yexiaoyang.abyss.runtime.visit.replay>예샤오양이 다음 방문객으로 찾아와 무한 심연에 대해 다시 설명해 줄 것입니다.</yexiaoyang.abyss.runtime.visit.replay>
+  <yexiaoyang.abyss.runtime.visit.requirement>생존력이 50,000 이상이거나 화력이 10,000 이상인 병사가 한 명 필요합니다.</yexiaoyang.abyss.runtime.visit.requirement>
+  <yexiaoyang.abyss.runtime.pass.pending>통행증을 따로 보관해 두었습니다. 카운터에 빈자리가 생기면 배송됩니다.</yexiaoyang.abyss.runtime.pass.pending>
+  <yexiaoyang.abyss.runtime.pass.issued>무한 심연 통행증을 받았습니다.</yexiaoyang.abyss.runtime.pass.issued>
+  <yexiaoyang.abyss.runtime.chest.pending>배송 대기 중인 탈출 보물 상자가 하나 있습니다. 상점 카운터에 자리를 비워 주세요.</yexiaoyang.abyss.runtime.chest.pending>
+  <yexiaoyang.abyss.runtime.chest.accepted>요청이 접수되었습니다. 모든 전리품을 탈출 보물 상자 하나에 담아 상점 카운터로 배송합니다.</yexiaoyang.abyss.runtime.chest.accepted>
+  <yexiaoyang.abyss.runtime.chest.arrived>탈출 보물 상자가 카운터에 도착했습니다.</yexiaoyang.abyss.runtime.chest.arrived>
+  <yexiaoyang.abyss.runtime.chest.retry>보물 상자를 따로 보관해 두었습니다. 상자 배송 명령어를 다시 입력해 배송을 재시도하세요.</yexiaoyang.abyss.runtime.chest.retry>
+  <yexiaoyang.abyss.runtime.trial.map>시련 지도에서 이 명령어를 사용하세요.</yexiaoyang.abyss.runtime.trial.map>
+  <yexiaoyang.abyss.runtime.trial.code>E26, W30, I06, M51과 같은 보상 ID를 입력하세요.</yexiaoyang.abyss.runtime.trial.code>
+  <yexiaoyang.abyss.runtime.trial.duplicate>이번 시련에서 이미 획득한 효과입니다.</yexiaoyang.abyss.runtime.trial.duplicate>
+  <yexiaoyang.abyss.runtime.trial.added>이번 시련에 추가했습니다: {item}</yexiaoyang.abyss.runtime.trial.added>
+  <yexiaoyang.abyss.runtime.trial.inactive>현재 진행 중인 시련이 없습니다.</yexiaoyang.abyss.runtime.trial.inactive>
+  <yexiaoyang.abyss.runtime.trial.ending>시련 결과를 정산하고 있습니다.</yexiaoyang.abyss.runtime.trial.ending>
+  <yexiaoyang.abyss.runtime.trial.leave_battle>먼저 전장에서 경로 지도로 돌아간 뒤 시련을 종료하세요.</yexiaoyang.abyss.runtime.trial.leave_battle>
+  <yexiaoyang.abyss.runtime.trial.finished>시련이 종료되었습니다.</yexiaoyang.abyss.runtime.trial.finished>
+  <yexiaoyang.abyss.runtime.trial.squad>시련을 시작하려면 출전 가능한 병사와 메크 중에서 총 6개 유닛을 선택하세요.</yexiaoyang.abyss.runtime.trial.squad>
+  <yexiaoyang.abyss.runtime.trial.started>{floor}층에서 시련을 시작했습니다. 분대는 착용 중인 장비의 복제본을 사용합니다. 전리품은 이번 시련에서만 사용할 수 있습니다.</yexiaoyang.abyss.runtime.trial.started>
+  <yexiaoyang.abyss.runtime.audit.passed>경로 지도 192장, 노드 {nodes}개, 삽화가 포함된 항목 {entries}개, 전투 테스트 {battles}건에 대한 검사를 모두 통과했습니다.</yexiaoyang.abyss.runtime.audit.passed>
+</LanguageData>

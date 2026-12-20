@@ -8738,3 +8738,461 @@ miller.stock.locked,탄약 재장전기는 아직 이용할 수 없습니다. �
 miller.stock.cap,탄약 재장전기 보유 한도에 도달했습니다.
 miller.stock.space,카운터에 탄약 재장전기를 놓을 공간이 없습니다.
 miller.stock.today,오늘은 밀러 박사가 탄약 재장전기를 가져오지 않았습니다.
+act4.kristin_jug.name,재단 전용 밀봉 식수통
+act4.kristin_jug.tip,크리스틴의 의뢰 · 세라피나의 임무를 완료하려면 받은 식수통을 그대로 납품해야 합니다. 직접 만든 사무라이 물은 인정되지 않습니다.
+broker.depot.all,전체 선택
+broker.depot.charter,{0}개 선택(창고 전체) · {1}크레딧
+broker.depot.partial,매장에 {0}개까지 들여놓을 수 있습니다. 나머지는 창고에 보관됩니다.
+broker.v2.desk,거래대
+broker.v2.totals,잔액 {0}크레딧 · 보증금 {1}크레딧 · 오늘의 평판 {2}/20
+broker.v2.summary,"오늘 아침 입금액 {0}크레딧, 예치금 반환액 {1}크레딧, 배상액 {2}크레딧. 남은 예치금은 {3}크레딧입니다."
+broker.v2.urgent,오늘 안에 처리해야 할 배상 건이 하나 있습니다.
+broker.v2.settle,내일 아침에 자동으로 정산됩니다. 구매자당 하루 한 건만 거래할 수 있습니다.
+broker.v2.choose,① 구매자 선택
+broker.v2.paths,③ 거래 방식 선택
+broker.v2.due,할 일과 정산 내역
+broker.v2.claim,오늘의 배상 건
+broker.v2.street,{0} · {1}일째 마감
+broker.v2.clearance,"기존 계약으로 재고를 처분할 수 있습니다. 정박장에서 매입 주문을 열고, 기존 화물 묶음은 나누지 마세요."
+broker.v2.buy,{0}편 매입 주문
+broker.v2.shop,{0} · 예산 {1}크레딧
+broker.v2.intent,{0} · {1}크레딧 확보
+broker.v2.stored,{0}편 화물 보관 중
+broker.v2.ship,{0}번 선박
+broker.v2.lot,{0} · {1} ×{2} · 총 {3}크레딧
+broker.v2.agent,"{0} 파견비 {1}크레딧, 성공률 {2}%. 실패 시 총비용 {3}크레딧. {4}"
+broker.v2.ivy,아이비는 오늘 가게를 볼 수 없습니다.
+broker.v2.contractor,외부 인력이 배상 건을 처리합니다. 우리 직원은 파견하지 않아도 됩니다.
+broker.v2.away,오늘 밤 {0}번 선석의 경비 인원이 한 명 줄어듭니다.
+broker.v2.busy,오늘은 더 이상 출동할 수 없습니다.
+broker.v2.short,배상 건 #{0} · {2}편 화물 {1} 미도착. 오늘 처리하지 않으면 내일 아침 {3}크레딧이 차감됩니다.
+broker.v2.pay,보증금 {0}크레딧으로 배상
+broker.v2.replace,물건 보충
+broker.v2.change,다른 물건
+broker.v2.nostock,같은 종류의 재고 없음 (최소 가치: {0}크레딧)
+broker.v2.send,사람 보내기
+broker.v2.next,다른 사람
+broker.v2.noagent,보낼 수 있는 사람이 없습니다.
+broker.v2.outside,외부 인력
+broker.v2.pending,{0} · {1}일 차 +{2}크레딧 · 보증금 {3}크레딧
+broker.v2.terms,{0} ×{1} · 총 {2}크레딧. 구매자 잔액 {3}크레딧.
+broker.v2.cold,첫 주 보급 · 내일 아침 +120크레딧
+broker.v2.intro,거래 주선 · 내일 아침 +{0}크레딧
+broker.v2.one,{0} · 개당 {1}크레딧 · 선택 가능한 물건 {2}개
+broker.v2.sell,{0} 납품\n내일 아침 +{1}크레딧 수령
+broker.v2.dispute,소유권 분쟁 화물 인수
+broker.v2.quote,보증금 {0}크레딧 · {1}일 차 정산 · 사고 위험 {2}%
+broker.v2.cap,보증금으로 {0}크레딧을 맡깁니다. 화물에 문제가 생겨도 배상액은 보증금을 넘지 않습니다. 남는 현금은 {1}크레딧입니다.
+broker.v2.default,"경비원이 있으면 사고 위험이 줄어듭니다. 사고가 나면 배상, 물건 보충, 인력 파견 중 하나를 선택하세요."
+broker.v2.cover,화물 보증 · 내일 아침 +{0}크레딧
+broker.v2.nocover,지금은 이 화물을 보증할 수 없습니다.
+broker.v2.local,가게에 남은 재고가 있습니다. 공급자를 소개하거나 직접 물건을 납품하세요.
+broker.v2.owner,{0}편 선주
+broker.v2.reserve,내일 아침까지 {0}크레딧 확보
+broker.v2.audit,예치금과 영수증 내역이 일치하지 않아 정산을 잠시 중단했습니다.
+broker.v2.signed,거래 #{0} 계약 체결. {1}일 차 정산. 예치금 {2}크레딧.
+broker.v2.closed,"배상 청구 #{0} 처리 완료. {1}크레딧 배상, {2}크레딧 수령."
+broker.v2.side.used,오늘의 거래 주선 또는 납품을 마쳤습니다.
+broker.v2.side.ready,선석 2곳을 이용할 수 있습니다. 하루에 한 번 거래를 주선하거나 물건 하나를 납품할 수 있습니다. 정산은 내일 아침에 이루어집니다.
+broker.v2.requestCap,이 주문의 최대 지급액은 {0}크레딧입니다.
+broker.v2.extendJob,호의 사용 · 기한 하루 연장
+broker.v2.swapJob,호의 사용 · {0} 1개로 대체 납품
+broker.v2.lastWage,상가 경비 근무가 종료됐습니다. 마지막 근무 급여로 {0}크레딧을 지급했습니다. 잔금 {1}크레딧은 내일 아침에 지급합니다.
+broker.v2.streetPaid,상가 소개 수익 +{0}크레딧
+broker.v2.legacyDelivery,이전 의뢰의 화물이 배송 중입니다. 내일 아침에 받을 수 있도록 야간 창고에 자리를 비워 두세요.
+broker.v2.legacyCrew,외부 인력 고용 · 수익의 {0}% 배분 · 선불 {1}크레딧
+broker.v2.lease.off,미임대 · 무료
+broker.v2.lease.offset,무료 선석의 정박료는 수입에 포함되지 않습니다.
+broker.v2.lease.start,임대 시작 · 주당 {0}크레딧
+broker.v2.lease.stop,{0}일 차에 임대 종료
+broker.v2.lease.resume,{0}일 차 임대 종료 취소
+broker.v2.order.label,{0}편 · {1} 매입 · 남은 수량 {2}/{3}개\n잔액 {4}크레딧 · 개당 최대 {5}크레딧 · {6}일 차 마감
+broker.v2.order.tag.0,생활용품
+broker.v2.order.tag.1,식품
+broker.v2.order.tag.2,재료
+broker.v2.order.tag.3,의료용품
+broker.v2.order.tag.4,희귀품
+broker.v2.order.empty,납품할 수 있는 물건이 없습니다.
+broker.v2.order.sell,{0} 1개 납품 · {1}크레딧
+broker.v2.order.convert,무제한 도매가 종료됐습니다. 기존 계약에 따른 재고는 {1}일 차까지 최대 {0}개 처분할 수 있습니다.
+broker.v2.order.window,기존에 등록한 재고만 매입 · 즉시 정산
+broker.v2.order.used,오늘의 부업 기회를 모두 사용했습니다.
+broker.v2.order.limit,부업은 하루에 한 번만 주선하거나 납품할 수 있습니다. 대금은 다음 날 아침에 받습니다.
+broker.v2.order.due,납품했습니다. 내일 아침에 {0}크레딧을 받습니다.
+broker.v2.order.paid,선주가 {0}크레딧을 지급했습니다.
+broker.district.storyFavor,이야기를 끝까지 듣고 호의 받기(7일)
+broker.district.storyDup,지난번에 제가 부탁 하나 들어드리기로 했잖아요. 그거부터 쓰세요.
+broker.district.storyFull,이미 호의가 두 건 있네요. 자리가 나면 다시 오세요.
+broker.district.storyPaid,신세를 졌네요. 이레 안에 찾아오세요.
+broker.v2.buyInfo,추가 매입 · {0} ×{1}. 남은 예산 {2}크레딧. {3}일째 마감.
+broker.v2.unmatched,{0}번 선석의 화물을 원하는 구매자가 없습니다. 다른 화물이나 구매자를 선택하세요.
+broker.v2.served,{0} 고객은 오늘 이미 계약을 체결했습니다.
+broker.v2.onClaim,오늘은 배상 청구 처리로 외근 중
+broker.v2.committed,"보증 기간에는 납부 독촉, 퇴거 조치, 압류가 불가능합니다."
+broker.v2.replaceInfo,{1}크레딧 상당의 {0} 1개를 건넵니다.
+broker.v2.gap,보증금 {0}크레딧. {1}크레딧이 부족합니다.
+broker.v2.lease.note,임대 기간이 끝나도 배가 남아 있으면 출항할 때까지 하루 단위로 임대료를 추가 납부해야 합니다.
+broker.v2.baseGrade,무료 선석 {0}레벨
+broker.v2.baseUpgrade,{0}레벨로 확장 · {1}크레딧으로 더 큰 배 정박 가능
+broker.v2.hintOk,아이비: “예산은 충분해.”
+broker.v2.hintLow,아이비: “예산이 빠듯해.”
+broker.v2.self,직접 가기
+broker.v2.selfInfo,직접 다녀오면 3일 후에 다시 갈 수 있습니다.
+broker.v2.syn.open,공동 조달
+broker.v2.syn.hide,공동 조달 접기
+broker.v2.syn.group0,헬리오스 구매단
+broker.v2.syn.group1,반덜린 저택 총관리인
+broker.v2.syn.group2,항만 보급청
+broker.v2.syn.group3,1구역 상인회
+broker.v2.syn.luxury,사치품
+broker.v2.syn.offer,{0} 제시액 {1}크레딧. {2}일째가 되기 전에 계약하세요.
+broker.v2.syn.active,{0} · 총 {1}크레딧. {2}일째 새벽에 정산.
+broker.v2.syn.rules,구간마다 다른 배를 사용하고 25%를 보증금으로 맡깁니다. 납품에 성공하면 보증금을 돌려받고 수수료 {0}%를 받습니다. 실패한 구간의 보증금과 견본은 잃습니다. 모든 구간에서 실패하면 평판이 15 감소합니다.
+broker.v2.syn.sign,3일 계약 체결
+broker.v2.syn.part,{0} · {1}크레딧 · 보증금 {2}크레딧
+broker.v2.syn.load,화물 배정
+broker.v2.syn.ship,{0}편 · {1}. 이 우주선의 오늘 마지막 거래입니다.
+broker.v2.syn.none,현재 우주항에 조건에 맞는 화물이 없습니다.
+broker.v2.syn.sent,{0}편 화물 배정 완료.
+broker.v2.syn.fail,화물이 유실되어 이 구간의 납품에 실패했습니다.
+broker.v2.syn.sample,평가액이 {0}~{1}크레딧인 온전한 사치품 1개를 추가로 제출하세요. 납품하면 평가액의 120%를 받습니다.
+broker.v2.syn.alt,평가액이 {0}~{1}크레딧인 희귀품이나 생활용품도 견본으로 받습니다. 납품하면 평가액의 120%를 받습니다.
+broker.v2.syn.give,견본 제출
+broker.v2.syn.given,견본 제출 완료. 납품하면 {0}크레딧을 추가로 받습니다.
+broker.v2.syn.empty,매장 재고에 적합한 견본이 없습니다.
+broker.v2.syn.promise,{0}에게 도움을 요청합니다. 계약당 한 번만 가능합니다.
+broker.v2.syn.delay,기한 하루 연장
+broker.v2.syn.swap,견본 조건 완화
+broker.v2.syn.done,"공동 조달 {0}/{1}구간 납품 완료. 보증금 반환 {2}크레딧, 수수료 {3}크레딧, 견본 대금 {4}크레딧. 손실 {5}크레딧."
+broker.v2.syn.hold,우주항 문제가 해결되면 정산합니다.
+broker.v2.syn.balance,공동 조달 보증금 {0}크레딧은 위 보증금에 포함되어 있습니다.
+broker.v2.rent,이번 임대료 {0}크레딧
+broker.v2.supply,② 화물 선택
+broker.v2.tomorrow,내일 아침 받을 금액
+broker.v2.receipts,입금 예정 금액
+broker.v2.emptyDesk,체결한 계약은 여기에 표시됩니다. 내일 아침부터 대금이 자동으로 입금됩니다.
+broker.v2.safe,보증금도 위험 부담도 없습니다.
+broker.v2.later,보증금 담보 · {0}일차 +{1}크레딧
+broker.v2.shortCash,보증금 {0}크레딧 부족 · 예상 수익 +{1}크레딧
+broker.v2.records,장부와 기록
+broker.v2.free,기본 선석 임대료 면제
+broker.v2.shipLine,{0} · {1} · {2}일 남음
+broker.v2.patrol,순찰대에 압류 요청
+broker.v2.sellShip,선주에게 판매 · {0} ×{1} · 개당 최대 {2}크레딧
+broker.v2.buyShip,선박 화물 구매
+broker.side.pending,가게가 가득 차서 임대 허가증 지급이 보류되었습니다. 자리를 비운 뒤 왼쪽 위의 ‘정박장’을 누르거나 내일 아침에 자동으로 지급될 때까지 기다리세요.
+navy.term.expand,단말기 펼치기
+navy.term.close_bar,닫기
+broker.district.legacyDeals,기존 계약 정산
+broker.district.strip,단골 Lv.{0} ({1}/{2}) · {3}% 할인
+broker.district.stripMax,단골 Lv.{0} (최고 등급) · {1}% 할인
+broker.district.stripHint,Lv.{0} 달성 시 오른쪽 선반에 특품 「{1}」 진열 · 구매할수록 등급 상승
+broker.district.stripReady,특품 「{0}」 오른쪽 선반에 진열 중 · 거래대 납품 또는 담보 보전용
+broker.district.storyBtn,근황 나누기 · 호의 쌓기
+broker.district.privateLock,Lv.{0} 특품
+broker.district.privateNeed,단골 Lv.{0}에 도달하면 특품 「{1}」을 구매할 수 있습니다. 도매 상품을 구매하면 단골 등급이 오릅니다.
+broker.district.tagBackup,예비 {0}크레딧 ×{1}
+broker.district.tagNeed,긴급 {0}크레딧 ×{1}
+broker.district.needBackup,★ 담보 보전용: 가게로 가져가면 보증한 물품에 문제가 생겼을 때 대신 납품해 보증금을 지킬 수 있습니다.
+broker.district.needDesk,★ 거래대 긴급 요청: 가게로 가져가 거래대에 직접 납품하면 138%로 정산됩니다.
+broker.office.title,개인 사무소
+broker.office.stage1,뒷골목 밀실
+broker.office.stage2,마호가니 사무소
+broker.office.stage3,최상층 전용 클럽
+broker.office.traits,후천적 특성
+broker.office.ready,업그레이드 가능
+broker.office.back,뒤로
+broker.office.runner,정보원 의뢰함
+broker.office.clinic,전용 치료실
+broker.office.compute,암호 연산 장치
+broker.office.rest,개인 휴게실
+broker.office.backdoor,비밀 장물 처리실
+broker.office.deals,능란한 화술
+broker.office.circle,내부 소식통
+broker.office.recovery,뛰어난 회복력
+broker.office.implant,신경 연결
+broker.office.eye,단련된 안목
+broker.office.renown,거물의 위세
+broker.office.sleep,얕은 잠
+broker.office.night,야간 통행증
+broker.office.alert,기척 감지
+broker.office.insider,양지와 음지의 인맥
+broker.office.repack,가게 창고에 공간이 부족합니다. 주머니에 든 물품을 가방으로 옮기거나 창고 공간을 확보하세요.
+broker.office.collect,수령
+broker.office.pending,창고가 가득 찼습니다. 물품은 수령 대기 중입니다.
+broker.office.coin,암호 크레딧
+broker.office.upgrade,업그레이드
+broker.office.confirm,확인
+broker.office.prev,이전
+broker.office.next,다음
+broker.office.empty,소지한 물품 중 적합한 것이 없습니다. 외출 전에 필요한 물품을 가방에 챙기세요.
+broker.office.locked,오늘 이용 불가
+broker.office.success,완료
+broker.office.stale,조건이 바뀌었습니다. 다시 선택하세요.
+broker.office.route,경로 선택
+broker.office.dispatch,의뢰
+broker.office.heal,치료
+broker.office.surgery,신경 교정
+broker.office.enhance,신경 강화 미세 조정
+broker.office.switch,의체 전환
+broker.office.fast,연산 가속
+broker.office.find,보물 탐색
+broker.office.shield,전파 방해
+broker.office.install,영구 설치
+broker.office.meal,취침 준비
+broker.office.host,손님 접대
+broker.office.hold,하룻밤 보관
+broker.office.wash,장물 표시 제거
+broker.office.cool,열기 감소
+broker.office.self,본인
+broker.office.risk,내일 만기
+broker.office.supplies,"생활용품, 식량, 도구 또는 재료"
+broker.office.medical,온전한 의료품
+broker.office.parts,"가구, 도구, 재료 또는 배터리"
+broker.office.pantry,"가구, 식량 또는 정제수"
+broker.office.secure,"의료품, 재료 또는 식품이 아닌 귀중품"
+broker.office.build,하룻밤에 한 단계만 업그레이드 가능
+broker.office.rep,평판
+broker.office.s1,직접 소개 13% · 10일마다 수집가 1명 방문
+broker.office.s2,회복 +10 · 의체 3종 중 1개 선택
+broker.office.s3,고가 납품 146% · 일일 평판 상한 25
+broker.office.s4,방문객 감소 없음 · 매일 밤 두 곳 방문 가능
+broker.office.s5,범죄액 −15% · 합법 보증 위험 −2
+broker.office.tip1,다음 날 아침에 배송됩니다. 휴게실이 1레벨이면 밤에 사무소만 방문해도 손님이 줄지 않습니다.
+broker.office.tip2,"저장 파일당 1회만 가능합니다. 미세 조정 시 회복량 +1, 경비원 치료량 +10."
+broker.office.tip3,설치 후에는 회수할 수 없습니다. 동전이 2개 쌓이면 작동이 멈춥니다. 낮에 거래대에서 수령하세요.
+broker.office.tip4,내일 조건을 충족하는 첫 재고 납품 시 최대 80크레딧을 추가로 받습니다.
+broker.office.tip5,다른 제한이 없는 단품만 처리할 수 있습니다. 기존 사건 기록은 남습니다.
+broker.office.chip1,생산 진행도 +25%
+broker.office.chip2,필터 1개 추가 획득
+broker.office.chip3,"수수료 절반, 수량 한도 1개 증가"
+broker.office.line1,거리 심부름
+broker.office.line2,상층 구역 유산
+broker.office.line3,우주항 밀수
+broker.office.operated,이 저장 파일에서는 이미 수술을 받았습니다.
+broker.office.surgeryLock,칩이 잠겼습니다. 내일 밤에 수술할 수 있습니다.
+broker.office.remove,{0} 영구 제거
+broker.office.due,납기
+broker.office.port,선석
+broker.office.use,소모 물품
+broker.office.fee,비용
+broker.office.slots,슬롯
+broker.office.favors,호의
+broker.office.cash,잔액
+broker.office.warning,운영 자금 부족
+broker.office.details,상세 정보
+broker.office.none,없음
+broker.office.intel,입항 예정 선박
+broker.office.repeat,사용 전에는 매일 밤 한 번만 전환할 수 있습니다. 사용 후에는 고정됩니다.
+broker.office.claim,낮에 거래대에서 수령
+broker.office.name1,어눌한 말솜씨
+broker.office.name2,잠꾸러기
+broker.office.name3,야맹증
+broker.office.nextRun,다음 파견 가능 시점
+broker.office.gear,"헤드셋, 손전등, 회로, 전자 부품 또는 완전히 충전된 배터리"
+broker.office.missing,부족한 예비 부품
+broker.office.limit,남은 수량 {0}개 · 남은 한도 {1}c
+broker.office.contact0,타오 아저씨
+broker.office.contact1,차오마이
+broker.office.contact2,다중
+broker.office.contact3,원닝
+broker.office.freight,운송비 {0}c · 혐의액 +{1}c
+broker.office.actual,"물품이 차지하는 칸 수와 가치에 따라 요금이 산정되며, 실제 배송된 물품만 정산됩니다."
+broker.office.water,고급 생수
+broker.office.legacy,기존 계약에 이상이 있어 원본을 보관했습니다. 계약 번호 {0}을 확인하세요.
+item_ul_office_credit_chip_name,암호 크레딧
+item_ul_office_credit_chip_flavor,연산 장치에서 발행한 액면가 450c의 실물 크레딧.
+broker.office.desc1,"심부름꾼을 보내 지정한 물자를 확보하고, 입항 예정 선박과 다음 날 구매자 정보를 미리 확인할 수 있습니다."
+broker.office.desc2,"밤에 본인이나 경호원을 치료할 수 있으며, 상위 단계에서 신경 교정 수술과 교체 가능한 의체 3종이 해금됩니다."
+broker.office.desc3,전자 부품을 장착하면 암호 크레딧(개당 450c)이 자동으로 생산되고 물품 수령 시 운송비가 줄어듭니다.
+broker.office.desc4,야간 외출로 인한 손님 감소를 방지하고 전기료와 청소비를 절감합니다. 최고 단계에서는 매일 밤 두 곳을 방문할 수 있습니다.
+broker.office.desc5,"그 자리에서 장물 표시를 지우거나 장물의 열기를 낮출 수 있으며, 상위 단계에서는 혐의액 증가량과 보증 계약 위반 위험이 줄어듭니다."
+broker.office.lv1_1,「거리 심부름」 경로 개방 + 입항 예정 선박 및 구매자 정보 제공
+broker.office.lv2_1,「상층 구역 유산」 경로 개방 · 후천적 특성 [능숙한 화술]: 직접 소개 수수료 10% → 13%
+broker.office.lv3_1,「우주항 밀수」 경로 개방 · 후천적 특성 [내부 소식통]: 10일마다 상층 구역 수집가 1명 방문
+broker.office.lv1_2,야간 치료 해금 (본인 상처 안정화 / 경호원 체력 +15)
+broker.office.lv2_2,「신경 교정」 수술 해금 · 후천적 특성 [빠른 회복]: 안정된 상처 매일 밤 1점 추가 회복
+broker.office.lv3_2,경호원 체력 +25 · 후천적 특성 [신경 인터페이스]: 의체 칩 3종 중 1종 선택 및 교체 가능
+broker.office.lv1_3,장착 슬롯 2칸에서 암호 크레딧 자동 생산(개당 450c) · 물품 수령 시 운송비 −25%
+broker.office.lv2_3,장착 슬롯 4칸 · 운송비 −50% · 후천적 특성 [단련된 안목]: 고가 현물 납품률 138% → 146%
+broker.office.lv3_3,"장착 슬롯 6칸 · 후천적 특성 [거물의 위엄]: 공동 구매 잔금 +1%, 일일 평판 획득 한도 25"
+broker.office.lv1_4,사무소만 방문하면 다음 날 일반 손님 감소 없음 · 전기료 및 청소비 −20%
+broker.office.lv2_4,취침 전 식사 준비(+80c) 및 손님 응대 시 물품 보관 해금 · 후천적 특성 [얕은 잠]: 야간 외출 시 어디를 방문해도 일반 손님 감소 없음
+broker.office.lv3_4,특성 [야간 통행증]: 야간 외출 횟수 2회로 증가
+broker.office.lv1_5,현장에서 장물 세탁(매일 밤 1개) 및 개별 물품 주목도 감소 · 경호원 급여 −15%
+broker.office.lv2_5,"장물 세탁 한도 증가 · 특성 [기척 감지]: 범죄 증거 −15%, 단속 1일 전 경고"
+broker.office.lv3_5,"특성 [양면 인맥]: 정상 보증 위험 −2%, 우주항 선석료 −15%"
+broker.office.secUse,용도
+broker.office.secNow,현재 상태
+broker.office.secNext,Lv.{0} 달성 시 해금
+broker.office.secReq,개선 조건
+broker.office.reqDay,{0}일차부터 (현재 {1}일차)
+broker.office.reqRep,중개인 평판 ≥ {0} (현재 {1})
+broker.office.reqMatOk,지참 재료: {0} ≥ {1}크레딧 (가방에 {2}개)
+broker.office.reqMatNo,지참 재료: {0} ≥ {1}크레딧 (가방에 없음)
+broker.office.reqMatStolen,가방에 있는 같은 종류의 장물을 먼저 세탁하거나 다른 물품으로 교체하세요.
+broker.office.reqMatRestricted,가방에 있는 같은 종류의 물품은 규제 품목이라 건설에 사용할 수 없습니다.
+broker.office.reqMatLow,"감정가 부족 (최고 {0}크레딧, 최소 {1}크레딧 필요)"
+broker.office.reqMatDamaged,같은 종류의 물품이 일부 사용되었거나 손상 또는 방전됨
+broker.office.reqMatUnavailable,"같은 종류의 물품이 잠금, 위탁 판매 또는 임시 상태로 사용 불가"
+broker.office.guaranteeMatch,보증 계약과 같은 품목
+broker.office.reqFee,개선 비용: {0}크레딧 (보유 현금 {1}크레딧)
+broker.office.reqBuild,매일 밤 1단계만 개선 가능 (오늘 밤 이미 개선 완료)
+broker.office.builtToday,오늘 밤 개선 완료
+broker.office.traitsHint,각 설비가 Lv.2 / Lv.3에 도달하면 해당 후천 특성이 영구 해금됩니다:
+explorer.sensitivity,비행 시 마우스 감도
+explorer.comfort,비행 멀미 완화 모드
+explorer.controls,비행 조작 방식
+explorer.mouse,자유 3D 비행 (마우스 고정)
+explorer.keyboard,키보드 (조준 보조)
+explorer.busy,현재 작업을 마치고 가게로 돌아온 뒤 시험 비행을 시작하세요.
+explorer.failed,시험 비행을 시작할 수 없어 가게로 돌아왔습니다.
+explorer.interrupted,시험 비행 중단
+explorer.site.ship,버려진 채굴선
+explorer.site.pod,교신이 끊긴 탈출 포드
+explorer.site.relay,고대 신호기
+explorer.ore,고품위 광맥
+explorer.unstable,불안정한 광맥
+explorer.relic.0,광맥 지도
+explorer.relic.1,텅스텐 주괴
+explorer.relic.2,선장의 항해 일지
+explorer.relic.3,세라믹 베어링
+explorer.relic.4,구급상자
+explorer.relic.5,항법 칩
+explorer.relic.6,구조 신호등
+explorer.relic.7,구리 회중시계
+explorer.relic.8,성도 원본
+explorer.relic.9,위상 프리즘
+explorer.relic.10,구리 고리
+explorer.relic.11,신호 파편
+explorer.relic.12,드릴 비트
+explorer.relic.13,순티타늄 주괴
+explorer.relic.14,거리 측정기
+explorer.relic.15,이리듐 광석 표본
+explorer.relic.16,보온 담요
+explorer.relic.17,봉인된 일기장
+explorer.relic.18,낡은 휘장
+explorer.relic.19,조난 신호 단말기
+explorer.relic.20,희귀 성도
+explorer.relic.21,빙청색 광석
+explorer.relic.22,호박색 광석
+explorer.hull,선체
+explorer.shield,보호막
+explorer.fuel,연료
+explorer.cargo,화물 {0}/{1}  ·  추정가 {2}크레딧
+explorer.cockpit,조종석
+explorer.chase,후방 시점
+explorer.speed,{0} m/s
+explorer.altitude,고도 {0} m
+explorer.distance,{0} m
+explorer.percent,{0}%
+explorer.radiation,방사선 경고
+explorer.scanning,스캔 중
+explorer.gate,귀환 게이트
+explorer.dock,F 키로 도킹 후 인양
+explorer.home,F 키로 귀환
+explorer.boundary,비행 구역 경계 · 기수를 돌리세요
+explorer.full,화물칸 가득 참 · 화물을 버려 공간을 확보하세요
+explorer.keys.mouse,마우스 방향 전환 · W/S 전진/후진 · A/D 좌우 이동 · Shift 가속 · 마우스 왼쪽 버튼 길게 눌러 사격/채굴\nK/우클릭 보조 장치 · Space 스캔 · F 도킹/귀환 · V 시점 전환 · Esc 일시 정지
+explorer.keys.keyboard,W/S 전진/후진 · A/D 회전 · Q/E 하강/상승 · Shift 가속 · J/마우스 왼쪽 버튼 길게 눌러 사격/채굴\nK/우클릭 보조 장치 · Space 스캔 · F 도킹/귀환 · V 시점 전환 · Esc 일시 정지
+explorer.beacon,구조 신호 · {0}초
+explorer.salvage,인양 / {0}
+explorer.take,싣기
+explorer.drop,버리기
+explorer.taken,회수 완료
+explorer.empty,빈칸
+explorer.item,{0}   {1}크레딧
+explorer.undock,비행 재개   Esc
+explorer.safe,무사 귀환
+explorer.ejected,탈출 포드 긴급 사출
+explorer.out_of_fuel,연료 소진 · 구조선 견인
+explorer.abandoned,시험 비행 포기
+explorer.stats,수색한 잔해 {0}/{1}     화물 추정가 {2}크레딧\n남은 연료 {3}%     선체 내구도 {4}%
+explorer.close,가게로 돌아가기
+explorer.pause,시험 비행 일시 정지
+explorer.resume,비행 재개
+explorer.on,켜짐
+explorer.off,꺼짐
+explorer.abandon,포기하고 귀환
+explorer.confirm,이번 시험 비행을 포기하고 귀환할까요?
+explorer.yes,비행 포기
+explorer.cancel,취소
+explorer.retro,레트로 픽셀 모드 (시험 비행)
+explorer.mod.mining_laser,민간용 채굴 레이저
+explorer.mod.deep_drill,산업용 심층 드릴
+explorer.mod.pulse_cannon,공화국 쌍열 펄스포
+explorer.mod.plasma_breaker,밀수업자의 플라스마 파쇄포
+explorer.mod.tractor_beam,견인 광선
+explorer.mod.salvage_claw,자력 해체 집게
+explorer.mod.emp_pulse,EMP 교란기
+explorer.mod.micro_missiles,초소형 유도 미사일 포드
+explorer.mod.hold_basic,기본 화물칸
+explorer.mod.hold_ore,가압식 광석 화물칸
+explorer.mod.wing_vector,경량 벡터 날개
+explorer.mod.hold_smuggler,밀수용 비밀 화물칸
+explorer.mod.shield_deflector,민간용 편향 보호막
+explorer.mod.armor_reactive,중량형 반응 복합 장갑
+explorer.mod.cloak_baffle,신호 차폐기
+explorer.mod.core_overdrive,과출력 핵융합 코어
+explorer.spec.mining_laser,저발열 · 광석 채굴 및 함선 공격 가능
+explorer.spec.deep_drill,채굴 속도 ×1.8 · 무거움 · 보호막에 약함
+explorer.spec.pulse_cannon,고속 쌍발 사격 · 채굴 불가
+explorer.spec.plasma_breaker,보호막에 강함 · 고발열
+explorer.spec.tractor_beam,36 m 이내의 광석과 화물 상자를 자동으로 끌어당김
+explorer.spec.salvage_claw,잔해마다 보급품 1개 추가 획득
+explorer.spec.emp_pulse,반경 80 m 내 함선을 8초간 마비
+explorer.spec.micro_missiles,130 m 이내 표적 자동 고정 · 초기 미사일 6발
+explorer.spec.hold_basic,6칸 · 표준 적재량
+explorer.spec.hold_ore,10칸 · 가득 차면 속도가 크게 감소
+explorer.spec.wing_vector,5칸 · 최고 속도 +30% · 선회력 증가 · 연료 소모량 -20%
+explorer.spec.hold_smuggler,7칸 · 비상 탈출 시 앞 2칸의 화물 보존
+explorer.spec.shield_deflector,보호막 100 · 전투 종료 4초 후 재충전
+explorer.spec.armor_reactive,선체 160 · 보호막 없음 · 충돌 및 방사선 피해 -45%
+explorer.spec.cloak_baffle,보호막 50 · 적의 탐지 거리 -45%
+explorer.spec.core_overdrive,보호막 40 · 전력 +40% · 냉각 성능 ×2
+explorer.hangar.title,탐사선 개조
+explorer.hangar.drag,마우스 왼쪽 버튼으로 드래그해 회전   ·   휠로 확대/축소
+explorer.hangar.launch,출항
+explorer.hangar.overload,전력 부족
+explorer.hangar.arm,주 장치
+explorer.hangar.sub,보조 장치
+explorer.hangar.wing,날개 및 화물칸
+explorer.hangar.core,방어 및 코어
+explorer.hangar.damaged,장착대 파손
+explorer.hangar.middle,중간 구역 개방
+explorer.hangar.recipe1,근궤도 광석 + 고철 + 650c
+explorer.hangar.recipe2,근궤도 광석 + 전력이 남은 전지 또는 전자 부품 + 850c
+explorer.hangar.repair,시험 수리
+explorer.hangar.power,전력
+explorer.hangar.mass,중량
+explorer.hangar.speed,최고 속도
+explorer.hangar.handling,기동성
+explorer.hangar.slots,적재 칸
+explorer.hangar.cooling,냉각
+explorer.hangar.power_mass,전력 {0}  ·  중량 {1}
+explorer.hangar_return,격납고로 복귀
+explorer.heat,열기
+explorer.overheat,과열 · 냉각 {0}초
+explorer.pirate,해적기
+explorer.merchant,상선
+explorer.disabled,기능 정지 {0}초
+explorer.blocked,80 m 이내에 해적기 감지 · 도킹 불가
+explorer.board,F · 승선 후 화물 탈취
+explorer.escort,호위 보상 상자
+explorer.plunder,추적 대상 장물 상자
+explorer.supply,해체로 얻은 보급품
+explorer.saved,호위 성공 · 보상 상자 회수 가능
+explorer.raided,약탈 성공 · 장물 추적 중
+explorer.lost,상선 파괴됨
+explorer.emp,EMP
+explorer.ammo,미사일 ×{0}
+explorer.ready,준비 완료
+explorer.cooldown,{0}초
+explorer.no_target,사거리 내 표적 없음
+explorer.empty_ammo,탄약 소진
+explorer.injury,비상 탈출 · 화물 {0}개 보존 · 중상 확률 30%
+explorer.severe,비상 탈출 · 화물 {0}개 보존 · 중상
+explorer.combatstat,보호막 {0} · 선체 {1}
+explorer.hotcargo,장물 ×{0}
+explorer.tradeoff,상선 피격 · 호위 보상 상실
+explorer.emp_hit,함선 {0}척 8초간 마비

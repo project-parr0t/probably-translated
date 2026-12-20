@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.AliceCane.label>앨리스의 흰지팡이</yexiaoyang.AliceCane.label>
+  <yexiaoyang.AliceCane.description>손에 익은 지팡이의 감촉은 이상한 나라에서 온 여행자가 방향을 가늠하는 데 도움이 된다. 앨리스는 다른 무기가 없을 때만 이 지팡이를 무기로 쓴다.</yexiaoyang.AliceCane.description>
+  <yexiaoyang.FieldChest.C01.label>고물 수집가들의 탐사 상자</yexiaoyang.FieldChest.C01.label>
+  <yexiaoyang.FieldChest.C01.description>고물 수집가들이 심연을 탐사하다 남겨 둔 상자다. 그들에게 무슨 일이 있었는지는 아무도 모른다. 이제 그들의 전리품은 당신 차지다.</yexiaoyang.FieldChest.C01.description>
+  <yexiaoyang.FieldChest.C02.label>공화국 보안대의 탐사 상자</yexiaoyang.FieldChest.C02.label>
+  <yexiaoyang.FieldChest.C02.description>공화국 보안대원들이 심연을 탐사하다 남겨 둔 상자다. 그들에게 무슨 일이 있었는지는 아무도 모른다. 이제 그들의 전리품은 당신 차지다.</yexiaoyang.FieldChest.C02.description>
+  <yexiaoyang.FieldChest.C03.label>공화국군의 탐사 상자</yexiaoyang.FieldChest.C03.label>
+  <yexiaoyang.FieldChest.C03.description>공화국군 병사들이 심연을 탐사하다 남겨 둔 상자다. 그들에게 무슨 일이 있었는지는 아무도 모른다. 이제 그들의 전리품은 당신 차지다.</yexiaoyang.FieldChest.C03.description>
+  <yexiaoyang.FieldChest.C04.label>공화국 심연 탐사대의 상자</yexiaoyang.FieldChest.C04.label>
+  <yexiaoyang.FieldChest.C04.description>공화국 심연 탐사대가 심연을 탐사하다 남겨 둔 상자다. 그들에게 무슨 일이 있었는지는 아무도 모른다. 이제 그들의 전리품은 당신 차지다.</yexiaoyang.FieldChest.C04.description>
+  <yexiaoyang.FieldChest.C05.label>심연의 보물 상자</yexiaoyang.FieldChest.C05.label>
+  <yexiaoyang.FieldChest.C05.description>정체를 알 수 없는 탐험대가 심연을 탐사하다 남겨 둔 상자다. 그들에게 무슨 일이 있었는지는 아무도 모른다. 이제 그들의 전리품은 당신 차지다.</yexiaoyang.FieldChest.C05.description>
+  <yexiaoyang.Abyss.W01.description>폐기된 밸브판을 깎아 날을 세웠다. 황동 리벳이 칼자루보다도 튼튼하다.</yexiaoyang.Abyss.W01.description>
+  <yexiaoyang.Abyss.W02.description>갈고리 손잡이에 감긴 천에는 아직도 창고 번호가 선명하다. 그 창고는 이제 물속에 잠겼다.</yexiaoyang.Abyss.W02.description>
+  <yexiaoyang.Abyss.W03.description>유리구슬이 고무줄을 떠나기도 전에 활대에서 가볍게 튕기는 소리가 난다.</yexiaoyang.Abyss.W03.description>
+  <yexiaoyang.Abyss.W04.description>한때는 야간 근무자들에게 이상이 없다는 신호를 보내는 데 쓰였다. 이제 붉은 불빛은 반대편을 향한다.</yexiaoyang.Abyss.W04.description>
+  <yexiaoyang.Abyss.W05.description>이 육중한 피스톤 헤드는 한때 파열된 곳을 틀어막는 데 쓰였다. 손잡이에는 아직도 배관 번호가 찍혀 있다.</yexiaoyang.Abyss.W05.description>
+  <yexiaoyang.Abyss.W06.description>철거한 철로의 레일을 잘라 만든 도끼다. 도끼등에는 아직도 바퀴 자국이 남아 있다.</yexiaoyang.Abyss.W06.description>
+  <yexiaoyang.Abyss.W07.description>두 손잡이 사이의 노란 선은 힘을 주면 마치 숨을 들이쉬는 듯하다.</yexiaoyang.Abyss.W07.description>
+  <yexiaoyang.Abyss.W08.description>외장에 달린 녹색 표시등 두 개 중 하나는 항상 켜져 있다.</yexiaoyang.Abyss.W08.description>
+  <yexiaoyang.Abyss.W09.description>조준기는 조수의 높이를 재는 기계 새의 부리를 본떠 만들려 했다. 발사구 끝이 반 인치 어긋나 있다.</yexiaoyang.Abyss.W09.description>
+  <yexiaoyang.Abyss.W10.description>맥박에 맞춰 분사구에 얇은 서리가 다시 내려앉는다.</yexiaoyang.Abyss.W10.description>
+  <yexiaoyang.Abyss.W11.description>페인트칠한 커다란 도르래를 예비 쇠지렛대에 리벳으로 고정했다. 도르래는 아직도 돌아간다.</yexiaoyang.Abyss.W11.description>
+  <yexiaoyang.Abyss.W12.description>말라붙은 유압유에는 소금기가 가득하지만, 두 절단날은 여전히 한 치의 틈도 없이 맞물린다.</yexiaoyang.Abyss.W12.description>
+  <yexiaoyang.Abyss.W13.description>청록색 시위가 기묘하게 휘어진 쇠뇌의 활대 안으로 감겨 들어간다. 시위를 놓으면 두 번 울린다.</yexiaoyang.Abyss.W13.description>
+  <yexiaoyang.Abyss.W14.description>원래 문을 봉쇄하는 데 쓰이던 리벳 건이다. 전 주인이 지나치게 무거운 손잡이를 달아 놓았다.</yexiaoyang.Abyss.W14.description>
+  <yexiaoyang.Abyss.W15.description>보랏빛 창끝은 유리처럼 보인다. 깨진 단면 너머로 오래전에 새겨진 선들이 겹겹이 비쳐 보인다.</yexiaoyang.Abyss.W15.description>
+  <yexiaoyang.Abyss.W16.description>푸른색으로 도금된 삼지창의 세 촉은 모두 심해용 밸브에서 떼어 낸 것이다.</yexiaoyang.Abyss.W16.description>
+  <yexiaoyang.Abyss.W17.description>모터가 멈추고도 한참 동안 원형 칼날 가장자리에 가느다란 빛의 고리가 남아 있다.</yexiaoyang.Abyss.W17.description>
+  <yexiaoyang.Abyss.W18.description>조준기 뒤편의 에너지 호수는 밤마다 한 번씩 차올랐다가 빠진다. 총구에서는 파도 소리가 들린다.</yexiaoyang.Abyss.W18.description>
+  <yexiaoyang.Abyss.W19.description>포신 안에 보랏빛 종이 매달려 있다. 포를 쏘면 종소리는 오히려 표적 쪽에서 들려온다.</yexiaoyang.Abyss.W19.description>
+  <yexiaoyang.Abyss.W20.description>세 겹의 광학 경통이 한 마디로 접힌다. 뒷덮개에는 일련의 숫자가 거꾸로 적혀 있다.</yexiaoyang.Abyss.W20.description>
+  <yexiaoyang.Abyss.W21.description>비취빛 초승달 모양의 낫날은 물살을 거스르던 방향을 기억한다. 손잡이를 돌리면 낫날이 자꾸 몸 쪽으로 당겨 온다.</yexiaoyang.Abyss.W21.description>
+  <yexiaoyang.Abyss.W22.description>서로 반대 방향으로 움직이는 피스톤이 금속 손가락 마디 네 개를 구동한다. 파란 손목 보호대에는 오래된 수리 봉인띠가 가로질러 붙어 있다.</yexiaoyang.Abyss.W22.description>
+  <yexiaoyang.Abyss.W23.description>여섯 개의 고리가 차례로 빛을 낸다. 마지막 고리까지 빛나는 순간, 발사기가 손에서 튀어나갈 듯이 요동친다.</yexiaoyang.Abyss.W23.description>
+  <yexiaoyang.Abyss.W24.description>발사할 때마다 흰색 외장에 고운 소금 결정이 맺힌다. 오직 렌즈만은 맑은 채로 남는다.</yexiaoyang.Abyss.W24.description>
+  <yexiaoyang.Abyss.W25.description>붉은 강철 심과 푸른 날 사이의 온도 차가 칼자루를 통해서도 느껴진다.</yexiaoyang.Abyss.W25.description>
+  <yexiaoyang.Abyss.W26.description>도끼날 옆면에 난 보랏빛 균열은 깊은 수직갱 암층의 단층선을 그대로 따른다.</yexiaoyang.Abyss.W26.description>
+  <yexiaoyang.Abyss.W27.description>은백색 도자기 외장으로 감싼 휴대용 신호기다. 끝부분은 언제나 누군가가 집으로 돌아오는 방향을 가리킨다.</yexiaoyang.Abyss.W27.description>
+  <yexiaoyang.Abyss.W28.description>어두운 빛깔의 활몸 안을 두 가닥의 빛줄기가 눈으로 좇을 수 없을 만큼 빠르게 내달린다.</yexiaoyang.Abyss.W28.description>
+  <yexiaoyang.Abyss.W29.description>상아색의 긴 칼날은 바다처럼 빛을 굴절시킨다. 칼코등이에 박힌 붉은 돌은 한때 밀폐된 선실을 여는 열쇠였다.</yexiaoyang.Abyss.W29.description>
+  <yexiaoyang.Abyss.W30.description>초승달 모양의 덮개 두 개가 안쪽으로 맞물리면 포구가 마치 하늘을 향해 입을 벌린 우물처럼 보인다.</yexiaoyang.Abyss.W30.description>
+  <yexiaoyang.Abyss.I01.description>우주 정거장에서 심연의 입구를 엽니다. 이 통행증은 여러 번 사용할 수 있습니다.</yexiaoyang.Abyss.I01.description>
+  <yexiaoyang.Abyss.I02.description>우주 정거장으로 돌아가면 표에 적힌 액수만큼 크레딧을 받을 수 있습니다.</yexiaoyang.Abyss.I02.description>
+  <yexiaoyang.Abyss.I03.description>우주 정거장으로 돌아가면 표에 적힌 수량만큼 식량 포인트를 보충할 수 있습니다.</yexiaoyang.Abyss.I03.description>
+  <yexiaoyang.Abyss.I04.description>우주 정거장으로 돌아가면 표에 적힌 수량만큼 재료 포인트를 보충할 수 있습니다.</yexiaoyang.Abyss.I04.description>
+  <yexiaoyang.Abyss.I05.description>분대원의 배낭에 넣으면 해당 분대원이 전투마다 100발을 쏠 수 있습니다. 모든 총기에 사용할 수 있습니다.</yexiaoyang.Abyss.I05.description>
+  <yexiaoyang.Abyss.I07.description>심연에서 나온 후 우주 정거장에서 이번 탐사로 획득한 전리품을 수령합니다.</yexiaoyang.Abyss.I07.description>
+  <yexiaoyang.Abyss.I08.description>아직 쓰러지지 않은 분대원 한 명의 출혈을 신속히 멎게 하고 체력을 회복시킵니다.</yexiaoyang.Abyss.I08.description>
+  <yexiaoyang.Abyss.I09.description>휴식 중에 기력을 회복하고 다음 전투에서 사용할 추가 AP를 얻습니다.</yexiaoyang.Abyss.I09.description>
+  <yexiaoyang.Abyss.I10.description>15 AP를 소모해 분대원 한 명에게 임시 체력 5,000을 부여하고 최대 체력도 같은 양만큼 늘립니다. 피해를 받으면 임시 체력부터 소모됩니다. 분대 전체를 통틀어 전투당 한 번만 사용할 수 있습니다.</yexiaoyang.Abyss.I10.description>
+  <yexiaoyang.Abyss.I11.description>즉시 자신의 AP를 40 회복합니다. 분대 전체를 통틀어 전투당 한 번만 사용할 수 있습니다.</yexiaoyang.Abyss.I11.description>
+  <yexiaoyang.Abyss.I12.description>비전투 지점에서 정리 가방 하나를 소모해 이번 탐사가 끝날 때까지 소지품 칸을 40칸 늘립니다. 탐사당 최대 2개까지 사용할 수 있습니다.</yexiaoyang.Abyss.I12.description>
+  <yexiaoyang.BrewingRoom.Stockpile.label>양조실 · 창고</yexiaoyang.BrewingRoom.Stockpile.label>
+  <yexiaoyang.CommandPost.Stockpile.label>지휘소 · 창고</yexiaoyang.CommandPost.Stockpile.label>
+  <yexiaoyang.HydroponicRoom.Stockpile.label>수경재배실 · 창고</yexiaoyang.HydroponicRoom.Stockpile.label>
+  <yexiaoyang.ManufacturingRoom.Stockpile.label>제조실 · 창고</yexiaoyang.ManufacturingRoom.Stockpile.label>
+  <yexiaoyang.ProstheticsRoom.Stockpile.label>생체공학 의수 제작실 · 창고</yexiaoyang.ProstheticsRoom.Stockpile.label>
+  <yexiaoyang.SmeltingRoom.Stockpile.label>제련실 · 창고</yexiaoyang.SmeltingRoom.Stockpile.label>
+  <yexiaoyang.StorageRoom.Stockpile.label>보관실 · 창고</yexiaoyang.StorageRoom.Stockpile.label>
+  <yexiaoyang.RoomStockpile.label>정수 구역 창고</yexiaoyang.RoomStockpile.label>
+  <yexiaoyang.WaterClusterI.label>표준형 정수 설비군</yexiaoyang.WaterClusterI.label>
+  <yexiaoyang.WaterClusterII.label>개량형 정수 설비군</yexiaoyang.WaterClusterII.label>
+  <yexiaoyang.WaterClusterIII.label>상층 구역 정수 설비군</yexiaoyang.WaterClusterIII.label>
+  <yexiaoyang.WaterRoom.Transcendent.Machine.label>초월형 정수 설비군</yexiaoyang.WaterRoom.Transcendent.Machine.label>
+  <yexiaoyang.BrewingRoom.Facilities.label>양조실 · 고정 설비</yexiaoyang.BrewingRoom.Facilities.label>
+  <yexiaoyang.BrewingRoom.StorageGroup.label>양조실 · 보관함</yexiaoyang.BrewingRoom.StorageGroup.label>
+  <yexiaoyang.BrewingRoom.NutrientStore.label>양조실 · 영양제 보관소</yexiaoyang.BrewingRoom.NutrientStore.label>
+  <yexiaoyang.BrewingRoom.FermentationBay.label>양조실 · 발효조</yexiaoyang.BrewingRoom.FermentationBay.label>
+  <yexiaoyang.BrewingRoom.IrrigationTank.label>양조실 · 관개용 수조</yexiaoyang.BrewingRoom.IrrigationTank.label>
+  <yexiaoyang.BrewingRoom.InputStore.label>양조실 · 원료 창고</yexiaoyang.BrewingRoom.InputStore.label>
+  <yexiaoyang.BrewingRoom.OutputStore.label>양조실 · 완제품 창고</yexiaoyang.BrewingRoom.OutputStore.label>
+  <yexiaoyang.BrewingRoom.SharedModules.label>양조실 · 공용 모듈 구역</yexiaoyang.BrewingRoom.SharedModules.label>
+  <yexiaoyang.BrewingRoom.MachineInputStore.label>양조실 · 기계 투입 구역</yexiaoyang.BrewingRoom.MachineInputStore.label>
+  <yexiaoyang.BrewingRoom.MachineOutputStore.label>양조실 · 기계 배출 구역</yexiaoyang.BrewingRoom.MachineOutputStore.label>
+  <yexiaoyang.HydroponicRoom.Facilities.label>수경재배실 · 고정 설비</yexiaoyang.HydroponicRoom.Facilities.label>
+  <yexiaoyang.HydroponicRoom.StorageGroup.label>수경재배실 · 보관함</yexiaoyang.HydroponicRoom.StorageGroup.label>
+  <yexiaoyang.HydroponicRoom.NutrientStore.label>수경재배실 · 영양제 보관소</yexiaoyang.HydroponicRoom.NutrientStore.label>
+  <yexiaoyang.HydroponicRoom.FermentationBay.label>수경재배실 · 발효조</yexiaoyang.HydroponicRoom.FermentationBay.label>
+  <yexiaoyang.HydroponicRoom.IrrigationTank.label>수경재배실 · 관개용 수조</yexiaoyang.HydroponicRoom.IrrigationTank.label>
+  <yexiaoyang.HydroponicRoom.InputStore.label>수경재배실 · 원료 창고</yexiaoyang.HydroponicRoom.InputStore.label>
+  <yexiaoyang.HydroponicRoom.OutputStore.label>수경재배실 · 완제품 창고</yexiaoyang.HydroponicRoom.OutputStore.label>
+  <yexiaoyang.HydroponicRoom.SharedModules.label>수경재배실 · 공용 모듈 구역</yexiaoyang.HydroponicRoom.SharedModules.label>
+  <yexiaoyang.HydroponicRoom.MachineInputStore.label>수경재배실 · 기계 투입 구역</yexiaoyang.HydroponicRoom.MachineInputStore.label>
+  <yexiaoyang.HydroponicRoom.MachineOutputStore.label>수경 재배실 · 기계 배출 구역</yexiaoyang.HydroponicRoom.MachineOutputStore.label>
+  <yexiaoyang.ManufacturingRoom.Facilities.label>제조실 · 고정 설비</yexiaoyang.ManufacturingRoom.Facilities.label>
+  <yexiaoyang.ManufacturingRoom.StorageGroup.label>제조실 · 보관함</yexiaoyang.ManufacturingRoom.StorageGroup.label>
+  <yexiaoyang.ManufacturingRoom.NutrientStore.label>제조실 · 영양제 보관소</yexiaoyang.ManufacturingRoom.NutrientStore.label>
+  <yexiaoyang.ManufacturingRoom.FermentationBay.label>제조실 · 발효조</yexiaoyang.ManufacturingRoom.FermentationBay.label>
+  <yexiaoyang.ManufacturingRoom.IrrigationTank.label>제조실 · 관개용 물탱크</yexiaoyang.ManufacturingRoom.IrrigationTank.label>
+  <yexiaoyang.ManufacturingRoom.InputStore.label>제조실 · 원료 창고</yexiaoyang.ManufacturingRoom.InputStore.label>
+  <yexiaoyang.ManufacturingRoom.OutputStore.label>제조실 · 완제품 창고</yexiaoyang.ManufacturingRoom.OutputStore.label>
+  <yexiaoyang.ManufacturingRoom.SharedModules.label>제조실 · 공용 모듈 구역</yexiaoyang.ManufacturingRoom.SharedModules.label>
+  <yexiaoyang.ManufacturingRoom.MachineInputStore.label>제조실 · 기계 투입 구역</yexiaoyang.ManufacturingRoom.MachineInputStore.label>
+  <yexiaoyang.ManufacturingRoom.MachineOutputStore.label>제조실 · 기계 배출 구역</yexiaoyang.ManufacturingRoom.MachineOutputStore.label>
+  <yexiaoyang.ProstheticsRoom.Facilities.label>생체공학 의수 제작실 · 고정 설비</yexiaoyang.ProstheticsRoom.Facilities.label>
+  <yexiaoyang.ProstheticsRoom.StorageGroup.label>생체공학 의수 제작실 · 보관함</yexiaoyang.ProstheticsRoom.StorageGroup.label>
+  <yexiaoyang.ProstheticsRoom.NutrientStore.label>생체공학 의수 제작실 · 영양제 보관소</yexiaoyang.ProstheticsRoom.NutrientStore.label>
+  <yexiaoyang.ProstheticsRoom.FermentationBay.label>생체공학 의수 제작실 · 발효조</yexiaoyang.ProstheticsRoom.FermentationBay.label>
+  <yexiaoyang.ProstheticsRoom.IrrigationTank.label>생체공학 의수 제작실 · 관개용 물탱크</yexiaoyang.ProstheticsRoom.IrrigationTank.label>
+  <yexiaoyang.ProstheticsRoom.InputStore.label>생체공학 의수 제작실 · 원료 창고</yexiaoyang.ProstheticsRoom.InputStore.label>
+  <yexiaoyang.ProstheticsRoom.OutputStore.label>생체공학 의수 제작실 · 완제품 창고</yexiaoyang.ProstheticsRoom.OutputStore.label>
+  <yexiaoyang.ProstheticsRoom.SharedModules.label>생체공학 의수 제작실 · 공용 모듈 구역</yexiaoyang.ProstheticsRoom.SharedModules.label>
+  <yexiaoyang.ProstheticsRoom.MachineInputStore.label>생체공학 의수 제작실 · 기계 투입 구역</yexiaoyang.ProstheticsRoom.MachineInputStore.label>
+  <yexiaoyang.ProstheticsRoom.MachineOutputStore.label>생체공학 의수 제작실 · 기계 배출 구역</yexiaoyang.ProstheticsRoom.MachineOutputStore.label>
+  <yexiaoyang.SmeltingRoom.Facilities.label>제련실 · 고정 설비</yexiaoyang.SmeltingRoom.Facilities.label>
+  <yexiaoyang.SmeltingRoom.StorageGroup.label>제련실 · 보관함</yexiaoyang.SmeltingRoom.StorageGroup.label>
+  <yexiaoyang.SmeltingRoom.NutrientStore.label>제련실 · 영양제 보관소</yexiaoyang.SmeltingRoom.NutrientStore.label>
+  <yexiaoyang.SmeltingRoom.FermentationBay.label>제련실 · 발효조</yexiaoyang.SmeltingRoom.FermentationBay.label>
+  <yexiaoyang.SmeltingRoom.IrrigationTank.label>제련실 · 관개용 물탱크</yexiaoyang.SmeltingRoom.IrrigationTank.label>
+  <yexiaoyang.SmeltingRoom.InputStore.label>제련실 · 원료 창고</yexiaoyang.SmeltingRoom.InputStore.label>
+  <yexiaoyang.SmeltingRoom.OutputStore.label>제련실 · 완제품 창고</yexiaoyang.SmeltingRoom.OutputStore.label>
+  <yexiaoyang.SmeltingRoom.SharedModules.label>제련실 · 공용 모듈 구역</yexiaoyang.SmeltingRoom.SharedModules.label>
+  <yexiaoyang.SmeltingRoom.MachineInputStore.label>제련실 · 기계 투입 구역</yexiaoyang.SmeltingRoom.MachineInputStore.label>
+  <yexiaoyang.SmeltingRoom.MachineOutputStore.label>제련실 · 기계 배출 구역</yexiaoyang.SmeltingRoom.MachineOutputStore.label>
+  <yexiaoyang.StorageRoom.Facilities.label>보관실 · 고정 시설</yexiaoyang.StorageRoom.Facilities.label>
+  <yexiaoyang.StorageRoom.StorageGroup.label>보관실 · 물품 보관함</yexiaoyang.StorageRoom.StorageGroup.label>
+  <yexiaoyang.StorageRoom.NutrientStore.label>보관실 · 영양제 보관소</yexiaoyang.StorageRoom.NutrientStore.label>
+  <yexiaoyang.StorageRoom.FermentationBay.label>보관실 · 발효조</yexiaoyang.StorageRoom.FermentationBay.label>
+  <yexiaoyang.StorageRoom.IrrigationTank.label>보관실 · 관개용 물탱크</yexiaoyang.StorageRoom.IrrigationTank.label>
+  <yexiaoyang.StorageRoom.InputStore.label>보관실 · 원료 창고</yexiaoyang.StorageRoom.InputStore.label>
+  <yexiaoyang.StorageRoom.OutputStore.label>보관실 · 완제품 창고</yexiaoyang.StorageRoom.OutputStore.label>
+  <yexiaoyang.StorageRoom.SharedModules.label>보관실 · 공용 모듈 구역</yexiaoyang.StorageRoom.SharedModules.label>
+  <yexiaoyang.StorageRoom.MachineInputStore.label>보관실 · 기계 투입 구역</yexiaoyang.StorageRoom.MachineInputStore.label>
+  <yexiaoyang.StorageRoom.MachineOutputStore.label>보관실 · 기계 배출 구역</yexiaoyang.StorageRoom.MachineOutputStore.label>
+  <yexiaoyang.StorageRoom.Warehouse.label>보관실 · 공용 창고</yexiaoyang.StorageRoom.Warehouse.label>
+  <yexiaoyang.RoomDrain.label>실내 배수구</yexiaoyang.RoomDrain.label>
+  <yexiaoyang.SoldierPack.1.label>1레벨 병사용 배낭</yexiaoyang.SoldierPack.1.label>
+  <yexiaoyang.SoldierPack.2.label>2레벨 병사용 배낭</yexiaoyang.SoldierPack.2.label>
+  <yexiaoyang.SoldierPack.3.label>3레벨 병사용 배낭</yexiaoyang.SoldierPack.3.label>
+  <yexiaoyang.SoldierPack.4.label>4레벨 병사용 배낭</yexiaoyang.SoldierPack.4.label>
+  <yexiaoyang.SoldierPack.5.label>5레벨 병사용 배낭</yexiaoyang.SoldierPack.5.label>
+  <yexiaoyang.SoldierPack.6.label>6레벨 병사용 배낭</yexiaoyang.SoldierPack.6.label>
+  <yexiaoyang.SoldierPack.7.label>7레벨 병사용 배낭</yexiaoyang.SoldierPack.7.label>
+  <yexiaoyang.SoldierPack.8.label>8레벨 병사용 배낭</yexiaoyang.SoldierPack.8.label>
+  <yexiaoyang.SoldierPack.9.label>9레벨 병사용 배낭</yexiaoyang.SoldierPack.9.label>
+  <yexiaoyang.SoldierPack.10.label>10레벨 병사용 배낭</yexiaoyang.SoldierPack.10.label>
+  <yexiaoyang.SoldierPack.11.label>11레벨 병사용 배낭</yexiaoyang.SoldierPack.11.label>
+  <yexiaoyang.SoldierPack.12.label>12레벨 병사용 배낭</yexiaoyang.SoldierPack.12.label>
+  <yexiaoyang.SoldierPack.13.label>13레벨 병사용 배낭</yexiaoyang.SoldierPack.13.label>
+  <yexiaoyang.SoldierPack.14.label>14레벨 병사 배낭</yexiaoyang.SoldierPack.14.label>
+  <yexiaoyang.SoldierPack.15.label>15레벨 병사 배낭</yexiaoyang.SoldierPack.15.label>
+  <yexiaoyang.SoldierArmory.label>병사용 무기고</yexiaoyang.SoldierArmory.label>
+  <yexiaoyang.CommandSaleStorage.label>지휘소 판매 대기 창고</yexiaoyang.CommandSaleStorage.label>
+  <yexiaoyang.MechLocker.label>메카 제작소 부품 보관함</yexiaoyang.MechLocker.label>
+  <yexiaoyang.FixedRoomPower.label>방 직결형 전원 단자</yexiaoyang.FixedRoomPower.label>
+  <yexiaoyang.RoomTestSupplies.label>방 테스트용 물자 상자</yexiaoyang.RoomTestSupplies.label>
+  <yexiaoyang.forge.test_kit.label>의체 공방 테스트용 물자 상자</yexiaoyang.forge.test_kit.label>
+  <yexiaoyang.SoldierPack.16.label>16레벨 병사용 배낭</yexiaoyang.SoldierPack.16.label>
+  <yexiaoyang.SoldierPack.17.label>17레벨 병사용 배낭</yexiaoyang.SoldierPack.17.label>
+  <yexiaoyang.SoldierPack.18.label>18레벨 병사용 배낭</yexiaoyang.SoldierPack.18.label>
+  <yexiaoyang.SoldierPack.19.label>19레벨 병사용 배낭</yexiaoyang.SoldierPack.19.label>
+  <yexiaoyang.SoldierPack.20.label>20레벨 병사용 배낭</yexiaoyang.SoldierPack.20.label>
+</LanguageData>

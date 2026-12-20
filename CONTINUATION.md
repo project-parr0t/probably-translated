@@ -6,6 +6,24 @@
 
 `parr0t-release-checkpoint.json` retains release ID `local-r30` for SDK compatibility, but its source inventory now includes the directly reviewed 2026-11-18 target identities. The tracked runtime JSON and CSV files remain authoritative for runtime composition; the checkpoint supplies deterministic source/target fingerprints and must be updated together with those payloads rather than used to reconstruct them.
 
+## 1.0.62 mod updates
+
+This release integrates 17 Steam Workshop mod updates under base game `1.0.1.5` (unchanged), using local OpenCodex `gpt-6.3-astra` (`reasoning.effort="high"`, `2,048` translated/reviewed items across `1,753 + 295` batches with 0 failures):
+- `Probably Stolen: Claims & Uprisings` (`3841509159`) `v1.21.15 → v1.24.2`: `+1,120` XML keys across 20 new files and updated files (`172` XML files / `5,509` keys), removed 38 migrated routes and 10 obsolete entries, updated `RoomProductionFeedbackRegression`, `AliceDegradedCopies::get_DisplayPrefix`, and `ClaimsDisplayOverlay.cs` (7 shifted lambdas including `<ReportReturn>b__285_0` & `<StartBattle>b__112_4`, `TraitMarkers` `count != 5`, neutral pronouns).
+- `Upper Levels: Probably DLC` (`3838944803`) `v0.9.40.3 → v0.9.41.1`: `+458` CSV keys (`9,116`), updated `UpperLanguageOverlay.cs` DLL SHA-256 (`e2f7a151e04e5f953cbbf9dd8db7f03656e540bfbddd56899be7cd2f0612f996`) and `ul_auctioneer_guide`/`ul_broker_guide` hashes.
+- `Perks: Probably Fun` (`3834226532`) `v0.9.904 → v0.9.942`: `+358` CSV keys (`611`).
+- `Vanilla Overhaul - Gunsmith` (`3834619049`) `v3.0.2 → v3.0.3`: `+35` CSV keys (`1,079`), updated Route #50 FR1-ES managed text (`850`).
+- `Fence Career Expansion` (`3833407098`) `v1.0.866 → v1.0.934`: `+29` CSV keys (`1,566`), removed obsolete `JewelHeist::Open` route.
+- `Vanilla Chemistry Expansion` (`3832077837`) `v1.12.0`: `+19` CSV keys (`930`), rebuilt DLL digest re-pinned.
+- `AI Emporium` (`3832941698`) `v1.3.94 → v1.3.97`: `+6` CSV keys (`2,670`).
+- `Visible Item Durability` (`3831464547`) `v0.2.19 → v0.2.23`: `+6` managed literals including `DisplaySettings::WearSectionLabel` (`18`).
+- `Dr Jojo's Containers` (`3837147782`) `v1.0e → v1.0g`: added `containers_plus` managed target (`ManagedLiteralCatalog.ExpectedTargets = 45`, `manifest.xml` prerequisite, `+5` config literals).
+- `Duoji's Hotkey Manager` (`3829508405`) `v1.2.3 → v1.2.4`: removed 12 obsolete managed entries and added 4 updated entries (`196`).
+- `Better Water Trading / AquaSense` (`3828878417`) `v1.13.2 → v1.13.3`: `+2` managed literals and manifest description update.
+- `GoFishing` (`3829110153`) `v2.7.1 → v2.7.2` (route #10 `Shutdown → RefreshDetails`), `Probably Helpful` (`3838230589`) `v1.0a → v1.1b` (removed obsolete `AddPanelModules` route), `Probably Smokers` (`3847469289`) `v0.6.31 → v0.6.32`, `Holographic Trading Panel` (`3837476079`) `v1.3.3 → v1.3.5`, `Station Events` (`3833966506`) `v1.5.0 → v1.5.1`, and `Fishing Cuisine Expansion` (`3830031787`) `v2.1.2 → v2.1.3` (source hashes re-pinned).
+
+Offline verification passed on the built artifact (`ProbablyStolenKo.Localization.dll`, SHA-256 `4135e75b3bedded9486610e00b9ba7a70ad1a680ffcaefb151d741bf05cee89a`) with zero build warnings or errors: `GeneratedManagedBindings.cs` (`routes=1946 bindings=1169 static_patches=1169 unsupported=0 refresh=7`), `HarmonyCompatibility` under game `1.0.1.5` and Harmony `2.4.2.0` (`default-permission-scan=ok capabilities=0 hard-flags=0 pending=0 deprecated=0 refused=false`, `constructor-compatibility=ok`, `managed-display-debug-projection=ok`, `runtime-catalogs=ok workshop=25674 managed_targets=45`, `scanner-formatting=ok`, `upper-joe-card=ok`), `SmokersStartup`, `audit_workshop_coverage.py` (`workshop-coverage=ok missing=0`), `managed_source_guard.py` (`managed-source-guard=ok installed=43 absent_optional=2`), and Claims XML parity across `Languages/Korean` (`172` XML files / `5,509` keys). User-verified local test `Player.log` confirmed clean startup (`work=223/223`, `skipped=0`, zero errors). `<Capabilities />` remains empty.
+
 ## 1.0.61 mod updates
 
 This release integrates nine Steam Workshop mod updates under base game `1.0.1.5` (unchanged), using local OpenCodex `gpt-6.3-astra` (`reasoning.effort="high"`, `2,337 / 2,337` translated/reviewed items with 0 failures and voice/glossary alignment):
