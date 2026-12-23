@@ -320,7 +320,6 @@ dsp_share_cigarette_line_fake_2,"뭐, 공짜로 피우는 건데 불평할 순 �
 dsp_share_cigarette_line_fake_3,"이 담배... 뭐, 그럭저럭 피울 만하네."
 dsp_share_cigarette_menu,담배 권하기
 dsp_distributor_supplies_2,주요 직업을 해금할 때마다 해당 공급업체의 전화번호를 얻습니다.
-dsp_distributor_supplies_3,"""진열장 확장 I"" 해금"
 dsp_distributor_supplies_5,와일드의 호의 400
 dsp_distributor_supplies_4,추가 장비(보관 구역)
 dsp_better_broker_name,성실한 중개인
@@ -609,3 +608,42 @@ dsp_mysophobia_description,부정적인 특성을 선택할 수 없습니다. �
 dsp_low_interest_loan_name,저금리 대출
 dsp_low_interest_loan_description,크레딧 포인트의 하한이 0에서 -500으로 낮아집니다. 크레딧 포인트 잔액이 0 미만이면 매일 10%의 이자가 부과됩니다.
 dsp_perk_filter_reset,초기화
+dsp_privilege_name,특권
+dsp_privilege_description,게임 시작 시 상층 구역 평판과 보안대 평판을 각각 30점씩 추가로 얻습니다.\n상층 구역 평판 1점당 임대료와 점포 구입 비용이 0.33% 감소합니다.\n보안대 평판 1점당 증거와 수사 진행도 증가량이 0.33% 감소합니다.
+dsp_fresh_produce_name,신선식품
+dsp_fresh_produce_description,"모든 식품을 냉장고에 넣을 수 있습니다. 가공하지 않은 생선, 고기, 과일, 채소는 냉장 보관 시 판매가가 15% 오릅니다."
+dsp_quit_gambling_name,도박 끊기
+dsp_quit_gambling_description,복권 콘텐츠가 사라집니다.\n행운을 5 얻습니다.
+dsp_curator_name,큐레이터
+dsp_curator_description,진열장에 한 행과 한 열이 추가됩니다.\n네온 간판과 진열장에 이끌려 온 손님의 예산과 보유 상품 수량이 25% 증가합니다.
+dsp_kick_the_monkey_name,나쁜 습관 끊기
+dsp_kick_the_monkey_description,부정적 특성이 하나 제거될 때마다 와일드의 호의 100점과 거래 보너스 1%를 얻습니다(거래 보너스는 최대 5%).
+dsp_ration_courier_ok,알겠습니다.
+dsp_ration_courier_done,그럼 이번 주는 여기까지입니다.
+dsp_supplier_end_call,통화 종료
+dsp_supplier_goodbye,잘 가.
+dsp_butcher_greet2,고기 좀 살래?
+dsp_butcher_order_option,고기 주문(다음 날 배달)
+dsp_butcher_cooldown1,"여보세요, 정육점 주인이야."
+dsp_butcher_cooldown2,지금은 너한테 팔 고기가 없어. 새로 고기를 준비하려면 시간이 좀 걸려.
+dsp_butcher_cooldown3,그래도 고기가 필요하면 {0}일 뒤에 다시 전화해. 그때쯤이면 너한테 팔 고기가 충분할 거야.
+dsp_li_greet2,약이 필요한가?
+dsp_li_order_option,약 주문(다음 날 배달)
+dsp_li_cooldown1,"여보게, 리베이원이네."
+dsp_li_cooldown2,재료를 모으고 약을 만드는 데는 시간이 좀 걸리네. 지금은 약이 다 떨어졌어.
+dsp_li_cooldown3,약이 필요하면 {0}일 뒤에 다시 찾아오게. 그때쯤이면 약을 넉넉히 준비해 둘 수 있을 걸세.
+dsp_georgio_greet2,조르지오가 요즘 모아 둔 좋은 물건들에 관심 있나? 절대 손해 볼 일은 없다고 장담하지!
+dsp_georgio_order_option,좋은 물건 주문(다음 날 배달)
+dsp_georgio_cooldown1,"반가워, 친구! 조르지오야."
+dsp_georgio_cooldown2,"친구, 조르지오의 창고에 자네한테 팔 만한 좋은 물건이 하나도 안 남았어."
+dsp_georgio_cooldown3,{0}일 뒤면 조르지오가 좋은 물건을 새로 한가득 들여놓을 거야. 그때 조르지오한테 다시 전화해 줘.
+dsp_roll_cigarette_name,말아 피우는 담배
+dsp_roll_cigarette_description,채움초와 신문지를 조합해 가격이 절반인 가짜 담배를 만들 수 있습니다.\n이 담배를 판매하면 소비자 안전을 위협한 혐의를 받게 됩니다.
+dsp_roll_cigarette_action,담배 말기
+dsp_roll_cigarette_done,가짜 담배 {0}갑을 말았습니다.
+dsp_roll_cigarette_no_newspaper,담배를 말려면 신문지 한 장이 필요합니다.
+dsp_roll_cigarette_crude,조잡한
+dsp_option_scav_drone_auto,스캐빈저 드론: 자동 수집
+dsp_option_scav_drone_auto_tooltip,켜기: 아래에 설정한 간격으로 드론이 폐기장에서 자동으로 폐품을 수집하고 압축합니다. 압축된 블록은 곧바로 손에 들어옵니다. 끄기: 드론이 수집과 압축을 모두 중단합니다.
+dsp_option_scav_drone_interval,스캐빈저 드론 작동 간격(초)
+dsp_option_scav_drone_interval_tooltip,"자동 수집 간격을 초 단위로 설정합니다(1~30초, 기본값 5초). 간격이 너무 짧으면 드론이 자주 작동해 수집 횟수가 빠르게 소진됩니다."

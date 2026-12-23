@@ -30,9 +30,9 @@ namespace ProbablyStolenKo
     internal static class GeneratedManagedBindings
     {
         internal const string InventoryFingerprint = "f0e2d9122014e1e523329411c863c182753b9e9e5c588189699f8bda7e921ea7";
-        internal const int RouteCount = 1946;
-        internal const int BindingCount = 1169;
-        internal const int StaticPatchBindingCount = 1169;
+        internal const int RouteCount = 1913;
+        internal const int BindingCount = 1136;
+        internal const int StaticPatchBindingCount = 1136;
         internal const int UnsupportedBindingCount = 0;
         internal const int RefreshBindingCount = 7;
         internal static IReadOnlyList<ManagedExactBinding> Create(string modId)
@@ -193,646 +193,646 @@ namespace ProbablyStolenKo
             bindings.Add(new ManagedExactBinding(39, 7, "TackleShop.ReagentInputOperations", "Detach", "GameInventory, GameItem, System.Collections.Generic.List`1<GameItem>", new Type[] { typeof(global::GameInventory), typeof(global::GameItem), (typeof(global::System.Collections.Generic.List<>)).MakeGenericType(new Type[] { typeof(global::GameItem) }) }, typeof(GeneratedManagedPatch_39), "Transpiler", false, null));
             bindings.Add(new ManagedExactBinding(40, 8, "TackleShop.ReagentMachineStore", "Read", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_40), "Transpiler", false, null));
             bindings.Add(new ManagedExactBinding(41, 9, "TackleShop.ReagentMachineStore", "Write", "GameItem, TackleShop.ReagentSynthesisRuntime+MachineData", new Type[] { typeof(global::GameItem), ModReflect.FindType("TackleShop.ReagentSynthesisRuntime+MachineData") }, typeof(GeneratedManagedPatch_41), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(42, 10, "TackleShop.ModPresentationRuntime", "RefreshDetails", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_42), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(43, 11, "TackleShop.FishPowderChemistryRuntime", "EnsureRegistered", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_43), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(44, 12, "TackleShop.FishPowderChemistryRuntime", "RemainingMilligrams", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_44), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(45, 13, "TackleShop.FishPowderChemistryRuntime", "SetRemainingMilligrams", "GameItem, System.Int64, System.Int64", new Type[] { typeof(global::GameItem), typeof(global::System.Int64), typeof(global::System.Int64) }, typeof(GeneratedManagedPatch_45), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(46, 14, "TackleShop.FishPowderOriginRuntime", "Normalize", "System.Collections.Generic.Dictionary`2<System.String,System.Int64>, System.Collections.Generic.Dictionary`2<System.String,System.Int64>", new Type[] { (typeof(global::System.Collections.Generic.Dictionary<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int64) }), (typeof(global::System.Collections.Generic.Dictionary<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int64) }) }, typeof(GeneratedManagedPatch_46), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(47, 15, "TackleShop.FishPowderOriginRuntime", "Read", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_47), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(48, 16, "TackleShop.FishPowderOriginRuntime", "ActualParts", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_48), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(49, 17, "TackleShop.FishPowderOriginRuntime", "Write", "GameItem, System.Collections.Generic.Dictionary`2<System.String,System.Int64>", new Type[] { typeof(global::GameItem), (typeof(global::System.Collections.Generic.Dictionary<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int64) }) }, typeof(GeneratedManagedPatch_49), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(50, 18, "TackleShop.ReagentElementGuideService", "ShowElementGuide", "TackleShop.ReagentDeviceSession", new Type[] { ModReflect.FindType("TackleShop.ReagentDeviceSession") }, typeof(GeneratedManagedPatch_50), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(51, 19, "TackleShop.Mod.Items.Canning.CanSession", "Build", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_51), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(52, 20, "TackleShop.ReagentMaterialValueRuntime", "MedicinalParts", "System.Collections.Generic.IDictionary`2<System.String,System.Int64>", new Type[] { (typeof(global::System.Collections.Generic.IDictionary<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int64) }) }, typeof(GeneratedManagedPatch_52), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(53, 21, "TackleShop.ReagentProductService", "ReadProduct", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_53), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(54, 22, "TackleShop.ReleaseHost", "Run", "System.Collections.IEnumerator", new Type[] { typeof(global::System.Collections.IEnumerator) }, typeof(GeneratedManagedPatch_54), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(42, 10, "TackleShop.FishPowderChemistryRuntime", "EnsureRegistered", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_42), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(43, 11, "TackleShop.FishPowderChemistryRuntime", "RemainingMilligrams", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_43), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(44, 12, "TackleShop.FishPowderChemistryRuntime", "SetRemainingMilligrams", "GameItem, System.Int64, System.Int64", new Type[] { typeof(global::GameItem), typeof(global::System.Int64), typeof(global::System.Int64) }, typeof(GeneratedManagedPatch_44), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(45, 13, "TackleShop.FishPowderOriginRuntime", "Normalize", "System.Collections.Generic.Dictionary`2<System.String,System.Int64>, System.Collections.Generic.Dictionary`2<System.String,System.Int64>", new Type[] { (typeof(global::System.Collections.Generic.Dictionary<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int64) }), (typeof(global::System.Collections.Generic.Dictionary<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int64) }) }, typeof(GeneratedManagedPatch_45), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(46, 14, "TackleShop.FishPowderOriginRuntime", "Read", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_46), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(47, 15, "TackleShop.FishPowderOriginRuntime", "ActualParts", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_47), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(48, 16, "TackleShop.FishPowderOriginRuntime", "Write", "GameItem, System.Collections.Generic.Dictionary`2<System.String,System.Int64>", new Type[] { typeof(global::GameItem), (typeof(global::System.Collections.Generic.Dictionary<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int64) }) }, typeof(GeneratedManagedPatch_48), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(49, 17, "TackleShop.ReagentElementGuideService", "ShowElementGuide", "TackleShop.ReagentDeviceSession", new Type[] { ModReflect.FindType("TackleShop.ReagentDeviceSession") }, typeof(GeneratedManagedPatch_49), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(50, 18, "TackleShop.Mod.Items.Canning.CanSession", "Build", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_50), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(51, 19, "TackleShop.ReagentMaterialValueRuntime", "MedicinalParts", "System.Collections.Generic.IDictionary`2<System.String,System.Int64>", new Type[] { (typeof(global::System.Collections.Generic.IDictionary<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int64) }) }, typeof(GeneratedManagedPatch_51), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(52, 20, "TackleShop.ReagentProductService", "ReadProduct", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_52), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(53, 21, "TackleShop.ReleaseHost", "Run", "System.Collections.IEnumerator", new Type[] { typeof(global::System.Collections.IEnumerator) }, typeof(GeneratedManagedPatch_53), "Transpiler", false, null));
         }
 
         private static void Add_3_0(ICollection<ManagedExactBinding> bindings)
         {
-            bindings.Add(new ManagedExactBinding(55, 0, "SmartInventoryArrange.ArrangeFeedback", "OutcomeText", "SmartInventoryArrange.ArrangeNotice, System.Boolean", new Type[] { ModReflect.FindType("SmartInventoryArrange.ArrangeNotice"), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_55), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(56, 0, "SmartInventoryArrange.ArrangeFeedback", "OverlayText", "System.Double", new Type[] { typeof(global::System.Double) }, typeof(GeneratedManagedPatch_56), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(57, 0, "SmartInventoryArrange.ArrangeUndo+<>c__DisplayClass28_0", "<Execute>g__Report|5", "System.Exception", new Type[] { typeof(global::System.Exception) }, typeof(GeneratedManagedPatch_57), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(58, 0, "SmartInventoryArrange.ArrangeUndo+<Execute>d__28", "MoveNext", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_58), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(59, 0, "SmartInventoryArrange.StartupCompatibility", "Prepare", "SmartInventoryArrange.CompatFeature, System.Type", new Type[] { ModReflect.FindType("SmartInventoryArrange.CompatFeature"), typeof(global::System.Type) }, typeof(GeneratedManagedPatch_59), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(60, 0, "SmartInventoryArrange.UnifiedSettingsGui", "UpdateFixedPage", "SmartInventoryArrange.InputModifiers", new Type[] { ModReflect.FindType("SmartInventoryArrange.InputModifiers") }, typeof(GeneratedManagedPatch_60), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(61, 0, "SmartInventoryArrange.UnifiedSettingsGui", "RuleCategory", "SmartInventoryArrange.FixedRules+Item", new Type[] { ModReflect.FindType("SmartInventoryArrange.FixedRules+Item") }, typeof(GeneratedManagedPatch_61), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(62, 0, "SmartInventoryArrange.UnifiedSettingsGui", "DrawRuleRows", "System.Collections.Generic.IReadOnlyList`1<SmartInventoryArrange.FixedRules+Item>, System.Single, System.Single", new Type[] { (typeof(global::System.Collections.Generic.IReadOnlyList<>)).MakeGenericType(new Type[] { ModReflect.FindType("SmartInventoryArrange.FixedRules+Item") }), typeof(global::System.Single), typeof(global::System.Single) }, typeof(GeneratedManagedPatch_62), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(63, 0, "SmartInventoryArrange.UnifiedSettingsGui", "DrawRuleFooter", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_63), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(64, 0, "SmartInventoryArrange.UnifiedSettingsGui", "DrawTypePicker", "System.Single, System.Single", new Type[] { typeof(global::System.Single), typeof(global::System.Single) }, typeof(GeneratedManagedPatch_64), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(65, 0, "SmartInventoryArrange.UnifiedSettingsGui", "DrawFixedPage", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_65), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(66, 0, "SmartInventoryArrange.UnifiedSettingsGui", "get_WindowCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_66), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(67, 0, "SmartInventoryArrange.UnifiedSettingsGui", "get_SortSection", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_67), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(68, 0, "SmartInventoryArrange.UnifiedSettingsGui", "get_SmartCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_68), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(69, 0, "SmartInventoryArrange.UnifiedSettingsGui", "get_OpenCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_69), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(70, 0, "SmartInventoryArrange.UnifiedSettingsGui", "get_UndoCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_70), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(71, 0, "SmartInventoryArrange.UnifiedSettingsGui", "get_ExperimentalCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_71), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(72, 0, "SmartInventoryArrange.UnifiedSettingsGui", "MainCaption", "SmartInventoryArrange.SettingsAction", new Type[] { ModReflect.FindType("SmartInventoryArrange.SettingsAction") }, typeof(GeneratedManagedPatch_72), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(73, 0, "SmartInventoryArrange.UnifiedSettingsGui", "BuildMainLayout", "System.Func`3<System.String,System.Single,System.Single>, System.Func`3<System.String,SmartInventoryArrange.SettingsTextRole,System.Single>, SmartInventoryArrange.SettingsHotkeys, System.Boolean, System.Single, System.Boolean, System.Boolean", new Type[] { (typeof(global::System.Func<,,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Single), typeof(global::System.Single) }), (typeof(global::System.Func<,,>)).MakeGenericType(new Type[] { typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.SettingsTextRole"), typeof(global::System.Single) }), ModReflect.FindType("SmartInventoryArrange.SettingsHotkeys"), typeof(global::System.Boolean), typeof(global::System.Single), typeof(global::System.Boolean), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_73), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(74, 0, "SmartInventoryArrange.UnifiedSettingsGui", "SmallKey", "System.String, SmartInventoryArrange.SettingsHotkey, SmartInventoryArrange.SettingsBinding", new Type[] { typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.SettingsHotkey"), ModReflect.FindType("SmartInventoryArrange.SettingsBinding") }, typeof(GeneratedManagedPatch_74), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(75, 0, "SmartInventoryArrange.UnifiedSettingsGui", "DrawMainPage", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_75), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(76, 0, "SmartInventoryArrange.UnifiedSettingsGui", "ProcessAfterScopePointer", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_76), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(77, 0, "SmartInventoryArrange.UnifiedSettingsGui", ".ctor", "ModConfig", null, typeof(GeneratedManagedPatch_77), "Transpiler", true, null));
-            bindings.Add(new ManagedExactBinding(78, 0, "SmartInventoryArrange.UnifiedSettingsGui", "Save", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_78), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(79, 0, "SmartInventoryArrange.UnifiedSettingsGui", "Bind", "SmartInventoryArrange.SettingsBinding, SmartInventoryArrange.SettingsHotkey", new Type[] { ModReflect.FindType("SmartInventoryArrange.SettingsBinding"), ModReflect.FindType("SmartInventoryArrange.SettingsHotkey") }, typeof(GeneratedManagedPatch_79), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(80, 0, "SmartInventoryArrange.UnifiedSettingsGui", "Activate", "SmartInventoryArrange.SettingsAction", new Type[] { ModReflect.FindType("SmartInventoryArrange.SettingsAction") }, typeof(GeneratedManagedPatch_80), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(81, 0, "SmartInventoryArrange.UnifiedSettingsGui", "Display", "SmartInventoryArrange.SettingsHotkey", new Type[] { ModReflect.FindType("SmartInventoryArrange.SettingsHotkey") }, typeof(GeneratedManagedPatch_81), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(82, 0, "SmartInventoryArrange.UnifiedSettingsGui+<>c", "<.ctor>b__270_0", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_82), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(83, 0, "SmartInventoryArrange.UnifiedSettingsGui+<>c", "<.ctor>b__270_1", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_83), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(84, 0, "SmartInventoryArrange.UnifiedSettingsGui+<>c", "<.ctor>b__270_2", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_84), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(85, 0, "SmartInventoryArrange.UnifiedSettingsGui+<>c__DisplayClass174_0", "<BuildMainLayout>g__KeyWidth|10", "SmartInventoryArrange.SettingsHotkey, SmartInventoryArrange.SettingsBinding", new Type[] { ModReflect.FindType("SmartInventoryArrange.SettingsHotkey"), ModReflect.FindType("SmartInventoryArrange.SettingsBinding") }, typeof(GeneratedManagedPatch_85), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(86, 0, "SmartInventoryArrange.FixedPlacementController", "Start", "SmartInventoryArrange.FixedPlacementController+Request", new Type[] { ModReflect.FindType("SmartInventoryArrange.FixedPlacementController+Request") }, typeof(GeneratedManagedPatch_86), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(87, 0, "SmartInventoryArrange.FixedPlacementController", "NoLayout", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_87), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(88, 0, "SmartInventoryArrange.FixedPlacementController", "Failed", "System.Exception, SmartInventoryArrange.InventoryTransaction", new Type[] { typeof(global::System.Exception), ModReflect.FindType("SmartInventoryArrange.InventoryTransaction") }, typeof(GeneratedManagedPatch_88), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(89, 0, "SmartInventoryArrange.FixedPlacementController+<Execute>d__16", "MoveNext", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_89), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(90, 0, "SmartInventoryArrange.FixedPlacementController+<ExecuteCross>d__23", "MoveNext", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_90), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(91, 0, "SmartInventoryArrange.FixedRules", "Load", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_91), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(92, 0, "SmartInventoryArrange.InsertUndo", "Execute", "System.Func`1<System.Boolean>, System.Boolean", new Type[] { (typeof(global::System.Func<>)).MakeGenericType(new Type[] { typeof(global::System.Boolean) }), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_92), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(93, 0, "SmartInventoryArrange.InsertUndo", "<Execute>g__Changed|38_1", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_93), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(94, 0, "SmartInventoryArrange.InsertUndo", "<Execute>g__Occupied|38_2", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_94), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(95, 0, "SmartInventoryArrange.InsertUndo+Change", "ToString", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_95), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(96, 0, "SmartInventoryArrange.IntroNoticeVisual", "Measure", "System.String, System.Single, System.Single, System.Boolean, System.Boolean", new Type[] { typeof(global::System.String), typeof(global::System.Single), typeof(global::System.Single), typeof(global::System.Boolean), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_96), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(97, 0, "SmartInventoryArrange.MonoDiagnostics+<>c", "<Initialize>b__6_0", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_97), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(98, 0, "SmartInventoryArrange.MonoDiagnostics+<>c", "<Initialize>b__6_1", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_98), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(99, 0, "SmartInventoryArrange.NativeSmartMenu", "Open", "ItemContextHandler", new Type[] { typeof(global::ItemContextHandler) }, typeof(GeneratedManagedPatch_99), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(100, 0, "SmartInventoryArrange.OpenInventoryBatch", "Start", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_100), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(101, 0, "SmartInventoryArrange.OrientationIntro", "TryGetText", "System.Double", new Type[] { typeof(global::System.Double) }, typeof(GeneratedManagedPatch_101), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(102, 0, "SmartInventoryArrange.PostInsertArrange", "Tick", "System.Double", new Type[] { typeof(global::System.Double) }, typeof(GeneratedManagedPatch_102), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(103, 0, "SmartInventoryArrange.RussianText", ".cctor", "", null, typeof(GeneratedManagedPatch_103), "Transpiler", true, null));
-            bindings.Add(new ManagedExactBinding(104, 0, "SmartInventoryArrange.SettingsIntro", "TryGetText", "System.Double", new Type[] { typeof(global::System.Double) }, typeof(GeneratedManagedPatch_104), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(105, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_0", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_105), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(106, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_1", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_106), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(107, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_4", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_107), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(108, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_7", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_108), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(109, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_8", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_109), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(110, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_9", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_110), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(111, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_10", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_111), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(112, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_11", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_112), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(113, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_12", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_113), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(114, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_13", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_114), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(115, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_15", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_115), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(116, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_16", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_116), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(117, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_17", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_117), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(118, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_18", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_118), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(119, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_19", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_119), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(120, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_20", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_120), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(121, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_21", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_121), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(122, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_23", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_122), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(123, 0, "SmartInventoryArrange.SmartArrangeMonoMod+<>c", "<Init>b__5_0", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_123), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(124, 0, "SmartInventoryArrange.SmartArrangeMonoMod+<>c", "<Init>b__5_1", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_124), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(125, 0, "SmartInventoryArrange.SmartInsertFeedback", "RunningText", "System.Boolean", new Type[] { typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_125), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(126, 0, "SmartInventoryArrange.SmartInsertFeedback", "StageText", "SmartInventoryArrange.InsertPhase", new Type[] { ModReflect.FindType("SmartInventoryArrange.InsertPhase") }, typeof(GeneratedManagedPatch_126), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(127, 0, "SmartInventoryArrange.SmartInsertFeedback", "Success", "SmartInventoryArrange.SmartInsertFeedback+Attempt, System.Boolean", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_127), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(128, 0, "SmartInventoryArrange.SmartInsertFeedback", "NoLayout", "SmartInventoryArrange.SmartInsertFeedback+Attempt", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt") }, typeof(GeneratedManagedPatch_128), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(129, 0, "SmartInventoryArrange.SmartInsertFeedback", "Failed", "SmartInventoryArrange.SmartInsertFeedback+Attempt, System.Boolean", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_129), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(130, 0, "SmartInventoryArrange.SmartInsertFeedback", "Cancelled", "SmartInventoryArrange.SmartInsertFeedback+Attempt, System.Boolean", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_130), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(131, 0, "SmartInventoryArrange.SmartInsertStacks+Change", "ToString", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_131), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(132, 0, "SmartInventoryArrange.SmartInsertStatusGui", "SelectText", "System.Double", new Type[] { typeof(global::System.Double) }, typeof(GeneratedManagedPatch_132), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(133, 1, "SmartInventoryArrange.IntroNoticeVisual", "Measure", "System.String, System.Single, System.Single, System.Boolean, System.Boolean", new Type[] { typeof(global::System.String), typeof(global::System.Single), typeof(global::System.Single), typeof(global::System.Boolean), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_133), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(134, 2, "SmartInventoryArrange.NativeSmartMenu", "Open", "ItemContextHandler", new Type[] { typeof(global::ItemContextHandler) }, typeof(GeneratedManagedPatch_134), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(135, 3, "SmartInventoryArrange.OpenInventoryBatch", "Start", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_135), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(136, 4, "SmartInventoryArrange.SmartArrangeMod", "Run", "GameGridInventory, System.Boolean, System.Func`1<System.Boolean>, System.Int32, System.Int32, SmartInventoryArrange.ArrangeUndo+Group", new Type[] { typeof(global::GameGridInventory), typeof(global::System.Boolean), (typeof(global::System.Func<>)).MakeGenericType(new Type[] { typeof(global::System.Boolean) }), typeof(global::System.Int32), typeof(global::System.Int32), ModReflect.FindType("SmartInventoryArrange.ArrangeUndo+Group") }, typeof(GeneratedManagedPatch_136), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(137, 5, "SmartInventoryArrange.UnifiedSettingsGui", "DrawMainPage", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_137), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(138, 6, "SmartInventoryArrange.UnifiedSettingsGui", "get_ModeName", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_138), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(139, 7, "SmartInventoryArrange.ReleaseNotice", "Text", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_139), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(140, 8, "SmartInventoryArrange.CompatText", "get_Current", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_140), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(141, 9, "SmartInventoryArrange.CompatibilityMessages", "Feature", "SmartInventoryArrange.CompatFeature", new Type[] { ModReflect.FindType("SmartInventoryArrange.CompatFeature") }, typeof(GeneratedManagedPatch_141), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(142, 10, "SmartInventoryArrange.CompatibilityMessages", "Summary", "SmartInventoryArrange.CompatDiagnostic", new Type[] { ModReflect.FindType("SmartInventoryArrange.CompatDiagnostic") }, typeof(GeneratedManagedPatch_142), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(143, 11, "SmartInventoryArrange.CompatibilityMessages", "MemberLine", "SmartInventoryArrange.CompatDiagnostic", new Type[] { ModReflect.FindType("SmartInventoryArrange.CompatDiagnostic") }, typeof(GeneratedManagedPatch_143), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(144, 12, "SmartInventoryArrange.CompatibilityMessages", "AffectedLine", "SmartInventoryArrange.CompatFeature", new Type[] { ModReflect.FindType("SmartInventoryArrange.CompatFeature") }, typeof(GeneratedManagedPatch_144), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(145, 13, "SmartInventoryArrange.CompatibilityMessages", "OwnersLine", "SmartInventoryArrange.CompatDiagnostic", new Type[] { ModReflect.FindType("SmartInventoryArrange.CompatDiagnostic") }, typeof(GeneratedManagedPatch_145), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(146, 14, "SmartInventoryArrange.CompatibilityMessages", "CopyText", "System.Collections.Generic.IEnumerable`1<SmartInventoryArrange.CompatDiagnostic>", new Type[] { (typeof(global::System.Collections.Generic.IEnumerable<>)).MakeGenericType(new Type[] { ModReflect.FindType("SmartInventoryArrange.CompatDiagnostic") }) }, typeof(GeneratedManagedPatch_146), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(147, 15, "SmartInventoryArrange.InputRecovery", "Ignored", "System.String, SmartInventoryArrange.SettingsHotkey, System.String, SmartInventoryArrange.InputModifiers, System.Boolean", new Type[] { typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.SettingsHotkey"), typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.InputModifiers"), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_147), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(148, 16, "SmartInventoryArrange.SettingsRuntime", "get_ContentRoutingCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_148), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(149, 17, "SmartInventoryArrange.SettingsRuntime", "get_ContentRoutingHint", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_149), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(150, 18, "SmartInventoryArrange.SettingsRuntime", "get_HiddenInsertCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_150), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(151, 19, "SmartInventoryArrange.SettingsRuntime", "get_HiddenInsertHint", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_151), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(152, 20, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_2", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_152), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(153, 21, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_3", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_153), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(154, 22, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_5", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_154), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(155, 23, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_6", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_155), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(156, 24, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_14", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_156), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(157, 25, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_22", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_157), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(158, 26, "SmartInventoryArrange.SmartInsertFeedback", "RoutingStageText", "SmartInventoryArrange.InsertPhase", new Type[] { ModReflect.FindType("SmartInventoryArrange.InsertPhase") }, typeof(GeneratedManagedPatch_158), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(159, 27, "SmartInventoryArrange.SmartInsertFeedback", "ClosedSuccess", "SmartInventoryArrange.SmartInsertFeedback+Attempt, System.String, System.String, System.Boolean, System.Boolean", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.String), typeof(global::System.String), typeof(global::System.Boolean), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_159), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(160, 28, "SmartInventoryArrange.SmartInsertFeedback", "RoutedSuccess", "SmartInventoryArrange.SmartInsertFeedback+Attempt, System.String, System.Char, System.Boolean", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.String), typeof(global::System.Char), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_160), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(161, 29, "SmartInventoryArrange.SmartInsertFeedback", "Failed", "SmartInventoryArrange.SmartInsertFeedback+Attempt, System.Boolean", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_161), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(162, 30, "SmartInventoryArrange.SmartInsertFeedback", "Cancelled", "SmartInventoryArrange.SmartInsertFeedback+Attempt, System.Boolean", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_162), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(163, 31, "SmartInventoryArrange.PostInsertArrange", "Tick", "System.Double", new Type[] { typeof(global::System.Double) }, typeof(GeneratedManagedPatch_163), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(164, 32, "SmartInventoryArrange.OpenInventoryBatch", "Start", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_164), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(165, 33, "SmartInventoryArrange.OpenInventoryBatch", "Tick", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_165), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(166, 34, "SmartInventoryArrange.OrientationIntro", "TryGetText", "System.Double", new Type[] { typeof(global::System.Double) }, typeof(GeneratedManagedPatch_166), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(167, 35, "SmartInventoryArrange.SettingsIntro", "TryGetText", "System.Double", new Type[] { typeof(global::System.Double) }, typeof(GeneratedManagedPatch_167), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(168, 36, "SmartInventoryArrange.SettingsRuntime", "get_ReferenceTabNamesCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_168), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(169, 37, "SmartInventoryArrange.SettingsRuntime", "get_ReferenceTabNamesHint", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_169), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(170, 38, "SmartInventoryArrange.SmartInsertFeedback", "NamedRoutedSuccess", "SmartInventoryArrange.SmartInsertFeedback+Attempt, System.Collections.Generic.List`1<System.ValueTuple`2<System.Int32,System.Char>>, System.String[], System.Boolean", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), (typeof(global::System.Collections.Generic.List<>)).MakeGenericType(new Type[] { (typeof(global::System.ValueTuple<,>)).MakeGenericType(new Type[] { typeof(global::System.Int32), typeof(global::System.Char) }) }), (typeof(global::System.String)).MakeArrayType(), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_170), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(171, 39, "SmartInventoryArrange.SmartInsertFeedback+<>c__DisplayClass33_0", "<NamedRoutedSuccess>g__Line|2", "System.ValueTuple`2<System.Int32,System.Char>, System.Int32", new Type[] { (typeof(global::System.ValueTuple<,>)).MakeGenericType(new Type[] { typeof(global::System.Int32), typeof(global::System.Char) }), typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_171), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(172, 40, "SmartInventoryArrange.SmartInsertStatusGui", "SelectText", "System.Double", new Type[] { typeof(global::System.Double) }, typeof(GeneratedManagedPatch_172), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(173, 41, "SmartInventoryArrange.UnifiedSettingsGui", "get_ReplayNoticeCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_173), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(174, 42, "SmartInventoryArrange.SettingsRuntime", "get_BatchPageRoomCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_174), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(175, 43, "SmartInventoryArrange.SettingsRuntime", "get_BatchPageRoomHint", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_175), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(176, 44, "SmartInventoryArrange.GameWork", "TickHost", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_176), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(177, 45, "SmartInventoryArrange.PostInsertScopes+<>c", "<.cctor>b__26_7", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_177), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(178, 46, "SmartInventoryArrange.ClosedInsertOperation", "CompleteRouting", "SmartInventoryArrange.PageRouteGesture, SmartInventoryArrange.SmartInsertRequest, System.Boolean", new Type[] { ModReflect.FindType("SmartInventoryArrange.PageRouteGesture"), ModReflect.FindType("SmartInventoryArrange.SmartInsertRequest"), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_178), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(179, 47, "SmartInventoryArrange.UndoInventory+Refused", "Report", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_179), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(54, 0, "SmartInventoryArrange.ArrangeFeedback", "OutcomeText", "SmartInventoryArrange.ArrangeNotice, System.Boolean", new Type[] { ModReflect.FindType("SmartInventoryArrange.ArrangeNotice"), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_54), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(55, 0, "SmartInventoryArrange.ArrangeFeedback", "OverlayText", "System.Double", new Type[] { typeof(global::System.Double) }, typeof(GeneratedManagedPatch_55), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(56, 0, "SmartInventoryArrange.ArrangeUndo+<>c__DisplayClass28_0", "<Execute>g__Report|5", "System.Exception", new Type[] { typeof(global::System.Exception) }, typeof(GeneratedManagedPatch_56), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(57, 0, "SmartInventoryArrange.ArrangeUndo+<Execute>d__28", "MoveNext", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_57), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(58, 0, "SmartInventoryArrange.StartupCompatibility", "Prepare", "SmartInventoryArrange.CompatFeature, System.Type", new Type[] { ModReflect.FindType("SmartInventoryArrange.CompatFeature"), typeof(global::System.Type) }, typeof(GeneratedManagedPatch_58), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(59, 0, "SmartInventoryArrange.UnifiedSettingsGui", "UpdateFixedPage", "SmartInventoryArrange.InputModifiers", new Type[] { ModReflect.FindType("SmartInventoryArrange.InputModifiers") }, typeof(GeneratedManagedPatch_59), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(60, 0, "SmartInventoryArrange.UnifiedSettingsGui", "RuleCategory", "SmartInventoryArrange.FixedRules+Item", new Type[] { ModReflect.FindType("SmartInventoryArrange.FixedRules+Item") }, typeof(GeneratedManagedPatch_60), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(61, 0, "SmartInventoryArrange.UnifiedSettingsGui", "DrawRuleRows", "System.Collections.Generic.IReadOnlyList`1<SmartInventoryArrange.FixedRules+Item>, System.Single, System.Single", new Type[] { (typeof(global::System.Collections.Generic.IReadOnlyList<>)).MakeGenericType(new Type[] { ModReflect.FindType("SmartInventoryArrange.FixedRules+Item") }), typeof(global::System.Single), typeof(global::System.Single) }, typeof(GeneratedManagedPatch_61), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(62, 0, "SmartInventoryArrange.UnifiedSettingsGui", "DrawRuleFooter", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_62), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(63, 0, "SmartInventoryArrange.UnifiedSettingsGui", "DrawTypePicker", "System.Single, System.Single", new Type[] { typeof(global::System.Single), typeof(global::System.Single) }, typeof(GeneratedManagedPatch_63), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(64, 0, "SmartInventoryArrange.UnifiedSettingsGui", "DrawFixedPage", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_64), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(65, 0, "SmartInventoryArrange.UnifiedSettingsGui", "get_WindowCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_65), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(66, 0, "SmartInventoryArrange.UnifiedSettingsGui", "get_SortSection", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_66), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(67, 0, "SmartInventoryArrange.UnifiedSettingsGui", "get_SmartCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_67), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(68, 0, "SmartInventoryArrange.UnifiedSettingsGui", "get_OpenCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_68), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(69, 0, "SmartInventoryArrange.UnifiedSettingsGui", "get_UndoCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_69), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(70, 0, "SmartInventoryArrange.UnifiedSettingsGui", "get_ExperimentalCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_70), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(71, 0, "SmartInventoryArrange.UnifiedSettingsGui", "MainCaption", "SmartInventoryArrange.SettingsAction", new Type[] { ModReflect.FindType("SmartInventoryArrange.SettingsAction") }, typeof(GeneratedManagedPatch_71), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(72, 0, "SmartInventoryArrange.UnifiedSettingsGui", "BuildMainLayout", "System.Func`3<System.String,System.Single,System.Single>, System.Func`3<System.String,SmartInventoryArrange.SettingsTextRole,System.Single>, SmartInventoryArrange.SettingsHotkeys, System.Boolean, System.Single, System.Boolean, System.Boolean", new Type[] { (typeof(global::System.Func<,,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Single), typeof(global::System.Single) }), (typeof(global::System.Func<,,>)).MakeGenericType(new Type[] { typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.SettingsTextRole"), typeof(global::System.Single) }), ModReflect.FindType("SmartInventoryArrange.SettingsHotkeys"), typeof(global::System.Boolean), typeof(global::System.Single), typeof(global::System.Boolean), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_72), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(73, 0, "SmartInventoryArrange.UnifiedSettingsGui", "SmallKey", "System.String, SmartInventoryArrange.SettingsHotkey, SmartInventoryArrange.SettingsBinding", new Type[] { typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.SettingsHotkey"), ModReflect.FindType("SmartInventoryArrange.SettingsBinding") }, typeof(GeneratedManagedPatch_73), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(74, 0, "SmartInventoryArrange.UnifiedSettingsGui", "DrawMainPage", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_74), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(75, 0, "SmartInventoryArrange.UnifiedSettingsGui", "ProcessAfterScopePointer", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_75), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(76, 0, "SmartInventoryArrange.UnifiedSettingsGui", ".ctor", "ModConfig", null, typeof(GeneratedManagedPatch_76), "Transpiler", true, null));
+            bindings.Add(new ManagedExactBinding(77, 0, "SmartInventoryArrange.UnifiedSettingsGui", "Save", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_77), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(78, 0, "SmartInventoryArrange.UnifiedSettingsGui", "Bind", "SmartInventoryArrange.SettingsBinding, SmartInventoryArrange.SettingsHotkey", new Type[] { ModReflect.FindType("SmartInventoryArrange.SettingsBinding"), ModReflect.FindType("SmartInventoryArrange.SettingsHotkey") }, typeof(GeneratedManagedPatch_78), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(79, 0, "SmartInventoryArrange.UnifiedSettingsGui", "Activate", "SmartInventoryArrange.SettingsAction", new Type[] { ModReflect.FindType("SmartInventoryArrange.SettingsAction") }, typeof(GeneratedManagedPatch_79), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(80, 0, "SmartInventoryArrange.UnifiedSettingsGui", "Display", "SmartInventoryArrange.SettingsHotkey", new Type[] { ModReflect.FindType("SmartInventoryArrange.SettingsHotkey") }, typeof(GeneratedManagedPatch_80), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(81, 0, "SmartInventoryArrange.UnifiedSettingsGui+<>c", "<.ctor>b__270_0", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_81), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(82, 0, "SmartInventoryArrange.UnifiedSettingsGui+<>c", "<.ctor>b__270_1", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_82), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(83, 0, "SmartInventoryArrange.UnifiedSettingsGui+<>c", "<.ctor>b__270_2", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_83), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(84, 0, "SmartInventoryArrange.UnifiedSettingsGui+<>c__DisplayClass174_0", "<BuildMainLayout>g__KeyWidth|10", "SmartInventoryArrange.SettingsHotkey, SmartInventoryArrange.SettingsBinding", new Type[] { ModReflect.FindType("SmartInventoryArrange.SettingsHotkey"), ModReflect.FindType("SmartInventoryArrange.SettingsBinding") }, typeof(GeneratedManagedPatch_84), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(85, 0, "SmartInventoryArrange.FixedPlacementController", "Start", "SmartInventoryArrange.FixedPlacementController+Request", new Type[] { ModReflect.FindType("SmartInventoryArrange.FixedPlacementController+Request") }, typeof(GeneratedManagedPatch_85), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(86, 0, "SmartInventoryArrange.FixedPlacementController", "NoLayout", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_86), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(87, 0, "SmartInventoryArrange.FixedPlacementController", "Failed", "System.Exception, SmartInventoryArrange.InventoryTransaction", new Type[] { typeof(global::System.Exception), ModReflect.FindType("SmartInventoryArrange.InventoryTransaction") }, typeof(GeneratedManagedPatch_87), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(88, 0, "SmartInventoryArrange.FixedPlacementController+<Execute>d__16", "MoveNext", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_88), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(89, 0, "SmartInventoryArrange.FixedPlacementController+<ExecuteCross>d__23", "MoveNext", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_89), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(90, 0, "SmartInventoryArrange.FixedRules", "Load", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_90), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(91, 0, "SmartInventoryArrange.InsertUndo", "Execute", "System.Func`1<System.Boolean>, System.Boolean", new Type[] { (typeof(global::System.Func<>)).MakeGenericType(new Type[] { typeof(global::System.Boolean) }), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_91), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(92, 0, "SmartInventoryArrange.InsertUndo", "<Execute>g__Changed|38_1", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_92), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(93, 0, "SmartInventoryArrange.InsertUndo", "<Execute>g__Occupied|38_2", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_93), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(94, 0, "SmartInventoryArrange.InsertUndo+Change", "ToString", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_94), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(95, 0, "SmartInventoryArrange.IntroNoticeVisual", "Measure", "System.String, System.Single, System.Single, System.Boolean, System.Boolean", new Type[] { typeof(global::System.String), typeof(global::System.Single), typeof(global::System.Single), typeof(global::System.Boolean), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_95), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(96, 0, "SmartInventoryArrange.MonoDiagnostics+<>c", "<Initialize>b__6_0", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_96), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(97, 0, "SmartInventoryArrange.MonoDiagnostics+<>c", "<Initialize>b__6_1", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_97), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(98, 0, "SmartInventoryArrange.NativeSmartMenu", "Open", "ItemContextHandler", new Type[] { typeof(global::ItemContextHandler) }, typeof(GeneratedManagedPatch_98), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(99, 0, "SmartInventoryArrange.OpenInventoryBatch", "Start", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_99), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(100, 0, "SmartInventoryArrange.OrientationIntro", "TryGetText", "System.Double", new Type[] { typeof(global::System.Double) }, typeof(GeneratedManagedPatch_100), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(101, 0, "SmartInventoryArrange.PostInsertArrange", "Tick", "System.Double", new Type[] { typeof(global::System.Double) }, typeof(GeneratedManagedPatch_101), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(102, 0, "SmartInventoryArrange.RussianText", ".cctor", "", null, typeof(GeneratedManagedPatch_102), "Transpiler", true, null));
+            bindings.Add(new ManagedExactBinding(103, 0, "SmartInventoryArrange.SettingsIntro", "TryGetText", "System.Double", new Type[] { typeof(global::System.Double) }, typeof(GeneratedManagedPatch_103), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(104, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_0", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_104), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(105, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_1", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_105), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(106, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_4", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_106), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(107, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_7", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_107), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(108, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_8", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_108), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(109, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_9", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_109), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(110, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_10", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_110), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(111, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_11", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_111), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(112, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_12", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_112), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(113, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_13", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_113), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(114, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_15", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_114), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(115, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_16", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_115), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(116, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_17", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_116), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(117, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_18", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_117), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(118, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_19", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_118), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(119, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_20", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_119), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(120, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_21", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_120), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(121, 0, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_23", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_121), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(122, 0, "SmartInventoryArrange.SmartArrangeMonoMod+<>c", "<Init>b__5_0", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_122), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(123, 0, "SmartInventoryArrange.SmartArrangeMonoMod+<>c", "<Init>b__5_1", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_123), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(124, 0, "SmartInventoryArrange.SmartInsertFeedback", "RunningText", "System.Boolean", new Type[] { typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_124), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(125, 0, "SmartInventoryArrange.SmartInsertFeedback", "StageText", "SmartInventoryArrange.InsertPhase", new Type[] { ModReflect.FindType("SmartInventoryArrange.InsertPhase") }, typeof(GeneratedManagedPatch_125), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(126, 0, "SmartInventoryArrange.SmartInsertFeedback", "Success", "SmartInventoryArrange.SmartInsertFeedback+Attempt, System.Boolean", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_126), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(127, 0, "SmartInventoryArrange.SmartInsertFeedback", "NoLayout", "SmartInventoryArrange.SmartInsertFeedback+Attempt", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt") }, typeof(GeneratedManagedPatch_127), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(128, 0, "SmartInventoryArrange.SmartInsertFeedback", "Failed", "SmartInventoryArrange.SmartInsertFeedback+Attempt, System.Boolean", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_128), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(129, 0, "SmartInventoryArrange.SmartInsertFeedback", "Cancelled", "SmartInventoryArrange.SmartInsertFeedback+Attempt, System.Boolean", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_129), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(130, 0, "SmartInventoryArrange.SmartInsertStacks+Change", "ToString", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_130), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(131, 0, "SmartInventoryArrange.SmartInsertStatusGui", "SelectText", "System.Double", new Type[] { typeof(global::System.Double) }, typeof(GeneratedManagedPatch_131), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(132, 1, "SmartInventoryArrange.IntroNoticeVisual", "Measure", "System.String, System.Single, System.Single, System.Boolean, System.Boolean", new Type[] { typeof(global::System.String), typeof(global::System.Single), typeof(global::System.Single), typeof(global::System.Boolean), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_132), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(133, 2, "SmartInventoryArrange.NativeSmartMenu", "Open", "ItemContextHandler", new Type[] { typeof(global::ItemContextHandler) }, typeof(GeneratedManagedPatch_133), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(134, 3, "SmartInventoryArrange.OpenInventoryBatch", "Start", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_134), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(135, 4, "SmartInventoryArrange.SmartArrangeMod", "Run", "GameGridInventory, System.Boolean, System.Func`1<System.Boolean>, System.Int32, System.Int32, SmartInventoryArrange.ArrangeUndo+Group", new Type[] { typeof(global::GameGridInventory), typeof(global::System.Boolean), (typeof(global::System.Func<>)).MakeGenericType(new Type[] { typeof(global::System.Boolean) }), typeof(global::System.Int32), typeof(global::System.Int32), ModReflect.FindType("SmartInventoryArrange.ArrangeUndo+Group") }, typeof(GeneratedManagedPatch_135), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(136, 5, "SmartInventoryArrange.UnifiedSettingsGui", "DrawMainPage", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_136), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(137, 6, "SmartInventoryArrange.UnifiedSettingsGui", "get_ModeName", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_137), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(138, 7, "SmartInventoryArrange.ReleaseNotice", "Text", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_138), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(139, 8, "SmartInventoryArrange.CompatText", "get_Current", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_139), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(140, 9, "SmartInventoryArrange.CompatibilityMessages", "Feature", "SmartInventoryArrange.CompatFeature", new Type[] { ModReflect.FindType("SmartInventoryArrange.CompatFeature") }, typeof(GeneratedManagedPatch_140), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(141, 10, "SmartInventoryArrange.CompatibilityMessages", "Summary", "SmartInventoryArrange.CompatDiagnostic", new Type[] { ModReflect.FindType("SmartInventoryArrange.CompatDiagnostic") }, typeof(GeneratedManagedPatch_141), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(142, 11, "SmartInventoryArrange.CompatibilityMessages", "MemberLine", "SmartInventoryArrange.CompatDiagnostic", new Type[] { ModReflect.FindType("SmartInventoryArrange.CompatDiagnostic") }, typeof(GeneratedManagedPatch_142), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(143, 12, "SmartInventoryArrange.CompatibilityMessages", "AffectedLine", "SmartInventoryArrange.CompatFeature", new Type[] { ModReflect.FindType("SmartInventoryArrange.CompatFeature") }, typeof(GeneratedManagedPatch_143), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(144, 13, "SmartInventoryArrange.CompatibilityMessages", "OwnersLine", "SmartInventoryArrange.CompatDiagnostic", new Type[] { ModReflect.FindType("SmartInventoryArrange.CompatDiagnostic") }, typeof(GeneratedManagedPatch_144), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(145, 14, "SmartInventoryArrange.CompatibilityMessages", "CopyText", "System.Collections.Generic.IEnumerable`1<SmartInventoryArrange.CompatDiagnostic>", new Type[] { (typeof(global::System.Collections.Generic.IEnumerable<>)).MakeGenericType(new Type[] { ModReflect.FindType("SmartInventoryArrange.CompatDiagnostic") }) }, typeof(GeneratedManagedPatch_145), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(146, 15, "SmartInventoryArrange.InputRecovery", "Ignored", "System.String, SmartInventoryArrange.SettingsHotkey, System.String, SmartInventoryArrange.InputModifiers, System.Boolean", new Type[] { typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.SettingsHotkey"), typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.InputModifiers"), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_146), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(147, 16, "SmartInventoryArrange.SettingsRuntime", "get_ContentRoutingCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_147), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(148, 17, "SmartInventoryArrange.SettingsRuntime", "get_ContentRoutingHint", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_148), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(149, 18, "SmartInventoryArrange.SettingsRuntime", "get_HiddenInsertCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_149), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(150, 19, "SmartInventoryArrange.SettingsRuntime", "get_HiddenInsertHint", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_150), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(151, 20, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_2", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_151), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(152, 21, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_3", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_152), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(153, 22, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_5", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_153), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(154, 23, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_6", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_154), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(155, 24, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_14", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_155), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(156, 25, "SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_22", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_156), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(157, 26, "SmartInventoryArrange.SmartInsertFeedback", "RoutingStageText", "SmartInventoryArrange.InsertPhase", new Type[] { ModReflect.FindType("SmartInventoryArrange.InsertPhase") }, typeof(GeneratedManagedPatch_157), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(158, 27, "SmartInventoryArrange.SmartInsertFeedback", "ClosedSuccess", "SmartInventoryArrange.SmartInsertFeedback+Attempt, System.String, System.String, System.Boolean, System.Boolean", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.String), typeof(global::System.String), typeof(global::System.Boolean), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_158), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(159, 28, "SmartInventoryArrange.SmartInsertFeedback", "RoutedSuccess", "SmartInventoryArrange.SmartInsertFeedback+Attempt, System.String, System.Char, System.Boolean", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.String), typeof(global::System.Char), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_159), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(160, 29, "SmartInventoryArrange.SmartInsertFeedback", "Failed", "SmartInventoryArrange.SmartInsertFeedback+Attempt, System.Boolean", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_160), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(161, 30, "SmartInventoryArrange.SmartInsertFeedback", "Cancelled", "SmartInventoryArrange.SmartInsertFeedback+Attempt, System.Boolean", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_161), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(162, 31, "SmartInventoryArrange.PostInsertArrange", "Tick", "System.Double", new Type[] { typeof(global::System.Double) }, typeof(GeneratedManagedPatch_162), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(163, 32, "SmartInventoryArrange.OpenInventoryBatch", "Start", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_163), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(164, 33, "SmartInventoryArrange.OpenInventoryBatch", "Tick", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_164), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(165, 34, "SmartInventoryArrange.OrientationIntro", "TryGetText", "System.Double", new Type[] { typeof(global::System.Double) }, typeof(GeneratedManagedPatch_165), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(166, 35, "SmartInventoryArrange.SettingsIntro", "TryGetText", "System.Double", new Type[] { typeof(global::System.Double) }, typeof(GeneratedManagedPatch_166), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(167, 36, "SmartInventoryArrange.SettingsRuntime", "get_ReferenceTabNamesCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_167), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(168, 37, "SmartInventoryArrange.SettingsRuntime", "get_ReferenceTabNamesHint", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_168), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(169, 38, "SmartInventoryArrange.SmartInsertFeedback", "NamedRoutedSuccess", "SmartInventoryArrange.SmartInsertFeedback+Attempt, System.Collections.Generic.List`1<System.ValueTuple`2<System.Int32,System.Char>>, System.String[], System.Boolean", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), (typeof(global::System.Collections.Generic.List<>)).MakeGenericType(new Type[] { (typeof(global::System.ValueTuple<,>)).MakeGenericType(new Type[] { typeof(global::System.Int32), typeof(global::System.Char) }) }), (typeof(global::System.String)).MakeArrayType(), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_169), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(170, 39, "SmartInventoryArrange.SmartInsertFeedback+<>c__DisplayClass33_0", "<NamedRoutedSuccess>g__Line|2", "System.ValueTuple`2<System.Int32,System.Char>, System.Int32", new Type[] { (typeof(global::System.ValueTuple<,>)).MakeGenericType(new Type[] { typeof(global::System.Int32), typeof(global::System.Char) }), typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_170), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(171, 40, "SmartInventoryArrange.SmartInsertStatusGui", "SelectText", "System.Double", new Type[] { typeof(global::System.Double) }, typeof(GeneratedManagedPatch_171), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(172, 41, "SmartInventoryArrange.UnifiedSettingsGui", "get_ReplayNoticeCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_172), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(173, 42, "SmartInventoryArrange.SettingsRuntime", "get_BatchPageRoomCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_173), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(174, 43, "SmartInventoryArrange.SettingsRuntime", "get_BatchPageRoomHint", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_174), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(175, 44, "SmartInventoryArrange.GameWork", "TickHost", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_175), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(176, 45, "SmartInventoryArrange.PostInsertScopes+<>c", "<.cctor>b__26_7", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_176), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(177, 46, "SmartInventoryArrange.ClosedInsertOperation", "CompleteRouting", "SmartInventoryArrange.PageRouteGesture, SmartInventoryArrange.SmartInsertRequest, System.Boolean", new Type[] { ModReflect.FindType("SmartInventoryArrange.PageRouteGesture"), ModReflect.FindType("SmartInventoryArrange.SmartInsertRequest"), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_177), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(178, 47, "SmartInventoryArrange.UndoInventory+Refused", "Report", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_178), "Transpiler", false, null));
         }
 
         private static void Add_3_1(ICollection<ManagedExactBinding> bindings)
         {
-            bindings.Add(new ManagedExactBinding(180, 48, "SmartInventoryArrange.SmartInsertFeedback", "ShowCancellationReason", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_180), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(181, 49, "SmartInventoryArrange.SmartInsertFeedback", "OutputReceipt", "System.Int64, System.Int64", new Type[] { typeof(global::System.Int64), typeof(global::System.Int64) }, typeof(GeneratedManagedPatch_181), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(182, 50, "SmartInventoryArrange.SmartInsertFeedback", "CrossPageSuccess", "SmartInventoryArrange.SmartInsertFeedback+Attempt, System.Collections.Generic.IReadOnlyList`1<System.ValueTuple`2<System.String,System.Int32>>", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), (typeof(global::System.Collections.Generic.IReadOnlyList<>)).MakeGenericType(new Type[] { (typeof(global::System.ValueTuple<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int32) }) }) }, typeof(GeneratedManagedPatch_182), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(183, 51, "SmartInventoryArrange.SmartInsertFeedback+<>c", "<CrossPageSuccess>b__31_1", "System.ValueTuple`2<System.String,System.Int32>", new Type[] { (typeof(global::System.ValueTuple<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int32) }) }, typeof(GeneratedManagedPatch_183), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(184, 52, "SmartInventoryArrange.SmartInsertFeedback+<>c", "<CrossPageSuccess>b__31_2", "System.ValueTuple`2<System.String,System.Int32>", new Type[] { (typeof(global::System.ValueTuple<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int32) }) }, typeof(GeneratedManagedPatch_184), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(185, 53, "SmartInventoryArrange.SmartInsertFeedback+<>c", "<CrossPageSuccess>b__31_3", "System.ValueTuple`2<System.String,System.Int32>", new Type[] { (typeof(global::System.ValueTuple<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int32) }) }, typeof(GeneratedManagedPatch_185), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(186, 54, "SmartInventoryArrange.UndoInventory", "AssertCurrent", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_186), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(187, 55, "SmartInventoryArrange.SmartInsertFeedback", "RouteFallback", "System.Boolean", new Type[] { typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_187), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(188, 56, "SmartInventoryArrange.ArrangeFeedback", "ToastText", "System.Boolean, System.Boolean", new Type[] { typeof(global::System.Boolean), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_188), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(189, 57, "SmartInventoryArrange.ArrangeFeedback", "OverlayText", "System.Double", new Type[] { typeof(global::System.Double) }, typeof(GeneratedManagedPatch_189), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(190, 58, "SmartInventoryArrange.UnifiedSettingsGui", "BuildMainLayout", "System.Func`3<System.String,System.Single,System.Single>, System.Func`3<System.String,SmartInventoryArrange.SettingsTextRole,System.Single>, SmartInventoryArrange.SettingsHotkeys, System.Boolean, System.Single, System.Boolean, System.Boolean", new Type[] { (typeof(global::System.Func<,,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Single), typeof(global::System.Single) }), (typeof(global::System.Func<,,>)).MakeGenericType(new Type[] { typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.SettingsTextRole"), typeof(global::System.Single) }), ModReflect.FindType("SmartInventoryArrange.SettingsHotkeys"), typeof(global::System.Boolean), typeof(global::System.Single), typeof(global::System.Boolean), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_190), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(191, 59, "SmartInventoryArrange.UnifiedSettingsGui", "LayoutAfterScopes", "System.Single, System.Single, System.Single, System.Func`2<System.String,System.Single>", new Type[] { typeof(global::System.Single), typeof(global::System.Single), typeof(global::System.Single), (typeof(global::System.Func<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Single) }) }, typeof(GeneratedManagedPatch_191), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(192, 60, "SmartInventoryArrange.UnifiedSettingsGui", "DrawAfterScopes", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_192), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(193, 61, "SmartInventoryArrange.FixedRules+<>c", "<Initialize>b__25_0", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_193), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(194, 62, "SmartInventoryArrange.InputRecovery", "Ignored", "System.String, SmartInventoryArrange.SettingsHotkey, System.String, SmartInventoryArrange.InputModifiers, System.Boolean", new Type[] { typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.SettingsHotkey"), typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.InputModifiers"), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_194), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(195, 63, "SmartInventoryArrange.ItemNameResolver", "Pending", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_195), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(196, 64, "SmartInventoryArrange.OpenInventoryBatch", "Start", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_196), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(197, 65, "SmartInventoryArrange.PostInsertScopes", "get_WaitCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_197), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(198, 66, "SmartInventoryArrange.PostInsertScopes+<>c", "<.cctor>b__26_0", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_198), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(199, 67, "SmartInventoryArrange.PostInsertScopes+<>c", "<.cctor>b__26_5", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_199), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(200, 68, "SmartInventoryArrange.PostInsertScopes+<>c", "<.cctor>b__26_14", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_200), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(201, 69, "SmartInventoryArrange.SmartInsertFeedback", "Success", "SmartInventoryArrange.SmartInsertFeedback+Attempt, System.Boolean", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_201), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(202, 70, "SmartInventoryArrange.RuntimeConflictEvidence", "OperationName", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_202), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(203, 71, "SmartInventoryArrange.RuntimeConflictEvidence", "Summary", "System.String, SmartInventoryArrange.CompatText, System.Boolean", new Type[] { typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.CompatText"), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_203), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(204, 72, "SmartInventoryArrange.UnifiedSettingsGui", "DrawRuleHeader", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_204), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(205, 73, "SmartInventoryArrange.UnifiedSettingsGui", "RuleCategory", "SmartInventoryArrange.FixedRules+Item", new Type[] { ModReflect.FindType("SmartInventoryArrange.FixedRules+Item") }, typeof(GeneratedManagedPatch_205), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(206, 74, "SmartInventoryArrange.UnifiedSettingsGui+<>c__DisplayClass99_0", "<DrawRuleRows>b__0", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_206), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(207, 75, "SmartInventoryArrange.UnifiedSettingsGui", "DrawRuleFooter", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_207), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(208, 76, "SmartInventoryArrange.UnifiedSettingsGui", "MainCaption", "SmartInventoryArrange.SettingsAction", new Type[] { ModReflect.FindType("SmartInventoryArrange.SettingsAction") }, typeof(GeneratedManagedPatch_208), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(209, 77, "SmartInventoryArrange.UnifiedSettingsGui", "MainHint", "SmartInventoryArrange.SettingsAction", new Type[] { ModReflect.FindType("SmartInventoryArrange.SettingsAction") }, typeof(GeneratedManagedPatch_209), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(210, 78, "SmartInventoryArrange.UnifiedSettingsGui", "get_InsertSection", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_210), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(211, 79, "SmartInventoryArrange.UnifiedSettingsGui", "get_WindowSection", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_211), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(212, 80, "SmartInventoryArrange.UnifiedSettingsGui", "get_SortWhy", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_212), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(213, 81, "SmartInventoryArrange.UnifiedSettingsGui", "get_InsertWhy", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_213), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(214, 82, "SmartInventoryArrange.UnifiedSettingsGui", "get_ArrangeCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_214), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(215, 83, "SmartInventoryArrange.UnifiedSettingsGui", "get_MenuCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_215), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(216, 84, "SmartInventoryArrange.UnifiedSettingsGui", "get_ScopeCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_216), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(217, 85, "SmartInventoryArrange.UnifiedSettingsGui", "get_PromptCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_217), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(218, 86, "SmartInventoryArrange.UnifiedSettingsGui", "get_SmartHint", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_218), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(219, 87, "SmartInventoryArrange.UnifiedSettingsGui", "get_PreserveHint", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_219), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(220, 88, "SmartInventoryArrange.UnifiedSettingsGui", "get_SelectItems", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_220), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(221, 89, "SmartInventoryArrange.UnifiedSettingsGui", "get_UndoHint", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_221), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(222, 90, "SmartInventoryArrange.UnifiedSettingsGui", "get_PathOpen", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_222), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(223, 91, "SmartInventoryArrange.UnifiedSettingsGui", "get_PathIcon", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_223), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(224, 92, "SmartInventoryArrange.UnifiedSettingsGui", "get_PathRoom", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_224), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(225, 93, "SmartInventoryArrange.UnifiedSettingsGui", "get_PathRoute", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_225), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(226, 94, "SmartInventoryArrange.UnifiedSettingsGui", "get_PathArrange", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_226), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(227, 95, "SmartInventoryArrange.UnifiedSettingsGui", "ScopeEditCaption", "System.Boolean", new Type[] { typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_227), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(228, 96, "SmartInventoryArrange.UnifiedSettingsGui", "DrawRuleChips", "System.Single", new Type[] { typeof(global::System.Single) }, typeof(GeneratedManagedPatch_228), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(229, 97, "SmartInventoryArrange.UnifiedSettingsGui", "DrawRuleBanner", "System.Single&", new Type[] { (typeof(global::System.Single)).MakeByRefType() }, typeof(GeneratedManagedPatch_229), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(230, 98, "SmartInventoryArrange.UnifiedSettingsGui", "DrawFixedPage", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_230), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(231, 99, "SmartInventoryArrange.ArrangeFeedback", "WithRestriction", "System.String, System.Int32, System.Boolean, System.Boolean", new Type[] { typeof(global::System.String), typeof(global::System.Int32), typeof(global::System.Boolean), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_231), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(232, 100, "SmartInventoryArrange.UnifiedSettingsGui", "ScopeSummary", "System.Single, System.Func`2<System.String,System.Single>", new Type[] { typeof(global::System.Single), (typeof(global::System.Func<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Single) }) }, typeof(GeneratedManagedPatch_232), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(179, 48, "SmartInventoryArrange.SmartInsertFeedback", "ShowCancellationReason", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_179), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(180, 49, "SmartInventoryArrange.SmartInsertFeedback", "OutputReceipt", "System.Int64, System.Int64", new Type[] { typeof(global::System.Int64), typeof(global::System.Int64) }, typeof(GeneratedManagedPatch_180), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(181, 50, "SmartInventoryArrange.SmartInsertFeedback", "CrossPageSuccess", "SmartInventoryArrange.SmartInsertFeedback+Attempt, System.Collections.Generic.IReadOnlyList`1<System.ValueTuple`2<System.String,System.Int32>>", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), (typeof(global::System.Collections.Generic.IReadOnlyList<>)).MakeGenericType(new Type[] { (typeof(global::System.ValueTuple<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int32) }) }) }, typeof(GeneratedManagedPatch_181), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(182, 51, "SmartInventoryArrange.SmartInsertFeedback+<>c", "<CrossPageSuccess>b__31_1", "System.ValueTuple`2<System.String,System.Int32>", new Type[] { (typeof(global::System.ValueTuple<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int32) }) }, typeof(GeneratedManagedPatch_182), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(183, 52, "SmartInventoryArrange.SmartInsertFeedback+<>c", "<CrossPageSuccess>b__31_2", "System.ValueTuple`2<System.String,System.Int32>", new Type[] { (typeof(global::System.ValueTuple<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int32) }) }, typeof(GeneratedManagedPatch_183), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(184, 53, "SmartInventoryArrange.SmartInsertFeedback+<>c", "<CrossPageSuccess>b__31_3", "System.ValueTuple`2<System.String,System.Int32>", new Type[] { (typeof(global::System.ValueTuple<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int32) }) }, typeof(GeneratedManagedPatch_184), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(185, 54, "SmartInventoryArrange.UndoInventory", "AssertCurrent", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_185), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(186, 55, "SmartInventoryArrange.SmartInsertFeedback", "RouteFallback", "System.Boolean", new Type[] { typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_186), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(187, 56, "SmartInventoryArrange.ArrangeFeedback", "ToastText", "System.Boolean, System.Boolean", new Type[] { typeof(global::System.Boolean), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_187), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(188, 57, "SmartInventoryArrange.ArrangeFeedback", "OverlayText", "System.Double", new Type[] { typeof(global::System.Double) }, typeof(GeneratedManagedPatch_188), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(189, 58, "SmartInventoryArrange.UnifiedSettingsGui", "BuildMainLayout", "System.Func`3<System.String,System.Single,System.Single>, System.Func`3<System.String,SmartInventoryArrange.SettingsTextRole,System.Single>, SmartInventoryArrange.SettingsHotkeys, System.Boolean, System.Single, System.Boolean, System.Boolean", new Type[] { (typeof(global::System.Func<,,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Single), typeof(global::System.Single) }), (typeof(global::System.Func<,,>)).MakeGenericType(new Type[] { typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.SettingsTextRole"), typeof(global::System.Single) }), ModReflect.FindType("SmartInventoryArrange.SettingsHotkeys"), typeof(global::System.Boolean), typeof(global::System.Single), typeof(global::System.Boolean), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_189), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(190, 59, "SmartInventoryArrange.UnifiedSettingsGui", "LayoutAfterScopes", "System.Single, System.Single, System.Single, System.Func`2<System.String,System.Single>", new Type[] { typeof(global::System.Single), typeof(global::System.Single), typeof(global::System.Single), (typeof(global::System.Func<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Single) }) }, typeof(GeneratedManagedPatch_190), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(191, 60, "SmartInventoryArrange.UnifiedSettingsGui", "DrawAfterScopes", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_191), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(192, 61, "SmartInventoryArrange.FixedRules+<>c", "<Initialize>b__25_0", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_192), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(193, 62, "SmartInventoryArrange.InputRecovery", "Ignored", "System.String, SmartInventoryArrange.SettingsHotkey, System.String, SmartInventoryArrange.InputModifiers, System.Boolean", new Type[] { typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.SettingsHotkey"), typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.InputModifiers"), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_193), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(194, 63, "SmartInventoryArrange.ItemNameResolver", "Pending", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_194), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(195, 64, "SmartInventoryArrange.OpenInventoryBatch", "Start", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_195), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(196, 65, "SmartInventoryArrange.PostInsertScopes", "get_WaitCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_196), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(197, 66, "SmartInventoryArrange.PostInsertScopes+<>c", "<.cctor>b__26_0", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_197), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(198, 67, "SmartInventoryArrange.PostInsertScopes+<>c", "<.cctor>b__26_5", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_198), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(199, 68, "SmartInventoryArrange.PostInsertScopes+<>c", "<.cctor>b__26_14", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_199), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(200, 69, "SmartInventoryArrange.SmartInsertFeedback", "Success", "SmartInventoryArrange.SmartInsertFeedback+Attempt, System.Boolean", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_200), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(201, 70, "SmartInventoryArrange.RuntimeConflictEvidence", "OperationName", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_201), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(202, 71, "SmartInventoryArrange.RuntimeConflictEvidence", "Summary", "System.String, SmartInventoryArrange.CompatText, System.Boolean", new Type[] { typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.CompatText"), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_202), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(203, 72, "SmartInventoryArrange.UnifiedSettingsGui", "DrawRuleHeader", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_203), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(204, 73, "SmartInventoryArrange.UnifiedSettingsGui", "RuleCategory", "SmartInventoryArrange.FixedRules+Item", new Type[] { ModReflect.FindType("SmartInventoryArrange.FixedRules+Item") }, typeof(GeneratedManagedPatch_204), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(205, 74, "SmartInventoryArrange.UnifiedSettingsGui+<>c__DisplayClass99_0", "<DrawRuleRows>b__0", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_205), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(206, 75, "SmartInventoryArrange.UnifiedSettingsGui", "DrawRuleFooter", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_206), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(207, 76, "SmartInventoryArrange.UnifiedSettingsGui", "MainCaption", "SmartInventoryArrange.SettingsAction", new Type[] { ModReflect.FindType("SmartInventoryArrange.SettingsAction") }, typeof(GeneratedManagedPatch_207), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(208, 77, "SmartInventoryArrange.UnifiedSettingsGui", "MainHint", "SmartInventoryArrange.SettingsAction", new Type[] { ModReflect.FindType("SmartInventoryArrange.SettingsAction") }, typeof(GeneratedManagedPatch_208), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(209, 78, "SmartInventoryArrange.UnifiedSettingsGui", "get_InsertSection", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_209), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(210, 79, "SmartInventoryArrange.UnifiedSettingsGui", "get_WindowSection", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_210), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(211, 80, "SmartInventoryArrange.UnifiedSettingsGui", "get_SortWhy", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_211), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(212, 81, "SmartInventoryArrange.UnifiedSettingsGui", "get_InsertWhy", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_212), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(213, 82, "SmartInventoryArrange.UnifiedSettingsGui", "get_ArrangeCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_213), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(214, 83, "SmartInventoryArrange.UnifiedSettingsGui", "get_MenuCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_214), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(215, 84, "SmartInventoryArrange.UnifiedSettingsGui", "get_ScopeCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_215), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(216, 85, "SmartInventoryArrange.UnifiedSettingsGui", "get_PromptCaption", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_216), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(217, 86, "SmartInventoryArrange.UnifiedSettingsGui", "get_SmartHint", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_217), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(218, 87, "SmartInventoryArrange.UnifiedSettingsGui", "get_PreserveHint", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_218), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(219, 88, "SmartInventoryArrange.UnifiedSettingsGui", "get_SelectItems", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_219), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(220, 89, "SmartInventoryArrange.UnifiedSettingsGui", "get_UndoHint", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_220), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(221, 90, "SmartInventoryArrange.UnifiedSettingsGui", "get_PathOpen", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_221), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(222, 91, "SmartInventoryArrange.UnifiedSettingsGui", "get_PathIcon", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_222), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(223, 92, "SmartInventoryArrange.UnifiedSettingsGui", "get_PathRoom", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_223), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(224, 93, "SmartInventoryArrange.UnifiedSettingsGui", "get_PathRoute", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_224), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(225, 94, "SmartInventoryArrange.UnifiedSettingsGui", "get_PathArrange", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_225), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(226, 95, "SmartInventoryArrange.UnifiedSettingsGui", "ScopeEditCaption", "System.Boolean", new Type[] { typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_226), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(227, 96, "SmartInventoryArrange.UnifiedSettingsGui", "DrawRuleChips", "System.Single", new Type[] { typeof(global::System.Single) }, typeof(GeneratedManagedPatch_227), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(228, 97, "SmartInventoryArrange.UnifiedSettingsGui", "DrawRuleBanner", "System.Single&", new Type[] { (typeof(global::System.Single)).MakeByRefType() }, typeof(GeneratedManagedPatch_228), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(229, 98, "SmartInventoryArrange.UnifiedSettingsGui", "DrawFixedPage", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_229), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(230, 99, "SmartInventoryArrange.ArrangeFeedback", "WithRestriction", "System.String, System.Int32, System.Boolean, System.Boolean", new Type[] { typeof(global::System.String), typeof(global::System.Int32), typeof(global::System.Boolean), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_230), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(231, 100, "SmartInventoryArrange.UnifiedSettingsGui", "ScopeSummary", "System.Single, System.Func`2<System.String,System.Single>", new Type[] { typeof(global::System.Single), (typeof(global::System.Func<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Single) }) }, typeof(GeneratedManagedPatch_231), "Transpiler", false, null));
         }
 
         private static void Add_4_0(ICollection<ManagedExactBinding> bindings)
         {
-            bindings.Add(new ManagedExactBinding(233, 0, "ProbablyStolenCrateReveal.UiText", "Get", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_233), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(232, 0, "ProbablyStolenCrateReveal.UiText", "Get", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_232), "Postfix", false, null));
         }
 
         private static void Add_5_0(ICollection<ManagedExactBinding> bindings)
         {
-            bindings.Add(new ManagedExactBinding(234, 0, "ProbableFoodPack.CakeDialogueLocalization", "Get", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_234), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(235, 2, "ProbableFoodPack.NpcLocalization", "Get", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_235), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(236, 2, "ProbableFoodPack.NpcLocalization", "Get", "System.String, System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_236), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(237, 3, "ProbableFoodPack.NpcOptions", "T", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_237), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(238, 4, "ProbableFoodPack.NpcPostGiftChatText", "Topic", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_238), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(239, 5, "ProbableFoodPack.NpcPostGiftChatText", "get_Skip", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_239), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(240, 6, "ProbableFoodPack.NpcPostGiftChatText", "get_SkipReply", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_240), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(241, 7, "ProbableFoodPack.NpcRuntime", "Install", "System.Action`1<System.String>", new Type[] { (typeof(global::System.Action<>)).MakeGenericType(new Type[] { typeof(global::System.String) }) }, typeof(GeneratedManagedPatch_241), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(242, 8, "ProbableFoodPack.NpcOptions", "Install", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_242), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(233, 0, "ProbableFoodPack.CakeDialogueLocalization", "Get", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_233), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(234, 2, "ProbableFoodPack.NpcLocalization", "Get", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_234), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(235, 2, "ProbableFoodPack.NpcLocalization", "Get", "System.String, System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_235), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(236, 3, "ProbableFoodPack.NpcOptions", "T", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_236), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(237, 4, "ProbableFoodPack.NpcPostGiftChatText", "Topic", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_237), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(238, 5, "ProbableFoodPack.NpcPostGiftChatText", "get_Skip", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_238), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(239, 6, "ProbableFoodPack.NpcPostGiftChatText", "get_SkipReply", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_239), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(240, 7, "ProbableFoodPack.NpcRuntime", "Install", "System.Action`1<System.String>", new Type[] { (typeof(global::System.Action<>)).MakeGenericType(new Type[] { typeof(global::System.String) }) }, typeof(GeneratedManagedPatch_240), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(241, 8, "ProbableFoodPack.NpcOptions", "Install", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_241), "Transpiler", false, null));
         }
 
         private static void Add_6_0(ICollection<ManagedExactBinding> bindings)
         {
-            bindings.Add(new ManagedExactBinding(243, 0, "ItemDurabilityBars.DisplaySettings", "BrightnessLabel", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_243), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(244, 0, "ItemDurabilityBars.DisplaySettings", "BrightnessHint", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_244), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(245, 0, "ItemDurabilityBars.DisplaySettings", "FilterAlertLabel", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_245), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(246, 0, "ItemDurabilityBars.DisplaySettings", "CagePaintLabel", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_246), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(247, 0, "ItemDurabilityBars.DisplaySettings", "ReactorVentsLabel", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_247), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(248, 1, "ItemDurabilityBars.DisplaySettings", "SectionLabel", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_248), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(249, 2, "ItemDurabilityBars.DisplaySettings", "OtherSectionLabel", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_249), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(250, 3, "ItemDurabilityBars.DisplaySettings", "WearSectionLabel", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_250), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(242, 0, "ItemDurabilityBars.DisplaySettings", "BrightnessLabel", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_242), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(243, 0, "ItemDurabilityBars.DisplaySettings", "BrightnessHint", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_243), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(244, 0, "ItemDurabilityBars.DisplaySettings", "FilterAlertLabel", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_244), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(245, 0, "ItemDurabilityBars.DisplaySettings", "CagePaintLabel", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_245), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(246, 0, "ItemDurabilityBars.DisplaySettings", "ReactorVentsLabel", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_246), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(247, 1, "ItemDurabilityBars.DisplaySettings", "SectionLabel", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_247), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(248, 2, "ItemDurabilityBars.DisplaySettings", "OtherSectionLabel", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_248), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(249, 3, "ItemDurabilityBars.DisplaySettings", "WearSectionLabel", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_249), "Postfix", false, null));
         }
 
         private static void Add_7_0(ICollection<ManagedExactBinding> bindings)
         {
-            bindings.Add(new ManagedExactBinding(251, 0, "BetterLiquidScanner.L10n", "T", "System.String, System.Object[]", new Type[] { typeof(global::System.String), (typeof(global::System.Object)).MakeArrayType() }, typeof(GeneratedManagedPatch_251), "Prefix", false, null));
+            bindings.Add(new ManagedExactBinding(250, 0, "BetterLiquidScanner.L10n", "T", "System.String, System.Object[]", new Type[] { typeof(global::System.String), (typeof(global::System.Object)).MakeArrayType() }, typeof(GeneratedManagedPatch_250), "Prefix", false, null));
         }
 
         private static void Add_8_0(ICollection<ManagedExactBinding> bindings)
         {
-            bindings.Add(new ManagedExactBinding(252, 0, "AgriExpansion.AgriChefNight", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_252), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(253, 0, "AgriExpansion.AgriChefSettingsWindow", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_253), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(254, 0, "AgriExpansion.AgriCookbook", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_254), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(255, 0, "AgriExpansion.AgriCookingItems", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_255), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(256, 0, "AgriExpansion.AgriIndustry", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_256), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(257, 0, "AgriExpansion.AgriCropHandbook", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_257), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(258, 0, "AgriExpansion.AgriDelivery", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_258), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(259, 0, "AgriExpansion.AgriDeliveryMachine", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_259), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(260, 0, "AgriExpansion.AgriEleanorStory", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_260), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(261, 0, "AgriExpansion.AgriFarmAccess", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_261), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(262, 0, "AgriExpansion.AgriFarm", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_262), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(263, 0, "AgriExpansion.AgriFarmHandbook", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_263), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(264, 0, "AgriExpansion.AgriFarmMachine", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_264), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(265, 0, "AgriExpansion.AgriFarmSecurity", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_265), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(266, 0, "AgriExpansion.AgriLivestockAccess", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_266), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(267, 0, "AgriExpansion.AgriLivestockItems", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_267), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(268, 0, "AgriExpansion.AgriMilkingMachine", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_268), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(269, 0, "AgriExpansion.AgriNextCatalog", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_269), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(270, 0, "AgriExpansion.AgriPerfumeItems", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_270), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(271, 0, "AgriExpansion.AgriPerfumeMachines", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_271), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(272, 0, "AgriExpansion.AgriPerfumeManual", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_272), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(273, 0, "AgriExpansion.AgriPerfumeManualText", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_273), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(274, 0, "AgriExpansion.AgriPerfumeProcessor", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_274), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(275, 0, "AgriExpansion.AgriSuperCrops", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_275), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(276, 0, "AgriExpansion.AgriTailoringGameWindow", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_276), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(277, 0, "AgriExpansion.AgriTailoring", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_277), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(278, 0, "AgriExpansion.AgriTailoringManual", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_278), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(279, 0, "AgriExpansion.AgriTrade", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_279), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(280, 0, "AgriExpansion.AgriTradeNativeDispatch", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_280), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(281, 0, "AgriExpansion.AgriTradeRules", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_281), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(282, 0, "AgriExpansion.AgriWineAccess", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_282), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(283, 0, "AgriExpansion.AgriWineCatalog", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_283), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(284, 0, "AgriExpansion.AgriWineCellar", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_284), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(285, 0, "AgriExpansion.AgriWineItems", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_285), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(286, 0, "AgriExpansion.AgriWineTerminal", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_286), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(287, 0, "AgriExpansion.AgriWineWaterTank", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_287), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(288, 2, "AgriExpansion.AgriChemRecipeNote", "Refresh", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_288), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(289, 11, "AgriExpansion.AgriCookingItems", "Describe", "GameItem, AgriExpansion.CookingRecipe", new Type[] { typeof(global::GameItem), ModReflect.FindType("AgriExpansion.CookingRecipe") }, typeof(GeneratedManagedPatch_289), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(290, 13, "AgriExpansion.AgriCookingItems+<>c__DisplayClass6_0", "<Note>b__0", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_290), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(291, 20, "AgriExpansion.AgriCropHandbook", "BuildBook", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_291), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(292, 28, "AgriExpansion.AgriDressingProtection", "get_StatusText", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_292), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(293, 42, "AgriExpansion.AgriEleanorStory", "Open", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_293), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(294, 43, "AgriExpansion.AgriEleanorStory", "OpenGoodsShop", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_294), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(295, 46, "AgriExpansion.AgriEleanorStory", "RefreshWindow", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_295), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(296, 56, "AgriExpansion.AgriFarm", "BuildJournal", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_296), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(297, 64, "AgriExpansion.AgriFarm", "EndJournal", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_297), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(298, 72, "AgriExpansion.AgriFarm", "IndustryPolicy", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_298), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(299, 74, "AgriExpansion.AgriFarm", "Metric", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_299), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(300, 76, "AgriExpansion.AgriFarm", "OpenAnimals", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_300), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(301, 80, "AgriExpansion.AgriFarm", "OpenPlot", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_301), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(302, 82, "AgriExpansion.AgriFarm", "OpenRecyclingSettings", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_302), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(303, 86, "AgriExpansion.AgriFarm", "OpenListStock", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_303), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(304, 88, "AgriExpansion.AgriFarm", "PlotLabel", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_304), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(305, 94, "AgriExpansion.AgriFarm", "RefreshPlot", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_305), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(306, 98, "AgriExpansion.AgriFarm", "RunAnimals", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_306), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(307, 103, "AgriExpansion.AgriFarm", "UpdateStock", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_307), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(308, 104, "AgriExpansion.AgriFarm", "WaterReport", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_308), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(309, 106, "AgriExpansion.AgriFarm", "WindowCaption", "System.String, System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_309), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(310, 107, "AgriExpansion.AgriFarm", "Withdraw", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_310), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(311, 116, "AgriExpansion.AgriFarmHandbook", "Build", "GameItem, System.Func`3<System.Int32,System.Int32,System.Int32>&", new Type[] { typeof(global::GameItem), ((typeof(global::System.Func<,,>)).MakeGenericType(new Type[] { typeof(global::System.Int32), typeof(global::System.Int32), typeof(global::System.Int32) })).MakeByRefType() }, typeof(GeneratedManagedPatch_311), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(312, 125, "AgriExpansion.AgriFiberItems", "Refresh", "GameItem, AgriExpansion.FiberProduct", new Type[] { typeof(global::GameItem), ModReflect.FindType("AgriExpansion.FiberProduct") }, typeof(GeneratedManagedPatch_312), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(313, 126, "AgriExpansion.AgriFiberMachine", "Create", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_313), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(314, 128, "AgriExpansion.AgriFiberMachine", "get_ManualText", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_314), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(315, 136, "AgriExpansion.AgriFoodItems", "Create", "AgriExpansion.FoodKind", new Type[] { ModReflect.FindType("AgriExpansion.FoodKind") }, typeof(GeneratedManagedPatch_315), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(316, 137, "AgriExpansion.AgriFoodItems", "RefreshDescription", "GameItem, AgriExpansion.FoodKind", new Type[] { typeof(global::GameItem), ModReflect.FindType("AgriExpansion.FoodKind") }, typeof(GeneratedManagedPatch_316), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(317, 138, "AgriExpansion.AgriFoodMachine", "Create", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_317), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(318, 140, "AgriExpansion.AgriFoodMachine", "get_ManualText", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_318), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(319, 142, "AgriExpansion.AgriFoodProduction", "TryPack", "GameItem, GameInventory, GameGridInventory, AgriExpansion.FoodKind, System.String&", new Type[] { typeof(global::GameItem), typeof(global::GameInventory), typeof(global::GameGridInventory), ModReflect.FindType("AgriExpansion.FoodKind"), (typeof(global::System.String)).MakeByRefType() }, typeof(GeneratedManagedPatch_319), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(320, 143, "AgriExpansion.AgriFoodRules", "Plan", "AgriExpansion.FoodKind, System.Collections.Generic.IReadOnlyList`1<AgriExpansion.FoodMaterial>", new Type[] { ModReflect.FindType("AgriExpansion.FoodKind"), (typeof(global::System.Collections.Generic.IReadOnlyList<>)).MakeGenericType(new Type[] { ModReflect.FindType("AgriExpansion.FoodMaterial") }) }, typeof(GeneratedManagedPatch_320), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(321, 146, "AgriExpansion.AgriIndustry", "Buttons", "GameItem, GameInventory, System.Func`1<System.Int32>, System.Action, System.Action`1<System.String>", new Type[] { typeof(global::GameItem), typeof(global::GameInventory), (typeof(global::System.Func<>)).MakeGenericType(new Type[] { typeof(global::System.Int32) }), typeof(global::System.Action), (typeof(global::System.Action<>)).MakeGenericType(new Type[] { typeof(global::System.String) }) }, typeof(GeneratedManagedPatch_321), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(322, 148, "AgriExpansion.AgriIndustry", "RefillFrom", "AgriExpansion.AgriFarm, GameItem, GameInventory, System.Int32", new Type[] { ModReflect.FindType("AgriExpansion.AgriFarm"), typeof(global::GameItem), typeof(global::GameInventory), typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_322), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(323, 151, "AgriExpansion.AgriIronSmelting", "AppendInstructions", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_323), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(324, 153, "AgriExpansion.AgriItems", "get_AlgaeDescription", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_324), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(325, 158, "AgriExpansion.AgriItems", "get_IronFruitDescription", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_325), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(326, 164, "AgriExpansion.AgriItems+<>c", "<Register>b__10_0", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_326), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(327, 188, "AgriExpansion.AgriPerfumeMachines", "CreateBlender", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_327), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(328, 190, "AgriExpansion.AgriPerfumeMachines+Blender", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_328), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(329, 204, "AgriExpansion.AgriPerfumeProcessor", "Create", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_329), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(330, 223, "AgriExpansion.AgriSuperManual", "Crop", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_330), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(331, 225, "AgriExpansion.AgriText", ".cctor", "", null, typeof(GeneratedManagedPatch_331), "Transpiler", true, null));
-            bindings.Add(new ManagedExactBinding(332, 226, "AgriExpansion.AgriText", "Get", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_332), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(333, 228, "AgriExpansion.AgriText", "SavedText", "System.String, System.Boolean", new Type[] { typeof(global::System.String), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_333), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(334, 229, "AgriExpansion.AgriText", "Translate", "System.String, System.Boolean", new Type[] { typeof(global::System.String), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_334), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(335, 230, "AgriExpansion.AgriTraits", "Register", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_335), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(336, 231, "AgriExpansion.AgriFarm", "get_WaterNames", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_336), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(337, 232, "AgriExpansion.AgriFarmMachine", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_337), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(338, 234, "AgriExpansion.AgriFarm", "get_WaterNames", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_338), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(339, 235, "AgriExpansion.AgriNextTraits", "Register", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_339), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(340, 238, "AgriExpansion.AgriFarm", "ApplyMineralRatio", "GameItem, System.Int32, System.Boolean", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_340), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(341, 244, "AgriExpansion.AgriCookbookText", "Review", "AgriExpansion.CookingRecipe, System.Boolean", new Type[] { ModReflect.FindType("AgriExpansion.CookingRecipe"), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_341), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(342, 248, "AgriExpansion.AgriFarmMachine", "Create", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_342), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(343, 251, "AgriExpansion.AgriFarmMachine", "Create", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_343), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(344, 252, "AgriExpansion.AgriFarmMachine", "Create", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_344), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(345, 262, "AgriExpansion.AgriMilkingMachine+MilkingView", "Collect", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_345), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(346, 267, "AgriExpansion.AgriFarm", "ProjectName", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_346), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(347, 281, "AgriExpansion.AgriFarm", "BuildAnimalProject", "GameItem, System.Int32, System.Int32", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_347), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(348, 283, "AgriExpansion.AgriFarm", "BuildAnimalProject", "GameItem, System.Int32, System.Int32", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_348), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(349, 285, "AgriExpansion.AgriFarm", "BuildAnimalProject", "GameItem, System.Int32, System.Int32", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_349), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(350, 286, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_350), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(351, 287, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_351), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(352, 288, "AgriExpansion.AgriFarm", ".cctor", "", null, typeof(GeneratedManagedPatch_352), "Transpiler", true, null));
-            bindings.Add(new ManagedExactBinding(353, 289, "AgriExpansion.TailorView", "Requirements", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_353), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(354, 290, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_354), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(355, 291, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_355), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(356, 292, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_356), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(357, 347, "AgriExpansion.TailorView", "Requirements", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_357), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(358, 349, "AgriExpansion.TailorView", "Requirements", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_358), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(359, 350, "AgriExpansion.TailorView", "Requirements", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_359), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(360, 352, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_360), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(361, 354, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_361), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(362, 358, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_362), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(363, 360, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_363), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(364, 362, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_364), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(365, 364, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_365), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(366, 374, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_366), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(367, 378, "AgriExpansion.AgriMilkingMachine+MilkingView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_367), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(368, 382, "AgriExpansion.AgriMilkingMachine+MilkingView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_368), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(369, 396, "AgriExpansion.AgriCookingItems", "Describe", "GameItem, AgriExpansion.CookingRecipe", new Type[] { typeof(global::GameItem), ModReflect.FindType("AgriExpansion.CookingRecipe") }, typeof(GeneratedManagedPatch_369), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(370, 397, "AgriExpansion.AgriCookingItems", "Describe", "GameItem, AgriExpansion.CookingRecipe", new Type[] { typeof(global::GameItem), ModReflect.FindType("AgriExpansion.CookingRecipe") }, typeof(GeneratedManagedPatch_370), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(371, 413, "AgriExpansion.AgriDeliveryMachine", "Create", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_371), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(372, 436, "AgriExpansion.AgriEleanorStory", "Open", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_372), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(373, 442, "AgriExpansion.AgriFarm", "ProjectName", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_373), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(374, 443, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_374), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(375, 445, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_375), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(376, 450, "AgriExpansion.AgriFarm", "BuildAnimalProject", "GameItem, System.Int32, System.Int32", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_376), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(251, 0, "AgriExpansion.AgriChefNight", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_251), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(252, 0, "AgriExpansion.AgriChefSettingsWindow", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_252), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(253, 0, "AgriExpansion.AgriCookbook", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_253), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(254, 0, "AgriExpansion.AgriCookingItems", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_254), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(255, 0, "AgriExpansion.AgriIndustry", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_255), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(256, 0, "AgriExpansion.AgriCropHandbook", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_256), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(257, 0, "AgriExpansion.AgriDelivery", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_257), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(258, 0, "AgriExpansion.AgriDeliveryMachine", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_258), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(259, 0, "AgriExpansion.AgriEleanorStory", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_259), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(260, 0, "AgriExpansion.AgriFarmAccess", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_260), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(261, 0, "AgriExpansion.AgriFarm", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_261), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(262, 0, "AgriExpansion.AgriFarmHandbook", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_262), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(263, 0, "AgriExpansion.AgriFarmMachine", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_263), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(264, 0, "AgriExpansion.AgriFarmSecurity", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_264), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(265, 0, "AgriExpansion.AgriLivestockAccess", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_265), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(266, 0, "AgriExpansion.AgriLivestockItems", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_266), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(267, 0, "AgriExpansion.AgriMilkingMachine", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_267), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(268, 0, "AgriExpansion.AgriNextCatalog", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_268), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(269, 0, "AgriExpansion.AgriPerfumeItems", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_269), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(270, 0, "AgriExpansion.AgriPerfumeMachines", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_270), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(271, 0, "AgriExpansion.AgriPerfumeManual", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_271), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(272, 0, "AgriExpansion.AgriPerfumeManualText", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_272), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(273, 0, "AgriExpansion.AgriPerfumeProcessor", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_273), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(274, 0, "AgriExpansion.AgriSuperCrops", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_274), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(275, 0, "AgriExpansion.AgriTailoringGameWindow", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_275), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(276, 0, "AgriExpansion.AgriTailoring", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_276), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(277, 0, "AgriExpansion.AgriTailoringManual", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_277), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(278, 0, "AgriExpansion.AgriTrade", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_278), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(279, 0, "AgriExpansion.AgriTradeNativeDispatch", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_279), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(280, 0, "AgriExpansion.AgriTradeRules", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_280), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(281, 0, "AgriExpansion.AgriWineAccess", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_281), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(282, 0, "AgriExpansion.AgriWineCatalog", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_282), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(283, 0, "AgriExpansion.AgriWineCellar", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_283), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(284, 0, "AgriExpansion.AgriWineItems", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_284), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(285, 0, "AgriExpansion.AgriWineTerminal", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_285), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(286, 0, "AgriExpansion.AgriWineWaterTank", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_286), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(287, 2, "AgriExpansion.AgriChemRecipeNote", "Refresh", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_287), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(288, 11, "AgriExpansion.AgriCookingItems", "Describe", "GameItem, AgriExpansion.CookingRecipe", new Type[] { typeof(global::GameItem), ModReflect.FindType("AgriExpansion.CookingRecipe") }, typeof(GeneratedManagedPatch_288), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(289, 13, "AgriExpansion.AgriCookingItems+<>c__DisplayClass6_0", "<Note>b__0", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_289), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(290, 20, "AgriExpansion.AgriCropHandbook", "BuildBook", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_290), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(291, 28, "AgriExpansion.AgriDressingProtection", "get_StatusText", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_291), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(292, 42, "AgriExpansion.AgriEleanorStory", "Open", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_292), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(293, 43, "AgriExpansion.AgriEleanorStory", "OpenGoodsShop", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_293), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(294, 46, "AgriExpansion.AgriEleanorStory", "RefreshWindow", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_294), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(295, 56, "AgriExpansion.AgriFarm", "BuildJournal", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_295), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(296, 64, "AgriExpansion.AgriFarm", "EndJournal", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_296), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(297, 72, "AgriExpansion.AgriFarm", "IndustryPolicy", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_297), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(298, 74, "AgriExpansion.AgriFarm", "Metric", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_298), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(299, 76, "AgriExpansion.AgriFarm", "OpenAnimals", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_299), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(300, 80, "AgriExpansion.AgriFarm", "OpenPlot", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_300), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(301, 82, "AgriExpansion.AgriFarm", "OpenRecyclingSettings", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_301), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(302, 86, "AgriExpansion.AgriFarm", "OpenListStock", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_302), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(303, 88, "AgriExpansion.AgriFarm", "PlotLabel", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_303), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(304, 94, "AgriExpansion.AgriFarm", "RefreshPlot", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_304), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(305, 98, "AgriExpansion.AgriFarm", "RunAnimals", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_305), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(306, 103, "AgriExpansion.AgriFarm", "UpdateStock", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_306), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(307, 104, "AgriExpansion.AgriFarm", "WaterReport", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_307), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(308, 106, "AgriExpansion.AgriFarm", "WindowCaption", "System.String, System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_308), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(309, 107, "AgriExpansion.AgriFarm", "Withdraw", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_309), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(310, 116, "AgriExpansion.AgriFarmHandbook", "Build", "GameItem, System.Func`3<System.Int32,System.Int32,System.Int32>&", new Type[] { typeof(global::GameItem), ((typeof(global::System.Func<,,>)).MakeGenericType(new Type[] { typeof(global::System.Int32), typeof(global::System.Int32), typeof(global::System.Int32) })).MakeByRefType() }, typeof(GeneratedManagedPatch_310), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(311, 125, "AgriExpansion.AgriFiberItems", "Refresh", "GameItem, AgriExpansion.FiberProduct", new Type[] { typeof(global::GameItem), ModReflect.FindType("AgriExpansion.FiberProduct") }, typeof(GeneratedManagedPatch_311), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(312, 126, "AgriExpansion.AgriFiberMachine", "Create", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_312), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(313, 128, "AgriExpansion.AgriFiberMachine", "get_ManualText", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_313), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(314, 136, "AgriExpansion.AgriFoodItems", "Create", "AgriExpansion.FoodKind", new Type[] { ModReflect.FindType("AgriExpansion.FoodKind") }, typeof(GeneratedManagedPatch_314), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(315, 137, "AgriExpansion.AgriFoodItems", "RefreshDescription", "GameItem, AgriExpansion.FoodKind", new Type[] { typeof(global::GameItem), ModReflect.FindType("AgriExpansion.FoodKind") }, typeof(GeneratedManagedPatch_315), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(316, 138, "AgriExpansion.AgriFoodMachine", "Create", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_316), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(317, 140, "AgriExpansion.AgriFoodMachine", "get_ManualText", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_317), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(318, 142, "AgriExpansion.AgriFoodProduction", "TryPack", "GameItem, GameInventory, GameGridInventory, AgriExpansion.FoodKind, System.String&", new Type[] { typeof(global::GameItem), typeof(global::GameInventory), typeof(global::GameGridInventory), ModReflect.FindType("AgriExpansion.FoodKind"), (typeof(global::System.String)).MakeByRefType() }, typeof(GeneratedManagedPatch_318), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(319, 143, "AgriExpansion.AgriFoodRules", "Plan", "AgriExpansion.FoodKind, System.Collections.Generic.IReadOnlyList`1<AgriExpansion.FoodMaterial>", new Type[] { ModReflect.FindType("AgriExpansion.FoodKind"), (typeof(global::System.Collections.Generic.IReadOnlyList<>)).MakeGenericType(new Type[] { ModReflect.FindType("AgriExpansion.FoodMaterial") }) }, typeof(GeneratedManagedPatch_319), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(320, 146, "AgriExpansion.AgriIndustry", "Buttons", "GameItem, GameInventory, System.Func`1<System.Int32>, System.Action, System.Action`1<System.String>", new Type[] { typeof(global::GameItem), typeof(global::GameInventory), (typeof(global::System.Func<>)).MakeGenericType(new Type[] { typeof(global::System.Int32) }), typeof(global::System.Action), (typeof(global::System.Action<>)).MakeGenericType(new Type[] { typeof(global::System.String) }) }, typeof(GeneratedManagedPatch_320), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(321, 148, "AgriExpansion.AgriIndustry", "RefillFrom", "AgriExpansion.AgriFarm, GameItem, GameInventory, System.Int32", new Type[] { ModReflect.FindType("AgriExpansion.AgriFarm"), typeof(global::GameItem), typeof(global::GameInventory), typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_321), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(322, 151, "AgriExpansion.AgriIronSmelting", "AppendInstructions", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_322), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(323, 153, "AgriExpansion.AgriItems", "get_AlgaeDescription", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_323), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(324, 158, "AgriExpansion.AgriItems", "get_IronFruitDescription", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_324), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(325, 164, "AgriExpansion.AgriItems+<>c", "<Register>b__10_0", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_325), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(326, 188, "AgriExpansion.AgriPerfumeMachines", "CreateBlender", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_326), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(327, 190, "AgriExpansion.AgriPerfumeMachines+Blender", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_327), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(328, 204, "AgriExpansion.AgriPerfumeProcessor", "Create", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_328), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(329, 223, "AgriExpansion.AgriSuperManual", "Crop", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_329), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(330, 225, "AgriExpansion.AgriText", ".cctor", "", null, typeof(GeneratedManagedPatch_330), "Transpiler", true, null));
+            bindings.Add(new ManagedExactBinding(331, 226, "AgriExpansion.AgriText", "Get", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_331), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(332, 228, "AgriExpansion.AgriText", "SavedText", "System.String, System.Boolean", new Type[] { typeof(global::System.String), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_332), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(333, 229, "AgriExpansion.AgriText", "Translate", "System.String, System.Boolean", new Type[] { typeof(global::System.String), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_333), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(334, 230, "AgriExpansion.AgriTraits", "Register", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_334), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(335, 231, "AgriExpansion.AgriFarm", "get_WaterNames", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_335), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(336, 232, "AgriExpansion.AgriFarmMachine", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_336), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(337, 234, "AgriExpansion.AgriFarm", "get_WaterNames", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_337), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(338, 235, "AgriExpansion.AgriNextTraits", "Register", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_338), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(339, 238, "AgriExpansion.AgriFarm", "ApplyMineralRatio", "GameItem, System.Int32, System.Boolean", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_339), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(340, 244, "AgriExpansion.AgriCookbookText", "Review", "AgriExpansion.CookingRecipe, System.Boolean", new Type[] { ModReflect.FindType("AgriExpansion.CookingRecipe"), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_340), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(341, 248, "AgriExpansion.AgriFarmMachine", "Create", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_341), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(342, 251, "AgriExpansion.AgriFarmMachine", "Create", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_342), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(343, 252, "AgriExpansion.AgriFarmMachine", "Create", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_343), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(344, 262, "AgriExpansion.AgriMilkingMachine+MilkingView", "Collect", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_344), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(345, 267, "AgriExpansion.AgriFarm", "ProjectName", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_345), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(346, 281, "AgriExpansion.AgriFarm", "BuildAnimalProject", "GameItem, System.Int32, System.Int32", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_346), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(347, 283, "AgriExpansion.AgriFarm", "BuildAnimalProject", "GameItem, System.Int32, System.Int32", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_347), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(348, 285, "AgriExpansion.AgriFarm", "BuildAnimalProject", "GameItem, System.Int32, System.Int32", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_348), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(349, 286, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_349), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(350, 287, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_350), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(351, 288, "AgriExpansion.AgriFarm", ".cctor", "", null, typeof(GeneratedManagedPatch_351), "Transpiler", true, null));
+            bindings.Add(new ManagedExactBinding(352, 289, "AgriExpansion.TailorView", "Requirements", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_352), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(353, 290, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_353), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(354, 291, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_354), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(355, 292, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_355), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(356, 347, "AgriExpansion.TailorView", "Requirements", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_356), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(357, 349, "AgriExpansion.TailorView", "Requirements", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_357), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(358, 350, "AgriExpansion.TailorView", "Requirements", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_358), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(359, 352, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_359), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(360, 354, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_360), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(361, 358, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_361), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(362, 360, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_362), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(363, 362, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_363), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(364, 364, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_364), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(365, 374, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_365), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(366, 378, "AgriExpansion.AgriMilkingMachine+MilkingView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_366), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(367, 382, "AgriExpansion.AgriMilkingMachine+MilkingView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_367), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(368, 396, "AgriExpansion.AgriCookingItems", "Describe", "GameItem, AgriExpansion.CookingRecipe", new Type[] { typeof(global::GameItem), ModReflect.FindType("AgriExpansion.CookingRecipe") }, typeof(GeneratedManagedPatch_368), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(369, 397, "AgriExpansion.AgriCookingItems", "Describe", "GameItem, AgriExpansion.CookingRecipe", new Type[] { typeof(global::GameItem), ModReflect.FindType("AgriExpansion.CookingRecipe") }, typeof(GeneratedManagedPatch_369), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(370, 413, "AgriExpansion.AgriDeliveryMachine", "Create", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_370), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(371, 436, "AgriExpansion.AgriEleanorStory", "Open", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_371), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(372, 442, "AgriExpansion.AgriFarm", "ProjectName", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_372), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(373, 443, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_373), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(374, 445, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_374), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(375, 450, "AgriExpansion.AgriFarm", "BuildAnimalProject", "GameItem, System.Int32, System.Int32", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_375), "Transpiler", false, null));
         }
 
         private static void Add_8_1(ICollection<ManagedExactBinding> bindings)
         {
-            bindings.Add(new ManagedExactBinding(377, 451, "AgriExpansion.AgriFarm", "BuildAnimalProject", "GameItem, System.Int32, System.Int32", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_377), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(378, 452, "AgriExpansion.AgriFarm", "BuildAnimalProject", "GameItem, System.Int32, System.Int32", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_378), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(379, 453, "AgriExpansion.AgriFarm", "ApplyMineralRatio", "GameItem, System.Int32, System.Boolean", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_379), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(380, 455, "AgriExpansion.AgriFarm", "ApplyMineralRatio", "GameItem, System.Int32, System.Boolean", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_380), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(381, 510, "AgriExpansion.AgriFarmMachine", "Create", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_381), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(382, 516, "AgriExpansion.AgriFoodMachine", "Create", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_382), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(383, 556, "AgriExpansion.AgriLivestockItems+<>c", "<Register>b__10_2", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_383), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(384, 582, "AgriExpansion.AgriMilkingMachine+MilkingView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_384), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(385, 584, "AgriExpansion.AgriMilkingMachine+MilkingView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_385), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(386, 588, "AgriExpansion.AgriMilkingMachine+MilkingView", "Collect", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_386), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(387, 597, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_387), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(388, 598, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_388), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(389, 600, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_389), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(390, 601, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_390), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(391, 602, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_391), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(392, 603, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_392), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(393, 605, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_393), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(394, 606, "AgriExpansion.TailorView", "Requirements", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_394), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(395, 608, "AgriExpansion.TailorView", "Requirements", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_395), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(396, 622, "AgriExpansion.AgriSuperManual", "Crop", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_396), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(397, 661, "AgriExpansion.AgriTailoringManualText", "Profession", "System.Int32, System.Boolean", new Type[] { typeof(global::System.Int32), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_397), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(398, 662, "AgriExpansion.AgriTailoringManualText", "Profession", "System.Int32, System.Boolean", new Type[] { typeof(global::System.Int32), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_398), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(399, 663, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_399), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(400, 670, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_400), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(401, 680, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_401), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(402, 681, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_402), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(403, 687, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_403), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(404, 688, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_404), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(405, 694, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_405), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(406, 732, "AgriExpansion.AgriMilkingMachine", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_406), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(407, 733, "AgriExpansion.AgriFarm", "<RepairText>b__96_0", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_407), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(408, 734, "AgriExpansion.AgriUniformItems", "Effects", "System.Int32, System.Int32", new Type[] { typeof(global::System.Int32), typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_408), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(409, 735, "AgriExpansion.AgriPerfumeManualText+<>c", "<Recipes>b__11_0", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_409), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(410, 737, "AgriExpansion.AgriWineItems", "PresentEmpty", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_410), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(411, 741, "AgriExpansion.AgriFarm", "OpenTradeMachines", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_411), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(412, 745, "AgriExpansion.AgriFarm", "OpenGraphicalStock", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_412), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(413, 781, "AgriExpansion.AgriTrade", "ProjectDetail", "AgriExpansion.AgriFarm", new Type[] { ModReflect.FindType("AgriExpansion.AgriFarm") }, typeof(GeneratedManagedPatch_413), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(414, 786, "AgriExpansion.AgriTrade", "SalesPage", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_414), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(415, 787, "AgriExpansion.AgriTrade", "RequirementText", "AgriExpansion.AgriTradeRequirement", new Type[] { ModReflect.FindType("AgriExpansion.AgriTradeRequirement") }, typeof(GeneratedManagedPatch_415), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(416, 788, "AgriExpansion.AgriTrade", "SalesSettings", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_416), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(417, 792, "AgriExpansion.AgriTradeNativeDispatch+<>c__DisplayClass2_0", "<ChooseStock>g__Show|2", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_417), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(418, 801, "AgriExpansion.AgriWineTerminal", "SetupManufacturing", "AgriExpansion.AgriFarmItem", new Type[] { ModReflect.FindType("AgriExpansion.AgriFarmItem") }, typeof(GeneratedManagedPatch_418), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(419, 802, "AgriExpansion.AgriWineTerminal", "RefreshManufacturing", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_419), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(420, 805, "AgriExpansion.AgriWineTerminal", ".ctor", "GameItem, GameSlotInventory, GameSlotInventory, GameGridInventory, GameGridScrollableInventory, GameSlotInventory, GameGridScrollableInventory, GameGridInventory, GameGridInventory", null, typeof(GeneratedManagedPatch_420), "Transpiler", true, null));
-            bindings.Add(new ManagedExactBinding(421, 813, "AgriExpansion.AgriIndustry", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_421), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(422, 814, "AgriExpansion.AgriFarm", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_422), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(423, 815, "AgriExpansion.AgriTrade", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_423), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(424, 816, "AgriExpansion.AgriTradeNativeDispatch", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_424), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(425, 817, "AgriExpansion.AgriWineAccess", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_425), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(426, 818, "AgriExpansion.AgriWineCellar", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_426), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(427, 819, "AgriExpansion.AgriWineItems", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_427), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(428, 820, "AgriExpansion.AgriWineTerminal", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_428), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(429, 821, "AgriExpansion.AgriTradeRules", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_429), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(430, 822, "AgriExpansion.AgriLivestockItems", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_430), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(431, 823, "AgriExpansion.AgriDelivery", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_431), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(432, 824, "AgriExpansion.AgriFarmHandbook", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_432), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(433, 826, "AgriExpansion.AgriCookbook", "Build", "GameItem, AgriExpansion.CookingRecipe[], System.String, System.Int32, System.Int32&", new Type[] { typeof(global::GameItem), (ModReflect.FindType("AgriExpansion.CookingRecipe")).MakeArrayType(), typeof(global::System.String), typeof(global::System.Int32), (typeof(global::System.Int32)).MakeByRefType() }, typeof(GeneratedManagedPatch_433), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(434, 827, "AgriExpansion.AgriCookingItems", "Describe", "GameItem, AgriExpansion.CookingRecipe", new Type[] { typeof(global::GameItem), ModReflect.FindType("AgriExpansion.CookingRecipe") }, typeof(GeneratedManagedPatch_434), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(435, 828, "AgriExpansion.AgriCookingItems+<>c__DisplayClass6_0", "<Note>b__3", "GameItem, GameInventory, SlotMarker", new Type[] { typeof(global::GameItem), typeof(global::GameInventory), typeof(global::SlotMarker) }, typeof(GeneratedManagedPatch_435), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(436, 829, "AgriExpansion.AgriCookingRules", ".cctor", "", null, typeof(GeneratedManagedPatch_436), "Transpiler", true, null));
-            bindings.Add(new ManagedExactBinding(437, 830, "AgriExpansion.AgriCropRules", ".cctor", "", null, typeof(GeneratedManagedPatch_437), "Transpiler", true, null));
-            bindings.Add(new ManagedExactBinding(438, 831, "AgriExpansion.AgriDrinkRules", "Name", "System.String, System.Boolean", new Type[] { typeof(global::System.String), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_438), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(439, 832, "AgriExpansion.AgriDrinkRules", "WaterName", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_439), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(440, 833, "AgriExpansion.AgriDrinkRules", "EnglishMethod", "AgriExpansion.CookingRecipe", new Type[] { ModReflect.FindType("AgriExpansion.CookingRecipe") }, typeof(GeneratedManagedPatch_440), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(441, 834, "AgriExpansion.AgriDrinkRules", ".cctor", "", null, typeof(GeneratedManagedPatch_441), "Transpiler", true, null));
-            bindings.Add(new ManagedExactBinding(442, 835, "AgriExpansion.AgriFarmAccess", "GiveFarmerStart", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_442), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(443, 836, "AgriExpansion.AgriFarm", "ProjectName", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_443), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(444, 837, "AgriExpansion.AgriFarm", "BuildAnimalProject", "GameItem, System.Int32, System.Int32", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_444), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(445, 838, "AgriExpansion.AgriFarm", "ApplyMineralRatio", "GameItem, System.Int32, System.Boolean", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_445), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(446, 839, "AgriExpansion.AgriFarm", "SetLivestockCollection", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_446), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(447, 840, "AgriExpansion.AgriFarm", "ChooseEggCollection", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_447), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(448, 841, "AgriExpansion.AgriFarm", "RecycleFeces", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_448), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(449, 842, "AgriExpansion.AgriFarm", "OpenSeeds", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_449), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(450, 843, "AgriExpansion.AgriFarm", "get_WaterNames", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_450), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(451, 844, "AgriExpansion.AgriFarm", ".cctor", "", null, typeof(GeneratedManagedPatch_451), "Transpiler", true, null));
-            bindings.Add(new ManagedExactBinding(452, 845, "AgriExpansion.AgriFarm+<>c__DisplayClass359_0", "<Controls>b__33", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_452), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(453, 846, "AgriExpansion.AgriFarm+<>c__DisplayClass359_2", "<Controls>b__31", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_453), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(454, 847, "AgriExpansion.AgriFarm+<>c__DisplayClass45_0", "<OpenAnimalProject>b__2", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_454), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(455, 848, "AgriExpansion.AgriFarm+<>c__DisplayClass49_0", "<ProjectTile>b__2", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_455), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(456, 849, "AgriExpansion.AgriFarm+<>c__DisplayClass49_0", "<ProjectTile>b__3", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_456), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(457, 850, "AgriExpansion.AgriFarmFootprint", "Initialize", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_457), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(458, 851, "AgriExpansion.AgriFarmHandbook", "Build", "GameItem, System.Func`3<System.Int32,System.Int32,System.Int32>&", new Type[] { typeof(global::GameItem), ((typeof(global::System.Func<,,>)).MakeGenericType(new Type[] { typeof(global::System.Int32), typeof(global::System.Int32), typeof(global::System.Int32) })).MakeByRefType() }, typeof(GeneratedManagedPatch_458), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(459, 852, "AgriExpansion.AgriFarmSecurity", "Initialize", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_459), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(460, 853, "AgriExpansion.AgriLivestockCooking", "Name", "System.String, System.Boolean", new Type[] { typeof(global::System.String), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_460), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(461, 854, "AgriExpansion.AgriLivestockCooking", ".cctor", "", null, typeof(GeneratedManagedPatch_461), "Transpiler", true, null));
-            bindings.Add(new ManagedExactBinding(462, 855, "AgriExpansion.AgriLivestockItems", "RefreshAnimal", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_462), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(463, 856, "AgriExpansion.AgriLivestockItems", "RefreshEgg", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_463), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(464, 857, "AgriExpansion.AgriLivestockRules", ".cctor", "", null, typeof(GeneratedManagedPatch_464), "Transpiler", true, null));
-            bindings.Add(new ManagedExactBinding(465, 858, "AgriExpansion.AgriLivestockRuntime", "Tooltip", "RichTextBuilder, GameItem", new Type[] { typeof(global::RichTextBuilder), typeof(global::GameItem) }, typeof(GeneratedManagedPatch_465), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(466, 859, "AgriExpansion.AgriPerfumeDescriptions", ".cctor", "", null, typeof(GeneratedManagedPatch_466), "Transpiler", true, null));
-            bindings.Add(new ManagedExactBinding(467, 860, "AgriExpansion.AgriPerfumeManualText", ".cctor", "", null, typeof(GeneratedManagedPatch_467), "Transpiler", true, null));
-            bindings.Add(new ManagedExactBinding(468, 861, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_468), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(469, 862, "AgriExpansion.AgriUniformItems", "Refresh", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_469), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(470, 863, "AgriExpansion.AgriTailoringManualText", "Intro", "System.Boolean", new Type[] { typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_470), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(471, 864, "AgriExpansion.AgriTailoringManualText", "Flow", "System.Int32, System.Boolean", new Type[] { typeof(global::System.Int32), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_471), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(472, 865, "AgriExpansion.AgriTailoringManualText", "Craft", "System.Boolean", new Type[] { typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_472), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(473, 866, "AgriExpansion.AgriTailoringManualText", "Quality", "System.Boolean", new Type[] { typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_473), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(474, 867, "AgriExpansion.AgriTailoringManualText", "Profession", "System.Int32, System.Boolean", new Type[] { typeof(global::System.Int32), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_474), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(475, 868, "AgriExpansion.AgriTailoringRules", ".cctor", "", null, typeof(GeneratedManagedPatch_475), "Transpiler", true, null));
-            bindings.Add(new ManagedExactBinding(476, 869, "AgriExpansion.AgriTrade", "Show", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_476), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(477, 870, "AgriExpansion.AgriTrade", "RequirementText", "AgriExpansion.AgriTradeRequirement", new Type[] { ModReflect.FindType("AgriExpansion.AgriTradeRequirement") }, typeof(GeneratedManagedPatch_477), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(478, 871, "AgriExpansion.AgriTradeRules", ".cctor", "", null, typeof(GeneratedManagedPatch_478), "Transpiler", true, null));
-            bindings.Add(new ManagedExactBinding(479, 872, "AgriExpansion.AgriTraitDescriptions", "For", "System.String, System.Int32", new Type[] { typeof(global::System.String), typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_479), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(480, 873, "AgriExpansion.AgriFarmManualLivestockButcherPatch", "Prefix", "GameItem, System.Action`1<GameItem>", new Type[] { typeof(global::GameItem), (typeof(global::System.Action<>)).MakeGenericType(new Type[] { typeof(global::GameItem) }) }, typeof(GeneratedManagedPatch_480), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(481, 874, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_481), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(482, 875, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_482), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(483, 876, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_483), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(484, 877, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_484), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(485, 878, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_485), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(486, 879, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_486), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(487, 880, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_487), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(488, 881, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_488), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(489, 882, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_489), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(490, 883, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_490), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(491, 884, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_491), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(492, 885, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_492), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(493, 886, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_493), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(494, 887, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_494), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(495, 888, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_495), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(496, 889, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_496), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(497, 890, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_497), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(498, 891, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_498), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(499, 892, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_499), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(500, 893, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_500), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(501, 894, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_501), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(376, 451, "AgriExpansion.AgriFarm", "BuildAnimalProject", "GameItem, System.Int32, System.Int32", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_376), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(377, 452, "AgriExpansion.AgriFarm", "BuildAnimalProject", "GameItem, System.Int32, System.Int32", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_377), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(378, 453, "AgriExpansion.AgriFarm", "ApplyMineralRatio", "GameItem, System.Int32, System.Boolean", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_378), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(379, 455, "AgriExpansion.AgriFarm", "ApplyMineralRatio", "GameItem, System.Int32, System.Boolean", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_379), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(380, 510, "AgriExpansion.AgriFarmMachine", "Create", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_380), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(381, 516, "AgriExpansion.AgriFoodMachine", "Create", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_381), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(382, 556, "AgriExpansion.AgriLivestockItems+<>c", "<Register>b__10_2", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_382), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(383, 582, "AgriExpansion.AgriMilkingMachine+MilkingView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_383), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(384, 584, "AgriExpansion.AgriMilkingMachine+MilkingView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_384), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(385, 588, "AgriExpansion.AgriMilkingMachine+MilkingView", "Collect", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_385), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(386, 597, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_386), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(387, 598, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_387), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(388, 600, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_388), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(389, 601, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_389), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(390, 602, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_390), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(391, 603, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_391), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(392, 605, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_392), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(393, 606, "AgriExpansion.TailorView", "Requirements", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_393), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(394, 608, "AgriExpansion.TailorView", "Requirements", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_394), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(395, 622, "AgriExpansion.AgriSuperManual", "Crop", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_395), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(396, 661, "AgriExpansion.AgriTailoringManualText", "Profession", "System.Int32, System.Boolean", new Type[] { typeof(global::System.Int32), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_396), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(397, 662, "AgriExpansion.AgriTailoringManualText", "Profession", "System.Int32, System.Boolean", new Type[] { typeof(global::System.Int32), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_397), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(398, 663, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_398), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(399, 670, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_399), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(400, 680, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_400), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(401, 681, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_401), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(402, 687, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_402), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(403, 688, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_403), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(404, 694, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_404), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(405, 732, "AgriExpansion.AgriMilkingMachine", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_405), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(406, 733, "AgriExpansion.AgriFarm", "<RepairText>b__96_0", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_406), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(407, 734, "AgriExpansion.AgriUniformItems", "Effects", "System.Int32, System.Int32", new Type[] { typeof(global::System.Int32), typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_407), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(408, 735, "AgriExpansion.AgriPerfumeManualText+<>c", "<Recipes>b__11_0", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_408), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(409, 737, "AgriExpansion.AgriWineItems", "PresentEmpty", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_409), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(410, 741, "AgriExpansion.AgriFarm", "OpenTradeMachines", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_410), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(411, 745, "AgriExpansion.AgriFarm", "OpenGraphicalStock", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_411), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(412, 781, "AgriExpansion.AgriTrade", "ProjectDetail", "AgriExpansion.AgriFarm", new Type[] { ModReflect.FindType("AgriExpansion.AgriFarm") }, typeof(GeneratedManagedPatch_412), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(413, 786, "AgriExpansion.AgriTrade", "SalesPage", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_413), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(414, 787, "AgriExpansion.AgriTrade", "RequirementText", "AgriExpansion.AgriTradeRequirement", new Type[] { ModReflect.FindType("AgriExpansion.AgriTradeRequirement") }, typeof(GeneratedManagedPatch_414), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(415, 788, "AgriExpansion.AgriTrade", "SalesSettings", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_415), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(416, 792, "AgriExpansion.AgriTradeNativeDispatch+<>c__DisplayClass2_0", "<ChooseStock>g__Show|2", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_416), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(417, 801, "AgriExpansion.AgriWineTerminal", "SetupManufacturing", "AgriExpansion.AgriFarmItem", new Type[] { ModReflect.FindType("AgriExpansion.AgriFarmItem") }, typeof(GeneratedManagedPatch_417), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(418, 802, "AgriExpansion.AgriWineTerminal", "RefreshManufacturing", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_418), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(419, 805, "AgriExpansion.AgriWineTerminal", ".ctor", "GameItem, GameSlotInventory, GameSlotInventory, GameGridInventory, GameGridScrollableInventory, GameSlotInventory, GameGridScrollableInventory, GameGridInventory, GameGridInventory", null, typeof(GeneratedManagedPatch_419), "Transpiler", true, null));
+            bindings.Add(new ManagedExactBinding(420, 813, "AgriExpansion.AgriIndustry", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_420), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(421, 814, "AgriExpansion.AgriFarm", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_421), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(422, 815, "AgriExpansion.AgriTrade", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_422), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(423, 816, "AgriExpansion.AgriTradeNativeDispatch", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_423), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(424, 817, "AgriExpansion.AgriWineAccess", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_424), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(425, 818, "AgriExpansion.AgriWineCellar", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_425), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(426, 819, "AgriExpansion.AgriWineItems", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_426), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(427, 820, "AgriExpansion.AgriWineTerminal", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_427), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(428, 821, "AgriExpansion.AgriTradeRules", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_428), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(429, 822, "AgriExpansion.AgriLivestockItems", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_429), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(430, 823, "AgriExpansion.AgriDelivery", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_430), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(431, 824, "AgriExpansion.AgriFarmHandbook", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_431), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(432, 826, "AgriExpansion.AgriCookbook", "Build", "GameItem, AgriExpansion.CookingRecipe[], System.String, System.Int32, System.Int32&", new Type[] { typeof(global::GameItem), (ModReflect.FindType("AgriExpansion.CookingRecipe")).MakeArrayType(), typeof(global::System.String), typeof(global::System.Int32), (typeof(global::System.Int32)).MakeByRefType() }, typeof(GeneratedManagedPatch_432), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(433, 827, "AgriExpansion.AgriCookingItems", "Describe", "GameItem, AgriExpansion.CookingRecipe", new Type[] { typeof(global::GameItem), ModReflect.FindType("AgriExpansion.CookingRecipe") }, typeof(GeneratedManagedPatch_433), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(434, 828, "AgriExpansion.AgriCookingItems+<>c__DisplayClass6_0", "<Note>b__3", "GameItem, GameInventory, SlotMarker", new Type[] { typeof(global::GameItem), typeof(global::GameInventory), typeof(global::SlotMarker) }, typeof(GeneratedManagedPatch_434), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(435, 829, "AgriExpansion.AgriCookingRules", ".cctor", "", null, typeof(GeneratedManagedPatch_435), "Transpiler", true, null));
+            bindings.Add(new ManagedExactBinding(436, 830, "AgriExpansion.AgriCropRules", ".cctor", "", null, typeof(GeneratedManagedPatch_436), "Transpiler", true, null));
+            bindings.Add(new ManagedExactBinding(437, 831, "AgriExpansion.AgriDrinkRules", "Name", "System.String, System.Boolean", new Type[] { typeof(global::System.String), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_437), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(438, 832, "AgriExpansion.AgriDrinkRules", "WaterName", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_438), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(439, 833, "AgriExpansion.AgriDrinkRules", "EnglishMethod", "AgriExpansion.CookingRecipe", new Type[] { ModReflect.FindType("AgriExpansion.CookingRecipe") }, typeof(GeneratedManagedPatch_439), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(440, 834, "AgriExpansion.AgriDrinkRules", ".cctor", "", null, typeof(GeneratedManagedPatch_440), "Transpiler", true, null));
+            bindings.Add(new ManagedExactBinding(441, 835, "AgriExpansion.AgriFarmAccess", "GiveFarmerStart", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_441), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(442, 836, "AgriExpansion.AgriFarm", "ProjectName", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_442), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(443, 837, "AgriExpansion.AgriFarm", "BuildAnimalProject", "GameItem, System.Int32, System.Int32", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_443), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(444, 838, "AgriExpansion.AgriFarm", "ApplyMineralRatio", "GameItem, System.Int32, System.Boolean", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_444), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(445, 839, "AgriExpansion.AgriFarm", "SetLivestockCollection", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_445), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(446, 840, "AgriExpansion.AgriFarm", "ChooseEggCollection", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_446), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(447, 841, "AgriExpansion.AgriFarm", "RecycleFeces", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_447), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(448, 842, "AgriExpansion.AgriFarm", "OpenSeeds", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_448), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(449, 843, "AgriExpansion.AgriFarm", "get_WaterNames", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_449), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(450, 844, "AgriExpansion.AgriFarm", ".cctor", "", null, typeof(GeneratedManagedPatch_450), "Transpiler", true, null));
+            bindings.Add(new ManagedExactBinding(451, 845, "AgriExpansion.AgriFarm+<>c__DisplayClass359_0", "<Controls>b__33", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_451), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(452, 846, "AgriExpansion.AgriFarm+<>c__DisplayClass359_2", "<Controls>b__31", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_452), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(453, 847, "AgriExpansion.AgriFarm+<>c__DisplayClass45_0", "<OpenAnimalProject>b__2", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_453), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(454, 848, "AgriExpansion.AgriFarm+<>c__DisplayClass49_0", "<ProjectTile>b__2", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_454), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(455, 849, "AgriExpansion.AgriFarm+<>c__DisplayClass49_0", "<ProjectTile>b__3", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_455), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(456, 850, "AgriExpansion.AgriFarmFootprint", "Initialize", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_456), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(457, 851, "AgriExpansion.AgriFarmHandbook", "Build", "GameItem, System.Func`3<System.Int32,System.Int32,System.Int32>&", new Type[] { typeof(global::GameItem), ((typeof(global::System.Func<,,>)).MakeGenericType(new Type[] { typeof(global::System.Int32), typeof(global::System.Int32), typeof(global::System.Int32) })).MakeByRefType() }, typeof(GeneratedManagedPatch_457), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(458, 852, "AgriExpansion.AgriFarmSecurity", "Initialize", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_458), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(459, 853, "AgriExpansion.AgriLivestockCooking", "Name", "System.String, System.Boolean", new Type[] { typeof(global::System.String), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_459), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(460, 854, "AgriExpansion.AgriLivestockCooking", ".cctor", "", null, typeof(GeneratedManagedPatch_460), "Transpiler", true, null));
+            bindings.Add(new ManagedExactBinding(461, 855, "AgriExpansion.AgriLivestockItems", "RefreshAnimal", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_461), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(462, 856, "AgriExpansion.AgriLivestockItems", "RefreshEgg", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_462), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(463, 857, "AgriExpansion.AgriLivestockRules", ".cctor", "", null, typeof(GeneratedManagedPatch_463), "Transpiler", true, null));
+            bindings.Add(new ManagedExactBinding(464, 858, "AgriExpansion.AgriLivestockRuntime", "Tooltip", "RichTextBuilder, GameItem", new Type[] { typeof(global::RichTextBuilder), typeof(global::GameItem) }, typeof(GeneratedManagedPatch_464), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(465, 859, "AgriExpansion.AgriPerfumeDescriptions", ".cctor", "", null, typeof(GeneratedManagedPatch_465), "Transpiler", true, null));
+            bindings.Add(new ManagedExactBinding(466, 860, "AgriExpansion.AgriPerfumeManualText", ".cctor", "", null, typeof(GeneratedManagedPatch_466), "Transpiler", true, null));
+            bindings.Add(new ManagedExactBinding(467, 861, "AgriExpansion.TailorView", "Refresh", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_467), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(468, 862, "AgriExpansion.AgriUniformItems", "Refresh", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_468), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(469, 863, "AgriExpansion.AgriTailoringManualText", "Intro", "System.Boolean", new Type[] { typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_469), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(470, 864, "AgriExpansion.AgriTailoringManualText", "Flow", "System.Int32, System.Boolean", new Type[] { typeof(global::System.Int32), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_470), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(471, 865, "AgriExpansion.AgriTailoringManualText", "Craft", "System.Boolean", new Type[] { typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_471), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(472, 866, "AgriExpansion.AgriTailoringManualText", "Quality", "System.Boolean", new Type[] { typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_472), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(473, 867, "AgriExpansion.AgriTailoringManualText", "Profession", "System.Int32, System.Boolean", new Type[] { typeof(global::System.Int32), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_473), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(474, 868, "AgriExpansion.AgriTailoringRules", ".cctor", "", null, typeof(GeneratedManagedPatch_474), "Transpiler", true, null));
+            bindings.Add(new ManagedExactBinding(475, 869, "AgriExpansion.AgriTrade", "Show", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_475), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(476, 870, "AgriExpansion.AgriTrade", "RequirementText", "AgriExpansion.AgriTradeRequirement", new Type[] { ModReflect.FindType("AgriExpansion.AgriTradeRequirement") }, typeof(GeneratedManagedPatch_476), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(477, 871, "AgriExpansion.AgriTradeRules", ".cctor", "", null, typeof(GeneratedManagedPatch_477), "Transpiler", true, null));
+            bindings.Add(new ManagedExactBinding(478, 872, "AgriExpansion.AgriTraitDescriptions", "For", "System.String, System.Int32", new Type[] { typeof(global::System.String), typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_478), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(479, 873, "AgriExpansion.AgriFarmManualLivestockButcherPatch", "Prefix", "GameItem, System.Action`1<GameItem>", new Type[] { typeof(global::GameItem), (typeof(global::System.Action<>)).MakeGenericType(new Type[] { typeof(global::GameItem) }) }, typeof(GeneratedManagedPatch_479), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(480, 874, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_480), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(481, 875, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_481), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(482, 876, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_482), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(483, 877, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_483), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(484, 878, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_484), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(485, 879, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_485), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(486, 880, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_486), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(487, 881, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_487), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(488, 882, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_488), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(489, 883, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_489), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(490, 884, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_490), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(491, 885, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_491), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(492, 886, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_492), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(493, 887, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_493), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(494, 888, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_494), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(495, 889, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_495), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(496, 890, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_496), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(497, 891, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_497), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(498, 892, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_498), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(499, 893, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_499), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(500, 894, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_500), "Transpiler", false, null));
         }
 
         private static void Add_8_2(ICollection<ManagedExactBinding> bindings)
         {
-            bindings.Add(new ManagedExactBinding(502, 895, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_502), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(503, 896, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_503), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(504, 897, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_504), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(505, 898, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_505), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(506, 899, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_506), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(507, 900, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_507), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(508, 901, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_508), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(509, 902, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_509), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(510, 903, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_510), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(511, 904, "AgriExpansion.TailorView", "Requirements", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_511), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(512, 905, "AgriExpansion.TailorView", "Requirements", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_512), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(513, 906, "AgriExpansion.TailorView", "Requirements", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_513), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(514, 907, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_514), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(515, 908, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_515), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(516, 909, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_516), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(517, 910, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_517), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(518, 911, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_518), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(519, 912, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_519), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(520, 913, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_520), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(521, 914, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_521), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(522, 915, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_522), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(523, 916, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_523), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(524, 917, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_524), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(525, 918, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_525), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(526, 919, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_526), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(527, 920, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_527), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(528, 921, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_528), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(529, 922, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_529), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(530, 923, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_530), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(531, 924, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_531), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(532, 925, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_532), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(533, 926, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_533), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(534, 927, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_534), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(535, 928, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_535), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(536, 929, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_536), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(537, 930, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_537), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(538, 931, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_538), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(539, 932, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_539), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(540, 933, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_540), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(541, 934, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_541), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(542, 935, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_542), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(543, 936, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_543), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(544, 937, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_544), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(545, 938, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_545), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(546, 939, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_546), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(547, 940, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_547), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(548, 941, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_548), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(549, 942, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_549), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(550, 943, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_550), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(551, 944, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_551), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(552, 945, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_552), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(553, 946, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_553), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(554, 947, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_554), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(555, 948, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_555), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(556, 949, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_556), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(557, 950, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_557), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(558, 951, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_558), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(559, 952, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_559), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(560, 953, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_560), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(561, 954, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_561), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(562, 955, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_562), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(563, 956, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_563), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(564, 957, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_564), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(565, 958, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_565), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(566, 959, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_566), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(567, 960, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_567), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(568, 961, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_568), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(569, 962, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_569), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(570, 963, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_570), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(571, 964, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_571), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(572, 965, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_572), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(573, 966, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_573), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(574, 967, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_574), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(575, 968, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_575), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(576, 969, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_576), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(577, 970, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_577), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(578, 971, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_578), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(579, 972, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_579), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(580, 973, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_580), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(581, 974, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_581), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(582, 975, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_582), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(583, 976, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_583), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(584, 977, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_584), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(585, 978, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_585), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(586, 979, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_586), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(587, 980, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_587), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(588, 981, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_588), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(589, 982, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_589), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(590, 983, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_590), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(591, 984, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_591), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(592, 985, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_592), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(593, 986, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_593), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(594, 987, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_594), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(595, 988, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_595), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(596, 989, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_596), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(597, 990, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_597), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(598, 991, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_598), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(599, 992, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_599), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(600, 993, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_600), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(601, 994, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_601), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(602, 995, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_602), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(603, 996, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_603), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(604, 997, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_604), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(605, 998, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_605), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(606, 999, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_606), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(607, 1000, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_607), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(608, 1001, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_608), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(609, 1002, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_609), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(610, 1003, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_610), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(611, 1004, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_611), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(612, 1005, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_612), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(613, 1006, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_613), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(614, 1007, "AgriExpansion.AgriFarm", "RunAnimals", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_614), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(615, 1008, "AgriExpansion.AgriFarm", "RunAnimals", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_615), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(616, 1009, "AgriExpansion.AgriFarm", "RunAnimals", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_616), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(617, 1010, "AgriExpansion.AgriFarm", "RunAnimals", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_617), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(618, 1011, "AgriExpansion.AgriItems", "CreateHarvestVariant", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_618), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(619, 1012, "AgriExpansion.AgriLivestockItems", "CreateAnimal", "System.String, System.Boolean, System.Int32", new Type[] { typeof(global::System.String), typeof(global::System.Boolean), typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_619), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(620, 1013, "AgriExpansion.AgriPerfumePresentation", "Install", "PixelWindow, PixelElement", new Type[] { typeof(global::PixelWindow), typeof(global::PixelElement) }, typeof(GeneratedManagedPatch_620), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(621, 1014, "AgriExpansion.AgriProcessingLayout", "Layout", "System.Collections.Generic.List`1<GameItem>, System.Int32, System.Int32, System.Int32&", new Type[] { (typeof(global::System.Collections.Generic.List<>)).MakeGenericType(new Type[] { typeof(global::GameItem) }), typeof(global::System.Int32), typeof(global::System.Int32), (typeof(global::System.Int32)).MakeByRefType() }, typeof(GeneratedManagedPatch_621), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(622, 1015, "AgriExpansion.AgriProcessingPanelLayout", "Apply", "MachineryPanelRow, System.Boolean, MachineryStack, MachineryText", new Type[] { typeof(global::MachineryPanelRow), typeof(global::System.Boolean), typeof(global::MachineryStack), typeof(global::MachineryText) }, typeof(GeneratedManagedPatch_622), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(623, 1016, "AgriExpansion.AgriUniformGunAssembly+<Transpiler>d__1", "MoveNext", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_623), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(624, 1017, "AgriExpansion.AgriUniformRatGenetics+<Transpiler>d__6", "MoveNext", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_624), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(625, 1018, "AgriExpansion.AgriLivestockCage", "RepairSlots", "GameItem, GameGridInventory", new Type[] { typeof(global::GameItem), typeof(global::GameGridInventory) }, typeof(GeneratedManagedPatch_625), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(626, 1019, "AgriExpansion.AgriPerfumeWorld", "CreateAudience", "System.Int32, System.Int32", new Type[] { typeof(global::System.Int32), typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_626), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(501, 895, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_501), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(502, 896, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_502), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(503, 897, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_503), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(504, 898, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_504), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(505, 899, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_505), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(506, 900, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_506), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(507, 901, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_507), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(508, 902, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_508), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(509, 903, "AgriExpansion.AgriFarm", "ProjectCosts", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_509), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(510, 904, "AgriExpansion.TailorView", "Requirements", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_510), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(511, 905, "AgriExpansion.TailorView", "Requirements", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_511), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(512, 906, "AgriExpansion.TailorView", "Requirements", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_512), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(513, 907, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_513), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(514, 908, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_514), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(515, 909, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_515), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(516, 910, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_516), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(517, 911, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_517), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(518, 912, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_518), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(519, 913, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_519), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(520, 914, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_520), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(521, 915, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_521), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(522, 916, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_522), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(523, 917, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_523), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(524, 918, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_524), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(525, 919, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_525), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(526, 920, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_526), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(527, 921, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_527), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(528, 922, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_528), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(529, 923, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_529), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(530, 924, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_530), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(531, 925, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_531), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(532, 926, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_532), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(533, 927, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_533), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(534, 928, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_534), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(535, 929, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_535), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(536, 930, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_536), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(537, 931, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_537), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(538, 932, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_538), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(539, 933, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_539), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(540, 934, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_540), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(541, 935, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_541), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(542, 936, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_542), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(543, 937, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_543), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(544, 938, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_544), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(545, 939, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_545), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(546, 940, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_546), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(547, 941, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_547), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(548, 942, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_548), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(549, 943, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_549), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(550, 944, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_550), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(551, 945, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_551), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(552, 946, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_552), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(553, 947, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_553), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(554, 948, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_554), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(555, 949, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_555), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(556, 950, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_556), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(557, 951, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_557), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(558, 952, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_558), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(559, 953, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_559), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(560, 954, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_560), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(561, 955, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_561), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(562, 956, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_562), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(563, 957, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_563), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(564, 958, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_564), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(565, 959, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_565), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(566, 960, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_566), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(567, 961, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_567), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(568, 962, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_568), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(569, 963, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_569), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(570, 964, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_570), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(571, 965, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_571), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(572, 966, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_572), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(573, 967, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_573), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(574, 968, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_574), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(575, 969, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_575), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(576, 970, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_576), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(577, 971, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_577), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(578, 972, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_578), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(579, 973, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_579), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(580, 974, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_580), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(581, 975, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_581), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(582, 976, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_582), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(583, 977, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_583), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(584, 978, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_584), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(585, 979, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_585), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(586, 980, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_586), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(587, 981, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_587), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(588, 982, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_588), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(589, 983, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_589), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(590, 984, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_590), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(591, 985, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_591), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(592, 986, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_592), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(593, 987, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_593), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(594, 988, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_594), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(595, 989, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_595), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(596, 990, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_596), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(597, 991, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_597), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(598, 992, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_598), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(599, 993, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_599), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(600, 994, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_600), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(601, 995, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_601), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(602, 996, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_602), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(603, 997, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_603), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(604, 998, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_604), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(605, 999, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_605), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(606, 1000, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_606), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(607, 1001, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_607), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(608, 1002, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_608), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(609, 1003, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_609), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(610, 1004, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_610), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(611, 1005, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_611), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(612, 1006, "AgriExpansion.AgriTailoringRules", "Needs", "AgriExpansion.UniformRecipe, AgriExpansion.TailorStep", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") }, typeof(GeneratedManagedPatch_612), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(613, 1007, "AgriExpansion.AgriFarm", "RunAnimals", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_613), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(614, 1008, "AgriExpansion.AgriFarm", "RunAnimals", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_614), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(615, 1009, "AgriExpansion.AgriFarm", "RunAnimals", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_615), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(616, 1010, "AgriExpansion.AgriFarm", "RunAnimals", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_616), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(617, 1011, "AgriExpansion.AgriItems", "CreateHarvestVariant", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_617), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(618, 1012, "AgriExpansion.AgriLivestockItems", "CreateAnimal", "System.String, System.Boolean, System.Int32", new Type[] { typeof(global::System.String), typeof(global::System.Boolean), typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_618), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(619, 1013, "AgriExpansion.AgriPerfumePresentation", "Install", "PixelWindow, PixelElement", new Type[] { typeof(global::PixelWindow), typeof(global::PixelElement) }, typeof(GeneratedManagedPatch_619), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(620, 1014, "AgriExpansion.AgriProcessingLayout", "Layout", "System.Collections.Generic.List`1<GameItem>, System.Int32, System.Int32, System.Int32&", new Type[] { (typeof(global::System.Collections.Generic.List<>)).MakeGenericType(new Type[] { typeof(global::GameItem) }), typeof(global::System.Int32), typeof(global::System.Int32), (typeof(global::System.Int32)).MakeByRefType() }, typeof(GeneratedManagedPatch_620), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(621, 1015, "AgriExpansion.AgriProcessingPanelLayout", "Apply", "MachineryPanelRow, System.Boolean, MachineryStack, MachineryText", new Type[] { typeof(global::MachineryPanelRow), typeof(global::System.Boolean), typeof(global::MachineryStack), typeof(global::MachineryText) }, typeof(GeneratedManagedPatch_621), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(622, 1016, "AgriExpansion.AgriUniformGunAssembly+<Transpiler>d__1", "MoveNext", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_622), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(623, 1017, "AgriExpansion.AgriUniformRatGenetics+<Transpiler>d__6", "MoveNext", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_623), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(624, 1018, "AgriExpansion.AgriLivestockCage", "RepairSlots", "GameItem, GameGridInventory", new Type[] { typeof(global::GameItem), typeof(global::GameGridInventory) }, typeof(GeneratedManagedPatch_624), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(625, 1019, "AgriExpansion.AgriPerfumeWorld", "CreateAudience", "System.Int32, System.Int32", new Type[] { typeof(global::System.Int32), typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_625), "Transpiler", false, null));
         }
 
         private static void Add_8_3(ICollection<ManagedExactBinding> bindings)
         {
-            bindings.Add(new ManagedExactBinding(627, 1020, "AgriExpansion.AgriNextCatalog", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_627), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(628, 1021, "AgriExpansion.AgriWineItems", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_628), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(629, 1022, "AgriExpansion.AgriTrade", "RefreshSalesView", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_629), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(630, 1032, "AgriExpansion.Flower", "Visitor", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_630), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(626, 1020, "AgriExpansion.AgriNextCatalog", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_626), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(627, 1021, "AgriExpansion.AgriWineItems", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_627), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(628, 1022, "AgriExpansion.AgriTrade", "RefreshSalesView", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_628), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(629, 1032, "AgriExpansion.Flower", "Visitor", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_629), "Transpiler", false, null));
         }
 
         private static void Add_9_0(ICollection<ManagedExactBinding> bindings)
         {
-            bindings.Add(new ManagedExactBinding(631, 0, "ClockSettings", "T", "System.String, System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_631), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(630, 0, "ClockSettings", "T", "System.String, System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_630), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(631, 1, "ClockSettings", "<RegisterOptions>b__3", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_631), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(632, 2, "ClockSettings", "<RegisterOptions>b__4", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_632), "Transpiler", false, null));
         }
 
         private static void Add_10_0(ICollection<ManagedExactBinding> bindings)
         {
-            bindings.Add(new ManagedExactBinding(632, 0, "StationEvents.TranslationCatalog", "Get", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_632), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(633, 1, "StationEvents.TranslationCatalog", "Get", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_633), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(633, 0, "StationEvents.TranslationCatalog", "Get", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_633), "Postfix", false, null));
         }
 
         private static void Add_11_0(ICollection<ManagedExactBinding> bindings)
@@ -1204,8 +1204,8 @@ namespace ProbablyStolenKo
             bindings.Add(new ManagedExactBinding(958, 22, "Yexiaoyang.InteriorExpansion.RoomProductionFeedbackRegression", "PlacePurifierModule", "GameGridInventory, System.String, System.Int32, System.Int32, System.Int32, System.Boolean", new Type[] { typeof(global::GameGridInventory), typeof(global::System.String), typeof(global::System.Int32), typeof(global::System.Int32), typeof(global::System.Int32), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_958), "Transpiler", false, null));
             bindings.Add(new ManagedExactBinding(959, 23, "Yexiaoyang.InteriorExpansion.RoomProductionFeedbackRegression", "VerifyLinkedHoppers", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_959), "Transpiler", false, null));
             bindings.Add(new ManagedExactBinding(960, 24, "Yexiaoyang.InteriorExpansion.RoomProductionFeedbackRegression", "PlaceOnMachine", "Yexiaoyang.InteriorExpansion.RoomState, Yexiaoyang.InteriorExpansion.RoomLevelDef, GameGridInventory, GameItem", new Type[] { ModReflect.FindType("Yexiaoyang.InteriorExpansion.RoomState"), ModReflect.FindType("Yexiaoyang.InteriorExpansion.RoomLevelDef"), typeof(global::GameGridInventory), typeof(global::GameItem) }, typeof(GeneratedManagedPatch_960), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(961, 25, "Yexiaoyang.InteriorExpansion.RoomProductionFeedbackRegression+<>c__DisplayClass10_0", "<VerifyLinkedHoppers>b__4", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_961), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(962, 26, "Yexiaoyang.InteriorExpansion.RoomProductionFeedbackRegression+<>c__DisplayClass10_0", "<VerifyLinkedHoppers>b__6", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_962), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(961, 25, "Yexiaoyang.InteriorExpansion.RoomProductionFeedbackRegression+<>c__DisplayClass11_0", "<VerifyLinkedHoppers>b__4", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_961), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(962, 26, "Yexiaoyang.InteriorExpansion.RoomProductionFeedbackRegression+<>c__DisplayClass11_0", "<VerifyLinkedHoppers>b__6", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_962), "Transpiler", false, null));
             bindings.Add(new ManagedExactBinding(963, 27, "Yexiaoyang.InteriorExpansion.RoomRegressionSuite+<Cases>d__4", "MoveNext", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_963), "Transpiler", false, null));
             bindings.Add(new ManagedExactBinding(964, 28, "Yexiaoyang.InteriorExpansion.DistrictService", "Populate", "Yexiaoyang.InteriorExpansion.DistrictState, System.Boolean, System.Boolean", new Type[] { ModReflect.FindType("Yexiaoyang.InteriorExpansion.DistrictState"), typeof(global::System.Boolean), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_964), "Transpiler", false, null));
             bindings.Add(new ManagedExactBinding(965, 29, "Yexiaoyang.InteriorExpansion.DistrictService", "QueueLoot", "Yexiaoyang.InteriorExpansion.DistrictState, System.Int32, System.Int32, System.Nullable`1<System.Int32>, System.Boolean", new Type[] { ModReflect.FindType("Yexiaoyang.InteriorExpansion.DistrictState"), typeof(global::System.Int32), typeof(global::System.Int32), (typeof(global::System.Nullable<>)).MakeGenericType(new Type[] { typeof(global::System.Int32) }), typeof(global::System.Boolean) }, typeof(GeneratedManagedPatch_965), "Transpiler", false, null));
@@ -1243,7 +1243,7 @@ namespace ProbablyStolenKo
             bindings.Add(new ManagedExactBinding(997, 61, "Yexiaoyang.InteriorExpansion.DefinitionRegistry", "ReadRoot", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_997), "Transpiler", false, null));
             bindings.Add(new ManagedExactBinding(998, 62, "Yexiaoyang.InteriorExpansion.ItemDefinitions", "Require", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_998), "Transpiler", false, null));
             bindings.Add(new ManagedExactBinding(999, 63, "Yexiaoyang.InteriorExpansion.MechFactory", "InstallMatchingLimbs", "Yexiaoyang.InteriorExpansion.FactoryFrame", new Type[] { ModReflect.FindType("Yexiaoyang.InteriorExpansion.FactoryFrame") }, typeof(GeneratedManagedPatch_999), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1000, 64, "Yexiaoyang.InteriorExpansion.RoomFacilities+<EnsureSteps>d__32", "MoveNext", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1000), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(1000, 64, "Yexiaoyang.InteriorExpansion.RoomFacilities+<EnsureSteps>d__40", "MoveNext", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1000), "Transpiler", false, null));
             bindings.Add(new ManagedExactBinding(1001, 65, "Yexiaoyang.InteriorExpansion.RoomFacilities", "DisconnectIrrigationPipeline", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_1001), "Transpiler", false, null));
             bindings.Add(new ManagedExactBinding(1002, 66, "Yexiaoyang.InteriorExpansion.RoomFacilities", "GrowGrid", "GameItem, System.Int32, System.Int32, GameGridInventory", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Int32), typeof(global::GameGridInventory) }, typeof(GeneratedManagedPatch_1002), "Transpiler", false, null));
             bindings.Add(new ManagedExactBinding(1003, 67, "Yexiaoyang.InteriorExpansion.RoomFacilities", "AddFixed", "GameGridInventory, GameItem", new Type[] { typeof(global::GameGridInventory), typeof(global::GameItem) }, typeof(GeneratedManagedPatch_1003), "Transpiler", false, null));
@@ -1325,9 +1325,9 @@ namespace ProbablyStolenKo
 
         private static void Add_22_0(ICollection<ManagedExactBinding> bindings)
         {
-            bindings.Add(new ManagedExactBinding(1074, 0, "CartelSupply", "Sync", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1074), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1075, 1, "ArtificialMeat", "Enable", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1075), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1076, 2, "ReloadingPress", "Enable", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1076), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(1074, 0, "VanillaChemExt.CartelSupply", "Sync", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1074), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(1075, 1, "VanillaChemExt.ArtificialMeat", "Enable", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1075), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(1076, 2, "VanillaChemExt.ReloadingPress", "Enable", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1076), "Transpiler", false, null));
         }
 
         private static void Add_23_0(ICollection<ManagedExactBinding> bindings)
@@ -1392,67 +1392,34 @@ namespace ProbablyStolenKo
             bindings.Add(new ManagedExactBinding(1118, 6, "UpperBlackGlove.Counterfeit", "Durability", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_1118), "Transpiler", false, null));
             bindings.Add(new ManagedExactBinding(1119, 7, "UpperBlackGlove.Counterfeit", "Name", "GameItem", new Type[] { typeof(global::GameItem) }, typeof(GeneratedManagedPatch_1119), "Transpiler", false, null));
             bindings.Add(new ManagedExactBinding(1120, 8, "UpperBlackGlove.D20Runner", "OnGUI", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1120), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1121, 9, "UpperBlackGlove.JewelHeist", "BeginQte", "System.String, System.Single, System.Action, System.Action", new Type[] { typeof(global::System.String), typeof(global::System.Single), typeof(global::System.Action), typeof(global::System.Action) }, typeof(GeneratedManagedPatch_1121), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1122, 10, "UpperBlackGlove.JewelHeist", "DrawQte", "System.Single, System.Single, System.Single", new Type[] { typeof(global::System.Single), typeof(global::System.Single), typeof(global::System.Single) }, typeof(GeneratedManagedPatch_1122), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1123, 11, "UpperBlackGlove.JewelHeist", "VestName", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1123), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1124, 12, "UpperBlackGlove.JewelHeist", "DropLoot", "System.Int32", new Type[] { typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_1124), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1125, 13, "UpperBlackGlove.JewelHeist", "BuildOptions", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1125), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1126, 14, "UpperBlackGlove.JewelHeist", "ActLootCounter", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1126), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1127, 15, "UpperBlackGlove.JewelHeist", "ActSmashCabinet", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1127), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1128, 16, "UpperBlackGlove.JewelHeist", "ActWait", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1128), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1129, 17, "UpperBlackGlove.JewelHeist", "ActToBack", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1129), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1130, 18, "UpperBlackGlove.JewelHeist", "ActToFront", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1130), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1131, 19, "UpperBlackGlove.JewelHeist", "ActKillCamera", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1131), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1132, 20, "UpperBlackGlove.JewelHeist", "ActKillAlarm", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1132), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1133, 21, "UpperBlackGlove.JewelHeist", "ActShootGuard", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1133), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1134, 22, "UpperBlackGlove.JewelHeist", "AfterAction", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1134), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1135, 23, "UpperBlackGlove.JewelHeist", "ActEscape", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1135), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1136, 24, "UpperBlackGlove.JewelHeist", "Finish", "System.Boolean, System.Boolean, System.String, System.String", new Type[] { typeof(global::System.Boolean), typeof(global::System.Boolean), typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_1136), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1137, 25, "UpperBlackGlove.JewelHeist", "HandOverLoot", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1137), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1138, 26, "UpperBlackGlove.JewelHeist", "DrawPanel", "System.Single, System.Single", new Type[] { typeof(global::System.Single), typeof(global::System.Single) }, typeof(GeneratedManagedPatch_1138), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1139, 27, "UpperBlackGlove.JewelHeist", "PhaseName", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1139), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1140, 28, "UpperBlackGlove.JewelHeist", "<ActLootCounter>b__3", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1140), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1141, 29, "UpperBlackGlove.JewelHeist", "<ActSmashCabinet>b__6", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1141), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1142, 30, "UpperBlackGlove.JewelHeist", "<ActSmashCabinet>b__7", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1142), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1143, 31, "UpperBlackGlove.JewelHeist", "<ActWait>b__a", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1143), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1144, 32, "UpperBlackGlove.JewelHeist", "<ActWait>b__b", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1144), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1145, 33, "UpperBlackGlove.JewelHeist", "<ActToBack>b__e", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1145), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1146, 34, "UpperBlackGlove.JewelHeist", "<ActToBack>b__f", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1146), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1147, 35, "UpperBlackGlove.JewelHeist", "<ActKillCamera>b__12", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1147), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1148, 36, "UpperBlackGlove.JewelHeist", "<ActKillCamera>b__13", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1148), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1149, 37, "UpperBlackGlove.JewelHeist", "<ActKillAlarm>b__16", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1149), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1150, 38, "UpperBlackGlove.JewelHeist", "<ActKillAlarm>b__17", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1150), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1151, 39, "UpperBlackGlove.JewelHeist", "<ActShootGuard>b__1a", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1151), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1152, 40, "UpperBlackGlove.JewelHeist", "<ActShootGuard>b__1b", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1152), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1153, 41, "UpperBlackGlove.RentArc", "DrawRoomTalk", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1153), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1154, 42, "UpperBlackGlove.RentArc", "BuildEndLine", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1154), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1155, 43, "UpperBlackGlove.SudokuViewerRunner", "OnGUI", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1155), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1156, 44, "UpperBlackGlove.Servant", "DisplayName", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1156), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(1121, 9, "UpperBlackGlove.RentArc", "Open", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1121), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(1122, 10, "UpperBlackGlove.SudokuViewerRunner", "OnGUI", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1122), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(1123, 11, "UpperBlackGlove.Servant", "DisplayName", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1123), "Transpiler", false, null));
         }
 
         private static void Add_28_0(ICollection<ManagedExactBinding> bindings)
         {
-            bindings.Add(new ManagedExactBinding(1157, 0, "ProbablySmokers.Loc", "T", "System.String, System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_1157), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(1158, 0, "ProbablySmokers.Loc", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_1158), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(1159, 1, "ProbablySmokers.Loc", "Company", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_1159), "Postfix", false, null));
-            bindings.Add(new ManagedExactBinding(1160, 2, "ProbablySmokers.VossStory", "GiveNoteA4", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1160), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1161, 3, "ProbablySmokers.VossStory", "BuildVoss", "System.Int32, System.Int32", new Type[] { typeof(global::System.Int32), typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_1161), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1162, 4, "ProbablySmokers.VossStory+<>c__DisplayClass80_0", "<ReplaceSlipCharge>b__1", "TagState", new Type[] { typeof(global::TagState) }, typeof(GeneratedManagedPatch_1162), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1163, 5, "ProbablySmokers.VossStory", "QueueNews", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_1163), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(1124, 0, "ProbablySmokers.Loc", "T", "System.String, System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_1124), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(1125, 0, "ProbablySmokers.Loc", "T", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_1125), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(1126, 1, "ProbablySmokers.Loc", "Company", "System.String", new Type[] { typeof(global::System.String) }, typeof(GeneratedManagedPatch_1126), "Postfix", false, null));
+            bindings.Add(new ManagedExactBinding(1127, 2, "ProbablySmokers.VossStory", "GiveNoteA4", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1127), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(1128, 3, "ProbablySmokers.VossStory", "BuildVoss", "System.Int32, System.Int32", new Type[] { typeof(global::System.Int32), typeof(global::System.Int32) }, typeof(GeneratedManagedPatch_1128), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(1129, 4, "ProbablySmokers.VossStory+<>c__DisplayClass81_0", "<ReplaceSlipCharge>b__1", "TagState", new Type[] { typeof(global::TagState) }, typeof(GeneratedManagedPatch_1129), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(1130, 5, "ProbablySmokers.VossStory", "QueueNews", "System.String, System.String", new Type[] { typeof(global::System.String), typeof(global::System.String) }, typeof(GeneratedManagedPatch_1130), "Transpiler", false, null));
         }
 
         private static void Add_29_0(ICollection<ManagedExactBinding> bindings)
         {
-            bindings.Add(new ManagedExactBinding(1164, 0, "ProbablyContainers.Mod+<>c", "<InitConfig>b__10_0", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1164), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1165, 0, "ProbablyContainers.Mod+<>c", "<InitConfig>b__10_1", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1165), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1166, 0, "ProbablyContainers.Mod+<>c", "<InitConfig>b__10_2", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1166), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1167, 0, "ProbablyContainers.Mod+<>c", "<InitConfig>b__10_3", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1167), "Transpiler", false, null));
-            bindings.Add(new ManagedExactBinding(1168, 0, "ProbablyContainers.Mod+<>c", "<InitConfig>b__10_4", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1168), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(1131, 0, "ProbablyContainers.Mod+<>c", "<InitConfig>b__10_0", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1131), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(1132, 0, "ProbablyContainers.Mod+<>c", "<InitConfig>b__10_1", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1132), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(1133, 0, "ProbablyContainers.Mod+<>c", "<InitConfig>b__10_2", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1133), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(1134, 0, "ProbablyContainers.Mod+<>c", "<InitConfig>b__10_3", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1134), "Transpiler", false, null));
+            bindings.Add(new ManagedExactBinding(1135, 0, "ProbablyContainers.Mod+<>c", "<InitConfig>b__10_4", "", Type.EmptyTypes, typeof(GeneratedManagedPatch_1135), "Transpiler", false, null));
         }
 
         private static void Add_EleanorRescue_0(ICollection<ManagedExactBinding> bindings)
         {
-            bindings.Add(new ManagedExactBinding(1169, 0, "EleanorRescue.TextCatalog", ".cctor", "", null, typeof(GeneratedManagedPatch_1169), "Transpiler", true, null));
+            bindings.Add(new ManagedExactBinding(1136, 0, "EleanorRescue.TextCatalog", ".cctor", "", null, typeof(GeneratedManagedPatch_1136), "Transpiler", true, null));
         }
     }
 
@@ -1872,7 +1839,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(42);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("TackleShop.ModPresentationRuntime", "RefreshDetails", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("TackleShop.FishPowderChemistryRuntime", "EnsureRegistered", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 42);
     }
@@ -1882,7 +1849,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(43);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("TackleShop.FishPowderChemistryRuntime", "EnsureRegistered", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("TackleShop.FishPowderChemistryRuntime", "RemainingMilligrams", new Type[] { typeof(global::GameItem) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 43);
     }
@@ -1892,7 +1859,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(44);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("TackleShop.FishPowderChemistryRuntime", "RemainingMilligrams", new Type[] { typeof(global::GameItem) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("TackleShop.FishPowderChemistryRuntime", "SetRemainingMilligrams", new Type[] { typeof(global::GameItem), typeof(global::System.Int64), typeof(global::System.Int64) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 44);
     }
@@ -1902,7 +1869,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(45);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("TackleShop.FishPowderChemistryRuntime", "SetRemainingMilligrams", new Type[] { typeof(global::GameItem), typeof(global::System.Int64), typeof(global::System.Int64) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("TackleShop.FishPowderOriginRuntime", "Normalize", new Type[] { (typeof(global::System.Collections.Generic.Dictionary<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int64) }), (typeof(global::System.Collections.Generic.Dictionary<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int64) }) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 45);
     }
@@ -1912,7 +1879,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(46);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("TackleShop.FishPowderOriginRuntime", "Normalize", new Type[] { (typeof(global::System.Collections.Generic.Dictionary<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int64) }), (typeof(global::System.Collections.Generic.Dictionary<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int64) }) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("TackleShop.FishPowderOriginRuntime", "Read", new Type[] { typeof(global::GameItem) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 46);
     }
@@ -1922,7 +1889,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(47);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("TackleShop.FishPowderOriginRuntime", "Read", new Type[] { typeof(global::GameItem) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("TackleShop.FishPowderOriginRuntime", "ActualParts", new Type[] { typeof(global::GameItem) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 47);
     }
@@ -1932,7 +1899,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(48);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("TackleShop.FishPowderOriginRuntime", "ActualParts", new Type[] { typeof(global::GameItem) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("TackleShop.FishPowderOriginRuntime", "Write", new Type[] { typeof(global::GameItem), (typeof(global::System.Collections.Generic.Dictionary<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int64) }) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 48);
     }
@@ -1942,7 +1909,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(49);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("TackleShop.FishPowderOriginRuntime", "Write", new Type[] { typeof(global::GameItem), (typeof(global::System.Collections.Generic.Dictionary<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int64) }) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("TackleShop.ReagentElementGuideService", "ShowElementGuide", new Type[] { ModReflect.FindType("TackleShop.ReagentDeviceSession") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 49);
     }
@@ -1952,7 +1919,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(50);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("TackleShop.ReagentElementGuideService", "ShowElementGuide", new Type[] { ModReflect.FindType("TackleShop.ReagentDeviceSession") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("TackleShop.Mod.Items.Canning.CanSession", "Build", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 50);
     }
@@ -1962,7 +1929,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(51);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("TackleShop.Mod.Items.Canning.CanSession", "Build", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("TackleShop.ReagentMaterialValueRuntime", "MedicinalParts", new Type[] { (typeof(global::System.Collections.Generic.IDictionary<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int64) }) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 51);
     }
@@ -1972,7 +1939,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(52);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("TackleShop.ReagentMaterialValueRuntime", "MedicinalParts", new Type[] { (typeof(global::System.Collections.Generic.IDictionary<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int64) }) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("TackleShop.ReagentProductService", "ReadProduct", new Type[] { typeof(global::GameItem) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 52);
     }
@@ -1982,7 +1949,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(53);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("TackleShop.ReagentProductService", "ReadProduct", new Type[] { typeof(global::GameItem) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("TackleShop.ReleaseHost", "Run", new Type[] { typeof(global::System.Collections.IEnumerator) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 53);
     }
@@ -1992,7 +1959,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(54);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("TackleShop.ReleaseHost", "Run", new Type[] { typeof(global::System.Collections.IEnumerator) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.ArrangeFeedback", "OutcomeText", new Type[] { ModReflect.FindType("SmartInventoryArrange.ArrangeNotice"), typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 54);
     }
@@ -2002,7 +1969,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(55);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.ArrangeFeedback", "OutcomeText", new Type[] { ModReflect.FindType("SmartInventoryArrange.ArrangeNotice"), typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.ArrangeFeedback", "OverlayText", new Type[] { typeof(global::System.Double) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 55);
     }
@@ -2012,7 +1979,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(56);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.ArrangeFeedback", "OverlayText", new Type[] { typeof(global::System.Double) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.ArrangeUndo+<>c__DisplayClass28_0", "<Execute>g__Report|5", new Type[] { typeof(global::System.Exception) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 56);
     }
@@ -2022,7 +1989,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(57);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.ArrangeUndo+<>c__DisplayClass28_0", "<Execute>g__Report|5", new Type[] { typeof(global::System.Exception) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.ArrangeUndo+<Execute>d__28", "MoveNext", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 57);
     }
@@ -2032,7 +1999,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(58);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.ArrangeUndo+<Execute>d__28", "MoveNext", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.StartupCompatibility", "Prepare", new Type[] { ModReflect.FindType("SmartInventoryArrange.CompatFeature"), typeof(global::System.Type) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 58);
     }
@@ -2042,7 +2009,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(59);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.StartupCompatibility", "Prepare", new Type[] { ModReflect.FindType("SmartInventoryArrange.CompatFeature"), typeof(global::System.Type) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "UpdateFixedPage", new Type[] { ModReflect.FindType("SmartInventoryArrange.InputModifiers") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 59);
     }
@@ -2052,7 +2019,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(60);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "UpdateFixedPage", new Type[] { ModReflect.FindType("SmartInventoryArrange.InputModifiers") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "RuleCategory", new Type[] { ModReflect.FindType("SmartInventoryArrange.FixedRules+Item") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 60);
     }
@@ -2062,7 +2029,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(61);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "RuleCategory", new Type[] { ModReflect.FindType("SmartInventoryArrange.FixedRules+Item") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "DrawRuleRows", new Type[] { (typeof(global::System.Collections.Generic.IReadOnlyList<>)).MakeGenericType(new Type[] { ModReflect.FindType("SmartInventoryArrange.FixedRules+Item") }), typeof(global::System.Single), typeof(global::System.Single) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 61);
     }
@@ -2072,7 +2039,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(62);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "DrawRuleRows", new Type[] { (typeof(global::System.Collections.Generic.IReadOnlyList<>)).MakeGenericType(new Type[] { ModReflect.FindType("SmartInventoryArrange.FixedRules+Item") }), typeof(global::System.Single), typeof(global::System.Single) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "DrawRuleFooter", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 62);
     }
@@ -2082,7 +2049,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(63);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "DrawRuleFooter", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "DrawTypePicker", new Type[] { typeof(global::System.Single), typeof(global::System.Single) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 63);
     }
@@ -2092,7 +2059,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(64);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "DrawTypePicker", new Type[] { typeof(global::System.Single), typeof(global::System.Single) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "DrawFixedPage", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 64);
     }
@@ -2102,7 +2069,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(65);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "DrawFixedPage", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_WindowCaption", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 65);
     }
@@ -2112,7 +2079,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(66);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_WindowCaption", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_SortSection", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 66);
     }
@@ -2122,7 +2089,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(67);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_SortSection", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_SmartCaption", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 67);
     }
@@ -2132,7 +2099,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(68);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_SmartCaption", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_OpenCaption", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 68);
     }
@@ -2142,7 +2109,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(69);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_OpenCaption", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_UndoCaption", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 69);
     }
@@ -2152,7 +2119,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(70);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_UndoCaption", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_ExperimentalCaption", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 70);
     }
@@ -2162,7 +2129,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(71);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_ExperimentalCaption", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "MainCaption", new Type[] { ModReflect.FindType("SmartInventoryArrange.SettingsAction") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 71);
     }
@@ -2172,7 +2139,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(72);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "MainCaption", new Type[] { ModReflect.FindType("SmartInventoryArrange.SettingsAction") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "BuildMainLayout", new Type[] { (typeof(global::System.Func<,,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Single), typeof(global::System.Single) }), (typeof(global::System.Func<,,>)).MakeGenericType(new Type[] { typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.SettingsTextRole"), typeof(global::System.Single) }), ModReflect.FindType("SmartInventoryArrange.SettingsHotkeys"), typeof(global::System.Boolean), typeof(global::System.Single), typeof(global::System.Boolean), typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 72);
     }
@@ -2182,7 +2149,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(73);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "BuildMainLayout", new Type[] { (typeof(global::System.Func<,,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Single), typeof(global::System.Single) }), (typeof(global::System.Func<,,>)).MakeGenericType(new Type[] { typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.SettingsTextRole"), typeof(global::System.Single) }), ModReflect.FindType("SmartInventoryArrange.SettingsHotkeys"), typeof(global::System.Boolean), typeof(global::System.Single), typeof(global::System.Boolean), typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "SmallKey", new Type[] { typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.SettingsHotkey"), ModReflect.FindType("SmartInventoryArrange.SettingsBinding") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 73);
     }
@@ -2192,7 +2159,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(74);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "SmallKey", new Type[] { typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.SettingsHotkey"), ModReflect.FindType("SmartInventoryArrange.SettingsBinding") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "DrawMainPage", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 74);
     }
@@ -2202,7 +2169,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(75);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "DrawMainPage", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "ProcessAfterScopePointer", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 75);
     }
@@ -2212,7 +2179,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(76);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "ProcessAfterScopePointer", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("SmartInventoryArrange.UnifiedSettingsGui"), new Type[] { typeof(global::ModConfig) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 76);
     }
@@ -2222,7 +2189,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(77);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("SmartInventoryArrange.UnifiedSettingsGui"), new Type[] { typeof(global::ModConfig) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "Save", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 77);
     }
@@ -2232,7 +2199,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(78);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "Save", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "Bind", new Type[] { ModReflect.FindType("SmartInventoryArrange.SettingsBinding"), ModReflect.FindType("SmartInventoryArrange.SettingsHotkey") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 78);
     }
@@ -2242,7 +2209,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(79);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "Bind", new Type[] { ModReflect.FindType("SmartInventoryArrange.SettingsBinding"), ModReflect.FindType("SmartInventoryArrange.SettingsHotkey") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "Activate", new Type[] { ModReflect.FindType("SmartInventoryArrange.SettingsAction") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 79);
     }
@@ -2252,7 +2219,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(80);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "Activate", new Type[] { ModReflect.FindType("SmartInventoryArrange.SettingsAction") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "Display", new Type[] { ModReflect.FindType("SmartInventoryArrange.SettingsHotkey") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 80);
     }
@@ -2262,7 +2229,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(81);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "Display", new Type[] { ModReflect.FindType("SmartInventoryArrange.SettingsHotkey") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui+<>c", "<.ctor>b__270_0", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 81);
     }
@@ -2272,7 +2239,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(82);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui+<>c", "<.ctor>b__270_0", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui+<>c", "<.ctor>b__270_1", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 82);
     }
@@ -2282,7 +2249,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(83);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui+<>c", "<.ctor>b__270_1", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui+<>c", "<.ctor>b__270_2", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 83);
     }
@@ -2292,7 +2259,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(84);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui+<>c", "<.ctor>b__270_2", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui+<>c__DisplayClass174_0", "<BuildMainLayout>g__KeyWidth|10", new Type[] { ModReflect.FindType("SmartInventoryArrange.SettingsHotkey"), ModReflect.FindType("SmartInventoryArrange.SettingsBinding") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 84);
     }
@@ -2302,7 +2269,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(85);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui+<>c__DisplayClass174_0", "<BuildMainLayout>g__KeyWidth|10", new Type[] { ModReflect.FindType("SmartInventoryArrange.SettingsHotkey"), ModReflect.FindType("SmartInventoryArrange.SettingsBinding") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.FixedPlacementController", "Start", new Type[] { ModReflect.FindType("SmartInventoryArrange.FixedPlacementController+Request") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 85);
     }
@@ -2312,7 +2279,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(86);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.FixedPlacementController", "Start", new Type[] { ModReflect.FindType("SmartInventoryArrange.FixedPlacementController+Request") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.FixedPlacementController", "NoLayout", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 86);
     }
@@ -2322,7 +2289,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(87);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.FixedPlacementController", "NoLayout", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.FixedPlacementController", "Failed", new Type[] { typeof(global::System.Exception), ModReflect.FindType("SmartInventoryArrange.InventoryTransaction") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 87);
     }
@@ -2332,7 +2299,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(88);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.FixedPlacementController", "Failed", new Type[] { typeof(global::System.Exception), ModReflect.FindType("SmartInventoryArrange.InventoryTransaction") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.FixedPlacementController+<Execute>d__16", "MoveNext", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 88);
     }
@@ -2342,7 +2309,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(89);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.FixedPlacementController+<Execute>d__16", "MoveNext", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.FixedPlacementController+<ExecuteCross>d__23", "MoveNext", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 89);
     }
@@ -2352,7 +2319,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(90);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.FixedPlacementController+<ExecuteCross>d__23", "MoveNext", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.FixedRules", "Load", new Type[] { typeof(global::System.String) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 90);
     }
@@ -2362,7 +2329,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(91);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.FixedRules", "Load", new Type[] { typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.InsertUndo", "Execute", new Type[] { (typeof(global::System.Func<>)).MakeGenericType(new Type[] { typeof(global::System.Boolean) }), typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 91);
     }
@@ -2372,7 +2339,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(92);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.InsertUndo", "Execute", new Type[] { (typeof(global::System.Func<>)).MakeGenericType(new Type[] { typeof(global::System.Boolean) }), typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.InsertUndo", "<Execute>g__Changed|38_1", new Type[] { typeof(global::System.String) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 92);
     }
@@ -2382,7 +2349,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(93);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.InsertUndo", "<Execute>g__Changed|38_1", new Type[] { typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.InsertUndo", "<Execute>g__Occupied|38_2", new Type[] { typeof(global::System.String) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 93);
     }
@@ -2392,7 +2359,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(94);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.InsertUndo", "<Execute>g__Occupied|38_2", new Type[] { typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.InsertUndo+Change", "ToString", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 94);
     }
@@ -2402,7 +2369,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(95);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.InsertUndo+Change", "ToString", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.IntroNoticeVisual", "Measure", new Type[] { typeof(global::System.String), typeof(global::System.Single), typeof(global::System.Single), typeof(global::System.Boolean), typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 95);
     }
@@ -2412,7 +2379,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(96);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.IntroNoticeVisual", "Measure", new Type[] { typeof(global::System.String), typeof(global::System.Single), typeof(global::System.Single), typeof(global::System.Boolean), typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.MonoDiagnostics+<>c", "<Initialize>b__6_0", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 96);
     }
@@ -2422,7 +2389,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(97);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.MonoDiagnostics+<>c", "<Initialize>b__6_0", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.MonoDiagnostics+<>c", "<Initialize>b__6_1", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 97);
     }
@@ -2432,7 +2399,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(98);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.MonoDiagnostics+<>c", "<Initialize>b__6_1", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.NativeSmartMenu", "Open", new Type[] { typeof(global::ItemContextHandler) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 98);
     }
@@ -2442,7 +2409,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(99);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.NativeSmartMenu", "Open", new Type[] { typeof(global::ItemContextHandler) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.OpenInventoryBatch", "Start", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 99);
     }
@@ -2452,7 +2419,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(100);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.OpenInventoryBatch", "Start", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.OrientationIntro", "TryGetText", new Type[] { typeof(global::System.Double) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 100);
     }
@@ -2462,7 +2429,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(101);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.OrientationIntro", "TryGetText", new Type[] { typeof(global::System.Double) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.PostInsertArrange", "Tick", new Type[] { typeof(global::System.Double) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 101);
     }
@@ -2472,7 +2439,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(102);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.PostInsertArrange", "Tick", new Type[] { typeof(global::System.Double) });
+        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("SmartInventoryArrange.RussianText"), Type.EmptyTypes, searchForStatic: true);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 102);
     }
@@ -2482,7 +2449,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(103);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("SmartInventoryArrange.RussianText"), Type.EmptyTypes, searchForStatic: true);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsIntro", "TryGetText", new Type[] { typeof(global::System.Double) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 103);
     }
@@ -2492,7 +2459,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(104);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsIntro", "TryGetText", new Type[] { typeof(global::System.Double) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_0", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 104);
     }
@@ -2502,7 +2469,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(105);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_0", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_1", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 105);
     }
@@ -2512,7 +2479,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(106);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_1", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_4", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 106);
     }
@@ -2522,7 +2489,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(107);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_4", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_7", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 107);
     }
@@ -2532,7 +2499,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(108);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_7", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_8", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 108);
     }
@@ -2542,7 +2509,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(109);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_8", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_9", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 109);
     }
@@ -2552,7 +2519,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(110);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_9", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_10", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 110);
     }
@@ -2562,7 +2529,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(111);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_10", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_11", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 111);
     }
@@ -2572,7 +2539,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(112);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_11", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_12", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 112);
     }
@@ -2582,7 +2549,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(113);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_12", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_13", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 113);
     }
@@ -2592,7 +2559,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(114);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_13", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_15", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 114);
     }
@@ -2602,7 +2569,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(115);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_15", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_16", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 115);
     }
@@ -2612,7 +2579,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(116);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_16", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_17", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 116);
     }
@@ -2622,7 +2589,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(117);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_17", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_18", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 117);
     }
@@ -2632,7 +2599,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(118);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_18", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_19", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 118);
     }
@@ -2642,7 +2609,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(119);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_19", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_20", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 119);
     }
@@ -2652,7 +2619,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(120);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_20", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_21", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 120);
     }
@@ -2662,7 +2629,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(121);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_21", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_23", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 121);
     }
@@ -2672,7 +2639,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(122);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_23", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartArrangeMonoMod+<>c", "<Init>b__5_0", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 122);
     }
@@ -2682,7 +2649,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(123);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartArrangeMonoMod+<>c", "<Init>b__5_0", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartArrangeMonoMod+<>c", "<Init>b__5_1", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 123);
     }
@@ -2692,7 +2659,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(124);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartArrangeMonoMod+<>c", "<Init>b__5_1", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "RunningText", new Type[] { typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 124);
     }
@@ -2702,7 +2669,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(125);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "RunningText", new Type[] { typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "StageText", new Type[] { ModReflect.FindType("SmartInventoryArrange.InsertPhase") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 125);
     }
@@ -2712,7 +2679,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(126);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "StageText", new Type[] { ModReflect.FindType("SmartInventoryArrange.InsertPhase") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "Success", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 126);
     }
@@ -2722,7 +2689,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(127);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "Success", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "NoLayout", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 127);
     }
@@ -2732,7 +2699,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(128);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "NoLayout", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "Failed", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 128);
     }
@@ -2742,7 +2709,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(129);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "Failed", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "Cancelled", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 129);
     }
@@ -2752,7 +2719,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(130);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "Cancelled", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertStacks+Change", "ToString", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 130);
     }
@@ -2762,7 +2729,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(131);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertStacks+Change", "ToString", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertStatusGui", "SelectText", new Type[] { typeof(global::System.Double) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 131);
     }
@@ -2772,7 +2739,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(132);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertStatusGui", "SelectText", new Type[] { typeof(global::System.Double) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.IntroNoticeVisual", "Measure", new Type[] { typeof(global::System.String), typeof(global::System.Single), typeof(global::System.Single), typeof(global::System.Boolean), typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 132);
     }
@@ -2782,7 +2749,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(133);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.IntroNoticeVisual", "Measure", new Type[] { typeof(global::System.String), typeof(global::System.Single), typeof(global::System.Single), typeof(global::System.Boolean), typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.NativeSmartMenu", "Open", new Type[] { typeof(global::ItemContextHandler) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 133);
     }
@@ -2792,7 +2759,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(134);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.NativeSmartMenu", "Open", new Type[] { typeof(global::ItemContextHandler) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.OpenInventoryBatch", "Start", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 134);
     }
@@ -2802,7 +2769,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(135);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.OpenInventoryBatch", "Start", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartArrangeMod", "Run", new Type[] { typeof(global::GameGridInventory), typeof(global::System.Boolean), (typeof(global::System.Func<>)).MakeGenericType(new Type[] { typeof(global::System.Boolean) }), typeof(global::System.Int32), typeof(global::System.Int32), ModReflect.FindType("SmartInventoryArrange.ArrangeUndo+Group") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 135);
     }
@@ -2812,7 +2779,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(136);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartArrangeMod", "Run", new Type[] { typeof(global::GameGridInventory), typeof(global::System.Boolean), (typeof(global::System.Func<>)).MakeGenericType(new Type[] { typeof(global::System.Boolean) }), typeof(global::System.Int32), typeof(global::System.Int32), ModReflect.FindType("SmartInventoryArrange.ArrangeUndo+Group") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "DrawMainPage", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 136);
     }
@@ -2822,7 +2789,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(137);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "DrawMainPage", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_ModeName", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 137);
     }
@@ -2832,9 +2799,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(138);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_ModeName", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 138);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.ReleaseNotice", "Text", Type.EmptyTypes);
+        [HarmonyPostfix]
+        internal static void Postfix(ref string __result) => ManagedLiteralOverlay.PostfixStringBinding(ref __result, 138, koreanOnly: true);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_139
@@ -2842,7 +2809,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(139);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.ReleaseNotice", "Text", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.CompatText", "get_Current", Type.EmptyTypes);
         [HarmonyPostfix]
         internal static void Postfix(ref string __result) => ManagedLiteralOverlay.PostfixStringBinding(ref __result, 139, koreanOnly: true);
     }
@@ -2852,9 +2819,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(140);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.CompatText", "get_Current", Type.EmptyTypes);
-        [HarmonyPostfix]
-        internal static void Postfix(ref string __result) => ManagedLiteralOverlay.PostfixStringBinding(ref __result, 140, koreanOnly: true);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.CompatibilityMessages", "Feature", new Type[] { ModReflect.FindType("SmartInventoryArrange.CompatFeature") });
+        [HarmonyTranspiler]
+        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 140);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_141
@@ -2862,7 +2829,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(141);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.CompatibilityMessages", "Feature", new Type[] { ModReflect.FindType("SmartInventoryArrange.CompatFeature") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.CompatibilityMessages", "Summary", new Type[] { ModReflect.FindType("SmartInventoryArrange.CompatDiagnostic") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 141);
     }
@@ -2872,7 +2839,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(142);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.CompatibilityMessages", "Summary", new Type[] { ModReflect.FindType("SmartInventoryArrange.CompatDiagnostic") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.CompatibilityMessages", "MemberLine", new Type[] { ModReflect.FindType("SmartInventoryArrange.CompatDiagnostic") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 142);
     }
@@ -2882,7 +2849,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(143);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.CompatibilityMessages", "MemberLine", new Type[] { ModReflect.FindType("SmartInventoryArrange.CompatDiagnostic") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.CompatibilityMessages", "AffectedLine", new Type[] { ModReflect.FindType("SmartInventoryArrange.CompatFeature") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 143);
     }
@@ -2892,7 +2859,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(144);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.CompatibilityMessages", "AffectedLine", new Type[] { ModReflect.FindType("SmartInventoryArrange.CompatFeature") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.CompatibilityMessages", "OwnersLine", new Type[] { ModReflect.FindType("SmartInventoryArrange.CompatDiagnostic") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 144);
     }
@@ -2902,7 +2869,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(145);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.CompatibilityMessages", "OwnersLine", new Type[] { ModReflect.FindType("SmartInventoryArrange.CompatDiagnostic") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.CompatibilityMessages", "CopyText", new Type[] { (typeof(global::System.Collections.Generic.IEnumerable<>)).MakeGenericType(new Type[] { ModReflect.FindType("SmartInventoryArrange.CompatDiagnostic") }) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 145);
     }
@@ -2912,7 +2879,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(146);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.CompatibilityMessages", "CopyText", new Type[] { (typeof(global::System.Collections.Generic.IEnumerable<>)).MakeGenericType(new Type[] { ModReflect.FindType("SmartInventoryArrange.CompatDiagnostic") }) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.InputRecovery", "Ignored", new Type[] { typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.SettingsHotkey"), typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.InputModifiers"), typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 146);
     }
@@ -2922,7 +2889,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(147);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.InputRecovery", "Ignored", new Type[] { typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.SettingsHotkey"), typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.InputModifiers"), typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime", "get_ContentRoutingCaption", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 147);
     }
@@ -2932,7 +2899,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(148);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime", "get_ContentRoutingCaption", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime", "get_ContentRoutingHint", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 148);
     }
@@ -2942,7 +2909,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(149);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime", "get_ContentRoutingHint", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime", "get_HiddenInsertCaption", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 149);
     }
@@ -2952,7 +2919,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(150);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime", "get_HiddenInsertCaption", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime", "get_HiddenInsertHint", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 150);
     }
@@ -2962,7 +2929,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(151);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime", "get_HiddenInsertHint", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_2", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 151);
     }
@@ -2972,7 +2939,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(152);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_2", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_3", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 152);
     }
@@ -2982,7 +2949,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(153);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_3", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_5", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 153);
     }
@@ -2992,7 +2959,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(154);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_5", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_6", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 154);
     }
@@ -3002,7 +2969,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(155);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_6", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_14", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 155);
     }
@@ -3012,7 +2979,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(156);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_14", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_22", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 156);
     }
@@ -3022,7 +2989,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(157);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime+<>c", "<Initialize>b__92_22", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "RoutingStageText", new Type[] { ModReflect.FindType("SmartInventoryArrange.InsertPhase") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 157);
     }
@@ -3032,7 +2999,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(158);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "RoutingStageText", new Type[] { ModReflect.FindType("SmartInventoryArrange.InsertPhase") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "ClosedSuccess", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.String), typeof(global::System.String), typeof(global::System.Boolean), typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 158);
     }
@@ -3042,7 +3009,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(159);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "ClosedSuccess", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.String), typeof(global::System.String), typeof(global::System.Boolean), typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "RoutedSuccess", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.String), typeof(global::System.Char), typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 159);
     }
@@ -3052,7 +3019,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(160);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "RoutedSuccess", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.String), typeof(global::System.Char), typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "Failed", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 160);
     }
@@ -3062,7 +3029,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(161);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "Failed", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "Cancelled", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 161);
     }
@@ -3072,7 +3039,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(162);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "Cancelled", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.PostInsertArrange", "Tick", new Type[] { typeof(global::System.Double) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 162);
     }
@@ -3082,7 +3049,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(163);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.PostInsertArrange", "Tick", new Type[] { typeof(global::System.Double) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.OpenInventoryBatch", "Start", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 163);
     }
@@ -3092,7 +3059,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(164);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.OpenInventoryBatch", "Start", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.OpenInventoryBatch", "Tick", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 164);
     }
@@ -3102,7 +3069,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(165);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.OpenInventoryBatch", "Tick", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.OrientationIntro", "TryGetText", new Type[] { typeof(global::System.Double) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 165);
     }
@@ -3112,7 +3079,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(166);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.OrientationIntro", "TryGetText", new Type[] { typeof(global::System.Double) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsIntro", "TryGetText", new Type[] { typeof(global::System.Double) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 166);
     }
@@ -3122,7 +3089,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(167);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsIntro", "TryGetText", new Type[] { typeof(global::System.Double) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime", "get_ReferenceTabNamesCaption", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 167);
     }
@@ -3132,7 +3099,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(168);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime", "get_ReferenceTabNamesCaption", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime", "get_ReferenceTabNamesHint", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 168);
     }
@@ -3142,7 +3109,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(169);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime", "get_ReferenceTabNamesHint", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "NamedRoutedSuccess", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), (typeof(global::System.Collections.Generic.List<>)).MakeGenericType(new Type[] { (typeof(global::System.ValueTuple<,>)).MakeGenericType(new Type[] { typeof(global::System.Int32), typeof(global::System.Char) }) }), (typeof(global::System.String)).MakeArrayType(), typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 169);
     }
@@ -3152,7 +3119,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(170);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "NamedRoutedSuccess", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), (typeof(global::System.Collections.Generic.List<>)).MakeGenericType(new Type[] { (typeof(global::System.ValueTuple<,>)).MakeGenericType(new Type[] { typeof(global::System.Int32), typeof(global::System.Char) }) }), (typeof(global::System.String)).MakeArrayType(), typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback+<>c__DisplayClass33_0", "<NamedRoutedSuccess>g__Line|2", new Type[] { (typeof(global::System.ValueTuple<,>)).MakeGenericType(new Type[] { typeof(global::System.Int32), typeof(global::System.Char) }), typeof(global::System.Int32) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 170);
     }
@@ -3162,7 +3129,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(171);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback+<>c__DisplayClass33_0", "<NamedRoutedSuccess>g__Line|2", new Type[] { (typeof(global::System.ValueTuple<,>)).MakeGenericType(new Type[] { typeof(global::System.Int32), typeof(global::System.Char) }), typeof(global::System.Int32) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertStatusGui", "SelectText", new Type[] { typeof(global::System.Double) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 171);
     }
@@ -3172,7 +3139,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(172);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertStatusGui", "SelectText", new Type[] { typeof(global::System.Double) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_ReplayNoticeCaption", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 172);
     }
@@ -3182,7 +3149,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(173);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_ReplayNoticeCaption", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime", "get_BatchPageRoomCaption", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 173);
     }
@@ -3192,7 +3159,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(174);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime", "get_BatchPageRoomCaption", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime", "get_BatchPageRoomHint", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 174);
     }
@@ -3202,7 +3169,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(175);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SettingsRuntime", "get_BatchPageRoomHint", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.GameWork", "TickHost", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 175);
     }
@@ -3212,7 +3179,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(176);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.GameWork", "TickHost", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.PostInsertScopes+<>c", "<.cctor>b__26_7", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 176);
     }
@@ -3222,7 +3189,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(177);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.PostInsertScopes+<>c", "<.cctor>b__26_7", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.ClosedInsertOperation", "CompleteRouting", new Type[] { ModReflect.FindType("SmartInventoryArrange.PageRouteGesture"), ModReflect.FindType("SmartInventoryArrange.SmartInsertRequest"), typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 177);
     }
@@ -3232,7 +3199,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(178);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.ClosedInsertOperation", "CompleteRouting", new Type[] { ModReflect.FindType("SmartInventoryArrange.PageRouteGesture"), ModReflect.FindType("SmartInventoryArrange.SmartInsertRequest"), typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UndoInventory+Refused", "Report", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 178);
     }
@@ -3242,7 +3209,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(179);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UndoInventory+Refused", "Report", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "ShowCancellationReason", new Type[] { typeof(global::System.String) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 179);
     }
@@ -3252,7 +3219,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(180);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "ShowCancellationReason", new Type[] { typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "OutputReceipt", new Type[] { typeof(global::System.Int64), typeof(global::System.Int64) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 180);
     }
@@ -3262,7 +3229,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(181);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "OutputReceipt", new Type[] { typeof(global::System.Int64), typeof(global::System.Int64) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "CrossPageSuccess", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), (typeof(global::System.Collections.Generic.IReadOnlyList<>)).MakeGenericType(new Type[] { (typeof(global::System.ValueTuple<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int32) }) }) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 181);
     }
@@ -3272,7 +3239,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(182);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "CrossPageSuccess", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), (typeof(global::System.Collections.Generic.IReadOnlyList<>)).MakeGenericType(new Type[] { (typeof(global::System.ValueTuple<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int32) }) }) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback+<>c", "<CrossPageSuccess>b__31_1", new Type[] { (typeof(global::System.ValueTuple<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int32) }) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 182);
     }
@@ -3282,7 +3249,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(183);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback+<>c", "<CrossPageSuccess>b__31_1", new Type[] { (typeof(global::System.ValueTuple<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int32) }) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback+<>c", "<CrossPageSuccess>b__31_2", new Type[] { (typeof(global::System.ValueTuple<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int32) }) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 183);
     }
@@ -3292,7 +3259,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(184);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback+<>c", "<CrossPageSuccess>b__31_2", new Type[] { (typeof(global::System.ValueTuple<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int32) }) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback+<>c", "<CrossPageSuccess>b__31_3", new Type[] { (typeof(global::System.ValueTuple<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int32) }) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 184);
     }
@@ -3302,7 +3269,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(185);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback+<>c", "<CrossPageSuccess>b__31_3", new Type[] { (typeof(global::System.ValueTuple<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Int32) }) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UndoInventory", "AssertCurrent", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 185);
     }
@@ -3312,7 +3279,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(186);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UndoInventory", "AssertCurrent", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "RouteFallback", new Type[] { typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 186);
     }
@@ -3322,7 +3289,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(187);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "RouteFallback", new Type[] { typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.ArrangeFeedback", "ToastText", new Type[] { typeof(global::System.Boolean), typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 187);
     }
@@ -3332,7 +3299,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(188);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.ArrangeFeedback", "ToastText", new Type[] { typeof(global::System.Boolean), typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.ArrangeFeedback", "OverlayText", new Type[] { typeof(global::System.Double) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 188);
     }
@@ -3342,7 +3309,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(189);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.ArrangeFeedback", "OverlayText", new Type[] { typeof(global::System.Double) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "BuildMainLayout", new Type[] { (typeof(global::System.Func<,,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Single), typeof(global::System.Single) }), (typeof(global::System.Func<,,>)).MakeGenericType(new Type[] { typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.SettingsTextRole"), typeof(global::System.Single) }), ModReflect.FindType("SmartInventoryArrange.SettingsHotkeys"), typeof(global::System.Boolean), typeof(global::System.Single), typeof(global::System.Boolean), typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 189);
     }
@@ -3352,7 +3319,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(190);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "BuildMainLayout", new Type[] { (typeof(global::System.Func<,,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Single), typeof(global::System.Single) }), (typeof(global::System.Func<,,>)).MakeGenericType(new Type[] { typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.SettingsTextRole"), typeof(global::System.Single) }), ModReflect.FindType("SmartInventoryArrange.SettingsHotkeys"), typeof(global::System.Boolean), typeof(global::System.Single), typeof(global::System.Boolean), typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "LayoutAfterScopes", new Type[] { typeof(global::System.Single), typeof(global::System.Single), typeof(global::System.Single), (typeof(global::System.Func<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Single) }) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 190);
     }
@@ -3362,7 +3329,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(191);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "LayoutAfterScopes", new Type[] { typeof(global::System.Single), typeof(global::System.Single), typeof(global::System.Single), (typeof(global::System.Func<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Single) }) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "DrawAfterScopes", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 191);
     }
@@ -3372,7 +3339,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(192);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "DrawAfterScopes", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.FixedRules+<>c", "<Initialize>b__25_0", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 192);
     }
@@ -3382,7 +3349,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(193);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.FixedRules+<>c", "<Initialize>b__25_0", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.InputRecovery", "Ignored", new Type[] { typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.SettingsHotkey"), typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.InputModifiers"), typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 193);
     }
@@ -3392,7 +3359,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(194);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.InputRecovery", "Ignored", new Type[] { typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.SettingsHotkey"), typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.InputModifiers"), typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.ItemNameResolver", "Pending", new Type[] { typeof(global::System.String) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 194);
     }
@@ -3402,7 +3369,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(195);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.ItemNameResolver", "Pending", new Type[] { typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.OpenInventoryBatch", "Start", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 195);
     }
@@ -3412,7 +3379,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(196);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.OpenInventoryBatch", "Start", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.PostInsertScopes", "get_WaitCaption", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 196);
     }
@@ -3422,7 +3389,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(197);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.PostInsertScopes", "get_WaitCaption", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.PostInsertScopes+<>c", "<.cctor>b__26_0", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 197);
     }
@@ -3432,7 +3399,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(198);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.PostInsertScopes+<>c", "<.cctor>b__26_0", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.PostInsertScopes+<>c", "<.cctor>b__26_5", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 198);
     }
@@ -3442,7 +3409,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(199);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.PostInsertScopes+<>c", "<.cctor>b__26_5", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.PostInsertScopes+<>c", "<.cctor>b__26_14", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 199);
     }
@@ -3452,7 +3419,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(200);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.PostInsertScopes+<>c", "<.cctor>b__26_14", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "Success", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 200);
     }
@@ -3462,7 +3429,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(201);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.SmartInsertFeedback", "Success", new Type[] { ModReflect.FindType("SmartInventoryArrange.SmartInsertFeedback+Attempt"), typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.RuntimeConflictEvidence", "OperationName", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 201);
     }
@@ -3472,7 +3439,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(202);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.RuntimeConflictEvidence", "OperationName", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.RuntimeConflictEvidence", "Summary", new Type[] { typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.CompatText"), typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 202);
     }
@@ -3482,7 +3449,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(203);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.RuntimeConflictEvidence", "Summary", new Type[] { typeof(global::System.String), ModReflect.FindType("SmartInventoryArrange.CompatText"), typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "DrawRuleHeader", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 203);
     }
@@ -3492,7 +3459,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(204);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "DrawRuleHeader", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "RuleCategory", new Type[] { ModReflect.FindType("SmartInventoryArrange.FixedRules+Item") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 204);
     }
@@ -3502,7 +3469,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(205);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "RuleCategory", new Type[] { ModReflect.FindType("SmartInventoryArrange.FixedRules+Item") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui+<>c__DisplayClass99_0", "<DrawRuleRows>b__0", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 205);
     }
@@ -3512,7 +3479,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(206);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui+<>c__DisplayClass99_0", "<DrawRuleRows>b__0", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "DrawRuleFooter", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 206);
     }
@@ -3522,7 +3489,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(207);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "DrawRuleFooter", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "MainCaption", new Type[] { ModReflect.FindType("SmartInventoryArrange.SettingsAction") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 207);
     }
@@ -3532,7 +3499,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(208);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "MainCaption", new Type[] { ModReflect.FindType("SmartInventoryArrange.SettingsAction") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "MainHint", new Type[] { ModReflect.FindType("SmartInventoryArrange.SettingsAction") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 208);
     }
@@ -3542,7 +3509,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(209);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "MainHint", new Type[] { ModReflect.FindType("SmartInventoryArrange.SettingsAction") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_InsertSection", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 209);
     }
@@ -3552,7 +3519,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(210);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_InsertSection", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_WindowSection", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 210);
     }
@@ -3562,7 +3529,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(211);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_WindowSection", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_SortWhy", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 211);
     }
@@ -3572,7 +3539,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(212);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_SortWhy", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_InsertWhy", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 212);
     }
@@ -3582,7 +3549,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(213);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_InsertWhy", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_ArrangeCaption", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 213);
     }
@@ -3592,7 +3559,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(214);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_ArrangeCaption", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_MenuCaption", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 214);
     }
@@ -3602,7 +3569,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(215);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_MenuCaption", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_ScopeCaption", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 215);
     }
@@ -3612,7 +3579,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(216);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_ScopeCaption", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_PromptCaption", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 216);
     }
@@ -3622,7 +3589,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(217);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_PromptCaption", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_SmartHint", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 217);
     }
@@ -3632,7 +3599,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(218);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_SmartHint", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_PreserveHint", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 218);
     }
@@ -3642,7 +3609,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(219);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_PreserveHint", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_SelectItems", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 219);
     }
@@ -3652,7 +3619,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(220);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_SelectItems", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_UndoHint", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 220);
     }
@@ -3662,7 +3629,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(221);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_UndoHint", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_PathOpen", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 221);
     }
@@ -3672,7 +3639,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(222);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_PathOpen", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_PathIcon", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 222);
     }
@@ -3682,7 +3649,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(223);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_PathIcon", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_PathRoom", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 223);
     }
@@ -3692,7 +3659,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(224);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_PathRoom", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_PathRoute", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 224);
     }
@@ -3702,7 +3669,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(225);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_PathRoute", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_PathArrange", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 225);
     }
@@ -3712,7 +3679,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(226);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "get_PathArrange", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "ScopeEditCaption", new Type[] { typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 226);
     }
@@ -3722,7 +3689,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(227);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "ScopeEditCaption", new Type[] { typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "DrawRuleChips", new Type[] { typeof(global::System.Single) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 227);
     }
@@ -3732,7 +3699,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(228);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "DrawRuleChips", new Type[] { typeof(global::System.Single) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "DrawRuleBanner", new Type[] { (typeof(global::System.Single)).MakeByRefType() });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 228);
     }
@@ -3742,7 +3709,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(229);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "DrawRuleBanner", new Type[] { (typeof(global::System.Single)).MakeByRefType() });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "DrawFixedPage", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 229);
     }
@@ -3752,7 +3719,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(230);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "DrawFixedPage", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.ArrangeFeedback", "WithRestriction", new Type[] { typeof(global::System.String), typeof(global::System.Int32), typeof(global::System.Boolean), typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 230);
     }
@@ -3762,7 +3729,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(231);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.ArrangeFeedback", "WithRestriction", new Type[] { typeof(global::System.String), typeof(global::System.Int32), typeof(global::System.Boolean), typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "ScopeSummary", new Type[] { typeof(global::System.Single), (typeof(global::System.Func<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Single) }) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 231);
     }
@@ -3772,9 +3739,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(232);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("SmartInventoryArrange.UnifiedSettingsGui", "ScopeSummary", new Type[] { typeof(global::System.Single), (typeof(global::System.Func<,>)).MakeGenericType(new Type[] { typeof(global::System.String), typeof(global::System.Single) }) });
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 232);
+        internal static MethodBase TargetMethod() => ModReflect.Target("ProbablyStolenCrateReveal.UiText", "Get", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        [HarmonyPostfix]
+        internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 232);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_233
@@ -3782,7 +3749,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(233);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ProbablyStolenCrateReveal.UiText", "Get", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("ProbableFoodPack.CakeDialogueLocalization", "Get", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 233);
     }
@@ -3792,7 +3759,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(234);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ProbableFoodPack.CakeDialogueLocalization", "Get", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("ProbableFoodPack.NpcLocalization", "Get", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 234);
     }
@@ -3802,7 +3769,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(235);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ProbableFoodPack.NpcLocalization", "Get", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("ProbableFoodPack.NpcLocalization", "Get", new Type[] { typeof(global::System.String), typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 235);
     }
@@ -3812,7 +3779,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(236);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ProbableFoodPack.NpcLocalization", "Get", new Type[] { typeof(global::System.String), typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("ProbableFoodPack.NpcOptions", "T", new Type[] { typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 236);
     }
@@ -3822,9 +3789,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(237);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ProbableFoodPack.NpcOptions", "T", new Type[] { typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("ProbableFoodPack.NpcPostGiftChatText", "Topic", new Type[] { typeof(global::System.Int32) });
         [HarmonyPostfix]
-        internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 237);
+        internal static void Postfix(ref string[] __result) => ManagedLiteralOverlay.PostfixStringArrayBinding(ref __result, 237);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_238
@@ -3832,9 +3799,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(238);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ProbableFoodPack.NpcPostGiftChatText", "Topic", new Type[] { typeof(global::System.Int32) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("ProbableFoodPack.NpcPostGiftChatText", "get_Skip", Type.EmptyTypes);
         [HarmonyPostfix]
-        internal static void Postfix(ref string[] __result) => ManagedLiteralOverlay.PostfixStringArrayBinding(ref __result, 238);
+        internal static void Postfix(ref string __result) => ManagedLiteralOverlay.PostfixStringBinding(ref __result, 238);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_239
@@ -3842,7 +3809,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(239);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ProbableFoodPack.NpcPostGiftChatText", "get_Skip", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("ProbableFoodPack.NpcPostGiftChatText", "get_SkipReply", Type.EmptyTypes);
         [HarmonyPostfix]
         internal static void Postfix(ref string __result) => ManagedLiteralOverlay.PostfixStringBinding(ref __result, 239);
     }
@@ -3852,9 +3819,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(240);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ProbableFoodPack.NpcPostGiftChatText", "get_SkipReply", Type.EmptyTypes);
-        [HarmonyPostfix]
-        internal static void Postfix(ref string __result) => ManagedLiteralOverlay.PostfixStringBinding(ref __result, 240);
+        internal static MethodBase TargetMethod() => ModReflect.Target("ProbableFoodPack.NpcRuntime", "Install", new Type[] { (typeof(global::System.Action<>)).MakeGenericType(new Type[] { typeof(global::System.String) }) });
+        [HarmonyTranspiler]
+        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 240);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_241
@@ -3862,7 +3829,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(241);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ProbableFoodPack.NpcRuntime", "Install", new Type[] { (typeof(global::System.Action<>)).MakeGenericType(new Type[] { typeof(global::System.String) }) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("ProbableFoodPack.NpcOptions", "Install", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 241);
     }
@@ -3872,7 +3839,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(242);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ProbableFoodPack.NpcOptions", "Install", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("ItemDurabilityBars.DisplaySettings", "BrightnessLabel", new Type[] { typeof(global::System.String) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 242);
     }
@@ -3882,7 +3849,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(243);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ItemDurabilityBars.DisplaySettings", "BrightnessLabel", new Type[] { typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("ItemDurabilityBars.DisplaySettings", "BrightnessHint", new Type[] { typeof(global::System.String) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 243);
     }
@@ -3892,7 +3859,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(244);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ItemDurabilityBars.DisplaySettings", "BrightnessHint", new Type[] { typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("ItemDurabilityBars.DisplaySettings", "FilterAlertLabel", new Type[] { typeof(global::System.String) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 244);
     }
@@ -3902,7 +3869,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(245);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ItemDurabilityBars.DisplaySettings", "FilterAlertLabel", new Type[] { typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("ItemDurabilityBars.DisplaySettings", "CagePaintLabel", new Type[] { typeof(global::System.String) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 245);
     }
@@ -3912,7 +3879,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(246);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ItemDurabilityBars.DisplaySettings", "CagePaintLabel", new Type[] { typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("ItemDurabilityBars.DisplaySettings", "ReactorVentsLabel", new Type[] { typeof(global::System.String) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 246);
     }
@@ -3922,9 +3889,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(247);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ItemDurabilityBars.DisplaySettings", "ReactorVentsLabel", new Type[] { typeof(global::System.String) });
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 247);
+        internal static MethodBase TargetMethod() => ModReflect.Target("ItemDurabilityBars.DisplaySettings", "SectionLabel", new Type[] { typeof(global::System.String) });
+        [HarmonyPostfix]
+        internal static void Postfix(ref string __result) => ManagedLiteralOverlay.PostfixStringBinding(ref __result, 247, koreanOnly: true);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_248
@@ -3932,7 +3899,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(248);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ItemDurabilityBars.DisplaySettings", "SectionLabel", new Type[] { typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("ItemDurabilityBars.DisplaySettings", "OtherSectionLabel", new Type[] { typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(ref string __result) => ManagedLiteralOverlay.PostfixStringBinding(ref __result, 248, koreanOnly: true);
     }
@@ -3942,7 +3909,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(249);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ItemDurabilityBars.DisplaySettings", "OtherSectionLabel", new Type[] { typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("ItemDurabilityBars.DisplaySettings", "WearSectionLabel", new Type[] { typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(ref string __result) => ManagedLiteralOverlay.PostfixStringBinding(ref __result, 249, koreanOnly: true);
     }
@@ -3952,9 +3919,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(250);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ItemDurabilityBars.DisplaySettings", "WearSectionLabel", new Type[] { typeof(global::System.String) });
-        [HarmonyPostfix]
-        internal static void Postfix(ref string __result) => ManagedLiteralOverlay.PostfixStringBinding(ref __result, 250, koreanOnly: true);
+        internal static MethodBase TargetMethod() => ModReflect.Target("BetterLiquidScanner.L10n", "T", new Type[] { typeof(global::System.String), (typeof(global::System.Object)).MakeArrayType() });
+        [HarmonyPrefix]
+        internal static bool Prefix(string __0, object[] __1, ref string __result) => ManagedLiteralOverlay.PrefixFormatByKey(__0, __1, ref __result, 250);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_251
@@ -3962,9 +3929,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(251);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("BetterLiquidScanner.L10n", "T", new Type[] { typeof(global::System.String), (typeof(global::System.Object)).MakeArrayType() });
-        [HarmonyPrefix]
-        internal static bool Prefix(string __0, object[] __1, ref string __result) => ManagedLiteralOverlay.PrefixFormatByKey(__0, __1, ref __result, 251);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriChefNight", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        [HarmonyPostfix]
+        internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 251);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_252
@@ -3972,7 +3939,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(252);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriChefNight", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriChefSettingsWindow", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 252);
     }
@@ -3982,7 +3949,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(253);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriChefSettingsWindow", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriCookbook", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 253);
     }
@@ -3992,7 +3959,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(254);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriCookbook", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriCookingItems", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 254);
     }
@@ -4002,7 +3969,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(255);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriCookingItems", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriIndustry", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 255);
     }
@@ -4012,7 +3979,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(256);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriIndustry", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriCropHandbook", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 256);
     }
@@ -4022,7 +3989,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(257);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriCropHandbook", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriDelivery", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 257);
     }
@@ -4032,7 +3999,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(258);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriDelivery", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriDeliveryMachine", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 258);
     }
@@ -4042,7 +4009,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(259);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriDeliveryMachine", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriEleanorStory", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 259);
     }
@@ -4052,7 +4019,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(260);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriEleanorStory", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarmAccess", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 260);
     }
@@ -4062,7 +4029,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(261);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarmAccess", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 261);
     }
@@ -4072,7 +4039,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(262);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarmHandbook", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 262);
     }
@@ -4082,7 +4049,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(263);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarmHandbook", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarmMachine", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 263);
     }
@@ -4092,7 +4059,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(264);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarmMachine", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarmSecurity", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 264);
     }
@@ -4102,7 +4069,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(265);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarmSecurity", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriLivestockAccess", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 265);
     }
@@ -4112,7 +4079,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(266);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriLivestockAccess", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriLivestockItems", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 266);
     }
@@ -4122,7 +4089,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(267);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriLivestockItems", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriMilkingMachine", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 267);
     }
@@ -4132,7 +4099,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(268);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriMilkingMachine", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriNextCatalog", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 268);
     }
@@ -4142,7 +4109,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(269);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriNextCatalog", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriPerfumeItems", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 269);
     }
@@ -4152,7 +4119,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(270);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriPerfumeItems", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriPerfumeMachines", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 270);
     }
@@ -4162,7 +4129,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(271);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriPerfumeMachines", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriPerfumeManual", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 271);
     }
@@ -4172,7 +4139,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(272);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriPerfumeManual", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriPerfumeManualText", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 272);
     }
@@ -4182,7 +4149,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(273);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriPerfumeManualText", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriPerfumeProcessor", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 273);
     }
@@ -4192,7 +4159,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(274);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriPerfumeProcessor", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriSuperCrops", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 274);
     }
@@ -4202,7 +4169,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(275);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriSuperCrops", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTailoringGameWindow", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 275);
     }
@@ -4212,7 +4179,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(276);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTailoringGameWindow", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTailoring", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 276);
     }
@@ -4222,7 +4189,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(277);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTailoring", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTailoringManual", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 277);
     }
@@ -4232,7 +4199,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(278);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTailoringManual", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTrade", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 278);
     }
@@ -4242,7 +4209,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(279);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTrade", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTradeNativeDispatch", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 279);
     }
@@ -4252,7 +4219,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(280);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTradeNativeDispatch", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTradeRules", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 280);
     }
@@ -4262,7 +4229,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(281);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTradeRules", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriWineAccess", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 281);
     }
@@ -4272,7 +4239,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(282);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriWineAccess", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriWineCatalog", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 282);
     }
@@ -4282,7 +4249,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(283);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriWineCatalog", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriWineCellar", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 283);
     }
@@ -4292,7 +4259,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(284);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriWineCellar", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriWineItems", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 284);
     }
@@ -4302,7 +4269,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(285);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriWineItems", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriWineTerminal", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 285);
     }
@@ -4312,7 +4279,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(286);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriWineTerminal", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriWineWaterTank", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 286);
     }
@@ -4322,9 +4289,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(287);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriWineWaterTank", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
-        [HarmonyPostfix]
-        internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 287);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriChemRecipeNote", "Refresh", new Type[] { typeof(global::GameItem) });
+        [HarmonyTranspiler]
+        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 287);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_288
@@ -4332,7 +4299,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(288);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriChemRecipeNote", "Refresh", new Type[] { typeof(global::GameItem) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriCookingItems", "Describe", new Type[] { typeof(global::GameItem), ModReflect.FindType("AgriExpansion.CookingRecipe") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 288);
     }
@@ -4342,7 +4309,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(289);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriCookingItems", "Describe", new Type[] { typeof(global::GameItem), ModReflect.FindType("AgriExpansion.CookingRecipe") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriCookingItems+<>c__DisplayClass6_0", "<Note>b__0", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 289);
     }
@@ -4352,7 +4319,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(290);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriCookingItems+<>c__DisplayClass6_0", "<Note>b__0", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriCropHandbook", "BuildBook", new Type[] { typeof(global::GameItem) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 290);
     }
@@ -4362,7 +4329,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(291);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriCropHandbook", "BuildBook", new Type[] { typeof(global::GameItem) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriDressingProtection", "get_StatusText", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 291);
     }
@@ -4372,7 +4339,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(292);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriDressingProtection", "get_StatusText", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriEleanorStory", "Open", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 292);
     }
@@ -4382,7 +4349,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(293);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriEleanorStory", "Open", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriEleanorStory", "OpenGoodsShop", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 293);
     }
@@ -4392,7 +4359,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(294);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriEleanorStory", "OpenGoodsShop", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriEleanorStory", "RefreshWindow", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 294);
     }
@@ -4402,7 +4369,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(295);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriEleanorStory", "RefreshWindow", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "BuildJournal", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 295);
     }
@@ -4412,7 +4379,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(296);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "BuildJournal", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "EndJournal", new Type[] { typeof(global::System.Int32) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 296);
     }
@@ -4422,7 +4389,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(297);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "EndJournal", new Type[] { typeof(global::System.Int32) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "IndustryPolicy", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 297);
     }
@@ -4432,7 +4399,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(298);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "IndustryPolicy", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "Metric", new Type[] { typeof(global::System.Int32) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 298);
     }
@@ -4442,7 +4409,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(299);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "Metric", new Type[] { typeof(global::System.Int32) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "OpenAnimals", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 299);
     }
@@ -4452,7 +4419,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(300);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "OpenAnimals", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "OpenPlot", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 300);
     }
@@ -4462,7 +4429,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(301);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "OpenPlot", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "OpenRecyclingSettings", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 301);
     }
@@ -4472,7 +4439,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(302);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "OpenRecyclingSettings", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "OpenListStock", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 302);
     }
@@ -4482,7 +4449,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(303);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "OpenListStock", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "PlotLabel", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 303);
     }
@@ -4492,7 +4459,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(304);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "PlotLabel", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "RefreshPlot", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 304);
     }
@@ -4502,7 +4469,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(305);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "RefreshPlot", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "RunAnimals", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 305);
     }
@@ -4512,7 +4479,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(306);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "RunAnimals", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "UpdateStock", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 306);
     }
@@ -4522,7 +4489,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(307);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "UpdateStock", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "WaterReport", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 307);
     }
@@ -4532,7 +4499,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(308);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "WaterReport", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "WindowCaption", new Type[] { typeof(global::System.String), typeof(global::System.String), typeof(global::System.String) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 308);
     }
@@ -4542,7 +4509,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(309);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "WindowCaption", new Type[] { typeof(global::System.String), typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "Withdraw", new Type[] { typeof(global::System.Int32) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 309);
     }
@@ -4552,7 +4519,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(310);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "Withdraw", new Type[] { typeof(global::System.Int32) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarmHandbook", "Build", new Type[] { typeof(global::GameItem), ((typeof(global::System.Func<,,>)).MakeGenericType(new Type[] { typeof(global::System.Int32), typeof(global::System.Int32), typeof(global::System.Int32) })).MakeByRefType() });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 310);
     }
@@ -4562,7 +4529,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(311);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarmHandbook", "Build", new Type[] { typeof(global::GameItem), ((typeof(global::System.Func<,,>)).MakeGenericType(new Type[] { typeof(global::System.Int32), typeof(global::System.Int32), typeof(global::System.Int32) })).MakeByRefType() });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFiberItems", "Refresh", new Type[] { typeof(global::GameItem), ModReflect.FindType("AgriExpansion.FiberProduct") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 311);
     }
@@ -4572,7 +4539,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(312);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFiberItems", "Refresh", new Type[] { typeof(global::GameItem), ModReflect.FindType("AgriExpansion.FiberProduct") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFiberMachine", "Create", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 312);
     }
@@ -4582,7 +4549,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(313);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFiberMachine", "Create", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFiberMachine", "get_ManualText", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 313);
     }
@@ -4592,7 +4559,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(314);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFiberMachine", "get_ManualText", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFoodItems", "Create", new Type[] { ModReflect.FindType("AgriExpansion.FoodKind") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 314);
     }
@@ -4602,7 +4569,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(315);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFoodItems", "Create", new Type[] { ModReflect.FindType("AgriExpansion.FoodKind") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFoodItems", "RefreshDescription", new Type[] { typeof(global::GameItem), ModReflect.FindType("AgriExpansion.FoodKind") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 315);
     }
@@ -4612,7 +4579,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(316);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFoodItems", "RefreshDescription", new Type[] { typeof(global::GameItem), ModReflect.FindType("AgriExpansion.FoodKind") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFoodMachine", "Create", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 316);
     }
@@ -4622,7 +4589,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(317);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFoodMachine", "Create", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFoodMachine", "get_ManualText", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 317);
     }
@@ -4632,7 +4599,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(318);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFoodMachine", "get_ManualText", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFoodProduction", "TryPack", new Type[] { typeof(global::GameItem), typeof(global::GameInventory), typeof(global::GameGridInventory), ModReflect.FindType("AgriExpansion.FoodKind"), (typeof(global::System.String)).MakeByRefType() });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 318);
     }
@@ -4642,7 +4609,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(319);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFoodProduction", "TryPack", new Type[] { typeof(global::GameItem), typeof(global::GameInventory), typeof(global::GameGridInventory), ModReflect.FindType("AgriExpansion.FoodKind"), (typeof(global::System.String)).MakeByRefType() });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFoodRules", "Plan", new Type[] { ModReflect.FindType("AgriExpansion.FoodKind"), (typeof(global::System.Collections.Generic.IReadOnlyList<>)).MakeGenericType(new Type[] { ModReflect.FindType("AgriExpansion.FoodMaterial") }) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 319);
     }
@@ -4652,7 +4619,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(320);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFoodRules", "Plan", new Type[] { ModReflect.FindType("AgriExpansion.FoodKind"), (typeof(global::System.Collections.Generic.IReadOnlyList<>)).MakeGenericType(new Type[] { ModReflect.FindType("AgriExpansion.FoodMaterial") }) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriIndustry", "Buttons", new Type[] { typeof(global::GameItem), typeof(global::GameInventory), (typeof(global::System.Func<>)).MakeGenericType(new Type[] { typeof(global::System.Int32) }), typeof(global::System.Action), (typeof(global::System.Action<>)).MakeGenericType(new Type[] { typeof(global::System.String) }) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 320);
     }
@@ -4662,7 +4629,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(321);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriIndustry", "Buttons", new Type[] { typeof(global::GameItem), typeof(global::GameInventory), (typeof(global::System.Func<>)).MakeGenericType(new Type[] { typeof(global::System.Int32) }), typeof(global::System.Action), (typeof(global::System.Action<>)).MakeGenericType(new Type[] { typeof(global::System.String) }) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriIndustry", "RefillFrom", new Type[] { ModReflect.FindType("AgriExpansion.AgriFarm"), typeof(global::GameItem), typeof(global::GameInventory), typeof(global::System.Int32) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 321);
     }
@@ -4672,7 +4639,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(322);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriIndustry", "RefillFrom", new Type[] { ModReflect.FindType("AgriExpansion.AgriFarm"), typeof(global::GameItem), typeof(global::GameInventory), typeof(global::System.Int32) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriIronSmelting", "AppendInstructions", new Type[] { typeof(global::GameItem) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 322);
     }
@@ -4682,7 +4649,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(323);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriIronSmelting", "AppendInstructions", new Type[] { typeof(global::GameItem) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriItems", "get_AlgaeDescription", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 323);
     }
@@ -4692,7 +4659,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(324);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriItems", "get_AlgaeDescription", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriItems", "get_IronFruitDescription", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 324);
     }
@@ -4702,7 +4669,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(325);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriItems", "get_IronFruitDescription", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriItems+<>c", "<Register>b__10_0", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 325);
     }
@@ -4712,7 +4679,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(326);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriItems+<>c", "<Register>b__10_0", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriPerfumeMachines", "CreateBlender", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 326);
     }
@@ -4722,7 +4689,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(327);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriPerfumeMachines", "CreateBlender", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriPerfumeMachines+Blender", "Refresh", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 327);
     }
@@ -4732,7 +4699,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(328);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriPerfumeMachines+Blender", "Refresh", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriPerfumeProcessor", "Create", new Type[] { typeof(global::System.Int32) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 328);
     }
@@ -4742,7 +4709,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(329);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriPerfumeProcessor", "Create", new Type[] { typeof(global::System.Int32) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriSuperManual", "Crop", new Type[] { typeof(global::System.String) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 329);
     }
@@ -4752,7 +4719,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(330);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriSuperManual", "Crop", new Type[] { typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("AgriExpansion.AgriText"), Type.EmptyTypes, searchForStatic: true);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 330);
     }
@@ -4762,9 +4729,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(331);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("AgriExpansion.AgriText"), Type.EmptyTypes, searchForStatic: true);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 331);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriText", "Get", new Type[] { typeof(global::System.String) });
+        [HarmonyPostfix]
+        internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 331);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_332
@@ -4772,7 +4739,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(332);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriText", "Get", new Type[] { typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriText", "SavedText", new Type[] { typeof(global::System.String), typeof(global::System.Boolean) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 332);
     }
@@ -4782,7 +4749,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(333);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriText", "SavedText", new Type[] { typeof(global::System.String), typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriText", "Translate", new Type[] { typeof(global::System.String), typeof(global::System.Boolean) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 333);
     }
@@ -4792,9 +4759,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(334);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriText", "Translate", new Type[] { typeof(global::System.String), typeof(global::System.Boolean) });
-        [HarmonyPostfix]
-        internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 334);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTraits", "Register", Type.EmptyTypes);
+        [HarmonyTranspiler]
+        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 334);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_335
@@ -4802,7 +4769,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(335);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTraits", "Register", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "get_WaterNames", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 335);
     }
@@ -4812,9 +4779,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(336);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "get_WaterNames", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 336);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarmMachine", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        [HarmonyPostfix]
+        internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 336);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_337
@@ -4822,9 +4789,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(337);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarmMachine", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
-        [HarmonyPostfix]
-        internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 337);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "get_WaterNames", Type.EmptyTypes);
+        [HarmonyTranspiler]
+        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 337);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_338
@@ -4832,7 +4799,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(338);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "get_WaterNames", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriNextTraits", "Register", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 338);
     }
@@ -4842,7 +4809,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(339);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriNextTraits", "Register", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "ApplyMineralRatio", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 339);
     }
@@ -4852,9 +4819,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(340);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "ApplyMineralRatio", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Boolean) });
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 340);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriCookbookText", "Review", new Type[] { ModReflect.FindType("AgriExpansion.CookingRecipe"), typeof(global::System.Boolean) });
+        [HarmonyPostfix]
+        internal static void Postfix(ref string __result) => ManagedLiteralOverlay.PostfixStringBinding(ref __result, 340, koreanOnly: true);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_341
@@ -4862,9 +4829,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(341);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriCookbookText", "Review", new Type[] { ModReflect.FindType("AgriExpansion.CookingRecipe"), typeof(global::System.Boolean) });
-        [HarmonyPostfix]
-        internal static void Postfix(ref string __result) => ManagedLiteralOverlay.PostfixStringBinding(ref __result, 341, koreanOnly: true);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarmMachine", "Create", Type.EmptyTypes);
+        [HarmonyTranspiler]
+        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 341);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_342
@@ -4892,7 +4859,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(344);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarmMachine", "Create", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriMilkingMachine+MilkingView", "Collect", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 344);
     }
@@ -4902,7 +4869,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(345);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriMilkingMachine+MilkingView", "Collect", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "ProjectName", new Type[] { typeof(global::System.Int32) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 345);
     }
@@ -4912,7 +4879,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(346);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "ProjectName", new Type[] { typeof(global::System.Int32) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "BuildAnimalProject", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Int32) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 346);
     }
@@ -4942,7 +4909,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(349);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "BuildAnimalProject", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Int32) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "ProjectCosts", new Type[] { typeof(global::System.Int32) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 349);
     }
@@ -4962,7 +4929,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(351);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "ProjectCosts", new Type[] { typeof(global::System.Int32) });
+        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("AgriExpansion.AgriFarm"), Type.EmptyTypes, searchForStatic: true);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 351);
     }
@@ -4972,7 +4939,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(352);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("AgriExpansion.AgriFarm"), Type.EmptyTypes, searchForStatic: true);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.TailorView", "Requirements", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 352);
     }
@@ -4982,7 +4949,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(353);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.TailorView", "Requirements", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTailoringRules", "Needs", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 353);
     }
@@ -4992,7 +4959,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(354);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTailoringRules", "Needs", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "ProjectCosts", new Type[] { typeof(global::System.Int32) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 354);
     }
@@ -5012,7 +4979,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(356);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "ProjectCosts", new Type[] { typeof(global::System.Int32) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.TailorView", "Requirements", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 356);
     }
@@ -5042,7 +5009,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(359);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.TailorView", "Requirements", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.TailorView", "Refresh", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 359);
     }
@@ -5112,7 +5079,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(366);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.TailorView", "Refresh", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriMilkingMachine+MilkingView", "Refresh", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 366);
     }
@@ -5132,7 +5099,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(368);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriMilkingMachine+MilkingView", "Refresh", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriCookingItems", "Describe", new Type[] { typeof(global::GameItem), ModReflect.FindType("AgriExpansion.CookingRecipe") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 368);
     }
@@ -5152,7 +5119,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(370);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriCookingItems", "Describe", new Type[] { typeof(global::GameItem), ModReflect.FindType("AgriExpansion.CookingRecipe") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriDeliveryMachine", "Create", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 370);
     }
@@ -5162,7 +5129,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(371);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriDeliveryMachine", "Create", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriEleanorStory", "Open", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 371);
     }
@@ -5172,7 +5139,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(372);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriEleanorStory", "Open", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "ProjectName", new Type[] { typeof(global::System.Int32) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 372);
     }
@@ -5182,7 +5149,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(373);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "ProjectName", new Type[] { typeof(global::System.Int32) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "ProjectCosts", new Type[] { typeof(global::System.Int32) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 373);
     }
@@ -5202,7 +5169,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(375);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "ProjectCosts", new Type[] { typeof(global::System.Int32) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "BuildAnimalProject", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Int32) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 375);
     }
@@ -5232,7 +5199,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(378);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "BuildAnimalProject", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Int32) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "ApplyMineralRatio", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 378);
     }
@@ -5252,7 +5219,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(380);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "ApplyMineralRatio", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarmMachine", "Create", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 380);
     }
@@ -5262,7 +5229,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(381);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarmMachine", "Create", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFoodMachine", "Create", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 381);
     }
@@ -5272,7 +5239,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(382);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFoodMachine", "Create", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriLivestockItems+<>c", "<Register>b__10_2", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 382);
     }
@@ -5282,7 +5249,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(383);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriLivestockItems+<>c", "<Register>b__10_2", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriMilkingMachine+MilkingView", "Refresh", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 383);
     }
@@ -5302,7 +5269,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(385);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriMilkingMachine+MilkingView", "Refresh", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriMilkingMachine+MilkingView", "Collect", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 385);
     }
@@ -5312,7 +5279,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(386);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriMilkingMachine+MilkingView", "Collect", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.TailorView", "Refresh", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 386);
     }
@@ -5382,7 +5349,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(393);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.TailorView", "Refresh", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.TailorView", "Requirements", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 393);
     }
@@ -5402,7 +5369,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(395);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.TailorView", "Requirements", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriSuperManual", "Crop", new Type[] { typeof(global::System.String) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 395);
     }
@@ -5412,7 +5379,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(396);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriSuperManual", "Crop", new Type[] { typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTailoringManualText", "Profession", new Type[] { typeof(global::System.Int32), typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 396);
     }
@@ -5432,7 +5399,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(398);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTailoringManualText", "Profession", new Type[] { typeof(global::System.Int32), typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTailoringRules", "Needs", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 398);
     }
@@ -5502,9 +5469,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(405);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTailoringRules", "Needs", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") });
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 405);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriMilkingMachine", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        [HarmonyPostfix]
+        internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentsBinding(__args, ref __result, 405);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_406
@@ -5512,9 +5479,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(406);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriMilkingMachine", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
-        [HarmonyPostfix]
-        internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentsBinding(__args, ref __result, 406);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "<RepairText>b__96_0", new Type[] { typeof(global::System.Int32) });
+        [HarmonyTranspiler]
+        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 406);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_407
@@ -5522,7 +5489,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(407);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "<RepairText>b__96_0", new Type[] { typeof(global::System.Int32) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriUniformItems", "Effects", new Type[] { typeof(global::System.Int32), typeof(global::System.Int32) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 407);
     }
@@ -5532,9 +5499,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(408);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriUniformItems", "Effects", new Type[] { typeof(global::System.Int32), typeof(global::System.Int32) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriPerfumeManualText+<>c", "<Recipes>b__11_0", new Type[] { typeof(global::System.Int32) });
         [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 408);
+        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileStaticStringElementsBinding(instructions, 408);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_409
@@ -5542,9 +5509,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(409);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriPerfumeManualText+<>c", "<Recipes>b__11_0", new Type[] { typeof(global::System.Int32) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriWineItems", "PresentEmpty", new Type[] { typeof(global::GameItem) });
         [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileStaticStringElementsBinding(instructions, 409);
+        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 409);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_410
@@ -5552,7 +5519,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(410);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriWineItems", "PresentEmpty", new Type[] { typeof(global::GameItem) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "OpenTradeMachines", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 410);
     }
@@ -5562,7 +5529,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(411);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "OpenTradeMachines", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "OpenGraphicalStock", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 411);
     }
@@ -5572,7 +5539,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(412);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "OpenGraphicalStock", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTrade", "ProjectDetail", new Type[] { ModReflect.FindType("AgriExpansion.AgriFarm") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 412);
     }
@@ -5582,7 +5549,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(413);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTrade", "ProjectDetail", new Type[] { ModReflect.FindType("AgriExpansion.AgriFarm") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTrade", "SalesPage", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 413);
     }
@@ -5592,7 +5559,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(414);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTrade", "SalesPage", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTrade", "RequirementText", new Type[] { ModReflect.FindType("AgriExpansion.AgriTradeRequirement") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 414);
     }
@@ -5602,7 +5569,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(415);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTrade", "RequirementText", new Type[] { ModReflect.FindType("AgriExpansion.AgriTradeRequirement") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTrade", "SalesSettings", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 415);
     }
@@ -5612,7 +5579,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(416);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTrade", "SalesSettings", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTradeNativeDispatch+<>c__DisplayClass2_0", "<ChooseStock>g__Show|2", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 416);
     }
@@ -5622,7 +5589,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(417);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTradeNativeDispatch+<>c__DisplayClass2_0", "<ChooseStock>g__Show|2", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriWineTerminal", "SetupManufacturing", new Type[] { ModReflect.FindType("AgriExpansion.AgriFarmItem") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 417);
     }
@@ -5632,7 +5599,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(418);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriWineTerminal", "SetupManufacturing", new Type[] { ModReflect.FindType("AgriExpansion.AgriFarmItem") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriWineTerminal", "RefreshManufacturing", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 418);
     }
@@ -5642,7 +5609,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(419);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriWineTerminal", "RefreshManufacturing", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("AgriExpansion.AgriWineTerminal"), new Type[] { typeof(global::GameItem), typeof(global::GameSlotInventory), typeof(global::GameSlotInventory), typeof(global::GameGridInventory), typeof(global::GameGridScrollableInventory), typeof(global::GameSlotInventory), typeof(global::GameGridScrollableInventory), typeof(global::GameGridInventory), typeof(global::GameGridInventory) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 419);
     }
@@ -5652,9 +5619,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(420);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("AgriExpansion.AgriWineTerminal"), new Type[] { typeof(global::GameItem), typeof(global::GameSlotInventory), typeof(global::GameSlotInventory), typeof(global::GameGridInventory), typeof(global::GameGridScrollableInventory), typeof(global::GameSlotInventory), typeof(global::GameGridScrollableInventory), typeof(global::GameGridInventory), typeof(global::GameGridInventory) });
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 420);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriIndustry", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        [HarmonyPostfix]
+        internal static void Postfix(ref string __result) => ManagedLiteralOverlay.PostfixStringBinding(ref __result, 420, koreanOnly: true);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_421
@@ -5662,7 +5629,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(421);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriIndustry", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(ref string __result) => ManagedLiteralOverlay.PostfixStringBinding(ref __result, 421, koreanOnly: true);
     }
@@ -5672,7 +5639,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(422);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTrade", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(ref string __result) => ManagedLiteralOverlay.PostfixStringBinding(ref __result, 422, koreanOnly: true);
     }
@@ -5682,7 +5649,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(423);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTrade", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTradeNativeDispatch", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(ref string __result) => ManagedLiteralOverlay.PostfixStringBinding(ref __result, 423, koreanOnly: true);
     }
@@ -5692,7 +5659,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(424);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTradeNativeDispatch", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriWineAccess", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(ref string __result) => ManagedLiteralOverlay.PostfixStringBinding(ref __result, 424, koreanOnly: true);
     }
@@ -5702,7 +5669,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(425);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriWineAccess", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriWineCellar", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(ref string __result) => ManagedLiteralOverlay.PostfixStringBinding(ref __result, 425, koreanOnly: true);
     }
@@ -5712,7 +5679,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(426);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriWineCellar", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriWineItems", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(ref string __result) => ManagedLiteralOverlay.PostfixStringBinding(ref __result, 426, koreanOnly: true);
     }
@@ -5722,7 +5689,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(427);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriWineItems", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriWineTerminal", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(ref string __result) => ManagedLiteralOverlay.PostfixStringBinding(ref __result, 427, koreanOnly: true);
     }
@@ -5732,7 +5699,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(428);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriWineTerminal", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTradeRules", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(ref string __result) => ManagedLiteralOverlay.PostfixStringBinding(ref __result, 428, koreanOnly: true);
     }
@@ -5742,7 +5709,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(429);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTradeRules", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriLivestockItems", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(ref string __result) => ManagedLiteralOverlay.PostfixStringBinding(ref __result, 429, koreanOnly: true);
     }
@@ -5752,7 +5719,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(430);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriLivestockItems", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriDelivery", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(ref string __result) => ManagedLiteralOverlay.PostfixStringBinding(ref __result, 430, koreanOnly: true);
     }
@@ -5762,7 +5729,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(431);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriDelivery", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarmHandbook", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(ref string __result) => ManagedLiteralOverlay.PostfixStringBinding(ref __result, 431, koreanOnly: true);
     }
@@ -5772,9 +5739,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(432);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarmHandbook", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
-        [HarmonyPostfix]
-        internal static void Postfix(ref string __result) => ManagedLiteralOverlay.PostfixStringBinding(ref __result, 432, koreanOnly: true);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriCookbook", "Build", new Type[] { typeof(global::GameItem), (ModReflect.FindType("AgriExpansion.CookingRecipe")).MakeArrayType(), typeof(global::System.String), typeof(global::System.Int32), (typeof(global::System.Int32)).MakeByRefType() });
+        [HarmonyTranspiler]
+        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 432);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_433
@@ -5782,7 +5749,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(433);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriCookbook", "Build", new Type[] { typeof(global::GameItem), (ModReflect.FindType("AgriExpansion.CookingRecipe")).MakeArrayType(), typeof(global::System.String), typeof(global::System.Int32), (typeof(global::System.Int32)).MakeByRefType() });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriCookingItems", "Describe", new Type[] { typeof(global::GameItem), ModReflect.FindType("AgriExpansion.CookingRecipe") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 433);
     }
@@ -5792,7 +5759,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(434);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriCookingItems", "Describe", new Type[] { typeof(global::GameItem), ModReflect.FindType("AgriExpansion.CookingRecipe") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriCookingItems+<>c__DisplayClass6_0", "<Note>b__3", new Type[] { typeof(global::GameItem), typeof(global::GameInventory), typeof(global::SlotMarker) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 434);
     }
@@ -5802,7 +5769,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(435);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriCookingItems+<>c__DisplayClass6_0", "<Note>b__3", new Type[] { typeof(global::GameItem), typeof(global::GameInventory), typeof(global::SlotMarker) });
+        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("AgriExpansion.AgriCookingRules"), Type.EmptyTypes, searchForStatic: true);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 435);
     }
@@ -5812,7 +5779,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(436);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("AgriExpansion.AgriCookingRules"), Type.EmptyTypes, searchForStatic: true);
+        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("AgriExpansion.AgriCropRules"), Type.EmptyTypes, searchForStatic: true);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 436);
     }
@@ -5822,7 +5789,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(437);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("AgriExpansion.AgriCropRules"), Type.EmptyTypes, searchForStatic: true);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriDrinkRules", "Name", new Type[] { typeof(global::System.String), typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 437);
     }
@@ -5832,7 +5799,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(438);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriDrinkRules", "Name", new Type[] { typeof(global::System.String), typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriDrinkRules", "WaterName", new Type[] { typeof(global::System.Int32) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 438);
     }
@@ -5842,7 +5809,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(439);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriDrinkRules", "WaterName", new Type[] { typeof(global::System.Int32) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriDrinkRules", "EnglishMethod", new Type[] { ModReflect.FindType("AgriExpansion.CookingRecipe") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 439);
     }
@@ -5852,7 +5819,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(440);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriDrinkRules", "EnglishMethod", new Type[] { ModReflect.FindType("AgriExpansion.CookingRecipe") });
+        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("AgriExpansion.AgriDrinkRules"), Type.EmptyTypes, searchForStatic: true);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 440);
     }
@@ -5862,7 +5829,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(441);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("AgriExpansion.AgriDrinkRules"), Type.EmptyTypes, searchForStatic: true);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarmAccess", "GiveFarmerStart", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 441);
     }
@@ -5872,7 +5839,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(442);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarmAccess", "GiveFarmerStart", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "ProjectName", new Type[] { typeof(global::System.Int32) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 442);
     }
@@ -5882,7 +5849,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(443);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "ProjectName", new Type[] { typeof(global::System.Int32) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "BuildAnimalProject", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Int32) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 443);
     }
@@ -5892,7 +5859,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(444);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "BuildAnimalProject", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Int32) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "ApplyMineralRatio", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 444);
     }
@@ -5902,7 +5869,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(445);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "ApplyMineralRatio", new Type[] { typeof(global::GameItem), typeof(global::System.Int32), typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "SetLivestockCollection", new Type[] { typeof(global::GameItem) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 445);
     }
@@ -5912,7 +5879,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(446);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "SetLivestockCollection", new Type[] { typeof(global::GameItem) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "ChooseEggCollection", new Type[] { typeof(global::GameItem) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 446);
     }
@@ -5922,7 +5889,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(447);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "ChooseEggCollection", new Type[] { typeof(global::GameItem) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "RecycleFeces", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 447);
     }
@@ -5932,7 +5899,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(448);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "RecycleFeces", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "OpenSeeds", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 448);
     }
@@ -5942,7 +5909,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(449);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "OpenSeeds", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "get_WaterNames", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 449);
     }
@@ -5952,7 +5919,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(450);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "get_WaterNames", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("AgriExpansion.AgriFarm"), Type.EmptyTypes, searchForStatic: true);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 450);
     }
@@ -5962,7 +5929,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(451);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("AgriExpansion.AgriFarm"), Type.EmptyTypes, searchForStatic: true);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm+<>c__DisplayClass359_0", "<Controls>b__33", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 451);
     }
@@ -5972,7 +5939,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(452);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm+<>c__DisplayClass359_0", "<Controls>b__33", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm+<>c__DisplayClass359_2", "<Controls>b__31", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 452);
     }
@@ -5982,7 +5949,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(453);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm+<>c__DisplayClass359_2", "<Controls>b__31", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm+<>c__DisplayClass45_0", "<OpenAnimalProject>b__2", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 453);
     }
@@ -5992,7 +5959,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(454);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm+<>c__DisplayClass45_0", "<OpenAnimalProject>b__2", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm+<>c__DisplayClass49_0", "<ProjectTile>b__2", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 454);
     }
@@ -6002,7 +5969,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(455);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm+<>c__DisplayClass49_0", "<ProjectTile>b__2", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm+<>c__DisplayClass49_0", "<ProjectTile>b__3", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 455);
     }
@@ -6012,7 +5979,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(456);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm+<>c__DisplayClass49_0", "<ProjectTile>b__3", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarmFootprint", "Initialize", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 456);
     }
@@ -6022,7 +5989,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(457);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarmFootprint", "Initialize", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarmHandbook", "Build", new Type[] { typeof(global::GameItem), ((typeof(global::System.Func<,,>)).MakeGenericType(new Type[] { typeof(global::System.Int32), typeof(global::System.Int32), typeof(global::System.Int32) })).MakeByRefType() });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 457);
     }
@@ -6032,7 +5999,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(458);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarmHandbook", "Build", new Type[] { typeof(global::GameItem), ((typeof(global::System.Func<,,>)).MakeGenericType(new Type[] { typeof(global::System.Int32), typeof(global::System.Int32), typeof(global::System.Int32) })).MakeByRefType() });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarmSecurity", "Initialize", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 458);
     }
@@ -6042,7 +6009,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(459);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarmSecurity", "Initialize", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriLivestockCooking", "Name", new Type[] { typeof(global::System.String), typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 459);
     }
@@ -6052,7 +6019,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(460);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriLivestockCooking", "Name", new Type[] { typeof(global::System.String), typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("AgriExpansion.AgriLivestockCooking"), Type.EmptyTypes, searchForStatic: true);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 460);
     }
@@ -6062,7 +6029,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(461);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("AgriExpansion.AgriLivestockCooking"), Type.EmptyTypes, searchForStatic: true);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriLivestockItems", "RefreshAnimal", new Type[] { typeof(global::GameItem) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 461);
     }
@@ -6072,7 +6039,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(462);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriLivestockItems", "RefreshAnimal", new Type[] { typeof(global::GameItem) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriLivestockItems", "RefreshEgg", new Type[] { typeof(global::GameItem) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 462);
     }
@@ -6082,7 +6049,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(463);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriLivestockItems", "RefreshEgg", new Type[] { typeof(global::GameItem) });
+        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("AgriExpansion.AgriLivestockRules"), Type.EmptyTypes, searchForStatic: true);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 463);
     }
@@ -6092,7 +6059,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(464);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("AgriExpansion.AgriLivestockRules"), Type.EmptyTypes, searchForStatic: true);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriLivestockRuntime", "Tooltip", new Type[] { typeof(global::RichTextBuilder), typeof(global::GameItem) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 464);
     }
@@ -6102,7 +6069,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(465);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriLivestockRuntime", "Tooltip", new Type[] { typeof(global::RichTextBuilder), typeof(global::GameItem) });
+        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("AgriExpansion.AgriPerfumeDescriptions"), Type.EmptyTypes, searchForStatic: true);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 465);
     }
@@ -6112,7 +6079,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(466);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("AgriExpansion.AgriPerfumeDescriptions"), Type.EmptyTypes, searchForStatic: true);
+        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("AgriExpansion.AgriPerfumeManualText"), Type.EmptyTypes, searchForStatic: true);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 466);
     }
@@ -6122,7 +6089,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(467);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("AgriExpansion.AgriPerfumeManualText"), Type.EmptyTypes, searchForStatic: true);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.TailorView", "Refresh", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 467);
     }
@@ -6132,7 +6099,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(468);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.TailorView", "Refresh", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriUniformItems", "Refresh", new Type[] { typeof(global::GameItem) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 468);
     }
@@ -6142,7 +6109,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(469);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriUniformItems", "Refresh", new Type[] { typeof(global::GameItem) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTailoringManualText", "Intro", new Type[] { typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 469);
     }
@@ -6152,7 +6119,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(470);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTailoringManualText", "Intro", new Type[] { typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTailoringManualText", "Flow", new Type[] { typeof(global::System.Int32), typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 470);
     }
@@ -6162,7 +6129,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(471);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTailoringManualText", "Flow", new Type[] { typeof(global::System.Int32), typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTailoringManualText", "Craft", new Type[] { typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 471);
     }
@@ -6172,7 +6139,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(472);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTailoringManualText", "Craft", new Type[] { typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTailoringManualText", "Quality", new Type[] { typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 472);
     }
@@ -6182,7 +6149,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(473);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTailoringManualText", "Quality", new Type[] { typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTailoringManualText", "Profession", new Type[] { typeof(global::System.Int32), typeof(global::System.Boolean) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 473);
     }
@@ -6192,7 +6159,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(474);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTailoringManualText", "Profession", new Type[] { typeof(global::System.Int32), typeof(global::System.Boolean) });
+        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("AgriExpansion.AgriTailoringRules"), Type.EmptyTypes, searchForStatic: true);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 474);
     }
@@ -6202,7 +6169,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(475);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("AgriExpansion.AgriTailoringRules"), Type.EmptyTypes, searchForStatic: true);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTrade", "Show", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 475);
     }
@@ -6212,7 +6179,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(476);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTrade", "Show", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTrade", "RequirementText", new Type[] { ModReflect.FindType("AgriExpansion.AgriTradeRequirement") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 476);
     }
@@ -6222,7 +6189,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(477);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTrade", "RequirementText", new Type[] { ModReflect.FindType("AgriExpansion.AgriTradeRequirement") });
+        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("AgriExpansion.AgriTradeRules"), Type.EmptyTypes, searchForStatic: true);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 477);
     }
@@ -6232,7 +6199,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(478);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("AgriExpansion.AgriTradeRules"), Type.EmptyTypes, searchForStatic: true);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTraitDescriptions", "For", new Type[] { typeof(global::System.String), typeof(global::System.Int32) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 478);
     }
@@ -6242,7 +6209,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(479);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTraitDescriptions", "For", new Type[] { typeof(global::System.String), typeof(global::System.Int32) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarmManualLivestockButcherPatch", "Prefix", new Type[] { typeof(global::GameItem), (typeof(global::System.Action<>)).MakeGenericType(new Type[] { typeof(global::GameItem) }) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 479);
     }
@@ -6252,7 +6219,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(480);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarmManualLivestockButcherPatch", "Prefix", new Type[] { typeof(global::GameItem), (typeof(global::System.Action<>)).MakeGenericType(new Type[] { typeof(global::GameItem) }) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "ProjectCosts", new Type[] { typeof(global::System.Int32) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 480);
     }
@@ -6552,7 +6519,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(510);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "ProjectCosts", new Type[] { typeof(global::System.Int32) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.TailorView", "Requirements", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 510);
     }
@@ -6582,7 +6549,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(513);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.TailorView", "Requirements", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTailoringRules", "Needs", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 513);
     }
@@ -7582,7 +7549,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(613);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTailoringRules", "Needs", new Type[] { ModReflect.FindType("AgriExpansion.UniformRecipe"), ModReflect.FindType("AgriExpansion.TailorStep") });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "RunAnimals", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 613);
     }
@@ -7622,7 +7589,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(617);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriFarm", "RunAnimals", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriItems", "CreateHarvestVariant", new Type[] { typeof(global::System.String) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 617);
     }
@@ -7632,7 +7599,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(618);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriItems", "CreateHarvestVariant", new Type[] { typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriLivestockItems", "CreateAnimal", new Type[] { typeof(global::System.String), typeof(global::System.Boolean), typeof(global::System.Int32) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 618);
     }
@@ -7642,7 +7609,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(619);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriLivestockItems", "CreateAnimal", new Type[] { typeof(global::System.String), typeof(global::System.Boolean), typeof(global::System.Int32) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriPerfumePresentation", "Install", new Type[] { typeof(global::PixelWindow), typeof(global::PixelElement) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 619);
     }
@@ -7652,7 +7619,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(620);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriPerfumePresentation", "Install", new Type[] { typeof(global::PixelWindow), typeof(global::PixelElement) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriProcessingLayout", "Layout", new Type[] { (typeof(global::System.Collections.Generic.List<>)).MakeGenericType(new Type[] { typeof(global::GameItem) }), typeof(global::System.Int32), typeof(global::System.Int32), (typeof(global::System.Int32)).MakeByRefType() });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 620);
     }
@@ -7662,7 +7629,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(621);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriProcessingLayout", "Layout", new Type[] { (typeof(global::System.Collections.Generic.List<>)).MakeGenericType(new Type[] { typeof(global::GameItem) }), typeof(global::System.Int32), typeof(global::System.Int32), (typeof(global::System.Int32)).MakeByRefType() });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriProcessingPanelLayout", "Apply", new Type[] { typeof(global::MachineryPanelRow), typeof(global::System.Boolean), typeof(global::MachineryStack), typeof(global::MachineryText) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 621);
     }
@@ -7672,7 +7639,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(622);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriProcessingPanelLayout", "Apply", new Type[] { typeof(global::MachineryPanelRow), typeof(global::System.Boolean), typeof(global::MachineryStack), typeof(global::MachineryText) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriUniformGunAssembly+<Transpiler>d__1", "MoveNext", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 622);
     }
@@ -7682,7 +7649,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(623);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriUniformGunAssembly+<Transpiler>d__1", "MoveNext", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriUniformRatGenetics+<Transpiler>d__6", "MoveNext", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 623);
     }
@@ -7692,7 +7659,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(624);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriUniformRatGenetics+<Transpiler>d__6", "MoveNext", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriLivestockCage", "RepairSlots", new Type[] { typeof(global::GameItem), typeof(global::GameGridInventory) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 624);
     }
@@ -7702,7 +7669,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(625);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriLivestockCage", "RepairSlots", new Type[] { typeof(global::GameItem), typeof(global::GameGridInventory) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriPerfumeWorld", "CreateAudience", new Type[] { typeof(global::System.Int32), typeof(global::System.Int32) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 625);
     }
@@ -7712,9 +7679,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(626);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriPerfumeWorld", "CreateAudience", new Type[] { typeof(global::System.Int32), typeof(global::System.Int32) });
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 626);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriNextCatalog", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        [HarmonyPostfix]
+        internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 626);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_627
@@ -7722,7 +7689,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(627);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriNextCatalog", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriWineItems", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyPostfix]
         internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 627);
     }
@@ -7732,9 +7699,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(628);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriWineItems", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
-        [HarmonyPostfix]
-        internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 628);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTrade", "RefreshSalesView", Type.EmptyTypes);
+        [HarmonyTranspiler]
+        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 628);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_629
@@ -7742,7 +7709,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(629);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.AgriTrade", "RefreshSalesView", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.Flower", "Visitor", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 629);
     }
@@ -7752,9 +7719,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(630);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("AgriExpansion.Flower", "Visitor", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 630);
+        internal static MethodBase TargetMethod() => ModReflect.Target("ClockSettings", "T", new Type[] { typeof(global::System.String), typeof(global::System.String), typeof(global::System.String) });
+        [HarmonyPostfix]
+        internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 630);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_631
@@ -7762,9 +7729,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(631);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ClockSettings", "T", new Type[] { typeof(global::System.String), typeof(global::System.String), typeof(global::System.String) });
-        [HarmonyPostfix]
-        internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 631);
+        internal static MethodBase TargetMethod() => ModReflect.Target("ClockSettings", "<RegisterOptions>b__3", Type.EmptyTypes);
+        [HarmonyTranspiler]
+        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 631);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_632
@@ -7772,9 +7739,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(632);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("StationEvents.TranslationCatalog", "Get", new Type[] { typeof(global::System.String), typeof(global::System.String) });
-        [HarmonyPostfix]
-        internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 632);
+        internal static MethodBase TargetMethod() => ModReflect.Target("ClockSettings", "<RegisterOptions>b__4", Type.EmptyTypes);
+        [HarmonyTranspiler]
+        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 632);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_633
@@ -11062,7 +11029,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(961);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("Yexiaoyang.InteriorExpansion.RoomProductionFeedbackRegression+<>c__DisplayClass10_0", "<VerifyLinkedHoppers>b__4", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("Yexiaoyang.InteriorExpansion.RoomProductionFeedbackRegression+<>c__DisplayClass11_0", "<VerifyLinkedHoppers>b__4", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 961);
     }
@@ -11072,7 +11039,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(962);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("Yexiaoyang.InteriorExpansion.RoomProductionFeedbackRegression+<>c__DisplayClass10_0", "<VerifyLinkedHoppers>b__6", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("Yexiaoyang.InteriorExpansion.RoomProductionFeedbackRegression+<>c__DisplayClass11_0", "<VerifyLinkedHoppers>b__6", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 962);
     }
@@ -11452,7 +11419,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1000);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("Yexiaoyang.InteriorExpansion.RoomFacilities+<EnsureSteps>d__32", "MoveNext", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("Yexiaoyang.InteriorExpansion.RoomFacilities+<EnsureSteps>d__40", "MoveNext", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1000);
     }
@@ -12192,7 +12159,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1074);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("CartelSupply", "Sync", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("VanillaChemExt.CartelSupply", "Sync", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1074);
     }
@@ -12202,7 +12169,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1075);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ArtificialMeat", "Enable", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("VanillaChemExt.ArtificialMeat", "Enable", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1075);
     }
@@ -12212,7 +12179,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1076);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ReloadingPress", "Enable", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("VanillaChemExt.ReloadingPress", "Enable", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1076);
     }
@@ -12662,7 +12629,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1121);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "BeginQte", new Type[] { typeof(global::System.String), typeof(global::System.Single), typeof(global::System.Action), typeof(global::System.Action) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.RentArc", "Open", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1121);
     }
@@ -12672,7 +12639,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1122);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "DrawQte", new Type[] { typeof(global::System.Single), typeof(global::System.Single), typeof(global::System.Single) });
+        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.SudokuViewerRunner", "OnGUI", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1122);
     }
@@ -12682,7 +12649,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1123);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "VestName", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.Servant", "DisplayName", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1123);
     }
@@ -12692,9 +12659,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1124);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "DropLoot", new Type[] { typeof(global::System.Int32) });
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1124);
+        internal static MethodBase TargetMethod() => ModReflect.Target("ProbablySmokers.Loc", "T", new Type[] { typeof(global::System.String), typeof(global::System.String), typeof(global::System.String) });
+        [HarmonyPostfix]
+        internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 1124);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_1125
@@ -12702,9 +12669,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1125);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "BuildOptions", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1125);
+        internal static MethodBase TargetMethod() => ModReflect.Target("ProbablySmokers.Loc", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
+        [HarmonyPostfix]
+        internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 1125);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_1126
@@ -12712,9 +12679,9 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1126);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "ActLootCounter", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1126);
+        internal static MethodBase TargetMethod() => ModReflect.Target("ProbablySmokers.Loc", "Company", new Type[] { typeof(global::System.String) });
+        [HarmonyPostfix]
+        internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 1126);
     }
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_1127
@@ -12722,7 +12689,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1127);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "ActSmashCabinet", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("ProbablySmokers.VossStory", "GiveNoteA4", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1127);
     }
@@ -12732,7 +12699,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1128);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "ActWait", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("ProbablySmokers.VossStory", "BuildVoss", new Type[] { typeof(global::System.Int32), typeof(global::System.Int32) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1128);
     }
@@ -12742,7 +12709,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1129);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "ActToBack", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("ProbablySmokers.VossStory+<>c__DisplayClass81_0", "<ReplaceSlipCharge>b__1", new Type[] { typeof(global::TagState) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1129);
     }
@@ -12752,7 +12719,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1130);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "ActToFront", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("ProbablySmokers.VossStory", "QueueNews", new Type[] { typeof(global::System.String), typeof(global::System.String) });
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1130);
     }
@@ -12762,7 +12729,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1131);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "ActKillCamera", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("ProbablyContainers.Mod+<>c", "<InitConfig>b__10_0", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1131);
     }
@@ -12772,7 +12739,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1132);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "ActKillAlarm", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("ProbablyContainers.Mod+<>c", "<InitConfig>b__10_1", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1132);
     }
@@ -12782,7 +12749,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1133);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "ActShootGuard", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("ProbablyContainers.Mod+<>c", "<InitConfig>b__10_2", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1133);
     }
@@ -12792,7 +12759,7 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1134);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "AfterAction", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("ProbablyContainers.Mod+<>c", "<InitConfig>b__10_3", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1134);
     }
@@ -12802,350 +12769,20 @@ namespace ProbablyStolenKo
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1135);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "ActEscape", Type.EmptyTypes);
+        internal static MethodBase TargetMethod() => ModReflect.Target("ProbablyContainers.Mod+<>c", "<InitConfig>b__10_4", Type.EmptyTypes);
         [HarmonyTranspiler]
         internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1135);
     }
+
     [HarmonyPatch]
     internal static class GeneratedManagedPatch_1136
     {
         [HarmonyPrepare]
         internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1136);
         [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "Finish", new Type[] { typeof(global::System.Boolean), typeof(global::System.Boolean), typeof(global::System.String), typeof(global::System.String) });
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1136);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1137
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1137);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "HandOverLoot", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1137);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1138
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1138);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "DrawPanel", new Type[] { typeof(global::System.Single), typeof(global::System.Single) });
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1138);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1139
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1139);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "PhaseName", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1139);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1140
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1140);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "<ActLootCounter>b__3", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1140);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1141
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1141);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "<ActSmashCabinet>b__6", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1141);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1142
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1142);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "<ActSmashCabinet>b__7", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1142);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1143
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1143);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "<ActWait>b__a", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1143);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1144
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1144);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "<ActWait>b__b", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1144);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1145
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1145);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "<ActToBack>b__e", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1145);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1146
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1146);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "<ActToBack>b__f", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1146);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1147
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1147);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "<ActKillCamera>b__12", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1147);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1148
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1148);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "<ActKillCamera>b__13", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1148);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1149
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1149);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "<ActKillAlarm>b__16", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1149);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1150
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1150);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "<ActKillAlarm>b__17", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1150);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1151
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1151);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "<ActShootGuard>b__1a", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1151);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1152
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1152);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.JewelHeist", "<ActShootGuard>b__1b", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1152);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1153
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1153);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.RentArc", "DrawRoomTalk", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1153);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1154
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1154);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.RentArc", "BuildEndLine", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1154);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1155
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1155);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.SudokuViewerRunner", "OnGUI", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1155);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1156
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1156);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("UpperBlackGlove.Servant", "DisplayName", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1156);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1157
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1157);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ProbablySmokers.Loc", "T", new Type[] { typeof(global::System.String), typeof(global::System.String), typeof(global::System.String) });
-        [HarmonyPostfix]
-        internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 1157);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1158
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1158);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ProbablySmokers.Loc", "T", new Type[] { typeof(global::System.String), typeof(global::System.String) });
-        [HarmonyPostfix]
-        internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 1158);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1159
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1159);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ProbablySmokers.Loc", "Company", new Type[] { typeof(global::System.String) });
-        [HarmonyPostfix]
-        internal static void Postfix(object[] __args, ref string __result) => ManagedLiteralOverlay.PostfixByArgumentBinding(__args, ref __result, 1159);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1160
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1160);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ProbablySmokers.VossStory", "GiveNoteA4", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1160);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1161
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1161);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ProbablySmokers.VossStory", "BuildVoss", new Type[] { typeof(global::System.Int32), typeof(global::System.Int32) });
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1161);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1162
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1162);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ProbablySmokers.VossStory+<>c__DisplayClass80_0", "<ReplaceSlipCharge>b__1", new Type[] { typeof(global::TagState) });
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1162);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1163
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1163);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ProbablySmokers.VossStory", "QueueNews", new Type[] { typeof(global::System.String), typeof(global::System.String) });
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1163);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1164
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1164);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ProbablyContainers.Mod+<>c", "<InitConfig>b__10_0", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1164);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1165
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1165);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ProbablyContainers.Mod+<>c", "<InitConfig>b__10_1", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1165);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1166
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1166);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ProbablyContainers.Mod+<>c", "<InitConfig>b__10_2", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1166);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1167
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1167);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ProbablyContainers.Mod+<>c", "<InitConfig>b__10_3", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1167);
-    }
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1168
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1168);
-        [HarmonyTargetMethod]
-        internal static MethodBase TargetMethod() => ModReflect.Target("ProbablyContainers.Mod+<>c", "<InitConfig>b__10_4", Type.EmptyTypes);
-        [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1168);
-    }
-
-    [HarmonyPatch]
-    internal static class GeneratedManagedPatch_1169
-    {
-        [HarmonyPrepare]
-        internal static bool Prepare() => ManagedLiteralOverlay.PrepareBinding(1169);
-        [HarmonyTargetMethod]
         internal static MethodBase TargetMethod() => AccessTools.DeclaredConstructor(AccessTools.TypeByName("EleanorRescue.TextCatalog"), Type.EmptyTypes, searchForStatic: true);
         [HarmonyTranspiler]
-        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1169);
+        internal static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) => ManagedLiteralOverlay.TranspileBinding(instructions, 1136);
     }
 
     internal static class GeneratedManagedRefresh

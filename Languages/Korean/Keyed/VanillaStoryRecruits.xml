@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.district.action.eleanor_rescue>엘리너의 어머니 구출</yexiaoyang.district.action.eleanor_rescue>
+  <yexiaoyang.district.action.eleanor_rescue.desc>상층 구역의 비밀 구금 시설을 급습해 뉴트리프루트 데이터를 폭로하는 동시에 엘리너의 어머니를 구출하세요.</yexiaoyang.district.action.eleanor_rescue.desc>
+  <yexiaoyang.vanilla.recruit.landlord.name>집주인</yexiaoyang.vanilla.recruit.landlord.name>
+  <yexiaoyang.vanilla.recruit.mentor.name>스승</yexiaoyang.vanilla.recruit.mentor.name>
+  <yexiaoyang.vanilla.recruit.joe.name>조 와일드</yexiaoyang.vanilla.recruit.joe.name>
+  <yexiaoyang.vanilla.recruit.sawyer.name>소여</yexiaoyang.vanilla.recruit.sawyer.name>
+  <yexiaoyang.vanilla.recruit.jackson.name>잭슨 박사</yexiaoyang.vanilla.recruit.jackson.name>
+  <yexiaoyang.vanilla.recruit.cartel_handler.name>카르텔 연락책</yexiaoyang.vanilla.recruit.cartel_handler.name>
+  <yexiaoyang.vanilla.recruit.blackmailer.name>공갈범</yexiaoyang.vanilla.recruit.blackmailer.name>
+  <yexiaoyang.vanilla.recruit.georgio.name>조르지오</yexiaoyang.vanilla.recruit.georgio.name>
+  <yexiaoyang.vanilla.recruit.lun.name>룬 경관</yexiaoyang.vanilla.recruit.lun.name>
+  <yexiaoyang.vanilla.recruit.eleanor.name>엘리너</yexiaoyang.vanilla.recruit.eleanor.name>
+  <yexiaoyang.vanilla.recruit.serpico.name>세르피코</yexiaoyang.vanilla.recruit.serpico.name>
+  <yexiaoyang.vanilla.recruit.lou.name>루</yexiaoyang.vanilla.recruit.lou.name>
+  <yexiaoyang.vanilla.recruit.butcher.name>도살자</yexiaoyang.vanilla.recruit.butcher.name>
+  <yexiaoyang.vanilla.recruit.bailey.name>제임스 베일리</yexiaoyang.vanilla.recruit.bailey.name>
+  <yexiaoyang.vanilla.recruit.arthur.name>아서 라플뢰르</yexiaoyang.vanilla.recruit.arthur.name>
+  <yexiaoyang.vanilla.recruit.odin.name>오딘 하랄드손</yexiaoyang.vanilla.recruit.odin.name>
+  <yexiaoyang.vanilla.recruit.li.name>리베이원</yexiaoyang.vanilla.recruit.li.name>
+  <yexiaoyang.vanilla.recruit.juan.name>후안</yexiaoyang.vanilla.recruit.juan.name>
+  <yexiaoyang.vanilla.recruit.john_smith.name>존 스미스</yexiaoyang.vanilla.recruit.john_smith.name>
+  <yexiaoyang.vanilla.recruit.leroy.name>리로이</yexiaoyang.vanilla.recruit.leroy.name>
+  <yexiaoyang.vanilla.recruit.case_enjoyer.name>상자깡 마니아</yexiaoyang.vanilla.recruit.case_enjoyer.name>
+  <yexiaoyang.vanilla.recruit.foodie.name>미식 여행객</yexiaoyang.vanilla.recruit.foodie.name>
+  <yexiaoyang.vanilla.recruit.retired_farmer.name>은퇴한 농부</yexiaoyang.vanilla.recruit.retired_farmer.name>
+  <yexiaoyang.vanilla.recruit.retired_chemist.name>은퇴한 화학자</yexiaoyang.vanilla.recruit.retired_chemist.name>
+  <yexiaoyang.vanilla.recruit.retired_aquafarmer.name>은퇴한 양식업자</yexiaoyang.vanilla.recruit.retired_aquafarmer.name>
+  <yexiaoyang.vanilla.album.blocked_gone>이 캐릭터는 스토리 진행 중이나 전투에서 사망했거나, 수감 또는 실종되어 더 이상 모집할 수 없습니다.</yexiaoyang.vanilla.album.blocked_gone>
+  <yexiaoyang.vanilla.recruit.already_in_roster>{name} 님은 이미 지휘소 소속입니다.</yexiaoyang.vanilla.recruit.already_in_roster>
+  <yexiaoyang.vanilla.recruit.joined_direct>{name} 님이 지휘소에 정식으로 합류했습니다!</yexiaoyang.vanilla.recruit.joined_direct>
+  <yexiaoyang.vanilla.recruit.held_roster_full>지휘소 정원이 가득 찼습니다. {name} 님은 모집 명단에 무료로 대기하며, 자리가 나면 바로 합류할 수 있습니다.</yexiaoyang.vanilla.recruit.held_roster_full>
+  <yexiaoyang.vanilla.recruit.waiting_command_post>{name} 님이 제안을 수락했습니다. 지휘소를 설립하는 대로 합류할 예정입니다.</yexiaoyang.vanilla.recruit.waiting_command_post>
+  <yexiaoyang.vanilla.common.choice_recruit_free>[지휘소에 초대하기 (무료)]</yexiaoyang.vanilla.common.choice_recruit_free>
+  <yexiaoyang.vanilla.common.choice_recruit_paid>[지휘소 대원으로 모집하기 ({credits} 크레딧)]</yexiaoyang.vanilla.common.choice_recruit_paid>
+  <yexiaoyang.vanilla.common.choice_decline>[일단은 거래 얘기만 하죠]</yexiaoyang.vanilla.common.choice_decline>
+  <yexiaoyang.vanilla.common.decline_reply>좋아요. 나중에 일손이 더 필요해지면 언제든 찾아와요.</yexiaoyang.vanilla.common.decline_reply>
+  <yexiaoyang.vanilla.eleanor.eleanor4.already_joined>사장님, 그때 저를 받아 주셔서 정말 다행이에요…… 지휘소에 머물 곳이 생긴 덕분에 드디어 어머니의 행방을 찾는 데 집중할 수 있게 됐어요.</yexiaoyang.vanilla.eleanor.eleanor4.already_joined>
+  <yexiaoyang.vanilla.eleanor.eleanor4.choice_recruit>[나랑 같이 일해 보는 건 어때요? (지휘소 무료 합류)]</yexiaoyang.vanilla.eleanor.eleanor4.choice_recruit>
+  <yexiaoyang.vanilla.eleanor.eleanor4.recruit_reply_1>저, 정말요? 저를 받아 주시고 지휘소에 머물게 해 주시는 거예요?</yexiaoyang.vanilla.eleanor.eleanor4.recruit_reply_1>
+  <yexiaoyang.vanilla.eleanor.eleanor4.recruit_reply_2>정말 감사해요! 꼭 제 몫을 할게요. 현장 임무도, 어머니가 실종된 진상을 밝히는 일도 최선을 다하겠어요!</yexiaoyang.vanilla.eleanor.eleanor4.recruit_reply_2>
+  <yexiaoyang.vanilla.eleanor.marshall.gang.1>자네가 이 하층 구역 전당포의 주인인가? 난 상층 구역 의회의 마셜 의원일세. 평소 같으면 이런 눅눅한 양철 판잣집에 직접 발을 들일 일은 없는데 말이야.</yexiaoyang.vanilla.eleanor.marshall.gang.1>
+  <yexiaoyang.vanilla.eleanor.marshall.gang.2>자네가 숨겨 주고 있는 엘리너라는 아이 말일세. 그 애 어머니의 영양과 연구가 상층 구역의 핵심 이익을 심각하게 침해하고 있어. 나도 하층 구역의 조직 두목들이 어떻게 생각하는지는 잘 알지. 도망친 집안의 영애 하나 때문에 의회 전체를 적으로 돌릴 필요는 없잖나.</yexiaoyang.vanilla.eleanor.marshall.gang.2>
+  <yexiaoyang.vanilla.eleanor.marshall.gang.3>자네가 협조해 준다면 의회에서 {bribe} 크레딧을 주겠네. 엘리너를 넘기고 영양과 문제에서 손을 떼게. 그 돈이면 이 아래에서 평생 왕처럼 살고도 남을 걸세.</yexiaoyang.vanilla.eleanor.marshall.gang.3>
+  <yexiaoyang.vanilla.eleanor.marshall.minister.1>안녕하십니까, 보안장관님. 상층 구역 의회의 마셜 의원입니다. 무력으로 보안대를 장악하시다니, 그 수완에 의회도 장관님을 다시 보게 됐습니다.</yexiaoyang.vanilla.eleanor.marshall.minister.1>
+  <yexiaoyang.vanilla.eleanor.marshall.minister.2>이제 장관 자리에 오르셨으니 정치란 타협의 기술이라는 걸 잘 아시겠지요. 엘리너 어머니의 영양과 연구는 상층 구역의 근간을 흔드는 일입니다. 이런 집안일에 보안대가 개입하지 않았으면 합니다.</yexiaoyang.vanilla.eleanor.marshall.minister.2>
+  <yexiaoyang.vanilla.eleanor.marshall.minister.3>의회에서 '치안 협력 지원금'으로 {bribe} 크레딧을 준비했습니다. 엘리너를 넘기고 이 사건을 덮어 주시면 모두가 편해질 텐데, 어떻습니까?</yexiaoyang.vanilla.eleanor.marshall.minister.3>
+  <yexiaoyang.vanilla.eleanor.marshall.minister_mid.1>장관님, 드디어 뵙는군요. 마셜 의원입니다. 장관님이 중층 구역을 어떻게 공략하고 계신지 상층 구역 의회에서는 매일 보고를 받고 있습니다.</yexiaoyang.vanilla.eleanor.marshall.minister_mid.1>
+  <yexiaoyang.vanilla.eleanor.marshall.minister_mid.2>이미 중층 구역에 거점을 확보하셨으니 지금은 점령지를 굳히는 데 힘을 쏟으셔야지요. 상층 구역의 이익을 침해하는 엘리너 어머니의 영양과 연구 때문에 벌써부터 의회 전체를 자극하실 때가 아닙니다.</yexiaoyang.vanilla.eleanor.marshall.minister_mid.2>
+  <yexiaoyang.vanilla.eleanor.marshall.minister_mid.3>{bribe} 크레딧, 지금 바로 입금해 드리죠. 엘리너를 저희에게 넘기고 영양과 연구 자료가 담긴 하드 드라이브에서 손을 떼시면, 의회도 장관님의 중층 구역 보급선을 눈감아 드리겠습니다.</yexiaoyang.vanilla.eleanor.marshall.minister_mid.3>
+  <yexiaoyang.vanilla.eleanor.marshall.president.1>대통령 각하, 인사드립니다. 상층 구역 의회의 마셜 의원입니다. 중층 구역을 완전히 장악하신 만큼, 아직 정식으로 조약을 비준하지는 않았어도 의회는 이미 각하를 대등한 통치자로 여기고 있습니다.</yexiaoyang.vanilla.eleanor.marshall.president.1>
+  <yexiaoyang.vanilla.eleanor.marshall.president.2>바로 그렇기에 상층 구역의 명줄이 걸린 엘리너 어머니의 영양과 연구 때문에 타결을 앞둔 평화 협상이 수포로 돌아가게 둘 수는 없습니다.</yexiaoyang.vanilla.eleanor.marshall.president.2>
+  <yexiaoyang.vanilla.eleanor.marshall.president.3>의회가 보여 드릴 수 있는 최대한의 성의입니다. {bribe} 크레딧이지요. 양측의 안정을 위해 엘리너를 넘기고 영양과 사건은 보류해 주십시오.</yexiaoyang.vanilla.eleanor.marshall.president.3>
+  <yexiaoyang.vanilla.eleanor.marshall.ratified.1>다시 뵙는군요, 대통령 각하. 조약에 서명한 잉크도 채 마르지 않았는데, 벌써 이런 불편한 일로 각하의 그 유명한 전당포를 다시 찾게 될 줄은 몰랐습니다.</yexiaoyang.vanilla.eleanor.marshall.ratified.1>
+  <yexiaoyang.vanilla.eleanor.marshall.ratified.2>오랜 지인 사이니 솔직히 말씀드리죠. 엘리너 어머니의 영양과 유전자 연구는 의회가 절대 용납할 수 없는 선을 넘었습니다. 아무리 조약을 맺었다 한들 상층 구역의 그 늙은이들이 제 손에 쥔 독점권이 무너지는 걸 가만히 지켜볼 리는 없습니다.</yexiaoyang.vanilla.eleanor.marshall.ratified.2>
+  <yexiaoyang.vanilla.eleanor.marshall.ratified.3>{bribe} 크레딧. 의회가 비밀리에 승인할 수 있는 최대 액수입니다. 제가 엘리너를 상층 구역으로 데려가게 해 주십시오. 이번 일은 없었던 셈 치고, 우리 앞으로도 서로 체면을 지켜 주는 동맹으로 남읍시다.</yexiaoyang.vanilla.eleanor.marshall.ratified.3>
+  <yexiaoyang.vanilla.eleanor.marshall.choice_accept>[{bribe} 크레딧을 받고 엘리너를 넘긴 뒤 이 일에서 손을 뗀다]</yexiaoyang.vanilla.eleanor.marshall.choice_accept>
+  <yexiaoyang.vanilla.eleanor.marshall.accept_reply.gang>현명한 선택일세. {bribe} 크레딧은 자네 계좌에 넣어 뒀네. 오늘부터 이 우주 정거장에 엘리너라는 아이는 애초에 없었던 걸세.</yexiaoyang.vanilla.eleanor.marshall.accept_reply.gang>
+  <yexiaoyang.vanilla.eleanor.marshall.accept_reply.minister>장관님께서 정치를 아시는 분이라 다행입니다. {bribe} 크레딧은 송금했습니다. 엘리너는 저희 쪽에서 '잘 보살필' 테니 앞으로는 신경 쓰실 필요 없습니다.</yexiaoyang.vanilla.eleanor.marshall.accept_reply.minister>
+  <yexiaoyang.vanilla.eleanor.marshall.accept_reply.minister_mid>역시 앞날이 창창한 지도자답게 실리를 챙길 줄 아시는군요, 장관님. {bribe} 크레딧은 입금했습니다. 엘리너는…… 다시는 하층 구역이나 중층 구역에 모습을 드러내지 않을 겁니다.</yexiaoyang.vanilla.eleanor.marshall.accept_reply.minister_mid>
+  <yexiaoyang.vanilla.eleanor.marshall.accept_reply.president>대통령 각하께서 대국을 헤아려 주신 데 대해 의회를 대표해 감사드립니다. {bribe} 크레딧은 국고에 입금했으며, 엘리너의 기록은 완전히 폐기하겠습니다.</yexiaoyang.vanilla.eleanor.marshall.accept_reply.president>
+  <yexiaoyang.vanilla.eleanor.marshall.accept_reply.ratified>역시 대통령 각하는 현실을 아는 정치인이시군요. {bribe} 크레딧은 송금했습니다. 오늘 밤부터 엘리너는 모든 기록에서 사라질 겁니다. 좋은 거래였습니다, 오랜 친구여.</yexiaoyang.vanilla.eleanor.marshall.accept_reply.ratified>
+  <yexiaoyang.vanilla.eleanor.marshall.bribe_notify>마셜 의원에게서 {bribe} 크레딧을 받고 엘리너를 넘겼습니다. 그 뒤로 엘리너는 흔적도 없이 사라졌습니다.</yexiaoyang.vanilla.eleanor.marshall.bribe_notify>
+  <yexiaoyang.vanilla.eleanor.marshall.choice_refuse.gang>[거절한다! 엘리너는 내가 지켜. 당장 꺼져!]</yexiaoyang.vanilla.eleanor.marshall.choice_refuse.gang>
+  <yexiaoyang.vanilla.eleanor.marshall.choice_refuse.minister>[거절한다. 보안대는 상층 구역 권력자들의 뒤치다꺼리나 하는 곳이 아니야.]</yexiaoyang.vanilla.eleanor.marshall.choice_refuse.minister>
+  <yexiaoyang.vanilla.eleanor.marshall.choice_refuse.minister_mid>[거절한다! 중층 구역까지 점령한 내가 너희 의회를 무서워할 것 같아?]</yexiaoyang.vanilla.eleanor.marshall.choice_refuse.minister_mid>
+  <yexiaoyang.vanilla.eleanor.marshall.choice_refuse.president>[거절한다. 난 대통령이야. 감히 상층 구역 의회가 내 가게에 와서 최후통첩을 해?]</yexiaoyang.vanilla.eleanor.marshall.choice_refuse.president>
+  <yexiaoyang.vanilla.eleanor.marshall.choice_refuse.ratified>[거래는 없어, 마셜. 엘리너는 끝까지 내가 지킬 거야. 그 애 어머니도 순순히 풀어 주는 게 좋을 걸.]</yexiaoyang.vanilla.eleanor.marshall.choice_refuse.ratified>
+  <yexiaoyang.vanilla.eleanor.marshall.refuse_reply.gang>죽을 줄도 모르는 하층 구역 깡패 놈이…… 좋아. 그 애를 택했으니, 그 하드 드라이브가 세상에 드러나는 날 그 애 어머니가 어떻게 되는지 두고 보게!</yexiaoyang.vanilla.eleanor.marshall.refuse_reply.gang>
+  <yexiaoyang.vanilla.eleanor.marshall.refuse_reply.minister>흥, 장관님께서 큰소리를 치시는군요. 명심하십시오. 상층 구역의 비밀 구금 시설은 장관님 휘하의 하층 구역 순찰대원들이 함부로 드나들 수 있는 곳이 아닙니다. 처신 잘하십시오.</yexiaoyang.vanilla.eleanor.marshall.refuse_reply.minister>
+  <yexiaoyang.vanilla.eleanor.marshall.refuse_reply.minister_mid>좋습니다, 장관님. 중층 구역에서 몇 번 이겼다고 상층 구역의 힘을 잊으신 모양이군요. 의회는 오늘 이 거절을 기억할 겁니다.</yexiaoyang.vanilla.eleanor.marshall.refuse_reply.minister_mid>
+  <yexiaoyang.vanilla.eleanor.marshall.refuse_reply.president>……참으로 고집이 대단하십니다, 대통령 각하. 그 애를 끝까지 보호하시겠다니 의회도 중층 구역을 어떻게 압박할지 다시 검토해야겠군요. 이만 실례하겠습니다.</yexiaoyang.vanilla.eleanor.marshall.refuse_reply.president>
+  <yexiaoyang.vanilla.eleanor.marshall.refuse_reply.ratified>……하아. 역시 각하의 고집은 돈으로 꺾을 수 없군요. 현직 대통령을 너무 몰아붙이지 말라고 의회에 전하겠습니다. 다음에 뵙지요, 각하.</yexiaoyang.vanilla.eleanor.marshall.refuse_reply.ratified>
+  <yexiaoyang.vanilla.eleanor.eleanor8.recruited_preface>사장님, 마셜이 떠난 뒤로 계속 지휘소 단말기 앞을 지키고 있었어요…… 이제 하드 드라이브와 엄마를 어떻게 할지 결정해야 해요.</yexiaoyang.vanilla.eleanor.eleanor8.recruited_preface>
+  <yexiaoyang.vanilla.eleanor.eleanor8.choice_president>[대통령 권한으로 의회에 최후통첩을 한다. 엘리너의 어머니를 즉시 석방하라고 요구하는 동시에 영양과 하드 드라이브의 내용을 정거장 전역에 공개한다!]</yexiaoyang.vanilla.eleanor.eleanor8.choice_president>
+  <yexiaoyang.vanilla.eleanor.eleanor8.president_reply_1>대, 대통령령이요?! 상층 구역 의회에 엄마를 무사히 돌려보내라고 명령하시면서 동시에 영양과의 유전체 정보까지 전부 공개하신다고요?!</yexiaoyang.vanilla.eleanor.eleanor8.president_reply_1>
+  <yexiaoyang.vanilla.eleanor.eleanor8.president_reply_2>정거장 사람들이 다 지켜보는 앞에서 의회가 감히 현직 대통령의 명령을 거역하진 못할 거예요…… 감사합니다, 대통령 각하! 지금 바로 정거장 전역에 방송을 시작할게요!</yexiaoyang.vanilla.eleanor.eleanor8.president_reply_2>
+  <yexiaoyang.vanilla.eleanor.eleanor8.choice_minister_pay>[보안대의 비밀 인맥을 동원한다({credits} 크레딧). 엘리너의 어머니를 몰래 구출하고 하드 드라이브의 내용도 공개한다]</yexiaoyang.vanilla.eleanor.eleanor8.choice_minister_pay>
+  <yexiaoyang.vanilla.eleanor.eleanor8.minister_pay_reply_1>장관님, 정말 사비까지 들여서 상층 구역에 있는 보안대 쪽 인맥을 매수하고, 자료가 공개되기 전에 엄마를 몰래 빼내 주시겠다고요?!</yexiaoyang.vanilla.eleanor.eleanor8.minister_pay_reply_1>
+  <yexiaoyang.vanilla.eleanor.eleanor8.minister_pay_reply_2>그들이 눈치챌 때쯤이면 엄마는 이미 안전하게 하층 구역으로 돌아와 있고, 정거장 사람들은 누구나 영양과 씨앗을 자유롭게 구할 수 있게 될 거예요! 당장 방송을 준비할게요!</yexiaoyang.vanilla.eleanor.eleanor8.minister_pay_reply_2>
+  <yexiaoyang.vanilla.eleanor.eleanor8.choice_minister_battle>[보안대 특공대를 투입해 비밀 구금 시설을 급습한다! 엘리너의 어머니를 구출하는 동시에 하드 드라이브의 내용을 공개한다 (구출 전투 시작)]</yexiaoyang.vanilla.eleanor.eleanor8.choice_minister_battle>
+  <yexiaoyang.vanilla.eleanor.eleanor8.minister_battle_reply_1>지휘소 돌격대를 보내 상층 구역의 비밀 구금 시설을 정면 돌파하시겠다고요?!</yexiaoyang.vanilla.eleanor.eleanor8.minister_battle_reply_1>
+  <yexiaoyang.vanilla.eleanor.eleanor8.minister_battle_reply_2>정말 무모한 작전이네요…… 하지만 장관님이라면 해내실 수 있어요! 구역 지도에 구금 시설의 위치를 표시해 뒀어요. 전투에서 이기면 곧바로 하드 디스크의 내용을 공개할게요!</yexiaoyang.vanilla.eleanor.eleanor8.minister_battle_reply_2>
+  <yexiaoyang.vanilla.eleanor.eleanor8.battle_started_notify>[{site}]에서 엘리너의 어머니를 구출할 준비가 끝났습니다. 구역 지도를 열어 돌격대를 지휘하세요!</yexiaoyang.vanilla.eleanor.eleanor8.battle_started_notify>
+  <yexiaoyang.vanilla.eleanor.rescue_guard>상층 구역 구금 시설 정예 경비병 #{number}</yexiaoyang.vanilla.eleanor.rescue_guard>
+  <yexiaoyang.vanilla.eleanor.rescue_won_notice>구출 성공! 엘리너의 어머니를 무사히 구출하고 영양열매의 유전자 연구 자료를 우주 정거장 전역에 공개했습니다!</yexiaoyang.vanilla.eleanor.rescue_won_notice>
+  <yexiaoyang.vanilla.eleanor.rescue_lost_notice>구출 작전이 실패해 경비병들이 수감자를 다른 곳으로 옮겼습니다. 내일 엘리너가 다시 찾아와 다음 대책을 논의할 예정입니다.</yexiaoyang.vanilla.eleanor.rescue_lost_notice>
+  <yexiaoyang.vanilla.eleanor.eleanor9.perfect_pres.1>대통령님! 성공했어요! 대통령령을 내리신 덕분에 의회가 어머니를 무사히 풀어 줬어요. 지금은 하층 구역의 요양소에서 안전하게 쉬고 계세요!</yexiaoyang.vanilla.eleanor.eleanor9.perfect_pres.1>
+  <yexiaoyang.vanilla.eleanor.eleanor9.perfect_pres.2>게다가 어머니가 평생을 바쳐 이룬 연구 성과가 우주 정거장 전역에 퍼졌어요. 이제 누구나 영양열매 씨앗을 영원히 자유롭게 쓸 수 있어요! 기업의 특허 때문에 하층 구역 사람들이 굶어 죽는 일은 다신 없을 거예요!</yexiaoyang.vanilla.eleanor.eleanor9.perfect_pres.2>
+  <yexiaoyang.vanilla.eleanor.eleanor9.perfect_battle.1>장관님! 장관님이 보내신 돌격대가 상층 구역의 비밀 구금 시설에 벼락같이 들이닥쳐 어머니를 털끝 하나 다치지 않게 구해 냈어요!</yexiaoyang.vanilla.eleanor.eleanor9.perfect_battle.1>
+  <yexiaoyang.vanilla.eleanor.eleanor9.perfect_battle.2>의회가 우왕좌왕하는 틈에 영양열매의 유전자 자료를 우주 정거장 구석구석에 퍼뜨렸어요. 어머니도 무사하시고 씨앗도 이제 누구나 자유롭게 쓸 수 있어요!</yexiaoyang.vanilla.eleanor.eleanor9.perfect_battle.2>
+  <yexiaoyang.vanilla.eleanor.eleanor9.perfect_paid.1>장관님, 보안대에 아는 분들이 계시니 정말 든든하네요! 경비병들이 돈을 받고 오늘 아침 일찍 어머니를 몰래 풀어 줬어요!</yexiaoyang.vanilla.eleanor.eleanor9.perfect_paid.1>
+  <yexiaoyang.vanilla.eleanor.eleanor9.perfect_paid.2>그 직후에 저희가 영양열매의 유전체 정보를 전부 공개했어요. 이제 상층 구역에서 아무리 길길이 날뛰어도 소용없어요. 어머니는 무사하시고 씨앗도 마침내 모두의 것이 됐으니까요!</yexiaoyang.vanilla.eleanor.eleanor9.perfect_paid.2>
+  <yexiaoyang.vanilla.eleanor.eleanor9.perfect_gift>이건 어머니가 직접 조향하신 자동 충전식 신경 활성 향수예요. 저희 모녀의 작은 감사 표시니 꼭 받아 주세요!</yexiaoyang.vanilla.eleanor.eleanor9.perfect_gift>
+  <yexiaoyang.vanilla.eleanor.eleanor9.perfect_outro>앞으로 어머니는 안가에서 작물 개량 연구를 계속하실 거예요. 저도 여기 하층 구역에 남아 다들 지킬 거고요.</yexiaoyang.vanilla.eleanor.eleanor9.perfect_outro>
+  <yexiaoyang.vanilla.eleanor.eleanor9.stay_in_post>아, 보스! 꼭 작별이라도 하는 것처럼 그런 표정 짓지 마세요. 저도 엄연히 지휘소의 정식 대원이잖아요! 어머니가 자리 잡으시는 대로 바로 복귀할게요!</yexiaoyang.vanilla.eleanor.eleanor9.stay_in_post>
+  <yexiaoyang.vanilla.eleanor.eleanor9.recruit_prompt>보스, 이 많은 일을 함께 겪고 나니 저도 보스와 함께 이 우주 정거장을 더 나은 곳으로 바꾸고 싶어졌어요. 저도 지휘소에 정식으로 받아 주실래요?</yexiaoyang.vanilla.eleanor.eleanor9.recruit_prompt>
+  <yexiaoyang.vanilla.eleanor.eleanor9.recruit_accept>[지휘소에 온 걸 환영해, 엘리너!]</yexiaoyang.vanilla.eleanor.eleanor9.recruit_accept>
+  <yexiaoyang.vanilla.eleanor.eleanor9.recruit_decline>[우선 가족과 시간을 좀 보내. 언제든 환영이야]</yexiaoyang.vanilla.eleanor.eleanor9.recruit_decline>
+  <yexiaoyang.vanilla.eleanor.eleanor9.recruit_accept_reply>좋아요! 오늘부터 제 소총도, 제 연구 성과도 모두 지휘소를 위해 쓰겠어요!</yexiaoyang.vanilla.eleanor.eleanor9.recruit_accept_reply>
+  <yexiaoyang.vanilla.eleanor.eleanor9.recruit_decline_reply>알겠어요. 다 정리되고 나면 어느 날 갑자기 모집 명단에 제 이름이 올라와 있어도 놀라지 마세요!</yexiaoyang.vanilla.eleanor.eleanor9.recruit_decline_reply>
+  <yexiaoyang.vanilla.serpico.rank.minister>장관</yexiaoyang.vanilla.serpico.rank.minister>
+  <yexiaoyang.vanilla.serpico.rank.president>대통령</yexiaoyang.vanilla.serpico.rank.president>
+  <yexiaoyang.vanilla.serpico.serpico1.salute.1>경례! {rank}님! 하층 구역 순찰대에 새로 배치된 수습 경찰관 세르피코입니다!</yexiaoyang.vanilla.serpico.serpico1.salute.1>
+  <yexiaoyang.vanilla.serpico.serpico1.salute.2>경찰학교에 있을 때부터 하층 구역의 질서를 바로잡으신 이야기를 많이 들었습니다. 이렇게 직접 뵙게 되어 영광입니다!</yexiaoyang.vanilla.serpico.serpico1.salute.2>
+  <yexiaoyang.vanilla.serpico.serpico1.salute.3>오늘은 간식이나 좀 사러 들렀습니다만…… 사실은 오래전부터 지휘소 직속 부대에서 복무할 기회를 기다려 왔습니다!</yexiaoyang.vanilla.serpico.serpico1.salute.3>
+  <yexiaoyang.vanilla.serpico.serpico1.offer_prompt>{rank}님, 청렴하고 언제든 명령에 따를 준비가 된 젊은 경찰관이 필요하시다면 제 지휘소 전입을 승인해 주십시오!</yexiaoyang.vanilla.serpico.serpico1.offer_prompt>
+  <yexiaoyang.vanilla.serpico.serpico1.choice_accept>[전입을 승인한다! 지휘소에 온 걸 환영해 (무료)]</yexiaoyang.vanilla.serpico.serpico1.choice_accept>
+  <yexiaoyang.vanilla.serpico.serpico1.choice_decline>[우선은 일선 순찰대에서 경험을 더 쌓도록 해 (거절)]</yexiaoyang.vanilla.serpico.serpico1.choice_decline>
+  <yexiaoyang.vanilla.serpico.serpico1.accept_reply>예, {rank}님! 절대 실망시켜 드리지 않겠습니다! 즉시 지휘소에 가서 전입 신고를 하겠습니다. 관할 경찰서의 동향도 계속 주시하겠습니다!</yexiaoyang.vanilla.serpico.serpico1.accept_reply>
+  <yexiaoyang.vanilla.serpico.serpico1.decline_reply>알겠습니다, {rank}님! 우선 순찰대에서 제 실력을 증명하겠습니다. 나중에라도 제가 필요하시면 언제든 전입 신청서를 내겠습니다!</yexiaoyang.vanilla.serpico.serpico1.decline_reply>
+  <yexiaoyang.vanilla.serpico.serpico3.report.1>{rank}님! 조직 내부에 깊이 뿌리내린 부패의 증거를 확보했습니다. 지금 즉시 은밀히 보고드려야 합니다!</yexiaoyang.vanilla.serpico.serpico3.report.1>
+  <yexiaoyang.vanilla.serpico.serpico3.report.2>하층 구역 경찰서의 고참 경찰관 몇 명이 한패가 돼서 몰래 암시장에서 보호비를 걷고 압수품을 빼돌려 왔습니다. 심지어 제게도 한몫 떼어 주겠다며 끌어들이려 했습니다!</yexiaoyang.vanilla.serpico.serpico3.report.2>
+  <yexiaoyang.vanilla.serpico.serpico3.report.3>이미 장부에서 몇 가지 단서를 확보했습니다. {rank}님, 이 썩어 빠진 놈들을 어떻게 처리할지 지시해 주십시오!</yexiaoyang.vanilla.serpico.serpico3.report.3>
+  <yexiaoyang.vanilla.serpico.serpico3.choice_crackdown>[부패를 엄단하고 세르피코에게 특별 감찰을 맡긴다]</yexiaoyang.vanilla.serpico.serpico3.choice_crackdown>
+  <yexiaoyang.vanilla.serpico.serpico3.crackdown_reply_1>예, {rank}님! 조직 내부의 부패를 절대 묵인하지 않으실 줄 알았습니다!</yexiaoyang.vanilla.serpico.serpico3.crackdown_reply_1>
+  <yexiaoyang.vanilla.serpico.serpico3.crackdown_reply_2>즉시 발부해 주신 영장으로 증거물 보관실을 봉쇄하고 오늘 밤 놈들을 일망타진하겠습니다! 내일 우주 정거장 전역에 감찰 결과를 공개하고 돌아와 보고드리겠습니다!</yexiaoyang.vanilla.serpico.serpico3.crackdown_reply_2>
+  <yexiaoyang.vanilla.serpico.serpico3.crackdown_notify>세르피코에게 특별 감찰 권한을 부여하자 부패 경찰관 일당이 하룻밤 사이에 모두 체포됐습니다! 내일 세르피코가 찾아와 결과를 보고할 예정입니다.</yexiaoyang.vanilla.serpico.serpico3.crackdown_notify>
+  <yexiaoyang.vanilla.serpico.serpico3.choice_disbelieve>[그럴 리가 없어. 네가 뭔가 잘못 봤겠지. 괜히 문제 일으키지 마]</yexiaoyang.vanilla.serpico.serpico3.choice_disbelieve>
+  <yexiaoyang.vanilla.serpico.serpico3.disbelieve_reply_1>……{rank}님마저 절 믿지 않으십니까? 그 장부도, 뇌물이 오가는 것도 제 눈으로 똑똑히 봤는데……</yexiaoyang.vanilla.serpico.serpico3.disbelieve_reply_1>
+  <yexiaoyang.vanilla.serpico.serpico3.disbelieve_reply_2>알겠습니다…… 확실한 증거가 필요하시다면 제가 직접 반박할 수 없는 증거를 찾아 책상 위에 올려놓겠습니다!</yexiaoyang.vanilla.serpico.serpico3.disbelieve_reply_2>
+  <yexiaoyang.vanilla.serpico.recruited.serpico3_intro>사장님, 보안대 지부에서 시간제로 근무하다가 아무래도 수상쩍은 비리 장부를 몇 권 발견했습니다……</yexiaoyang.vanilla.serpico.recruited.serpico3_intro>
+  <yexiaoyang.vanilla.serpico.recruited.serpico4_intro>사장님, 지부 녀석들이 절 따돌리기 시작했습니다…… 그래도 지휘소만큼은 믿을 수 있어서 다행입니다.</yexiaoyang.vanilla.serpico.recruited.serpico4_intro>
+  <yexiaoyang.vanilla.serpico.serpico5.assassin.1>잠시 실례하겠습니다, {rank}님…… 그 겁 없는 실습생 세르피코가 아무래도 건드려선 안 될 사람들을 건드린 모양이라 귀띔해 드리러 왔습니다.</yexiaoyang.vanilla.serpico.serpico5.assassin.1>
+  <yexiaoyang.vanilla.serpico.serpico5.assassin.2>보안대의 그 패거리도 그가 누구께 보고를 올렸는지 아니까 감히 대놓고 수배령을 내리진 못할 겁니다. 듣자 하니 암살자들을 몰래 고용해 그가 ‘순찰 중 사고로 숨진’ 것처럼 꾸밀 작정이라더군요.</yexiaoyang.vanilla.serpico.serpico5.assassin.2>
+  <yexiaoyang.vanilla.serpico.serpico5.assassin.3>제 말씀은 여기까지입니다, {rank}님. 절대 제가 귀띔해 드렸다고 하시면 안 됩니다.</yexiaoyang.vanilla.serpico.serpico5.assassin.3>
+  <yexiaoyang.vanilla.serpico.serpico6.assassin.1>콜록, 콜록…… {rank}님! 놈들이 정말 절 죽이려 들었습니다!</yexiaoyang.vanilla.serpico.serpico6.assassin.1>
+  <yexiaoyang.vanilla.serpico.serpico6.assassin.2>그 부패한 보안대원들이 감히 가짜 수배령을 결재해 달라고 할 순 없으니, 암살자를 사서 어두운 골목에 매복시켜 놓고 절 쏜 겁니다! 간신히 급소를 피해 목숨을 건졌습니다!</yexiaoyang.vanilla.serpico.serpico6.assassin.2>
+  <yexiaoyang.vanilla.serpico.serpico6.assassin.3>이대로 돌아다니다간 놈들이 또 살수를 보내 절 없애려 들 겁니다. 일단 폐기장 깊숙이 숨어서 증거를 전부 확보한 뒤 {rank}님께 보여 드리겠습니다!</yexiaoyang.vanilla.serpico.serpico6.assassin.3>
+  <yexiaoyang.vanilla.serpico.serpico6.assassin.4>혹시 제가 사람을 보내 보급품을 부탁드리거든…… 제발 거기서 굶어 죽지 않게 도와주십시오!</yexiaoyang.vanilla.serpico.serpico6.assassin.4>
+  <yexiaoyang.vanilla.serpico.recruited.serpico6_intro>사장님, 부패한 보안대원들이 제 뒤를 밟고 있습니다. 지휘소와 가게까지 휘말리지 않도록 당분간 폐기장에 몸을 숨기고 나머지 증거를 찾아내겠습니다!</yexiaoyang.vanilla.serpico.recruited.serpico6_intro>
+  <yexiaoyang.vanilla.serpico.georgio_letter.assassin_intro>쉿, 친구! 암살자들을 피해 폐기장에 숨어 있는 그 젊은 보안대원 말이야. 다친 데다 굶어서 쓰러지기 직전이야. 이 조르지오한테 자네에게 몰래 이 편지를 전해 달라더군!</yexiaoyang.vanilla.serpico.georgio_letter.assassin_intro>
+  <yexiaoyang.vanilla.serpico.georgio_letter.choice_free>[조르지오, 우리 한 식구잖아. 나 대신 음식 좀 전해 줘. (무료)]</yexiaoyang.vanilla.serpico.georgio_letter.choice_free>
+  <yexiaoyang.vanilla.serpico.georgio_letter.free_reply>하하! 당연하지! 사장님한테 돈을 받을 순 없지! 오늘 밤 이 조르지오가 영양열매를 한 상자 가득 실어다 그 녀석한테 직접 전해 주겠어!</yexiaoyang.vanilla.serpico.georgio_letter.free_reply>
+  <yexiaoyang.vanilla.serpico.georgio_letter.free_nightlog>지휘소 동료인 조르지오가 세르피코에게 식량 한 상자를 무료로 배달했다.</yexiaoyang.vanilla.serpico.georgio_letter.free_nightlog>
+  <yexiaoyang.vanilla.serpico.georgio_letter.choice_airdrop>[지휘소에 세르피코를 위한 보급품 공중 투하를 지시한다. (식량 포인트 {food} 소모)]</yexiaoyang.vanilla.serpico.georgio_letter.choice_airdrop>
+  <yexiaoyang.vanilla.serpico.georgio_letter.airdrop_reply>이야, 역시 대통령 각하의 보급 작전은 차원이 다르군! 지휘소에서 보급품을 투하해 주면 그 녀석 오늘 밤엔 상층 구역 귀족보다 더 잘 먹겠어!</yexiaoyang.vanilla.serpico.georgio_letter.airdrop_reply>
+  <yexiaoyang.vanilla.serpico.georgio_letter.airdrop_nightlog>지휘소 보급대가 폐기장에 비상식량을 투하한 덕분에 세르피코가 목숨을 건졌다.</yexiaoyang.vanilla.serpico.georgio_letter.airdrop_nightlog>
+  <yexiaoyang.vanilla.serpico.officer_return.assassin.1>보고드립니다, {rank}님. 소문에 따르면 세르피코가 암살 위기에서 살아남은 데다 어떻게 손을 썼는지 지부의 비자금 장부까지 전부 손에 넣었다고 합니다.</yexiaoyang.vanilla.serpico.officer_return.assassin.1>
+  <yexiaoyang.vanilla.serpico.officer_return.assassin.2>뒷돈을 받아 챙기던 녀석들은 지금 세르피코가 그 장부를 곧장 넘겨드릴까 봐 안절부절못하고 있습니다.</yexiaoyang.vanilla.serpico.officer_return.assassin.2>
+  <yexiaoyang.vanilla.serpico.serpico7.assassin_intro>{rank}님, 살아 돌아왔습니다! 암살 청부 기록에 비리 증거 자료까지 모조리 가져왔습니다! 이제 제가 괜한 의심을 한 게 아니란 걸 아시겠죠!</yexiaoyang.vanilla.serpico.serpico7.assassin_intro>
+  <yexiaoyang.vanilla.serpico.recruited.serpico7_intro>사장님, 폐기장에서 무사히 돌아왔습니다! 여기 결정적인 증거가 있습니다. 어떻게 공개할지는 사장님께서 결정해 주십시오.</yexiaoyang.vanilla.serpico.recruited.serpico7_intro>
+  <yexiaoyang.vanilla.serpico.conclusion.crackdown.1>{rank}님! 부패 척결 작전이 대성공을 거뒀습니다! 하층 구역 지부에서 암시장과 결탁해 뇌물을 받아 챙기던 보안대원들을 모조리 파면하고 감옥에 가뒀습니다!</yexiaoyang.vanilla.serpico.conclusion.crackdown.1>
+  <yexiaoyang.vanilla.serpico.conclusion.crackdown.2>정거장 뉴스에 이번 부패 척결 소식이 머리기사로 실렸습니다. 시민들이 하나같이 탁월한 지도력을 칭송하고 있습니다! 다 그때 저를 믿고 과감히 밀어 주신 덕분입니다!</yexiaoyang.vanilla.serpico.conclusion.crackdown.2>
+  <yexiaoyang.vanilla.serpico.conclusion.crackdown.3>이번 특별 감사의 공로를 기려 정식으로 지급이 승인된 포상 물자입니다. 마음에 드는 걸로 하나 골라 주십시오!</yexiaoyang.vanilla.serpico.conclusion.crackdown.3>
+  <yexiaoyang.vanilla.serpico.recruited.conclusion_intro>사장님, 드디어 다 일단락됐습니다! 밖에서 무슨 일이 벌어지든 전 언제나 지휘소에서 사장님께 충성을 다하는 병사로 남겠습니다!</yexiaoyang.vanilla.serpico.recruited.conclusion_intro>
+  <yexiaoyang.vanilla.serpico.conclusion.recruit_prompt>이번 일을 겪으면서 누가 진정으로 따를 만한 분인지 알게 됐습니다. 받아 주신다면 정식으로 지휘소에 합류하고 싶습니다!</yexiaoyang.vanilla.serpico.conclusion.recruit_prompt>
+  <yexiaoyang.vanilla.serpico.conclusion.recruit_accept>[합류를 환영해, 세르피코!]</yexiaoyang.vanilla.serpico.conclusion.recruit_accept>
+  <yexiaoyang.vanilla.serpico.conclusion.recruit_decline>[일단 푹 쉬어. 언젠가 다시 함께 싸울 날이 오겠지.]</yexiaoyang.vanilla.serpico.conclusion.recruit_decline>
+  <yexiaoyang.vanilla.serpico.conclusion.recruit_accept_reply>경례! 오늘부터 제 배지와 소총은 오직 당신의 명령에 따르겠습니다!</yexiaoyang.vanilla.serpico.conclusion.recruit_accept_reply>
+  <yexiaoyang.vanilla.serpico.conclusion.recruit_decline_reply>알겠습니다! 언제든 절 필요로 하실 때를 기다리며 모집 명단에서 대기하겠습니다.</yexiaoyang.vanilla.serpico.conclusion.recruit_decline_reply>
+  <yexiaoyang.vanilla.landlord.boss>사장님</yexiaoyang.vanilla.landlord.boss>
+  <yexiaoyang.vanilla.landlord.gift_deed.1>흠흠, {title}. 원래 오늘이 임대료 받는 날이긴 합니다만…… 임대료를 받으러 온 건 아닙니다! 단 1크레딧도요!</yexiaoyang.vanilla.landlord.gift_deed.1>
+  <yexiaoyang.vanilla.landlord.gift_deed.2>절 좋게 봐 주시고 지휘소에 받아 주셨으니 이젠 저희도 한 식구 아닙니까. 이 가게 소유권 증서를 제 개인적인 선물로 받아 주십시오!</yexiaoyang.vanilla.landlord.gift_deed.2>
+  <yexiaoyang.vanilla.landlord.gift_deed.3>오늘부터 이 전당포는 온전히 사장님 겁니다. 앞으로 임대료는 한 푼도 내실 필요 없습니다! 제 장부 관리 솜씨도 잊지 말고 거점에서 써먹어 주십시오!</yexiaoyang.vanilla.landlord.gift_deed.3>
+  <yexiaoyang.vanilla.landlord.gift_deed.notify>건물주가 가게 소유권 증서를 선물했습니다! 이제 가게를 영구 소유하며 더 이상 임대료를 낼 필요가 없습니다.</yexiaoyang.vanilla.landlord.gift_deed.notify>
+  <yexiaoyang.vanilla.landlord.choice_recruit>[임대료는 됐고, 내 지휘소에서 일해 보는 게 어때? (모집 비용 {credits}크레딧, 다음 임대료 납부일에 소유권 증서 획득)]</yexiaoyang.vanilla.landlord.choice_recruit>
+  <yexiaoyang.vanilla.landlord.choice_recruit_president>[대통령 권한으로 건물주를 지휘소에 징집한다. (무료, 다음 임대료 납부일에 소유권 증서 획득)]</yexiaoyang.vanilla.landlord.choice_recruit_president>
+  <yexiaoyang.vanilla.landlord.recruit_reply>이야! 사장님, 손이 크시군요! 좋습니다! 이번 주 임대료는 면제해 드리고, 다음 임대료 납부일엔 제가 직접 가게 소유권 증서를 가져와서 첫인사 대신 선물로 드리겠습니다!</yexiaoyang.vanilla.landlord.recruit_reply>
+  <yexiaoyang.vanilla.landlord.recruit_reply_president>아이고, 대통령 각하께서 직접 불러 주시다니! 제가 감히 각하께 임대료를 받겠습니까? 당장 지휘소에 가서 신고하고, 다음 임대료 납부일엔 꼭 두 손으로 소유권 증서를 바치겠습니다!</yexiaoyang.vanilla.landlord.recruit_reply_president>
+  <yexiaoyang.vanilla.landlord.vending_recruited.1>사장님, 저도 이제 지휘소 식구인데 가게 앞 자판기랑 냉온수기는 제가 전부 공짜로 설치해 드리겠습니다!</yexiaoyang.vanilla.landlord.vending_recruited.1>
+  <yexiaoyang.vanilla.landlord.vending_recruited.2>걱정 마세요. 임대료는 단 1크레딧도 안 올릴 테니까요! 우리 장사, 앞으로 더 번창하길 기원합니다!</yexiaoyang.vanilla.landlord.vending_recruited.2>
+  <yexiaoyang.vanilla.landlord.wholesale_recruited>사장님, 우리 지휘관님이 물건을 떼 가시는데 당연히 싸게 드려야죠! 오늘 제가 따로 골라 둔 도매 특가 상품 좀 보세요.</yexiaoyang.vanilla.landlord.wholesale_recruited>
+  <yexiaoyang.vanilla.landlord.wholesale_prompt>참, 뒷마당에 지휘소를 차리셨다면서요? {credits}크레딧에 절 고용하시면 부동산부터 물자 조달망까지 제가 다 관리해 드리죠!</yexiaoyang.vanilla.landlord.wholesale_prompt>
+  <yexiaoyang.vanilla.mentor.recruited_intro>이 녀석아, 지휘소 신병들도 이제 제법 군기가 잡혀서 가게에 들러 네 얼굴이나 보러 왔다.</yexiaoyang.vanilla.mentor.recruited_intro>
+  <yexiaoyang.vanilla.mentor.offer_rank>고철 값도 제대로 못 매기던 내 제자가 벌써 {rank} 자리에 오를 줄이야! 지휘소에 늙은 훈련 교관 하나 필요 없냐?</yexiaoyang.vanilla.mentor.offer_rank>
+  <yexiaoyang.vanilla.mentor.offer_normal>네 조그만 가게가 이렇게 커지고 어엿한 부대까지 꾸린 걸 보니 뿌듯하구나. 쌍열 산탄총을 멘 늙은 교관이 필요하면 말만 해라.</yexiaoyang.vanilla.mentor.offer_normal>
+  <yexiaoyang.vanilla.mentor.accept_reply>하하, 좋다! 이 늙은이도 아직 총 들고 싸울 힘은 충분히 남았으니, 신병 녀석들은 이 스승한테 맡겨라!</yexiaoyang.vanilla.mentor.accept_reply>
+  <yexiaoyang.vanilla.joe.recruited_intro>사장님, 지하 거래소에서 들은 최신 소식은 벌써 지휘소에 전해 뒀어요. 온 김에 카운터에 들러 인사나 드리려고요.</yexiaoyang.vanilla.joe.recruited_intro>
+  <yexiaoyang.vanilla.joe.rank_greeting>아이고, {rank}님! 이제 지하에서 사장님 이름을 대면 누가 고개를 안 숙이겠어요? 사장님이랑은 거래할수록 더 든든해진다니까요.</yexiaoyang.vanilla.joe.rank_greeting>
+  <yexiaoyang.vanilla.joe.offer_prompt>사장님, 지휘소 규모가 무섭게 커지던데요. 정보 수집이랑 거래를 전담할 발 넓은 중개인 한 명 필요하지 않으세요?</yexiaoyang.vanilla.joe.offer_prompt>
+  <yexiaoyang.vanilla.joe.accept_reply>시원시원하시네요! 보수만 제대로 쳐 주시면 이 조 와일드가 우주 정거장 최고의 인맥을 몽땅 지휘소에 연결해 드리죠!</yexiaoyang.vanilla.joe.accept_reply>
+  <yexiaoyang.vanilla.sawyer.recruited_intro>사장님, 빠루는 깨끗이 닦아 놨습니다. 지휘소에 험한 일 생기면 언제든 불러 주십쇼.</yexiaoyang.vanilla.sawyer.recruited_intro>
+  <yexiaoyang.vanilla.sawyer.rank_greeting>허, {rank}님. 진짜로 보안대를 통째로 집어삼키실 줄이야. 암시장에서 입만 산 두목들보다 훨씬 독하시네요.</yexiaoyang.vanilla.sawyer.rank_greeting>
+  <yexiaoyang.vanilla.sawyer.offer_prompt>지휘소에서 허구한 날 구역 싸움을 벌이시니 뒤처리할 놈도 하나 있어야죠. 수고비만 넉넉히 주시면 제가 빠루 들고 사장님 부대에서 주먹 좀 써 드릴까요?</yexiaoyang.vanilla.sawyer.offer_prompt>
+  <yexiaoyang.vanilla.sawyer.accept_reply>좋습니다. 크레딧만 꼬박꼬박 챙겨 주시면 갱단 놈이든 보안대원이든 죄다 대가리를 깨 드리죠!</yexiaoyang.vanilla.sawyer.accept_reply>
+  <yexiaoyang.vanilla.sawyer.butcher_truce.1>잠깐만요... 사장님, 방금 들었는데 도살자 그 미친놈도 지휘소 명단에 올라 있다면서요?!</yexiaoyang.vanilla.sawyer.butcher_truce.1>
+  <yexiaoyang.vanilla.sawyer.butcher_truce.2>으하하하! 사장님이 우리 둘보다 더 미치셨네! 그럼 살인 청부는 없던 걸로 하죠. 대신 식당에서 그놈이랑 같은 자리에만 앉히지 마십쇼!</yexiaoyang.vanilla.sawyer.butcher_truce.2>
+  <yexiaoyang.vanilla.sawyer.butcher_free.1>사장님, 도살자 그놈이 가게 앞에 뼈칼을 두고 가서 협박했다면서요? 감히 우리 지휘관님을 건드리다니, 죽고 싶어 환장했군요!</yexiaoyang.vanilla.sawyer.butcher_free.1>
+  <yexiaoyang.vanilla.sawyer.butcher_free.2>우리 사장님한테 어떻게 500크레딧을 받겠습니까! 이번 건은 공짜로 처리해 드리죠. 다신 가게에 얼씬도 못 하게 해 드리겠습니다!</yexiaoyang.vanilla.sawyer.butcher_free.2>
+  <yexiaoyang.vanilla.jackson.recruited_intro>사장님! 방금 지휘소 공방의 전력 공급 곡선을 최적화하고 테스트하는 틈에 잠깐 들렀습니다.</yexiaoyang.vanilla.jackson.recruited_intro>
+  <yexiaoyang.vanilla.jackson.rank_greeting>정말 멋집니다, {rank}님! 사장님처럼 영향력 있는 분이 과학 연구를 지원해 주시니 우주 정거장의 기술 혁신에도 드디어 희망이 보이는군요!</yexiaoyang.vanilla.jackson.rank_greeting>
+  <yexiaoyang.vanilla.jackson.offer_prompt>사장님, 지휘소에서 방어 시설도 짓고 메카도 제작하신다면서요? 제 연구비를 지원해 주시면 지휘소의 수석 기술 고문으로 합류하겠습니다!</yexiaoyang.vanilla.jackson.offer_prompt>
+  <yexiaoyang.vanilla.jackson.accept_reply>훌륭합니다! 제 설계도와 전자기 스캐너는 이제 지휘소에서 마음껏 쓰셔도 됩니다. 건설 자재를 몇 톤씩 아껴 드리죠!</yexiaoyang.vanilla.jackson.accept_reply>
+  <yexiaoyang.vanilla.cartel.recruited_intro>사장님, 카르텔 쪽 묵은 빚은 진작에 다 청산했습니다. 이젠 옛 직장이 아니라 지휘소를 위해서만 빚을 받아 내죠.</yexiaoyang.vanilla.cartel.recruited_intro>
+  <yexiaoyang.vanilla.cartel.president_intimidate.1>크, 크흠... {rank} 각하! 이제 우주 정거장의 절반을 손에 쥐고 계신데, 카르텔이 감히 대통령께 할당량을 내놓으라고 하겠습니까!</yexiaoyang.vanilla.cartel.president_intimidate.1>
+  <yexiaoyang.vanilla.cartel.president_intimidate.2>지금 당장 카르텔에서 손 떼겠습니다! 지휘소에 받아만 주시면 보수 없이 일하겠습니다. 기존 카르텔 계약도 이걸로 영영 끝입니다!</yexiaoyang.vanilla.cartel.president_intimidate.2>
+  <yexiaoyang.vanilla.cartel.offer_prompt_free>어떻습니까? 이참에 저를 지휘소에 받아 주시고 카르텔의 간섭에서도 영영 벗어나시는 게요.</yexiaoyang.vanilla.cartel.offer_prompt_free>
+  <yexiaoyang.vanilla.cartel.minister_greeting>쯧, 이제 보안대 장관이 되셨다면서요... 카르텔도 보안대 전체와 맞붙고 싶진 않으니, 서로 좋게 좋게 얘기합시다.</yexiaoyang.vanilla.cartel.minister_greeting>
+  <yexiaoyang.vanilla.cartel.offer_prompt>솔직히 카르텔에서 제 몫을 점점 적게 떼어 주더군요. 계약 해지금만 대 주시면 사장님 지휘소로 옮겨서 거점을 관리하죠. 카르텔도 다신 사장님을 귀찮게 못 하게 해 드리고요!</yexiaoyang.vanilla.cartel.offer_prompt>
+  <yexiaoyang.vanilla.cartel.accept_reply>좋습니다! 이제 카르텔하고는 완전히 끝입니다. 거점 생산량을 최대한 끌어올리는 일은 이 베테랑 감독관한테 맡겨 주시죠!</yexiaoyang.vanilla.cartel.accept_reply>
+  <yexiaoyang.vanilla.blackmailer.recruited_intro>안심하세요, 사장님. 사장님 뒷조사 자료는 제가 합류한 날 죄다 태워 버렸어요. 이젠 사장님 적들의 약점만 캐고 다니죠.</yexiaoyang.vanilla.blackmailer.recruited_intro>
+  <yexiaoyang.vanilla.blackmailer.president_intimidate.1>헉... {rank} 각하! 저, 전 이 카운터 뒤에 서 계신 분이 우주 정거장의 현직 대통령이신 줄은 꿈에도 몰랐습니다!</yexiaoyang.vanilla.blackmailer.president_intimidate.1>
+  <yexiaoyang.vanilla.blackmailer.president_intimidate.2>협박한 건 제가 큰 잘못을 저질렀습니다! 우주 정거장의 온갖 비밀을 적어 둔 수첩을 통째로 바치겠습니다. 부디 지휘소에서 무보수로 일하며 죄를 갚게 해 주십시오!</yexiaoyang.vanilla.blackmailer.president_intimidate.2>
+  <yexiaoyang.vanilla.blackmailer.minister_intimidate.1>쯧... 제가 돈을 뜯어내려던 가게 주인이 하필 보안대 {rank}님이셨다니요. 이번엔 상대를 제대로 잘못 골랐네요.</yexiaoyang.vanilla.blackmailer.minister_intimidate.1>
+  <yexiaoyang.vanilla.blackmailer.minister_intimidate.2>알겠어요, 제가 졌습니다! 감옥에만은 보내지 마세요. 암시장 놈들이랑 관료들 중 절반은 제가 약점을 쥐고 있거든요. 대신 지휘소에서 일하며 죗값을 치르면 어떨까요?</yexiaoyang.vanilla.blackmailer.minister_intimidate.2>
+  <yexiaoyang.vanilla.blackmailer.offer_prompt>평생 저한테 입막음 비용을 내느니 차라리 지휘소에 절 고용해서 경쟁자들의 약점을 공략하는 게 어때요?</yexiaoyang.vanilla.blackmailer.offer_prompt>
+  <yexiaoyang.vanilla.blackmailer.accept_reply>현명한 선택이에요! 사장님 뒷조사 자료는 이걸로 폐기입니다. 오늘부터 지휘소 앞길을 막는 놈은 누구든 제가 구린 속내까지 싹 까발려 드리죠!</yexiaoyang.vanilla.blackmailer.accept_reply>
+  <yexiaoyang.vanilla.blackmailer.decline_reply>알았어요, 알았어. 제가 운이 없었다 치고 이만 꺼져 드리죠. 그래도 나중에 정보 캐는 데 이골이 난 사람이 필요하면 절 찾아 주세요.</yexiaoyang.vanilla.blackmailer.decline_reply>
+  <yexiaoyang.vanilla.georgio.recruited_intro>하하, 사장님! 이 조지오가 방금 지휘소에서 구두를 다 닦고 놀러 왔어요. 오늘 장사는 좀 어때요?</yexiaoyang.vanilla.georgio.recruited_intro>
+  <yexiaoyang.vanilla.georgio.recruited_wanted_comedy>아이고, 사장님! 밖에서 보안대가 떠드는 소리는 신경 쓰지 마세요! 이 조지오는 지휘소에 고철을 나르다가 격벽 문을 잘못 들어갔을 뿐이에요. 절대 훔친 거 없다고요! 하하, 우리끼리 진짜로 비상벨을 누르시면 안 돼요!</yexiaoyang.vanilla.georgio.recruited_wanted_comedy>
+  <yexiaoyang.vanilla.georgio.rank_greeting>우와, {rank}님! 이 조지오는 오랜 친구가 언젠가 큰일을 해낼 줄 진작 알았죠! 이제 하층 구역 어딜 가나 다들 친구 칭찬뿐이라니까요!</yexiaoyang.vanilla.georgio.rank_greeting>
+  <yexiaoyang.vanilla.georgio.offer_prompt>친구, 가게 뒤편에 부대를 꾸렸다면서요? 이 조지오가 번듯한 군인은 못 돼도 폐기장 뒤지는 솜씨랑 행운의 묘약만큼은 누구한테도 안 밀리죠. 저도 끼워 주실래요?</yexiaoyang.vanilla.georgio.offer_prompt>
+  <yexiaoyang.vanilla.georgio.accept_reply>끝내주네요! 건배, 사장님! 오늘부터 조지오의 행운의 묘약은 죄다 우리 지휘소에 쏟아붓겠습니다!</yexiaoyang.vanilla.georgio.accept_reply>
+  <yexiaoyang.vanilla.lun.recruited_intro>장관님, 거리 순찰 중 특이 사항은 없었습니다. 교대 시간에 쓸 만한 보급품이 있나 보러 잠깐 들렀습니다.</yexiaoyang.vanilla.lun.recruited_intro>
+  <yexiaoyang.vanilla.lun.recruited_inspection.1>하하, 장관님. 본부에서 정기적으로 금지 물품을 단속하라고 보냈습니다만... 제가 감히 제 지휘관의 물건을 압수할 수야 있겠습니까?</yexiaoyang.vanilla.lun.recruited_inspection.1>
+  <yexiaoyang.vanilla.lun.recruited_inspection.2>‘매장 내 위반 사항 없음, 금지 물품 미발견.’ 보고서에 서명까지 마쳤습니다! 장관님은 계속 볼일 보십시오. 전 근무지로 복귀하겠습니다!</yexiaoyang.vanilla.lun.recruited_inspection.2>
+  <yexiaoyang.vanilla.lun.offer_rank>{rank}님, 휘하에서 치안을 바로잡는 게 제 오랜 소원이었습니다. 지휘소 직속 부대로 전출을 허가해 주십시오. 의무실에서 제대로 치료받고 묵은 부상도, 진통제 중독도 말끔히 떨쳐 내겠습니다!</yexiaoyang.vanilla.lun.offer_rank>
+  <yexiaoyang.vanilla.lun.offer_normal>사장님, 거리가 갈수록 험악해져서 이젠 경찰서만으론 선량한 시민들을 지킬 수가 없습니다. 지휘소에 폭동 진압에 능한 베테랑 순경이 필요하다면 제가 합류하겠습니다.</yexiaoyang.vanilla.lun.offer_normal>
+  <yexiaoyang.vanilla.lun.choice_transfer_free>[지휘소 전출을 승인하고 중독 치료 지원하기 (무료)]</yexiaoyang.vanilla.lun.choice_transfer_free>
+  <yexiaoyang.vanilla.lun.accept_rank>감사합니다, {rank}님! 제대로 치료받아 약물 중독을 완전히 떨쳐 내고 지휘소의 방어선을 한 치도 내주지 않겠습니다!</yexiaoyang.vanilla.lun.accept_rank>
+  <yexiaoyang.vanilla.lun.accept_normal>좋습니다. 약속하신 겁니다. 이 룬 경관이 버티고 있는 한 누구도 사장님 구역의 방어선을 쉽게 뚫진 못할 겁니다.</yexiaoyang.vanilla.lun.accept_normal>
+  <yexiaoyang.vanilla.lou.recruited_intro>안녕, 사랑하는 내 ‘영양열매’ 사장님! 안심해, 오늘 가방에 든 폭탄은 전부 우리 적들한테 줄 거야. 우리 가게는 절대 안 터뜨려, 히히!</yexiaoyang.vanilla.lou.recruited_intro>
+  <yexiaoyang.vanilla.lou.offer_president>우와, 우리 귀여운 영양열매가 이제 {rank}라고?! 공화국 요원 녀석은 네 무장 함대를 보더니 겁먹고 그날 밤 바로 꽁무니를 뺐어. 이참에 나도 공짜로 네 지휘소에 끼워 줘. 같이 상층 구역을 발칵 뒤집어 놓자!</yexiaoyang.vanilla.lou.offer_president>
+  <yexiaoyang.vanilla.lou.offer_minister>히히, 영양열매가 보안대 {rank}라니, 이거 재밌는데! 내가 ‘사살 확인’ 처리된 가짜 기록을 만들어 주고 활동비로 {credits} 크레딧만 주면 폭탄 놀이는 전부 그만두고 네 지휘소 일만 할게!</yexiaoyang.vanilla.lou.offer_minister>
+  <yexiaoyang.vanilla.lou.offer_normal>영양열매, 너랑 쫓고 쫓기는 놀이는 정말 재미가 펑펑 터진다니까! 말 그대로 말이야! 그래도 {credits} 크레딧을 주고 날 지휘소에 고용하면 폭탄은 전부 네 적들한테만 쓸게. 어때?</yexiaoyang.vanilla.lou.offer_normal>
+  <yexiaoyang.vanilla.lou.choice_president>[대통령 권한으로 루를 보호해 공화국 요원을 쫓아내고 루 영입하기 (무료)]</yexiaoyang.vanilla.lou.choice_president>
+  <yexiaoyang.vanilla.lou.accept_reply>좋아, 영양열매! 시한폭탄은 전부 해제했어. 이제부터 우리 지휘소를 건드리는 녀석한텐 내가 특별한 선물 상자를 보내 줄게! 쪽!</yexiaoyang.vanilla.lou.accept_reply>
+  <yexiaoyang.vanilla.lou.decline_reply>흥, 짠돌이 영양열매! 그럼 우리 놀이는 계속되는 거야. 또 봐!</yexiaoyang.vanilla.lou.decline_reply>
+  <yexiaoyang.vanilla.butcher.recruited_intro>...사장. 고기칼은 잘 갈아 뒀어. 오늘 고기는 훔친 게 아니니 안심하고 받아. 적들을 썰 때가 되면 불러.</yexiaoyang.vanilla.butcher.recruited_intro>
+  <yexiaoyang.vanilla.butcher.recruited_sawyer_banter>...사장. 지휘소 식당에서 소여랑 마주쳤어. 네 얼굴을 봐서 토막 내진 않았지만, 다음부턴 우리 둘을 한 식탁에 앉히지 마.</yexiaoyang.vanilla.butcher.recruited_sawyer_banter>
+  <yexiaoyang.vanilla.butcher.rank_greeting>흥... {rank}. 네 병사들, 칼질 몇 번은 거뜬히 버티겠군. 힘으로 권력을 거머쥔 자라면 나도 인정하지.</yexiaoyang.vanilla.butcher.rank_greeting>
+  <yexiaoyang.vanilla.butcher.offer_prompt>...네 지휘소에 피 맛 좀 본 진짜 고기칼이 필요하지 않나? {credits} 크레딧을 내놔. 묵은 감정은 다 잊고 네 가게 대신 적들의 방어선을 갈라 주지.</yexiaoyang.vanilla.butcher.offer_prompt>
+  <yexiaoyang.vanilla.butcher.accept_reply>...좋아. 이제부터 내 칼은 네 적들만 벤다.</yexiaoyang.vanilla.butcher.accept_reply>
+  <yexiaoyang.vanilla.butcher.decline_reply>흥... 맘대로 해. 나약한 꼴이나 보이지 마.</yexiaoyang.vanilla.butcher.decline_reply>
+  <yexiaoyang.vanilla.wanted.rank_notice>헉... 이제 {rank}님이셨습니까?! 제가 몰라뵀습니다. 저 같은 피라미는 한 번만 봐주십시오!</yexiaoyang.vanilla.wanted.rank_notice>
+  <yexiaoyang.vanilla.wanted.leroy.minister_caught>아이고, 세상에! 지, 진짜 {rank}님이잖아?! 이 경찰복은 그냥 고물상에서 주워 온 연극 의상입니다... 제발 잡아가지 마세요. 항복할게요!</yexiaoyang.vanilla.wanted.leroy.minister_caught>
+  <yexiaoyang.vanilla.wanted.john_smith.minister_cleared>세상에, {rank}님! 저한테 잘못 내려진 수배령을 직접 이 자리에서 풀어 주신 겁니까?! 정말 감사합니다! 드디어 그 악몽에서 벗어났어요!</yexiaoyang.vanilla.wanted.john_smith.minister_cleared>
+  <yexiaoyang.vanilla.wanted.bailey.recruited>사장님, 중층 구역의 밀수용 화물 통로라면 눈 감고도 찾아갑니다. 오늘은 지나가는 길에 보고드리러 가게에 들렀습니다!</yexiaoyang.vanilla.wanted.bailey.recruited>
+  <yexiaoyang.vanilla.wanted.bailey.offer>사장님, 장사도 잘되고 구역도 점점 넓어지네요. 이 제임스 베일리를 지휘소에 영입해서 밀수와 보급을 맡겨 보시겠어요?</yexiaoyang.vanilla.wanted.bailey.offer>
+  <yexiaoyang.vanilla.wanted.bailey.accept>하하, 현명한 선택입니다! 밀수든 짐 나르는 일이든 이 베일리한테 맡겨만 주십시오!</yexiaoyang.vanilla.wanted.bailey.accept>
+  <yexiaoyang.vanilla.wanted.arthur.recruited>친애하는 사장님, 오늘은 어느 구역에서 제 말솜씨로 짭짤한 거래를 성사시켜 드릴까요?</yexiaoyang.vanilla.wanted.arthur.recruited>
+  <yexiaoyang.vanilla.wanted.arthur.offer>사장님, 하루 종일 수배 전단을 피해 다니느니 사장님 지휘소에서 수석 협상가 겸 잠입 전문가로 일하고 싶군요. 이 아서를 고용하실 생각 없으십니까?</yexiaoyang.vanilla.wanted.arthur.offer>
+  <yexiaoyang.vanilla.wanted.arthur.accept>영광입니다! 이 라플뢰르는 협상에서 우위를 점하기 전엔 절대 자리에서 일어나지 않습니다!</yexiaoyang.vanilla.wanted.arthur.accept>
+  <yexiaoyang.vanilla.wanted.odin.recruited>전우! 자네를 위해 51189 채널은 늘 열어 두고 있네. 지휘소 탄약 상자도 전부 확인해 뒀으니 언제든 쓸 수 있어!</yexiaoyang.vanilla.wanted.odin.recruited>
+  <yexiaoyang.vanilla.wanted.odin.offer>자네 부대는 기개가 넘치는군! 제대로 된 명총을 쓸 자격이 있어! 이 오딘을 지휘소에 들여 군수품 관리와 전선 사수를 맡겨 보겠나?</yexiaoyang.vanilla.wanted.odin.offer>
+  <yexiaoyang.vanilla.wanted.odin.accept>좋아! 탄약은 모두가 실컷 쓸 만큼 넉넉하니 자유를 위해 발포하라! 51189 채널은 자네한테 언제나 열려 있네!</yexiaoyang.vanilla.wanted.odin.accept>
+  <yexiaoyang.vanilla.wanted.li.recruited>사장님, 새로 조제한 안정제는 지휘소 구급상자에 채워 뒀습니다. 오늘도 몸조심하십시오.</yexiaoyang.vanilla.wanted.li.recruited>
+  <yexiaoyang.vanilla.wanted.li.offer>사장님, 지휘소라면 제가 안전하게 약을 연구할 수 있고, 사장님께도 믿을 만한 전투 의무병이 필요하실 텐데요. 이 리베이원을 받아 주시겠습니까?</yexiaoyang.vanilla.wanted.li.offer>
+  <yexiaoyang.vanilla.wanted.li.accept>거두어 주셔서 감사합니다! 앞으로 제 노모어 제조법과 의술로 지휘소 대원 한 명 한 명을 지키는 데 최선을 다하겠습니다.</yexiaoyang.vanilla.wanted.li.accept>
+  <yexiaoyang.vanilla.wanted.juan.recruited>사장님! 지휘소에서 꼬박꼬박 월급을 받으니 드디어 집사람이랑 애들이 배불리 먹고 삽니다. 궂은일이든 힘든 일이든 언제든 저한테 맡겨 주십시오!</yexiaoyang.vanilla.wanted.juan.recruited>
+  <yexiaoyang.vanilla.wanted.juan.offer>사장님, 푼돈 몇 푼 벌자고 목숨 거는 것도 이젠 지긋지긋해요… 사장님 지휘소에서 정식으로 월급 받으며 일하게 해 주시면 저 후안, 죽어라 일하겠습니다!</yexiaoyang.vanilla.wanted.juan.offer>
+  <yexiaoyang.vanilla.wanted.juan.accept>정말 감사합니다, 사장님! 한순간도 농땡이 안 피우고 받는 크레딧만큼 확실히 일하겠습니다!</yexiaoyang.vanilla.wanted.juan.accept>
+  <yexiaoyang.vanilla.wanted.john_smith.recruited>사장님, 맹세코 오늘은 가게 앞에 낙서 안 했어요! 그냥 지나가는 길에 보고하러 들른 거예요!</yexiaoyang.vanilla.wanted.john_smith.recruited>
+  <yexiaoyang.vanilla.wanted.john_smith.offer>사장님, 제가 무고하다는 걸 믿어 주시니 이참에 지휘소 정찰병으로 써 주시면 어때요? 제가 한번 달리면 보안대 순찰조도 못 따라잡는다고요!</yexiaoyang.vanilla.wanted.john_smith.offer>
+  <yexiaoyang.vanilla.wanted.john_smith.accept>아싸! 드디어 든든한 사장님이 생겼네요! 앞으로는 꼭 적들 벽에만 낙서할게요!</yexiaoyang.vanilla.wanted.john_smith.accept>
+  <yexiaoyang.vanilla.wanted.leroy.recruited>헤이, 사장님! 가짜 보안대 배지를 반짝반짝하게 닦아 놨어요. 언제든 보안대원인 척 적진에 잠입할 수 있죠!</yexiaoyang.vanilla.wanted.leroy.recruited>
+  <yexiaoyang.vanilla.wanted.leroy.offer>이 배지가 가짜긴 해도 검문소에서 사람들 눈을 속이고 통과하는 데는 제가 최고죠! 저 리로이한테 지휘소 잠입 작전을 맡겨 보시겠어요?</yexiaoyang.vanilla.wanted.leroy.offer>
+  <yexiaoyang.vanilla.wanted.leroy.accept>탁월한 선택입니다! 진짜 보안대원들도 얼떨결에 저한테 경례하게 만들어 보이죠!</yexiaoyang.vanilla.wanted.leroy.accept>
+  <yexiaoyang.vanilla.misc.case_enjoyer.recruited>사장님! 방금 지휘소에서 몸 좀 풀고 왔는데 오늘은 왠지 운이 끝내줘요. 저만 내보내 주시면 매번 금템이 뜰 거예요!</yexiaoyang.vanilla.misc.case_enjoyer.recruited>
+  <yexiaoyang.vanilla.misc.case_enjoyer.offer>형씨! 그쪽 지휘소에선 매일 전리품 상자를 깐다며? 나도 좀 끼워 줘! 배낭도 엄청 크고 금템 뽑는 운도 끝내준다고!</yexiaoyang.vanilla.misc.case_enjoyer.offer>
+  <yexiaoyang.vanilla.misc.case_enjoyer.accept>가자아! 상자 까자! 오늘은 꼭 사장님한테 대박 금템 하나 뽑아 드려야지!</yexiaoyang.vanilla.misc.case_enjoyer.accept>
+  <yexiaoyang.vanilla.misc.foodie.recruited>사장님! 지휘소 식당 밥이 정말 끝내줘요. 배낭에 새 간식도 몇 가지 더 챙겼으니 언제든 출발할 수 있어요!</yexiaoyang.vanilla.misc.foodie.recruited>
+  <yexiaoyang.vanilla.misc.foodie.offer>사장님, 지휘소 부대가 우주정거장 구석구석을 다 돌아다닌다면서요! 저도 데려가 주시면 안 돼요? 같이 싸우면서 정거장 곳곳의 별미를 다 맛보고 싶어요!</yexiaoyang.vanilla.misc.foodie.offer>
+  <yexiaoyang.vanilla.misc.foodie.accept>좋았어! 배낭에 온갖 맛있는 음식만 가득 채워 주시면 전투력 하나는 끝내줄 거예요!</yexiaoyang.vanilla.misc.foodie.accept>
+  <yexiaoyang.vanilla.misc.retired_farmer.recruited>사장님, 우리 식구끼리 무슨 이문을 남기겠어요. 이번 농자재는 원가에 드리죠! 거점 수경 재배조의 작물도 잘 자라고 있답니다.</yexiaoyang.vanilla.misc.retired_farmer.recruited>
+  <yexiaoyang.vanilla.misc.retired_farmer.offer>이 늙은이가 은퇴는 했어도 농사짓고 양식 관리하는 솜씨는 여전하다오. 거점에서 수확을 관리할 사람이 필요하면 날 써 보지 않겠소?</yexiaoyang.vanilla.misc.retired_farmer.offer>
+  <yexiaoyang.vanilla.misc.retired_farmer.accept>좋소! 이 늙은이한테 맡겨만 주시면 거점 곡식 창고를 날마다 가득 채워 드리리다!</yexiaoyang.vanilla.misc.retired_farmer.accept>
+  <yexiaoyang.vanilla.misc.retired_chemist.recruited>사장님, 우리 지휘소에서 쓸 물건인데 당연히 웃돈은 안 받죠. 이 장비들 가져가세요. 부식성 시약도 다 만들어 뒀답니다.</yexiaoyang.vanilla.misc.retired_chemist.recruited>
+  <yexiaoyang.vanilla.misc.retired_chemist.offer>은퇴하고 집에만 있으니 심심해 죽겠군요. 듣자 하니 지휘소에서 건설에도 전투에도 화학 지식이 필요하다던데, 이 베테랑 화학자에게 다시 한번 일할 기회를 주시겠어요?</yexiaoyang.vanilla.misc.retired_chemist.offer>
+  <yexiaoyang.vanilla.misc.retired_chemist.accept>아주 좋아요! 재료비를 아끼는 일이든 적의 방어구를 녹여 버리는 일이든 실망시키지 않겠어요.</yexiaoyang.vanilla.misc.retired_chemist.accept>
+  <yexiaoyang.vanilla.misc.retired_aquafarmer.recruited>사장님, 우리 식구한테는 웃돈 안 받아요! 거점의 물 순환 설비도 보급로도 이제 문제없이 돌아가게 해 놨어요.</yexiaoyang.vanilla.misc.retired_aquafarmer.recruited>
+  <yexiaoyang.vanilla.misc.retired_aquafarmer.offer>이 아줌마가 왕년엔 대형 양식장을 몇 군데나 관리했답니다. 식량 아끼고 흥정하는 데는 누구한테도 안 져요. 지휘소에 나도 한자리 없을까요?</yexiaoyang.vanilla.misc.retired_aquafarmer.offer>
+  <yexiaoyang.vanilla.misc.retired_aquafarmer.accept>좋아요! 사장님이랑 일하면 신이 나겠네요. 거점 생산량 늘리고 장사로 이문 남기는 건 내게 맡겨요!</yexiaoyang.vanilla.misc.retired_aquafarmer.accept>
+  <yexiaoyang.vanilla.settask.help>원본 게임의 스토리 캐릭터가 단계별로 가게를 방문하도록 예약합니다. 이전 선택에 따라 분기가 달라집니다(setTask &lt;char&gt; [step|reset] / status / recruit).</yexiaoyang.vanilla.settask.help>
+  <yexiaoyang.vanilla.eleanor.eleanor4.already_joined_2>어머니가 남기신 단서를 서둘러 정리하고, 뭐든 알아내는 대로 바로 보고드릴게요!</yexiaoyang.vanilla.eleanor.eleanor4.already_joined_2>
+  <yexiaoyang.vanilla.eleanor.recruited.eleanor5.1>사장님, 지휘소에서 나오는 길에 하층 구역의 고물 수거처 몇 군데를 돌면서 돈이 될 만한 건 전부 가게로 가져왔어요.</yexiaoyang.vanilla.eleanor.recruited.eleanor5.1>
+  <yexiaoyang.vanilla.eleanor.recruited.eleanor5.2>지휘소가 뒤를 봐 주니 정말 든든해요. 전에는 혼자 고물을 주우러 다니면서 늘 거리의 불량배들을 경계해야 했는데, 이제야 안심하고 어머니의 실종을 조사할 돈을 모을 수 있겠어요.</yexiaoyang.vanilla.eleanor.recruited.eleanor5.2>
+  <yexiaoyang.vanilla.eleanor.recruited.eleanor5.3>이번 물건도 평소처럼 감정해서 사 주시면 돼요. 사립 탐정을 구할 길을 알아내면 바로 다시 올게요!</yexiaoyang.vanilla.eleanor.recruited.eleanor5.3>
+  <yexiaoyang.vanilla.eleanor.recruited.eleanor6.1>사장님, 지휘소 정보망 덕분에 드디어 상층 구역까지 파헤칠 배짱이 있는 사립 탐정과 연락이 닿았어요!</yexiaoyang.vanilla.eleanor.recruited.eleanor6.1>
+  <yexiaoyang.vanilla.eleanor.recruited.eleanor6.2>탐정이 상층 구역 인맥을 동원해 기록을 빼내려면 {cost}크레딧은 받아야 한대요. 저도 지휘소의 일원인데 사장님께 무턱대고 돈을 달라고 할 순 없죠. 직접 고물을 주워다 팔아서 마련할게요.</yexiaoyang.vanilla.eleanor.recruited.eleanor6.2>
+  <yexiaoyang.vanilla.eleanor.recruited.eleanor6.3>오늘은 이만큼 가져왔어요. 평소대로 값을 쳐 주시면 돼요! {cost}크레딧을 모으는 대로 탐정에게 조사를 맡길게요!</yexiaoyang.vanilla.eleanor.recruited.eleanor6.3>
+  <yexiaoyang.vanilla.eleanor.recruited.eleanorScav.1>사장님, 외근 나간 김에 고물을 또 한 무더기 모아 왔어요! 제일 무거운 상자 몇 개는 지휘소 동료들이 옮기는 것도 도와줬답니다.</yexiaoyang.vanilla.eleanor.recruited.eleanorScav.1>
+  <yexiaoyang.vanilla.eleanor.recruited.eleanorScav.2>탐정이 요구한 {cost}크레딧까지 이제 {remaining}크레딧만 더 모으면 돼요. 오늘 가져온 물건을 팔면 목표에 한 걸음 더 가까워지겠어요!</yexiaoyang.vanilla.eleanor.recruited.eleanorScav.2>
+  <yexiaoyang.vanilla.eleanor.recruited.eleanor7.1>사장님, 드디어 큰 진전이 있었어요! 탐정이 어머니의 행방을 알아내고는 목숨까지 걸고 어머니가 숨겨 두신 암호화 하드 드라이브를 몰래 빼내서 제게 전해 줬어요!</yexiaoyang.vanilla.eleanor.recruited.eleanor7.1>
+  <yexiaoyang.vanilla.eleanor.recruited.eleanor7.2>지휘소 단말기로 대충 확인해 봤는데, 어머니는 실종되신 게 아니었어요. 자유롭게 번식할 수 있는 영양과의 유전자를 개발하셨다가 상층 구역에 비밀리에 감금되신 거예요!</yexiaoyang.vanilla.eleanor.recruited.eleanor7.2>
+  <yexiaoyang.vanilla.eleanor.recruited.eleanor7.3>이 하드 드라이브에는 어머니가 평생을 바쳐 연구하신 성과가 담겨 있어요. 제가 들고 다니기엔 너무 위험해요. 여기 사장님 가게에 잠가 두고 지휘소에서 함께 지켜 주는 게 가장 안전해요.</yexiaoyang.vanilla.eleanor.recruited.eleanor7.3>
+  <yexiaoyang.vanilla.eleanor.recruited.eleanor7.4>일단 이 하드 드라이브를 잘 보관해 주세요. 상층 구역 요원들이 금방 냄새를 맡고 찾아올 거예요… 그들이 움직이기 시작하면 어머니를 어떻게 구할지 함께 의논해요!</yexiaoyang.vanilla.eleanor.recruited.eleanor7.4>
+  <yexiaoyang.vanilla.serpico.recruited.serpico1_intro>지휘관님! 하층 구역 보안대 지서에 실습 신고를 마치고 돌아오는 길에 보고드리러 들렀습니다. 지휘소에 작전이 있으면 언제든 불러 주십시오!</yexiaoyang.vanilla.serpico.recruited.serpico1_intro>
+  <yexiaoyang.vanilla.landlord.offer_president>대통령 각하께서 친히 찾아 주시다니, 몸 둘 바를 모르겠습니다! 장부와 부동산을 관리할 노련한 집사가 필요하시다면 한 푼도 받지 않고 이 가게의 소유권 증서까지 들고 각하의 지휘소에 합류하겠습니다!</yexiaoyang.vanilla.landlord.offer_president>
+  <yexiaoyang.vanilla.mentor.milestone.1>하하, 이 녀석 제법인데! 저기 골목 끝에서 정거장 전체 방송을 들었다. 예전엔 가게 셔터 하나도 제대로 못 올리던 풋내기가 이제는 어엿한 {rank} 자리에 올랐구나!</yexiaoyang.vanilla.mentor.milestone.1>
+  <yexiaoyang.vanilla.mentor.milestone.2>이제 보안대까지 자네 손에 들어왔으니 앞으로 큰 풍파를 꽤나 겪겠구먼. 그래서 이 늙은이가 아껴 두던 쌍열 산탄총을 번쩍번쩍 닦아 들고 찾아왔지. 이번엔 돈 한 푼 안 받을 테니 자네 지휘소에 들어가 뒤를 지켜 주게 해 주게나!</yexiaoyang.vanilla.mentor.milestone.2>
+  <yexiaoyang.vanilla.cartel.minister_backdown>윗선에서 직접 지시가 내려왔습니다. 보안대 장관 자리에 오르신 분께 감히 저희 카르텔이 무슨 '강제 은퇴' 같은 수작을 부리겠습니까. 할당량 계약은 이로써 무효입니다. 앞으로는 서로 간섭하지 말고 지내시죠!</yexiaoyang.vanilla.cartel.minister_backdown>
+  <yexiaoyang.vanilla.cartel.gameover_blocked_notify>당신의 권세와 무력에 겁먹은 카르텔이 한발 물러나 할당량 계약을 영구히 취소했습니다!</yexiaoyang.vanilla.cartel.gameover_blocked_notify>
+  <yexiaoyang.vanilla.georgio.daily_luck_brew>{name}이(가) 갓 빚은 '병에 담긴 행운' 한 병을 지휘소 보급품으로 보냈습니다.</yexiaoyang.vanilla.georgio.daily_luck_brew>
+  <yexiaoyang.vanilla.lou.recruited_peace>걱정 마요. 선물 상자로 사람 놀래키던 건 다 옛날얘기니까요! 이제 전 우리 지휘소의 적들만 날려 버린다고요!</yexiaoyang.vanilla.lou.recruited_peace>
+  <yexiaoyang.vanilla.lou.disguise_recruited.1>히히! 어때요, 우리 친애하는 '영양열매' 사장님? 슬쩍 빌려 온 보안대 제복인데 꽤 잘 맞죠? 사장님도 깜빡 속을 뻔했잖아요!</yexiaoyang.vanilla.lou.disguise_recruited.1>
+  <yexiaoyang.vanilla.lou.disguise_recruited.2>긴장 풀어요. 제가 감히 우리 지휘관님 가게를 진짜로 단속하겠어요? 이 차림으로 적 거점을 정찰하니 어찌나 편하던지, 돌아가는 길에 한번 자랑하러 들렀어요. 이제 지휘소로 복귀할게요!</yexiaoyang.vanilla.lou.disguise_recruited.2>
+  <yexiaoyang.vanilla.lou.disguise_rank.1>히히! 그렇게 무서운 표정 짓지 마세요, {rank}님. 훔쳐 온 보안대 제복을 입고 보니 저도 제 모습에 깜빡 속을 뻔했다니까요!</yexiaoyang.vanilla.lou.disguise_rank.1>
+  <yexiaoyang.vanilla.lou.disguise_rank.2>걱정 마세요. 진짜 {rank}님 눈앞에서 가짜 단속 놀이를 할 만큼 제가 바보는 아니거든요! 게다가 절 팔아넘긴 적도 없잖아요. 이 제복을 입고 가게에 슬쩍 들어온 건 순전히 얼마나 배짱이 두둑하신지 궁금해서였어요!</yexiaoyang.vanilla.lou.disguise_rank.2>
+  <yexiaoyang.vanilla.lou.disguise_clean.1>히히! 나 알아보겠어, 영양열매? 보안대 제복 보고 놀라지 마. 나야, 루!</yexiaoyang.vanilla.lou.disguise_clean.1>
+  <yexiaoyang.vanilla.lou.disguise_clean.2>지난번에 의리 있게 입 다물고 날 보안대에 신고하지 않았잖아. 그러니까 오늘은 단속하러 온 게 아니야. 전리품으로 챙긴 제복도 자랑할 겸, 좀 더 큰일을 같이 해 볼 생각이 있나 물어보러 들렀지!</yexiaoyang.vanilla.lou.disguise_clean.2>
+  <yexiaoyang.vanilla.lou.bomb_rank.1>어이쿠, {rank}님! 긴장 풀어요. 오늘은 계산대 밑에 시한폭탄 안 숨겨 놨어요. 제가 감히 그 많은 병력을 거느린 {rank}님 가게에서 불장난을 하겠어요?</yexiaoyang.vanilla.lou.bomb_rank.1>
+  <yexiaoyang.vanilla.lou.bomb_rank.2>지난번에 약속도 잘 지키고 절 고자질하지도 않으시는 걸 보니, 지휘소 부대에 점점 더 관심이 가더라고요. 우리 슬슬 진지하게 손잡을 얘기 좀 해 볼까요?</yexiaoyang.vanilla.lou.bomb_rank.2>
+  <yexiaoyang.vanilla.lou.bomb_clean.1>여어, 영양열매! 안심해. 오늘은 네 계산대를 날려 버릴 폭탄 같은 거 안 가져왔어. 지난번에 날 신고하지 않았잖아. 이 루는 의리 지킨 사람을 절대 잊지 않거든!</yexiaoyang.vanilla.lou.bomb_clean.1>
+  <yexiaoyang.vanilla.lou.bomb_clean.2>여기저기 알아보니 네 가게 뒤편에 있는 지휘소 녀석들이 꽤 잘 싸운다며? 날 계속 우주 정거장 이곳저곳이나 돌아다니게 두지 말고, 네 밑에서 일하게 해 줄 생각 없어?</yexiaoyang.vanilla.lou.bomb_clean.2>
+  <yexiaoyang.vanilla.lou.first_rank.1>이야, 요즘 온 우주 정거장에서 소문이 자자한 그 {rank}님이세요? 헤헤, 전 루예요. 공화국 수배 명단의 단골손님이죠. 전설의 '영양열매' 사장님 얼굴이나 한번 보려고 들렀어요!</yexiaoyang.vanilla.lou.first_rank.1>
+  <yexiaoyang.vanilla.lou.first_rank.2>벌써 경비병부터 부르지 마세요! 이 구역을 꽉 잡고 계신데 제가 감히 가게에서 소란을 피우겠어요? 오늘은 그냥 인사도 나누고, 공화국 지명 수배 1호를 거둬 줄 배짱이 있으신지도 좀 보려고요!</yexiaoyang.vanilla.lou.first_rank.2>
+  <yexiaoyang.vanilla.wanted.leroy.minister_confess>이 플라스틱 배지는 당장 떼겠습니다! 이번 한 번만 봐주시면 다시는 거리에서 보안대원을 사칭해 공짜로 얻어먹지 않겠습니다! 맹세합니다!</yexiaoyang.vanilla.wanted.leroy.minister_confess>
+  <yexiaoyang.album.vanilla_invite_btn>방문 예약  10,000크레딧</yexiaoyang.album.vanilla_invite_btn>
+  <yexiaoyang.album.vanilla_scheduled>방문 예약 완료</yexiaoyang.album.vanilla_scheduled>
+  <yexiaoyang.album.vanilla_confirm>10,000크레딧을 사용해 이 스토리 캐릭터를 가게로 초대하시겠습니까? 영업 중이거나 개점 전이라면 오늘 방문객 명단에, 이미 영업을 마쳤다면 내일 방문객 명단에 추가됩니다. 지휘 깃발의 영향은 받지 않습니다.</yexiaoyang.album.vanilla_confirm>
+  <yexiaoyang.album.vanilla_success_today>{name}의 가게 방문이 오늘로 예약되었습니다(지휘 깃발의 영향을 받지 않음).</yexiaoyang.album.vanilla_success_today>
+  <yexiaoyang.album.vanilla_success_tomorrow>오늘은 영업을 마쳐 {name}의 가게 방문이 내일로 예약되었습니다(지휘 깃발의 영향을 받지 않음).</yexiaoyang.album.vanilla_success_tomorrow>
+  <yexiaoyang.vanilla.cartel.weekly_supply.1>사장님, 예전 거래망을 통해 이번 주 화학 원료 물량을 가로채서 가게로 바로 들여놨습니다! 전엔 카르텔 대신 빚을 받아 내러 다녔지만, 이제는 우리끼리 해 먹는 거죠!</yexiaoyang.vanilla.cartel.weekly_supply.1>
+  <yexiaoyang.vanilla.cartel.weekly_supply.2>꿈버섯 3개와 일반 화학 물질 1개는 전부 계산대 위에 올려놨습니다. 대가로 약가루 한 톨도 내실 필요 없으니 약을 만들든 되팔든 마음대로 하세요! 다음 주 월요일에 또 가져오겠습니다!</yexiaoyang.vanilla.cartel.weekly_supply.2>
+  <yexiaoyang.vanilla.cartel.weekly_supply.log>{name}이(가) 월요일 약속대로 꿈버섯 3개와 일반 화학 물질 1개를 무료로 배달했습니다. 대가로 가져간 약품은 없습니다.</yexiaoyang.vanilla.cartel.weekly_supply.log>
+  <yexiaoyang.vanilla.landlord.offer_president_owned>대통령 각하! 가게 소유권 증서도 이미 손에 넣으셨고, 이제 온 우주 정거장이 각하의 명을 따르지 않습니까. 장부와 자산을 관리할 노련하고 영리한 총무가 필요하시다면 한 푼도 받지 않고 지휘소에 합류하겠습니다!</yexiaoyang.vanilla.landlord.offer_president_owned>
+  <yexiaoyang.vanilla.landlord.wholesale_prompt_owned>사장님, 이제 가게도 사셨겠다, 우리도 꽤 오래 알고 지낸 사이 아닙니까! 가게 뒤편에 지휘소를 차리셨다면서요? {credits}크레딧에 저를 고용하시면 각 거점의 장부부터 매입처까지 빈틈없이 관리해 드리겠습니다!</yexiaoyang.vanilla.landlord.wholesale_prompt_owned>
+  <yexiaoyang.vanilla.landlord.recruit_reply_owned>좋습니다! 전당포를 통째로 사들이신 큰손 사장님의 장부를 맡다니 영광입니다! 지금 바로 지휘소로 가서 신고하겠습니다. 단 1크레딧도 틀리지 않게 정산해 드리죠!</yexiaoyang.vanilla.landlord.recruit_reply_owned>
+  <yexiaoyang.vanilla.landlord.recruit_reply_president_owned>아이고, 대통령 각하께서 이 늙은이를 그리 높이 사 주시니 저야 더 바랄 게 없지요! 당장 지휘소로 가서 신고하고 우주 정거장 전체의 자산과 세수를 빈틈없이 관리해 드리겠습니다!</yexiaoyang.vanilla.landlord.recruit_reply_president_owned>
+  <yexiaoyang.album.vanilla_landlord.bio>매주 어김없이 임대료를 받으러 오는 영리한 전당포 건물주. 합류 후에는 그 수완을 발휘해 우주 정거장 전체의 자산과 세수를 빈틈없이 관리한다.</yexiaoyang.album.vanilla_landlord.bio>
+  <yexiaoyang.album.vanilla_landlord.recruit>가게에서 대화로 영입(가게 매입 전에는 매입가, 매입 후에는 1,000크레딧). 이후 매일 20% 확률로 등장</yexiaoyang.album.vanilla_landlord.recruit>
+  <yexiaoyang.album.vanilla_mentor.bio>전당포 일을 하나부터 열까지 가르쳐 준 베테랑 선배. 쌍열 산탄총을 든 솜씨는 여전해 지금도 부대 전체를 든든히 엄호한다.</yexiaoyang.album.vanilla_mentor.bio>
+  <yexiaoyang.album.vanilla_mentor.recruit>튜토리얼 이후 방문 시 대화로 영입. 튜토리얼 완료 후 매일 20% 확률로 등장(거절 시 5%)</yexiaoyang.album.vanilla_mentor.recruit>
+  <yexiaoyang.album.vanilla_joe.bio>인맥이 넓고 소식에 밝은 지하 거래소 중개인. 인맥을 활용해 값을 깎고 정보를 구하거나 비밀 통로를 확보하는 데 능하며, 위기에서도 곧잘 빠져나온다.</yexiaoyang.album.vanilla_joe.bio>
+  <yexiaoyang.album.vanilla_joe.recruit>지하 거래소 해금 후 대화로 영입. 이후 매일 20% 확률로 등장(거절 시 5%)</yexiaoyang.album.vanilla_joe.recruit>
+  <yexiaoyang.album.vanilla_sawyer.bio>쇠지렛대를 들고 암시장에서 남의 골칫거리를 처리해 주는 거친 해결사. 격렬한 근접전과 위험한 기습 작전이 특기다.</yexiaoyang.album.vanilla_sawyer.bio>
+  <yexiaoyang.album.vanilla_sawyer.recruit>가게 방문 시 대화로 영입. 첫 만남 이후 매일 20% 확률로 등장(거절 시 5%)</yexiaoyang.album.vanilla_sawyer.recruit>
+  <yexiaoyang.album.vanilla_jackson.bio>자동 기계와 모듈 개조에 푹 빠진 우주 정거장의 괴짜 발명가. 메카를 정비하고 적의 강철 장갑을 뜯어내는 데 능하다.</yexiaoyang.album.vanilla_jackson.bio>
+  <yexiaoyang.album.vanilla_jackson.recruit>가게 방문 시 판매나 연구 개발 관련 대화로 영입. 첫 만남 이후 매일 20% 확률로 등장(거절 시 5%)</yexiaoyang.album.vanilla_jackson.recruit>
+  <yexiaoyang.album.vanilla_cartel_handler.bio>카르텔의 할당량을 징수하던 냉혹한 전직 집행관. 아군이 되면 카르텔에 진 빚을 모두 청산해 주고 구역 생산량을 늘려 준다.</yexiaoyang.album.vanilla_cartel_handler.bio>
+  <yexiaoyang.album.vanilla_cartel_handler.recruit>카르텔 방문 시 대화로 영입(대통령은 위협해서 무료 영입 가능), 또는 카르텔 탈퇴 후 매일 20% 확률로 등장</yexiaoyang.album.vanilla_cartel_handler.recruit>
+  <yexiaoyang.album.vanilla_blackmailer.bio>우주 정거장 권력자들의 치부를 캐내는 악랄한 협박꾼. 영입하면 협박을 그만두고 적의 기밀을 파헤치며 사기를 꺾는 정보전과 심리전의 달인으로 활약한다.</yexiaoyang.album.vanilla_blackmailer.bio>
+  <yexiaoyang.album.vanilla_blackmailer.recruit>협박하러 찾아왔을 때 영입(대통령은 무료로 굴복시킬 수 있음), 또는 협박 사건 해결 후 매일 20% 확률로 등장(체포되면 영입 불가)</yexiaoyang.album.vanilla_blackmailer.recruit>
+  <yexiaoyang.album.vanilla_georgio.bio>‘액체 행운’을 늘 지니고 다니는 쾌활한 폐기장 고물 수집가. 추가 전리품은 물론 목숨까지 구해 줄 행운을 몰고 다닌다.</yexiaoyang.album.vanilla_georgio.bio>
+  <yexiaoyang.album.vanilla_georgio.recruit>상점 방문 시 대화로 영입, 또는 첫 만남 후 매일 20% 확률로 등장(체포되면 영입 불가)</yexiaoyang.album.vanilla_georgio.recruit>
+  <yexiaoyang.album.vanilla_lun.bio>하층 구역에서 오랫동안 순찰을 돌아온 베테랑 보안대원. 일상적인 금지품 불시 검사를 면제해 주며, 약물 중독을 치료하면 전투력을 완전히 회복한다.</yexiaoyang.album.vanilla_lun.bio>
+  <yexiaoyang.album.vanilla_lun.recruit>상점 방문 또는 불시 검사 시 영입(장관과 대통령은 전근 및 중독 치료 무료), 또는 첫 만남 후 매일 20% 확률로 등장</yexiaoyang.album.vanilla_lun.recruit>
+  <yexiaoyang.album.vanilla_eleanor.bio>망명길에 올라 혁명가가 된 상속녀. 어머니를 구하고 누구나 영양과 씨앗을 자유롭게 쓸 수 있도록 싸운다.</yexiaoyang.album.vanilla_eleanor.bio>
+  <yexiaoyang.album.vanilla_eleanor.recruit>위기에 처해 도움을 청하거나 결말에 도달했을 때 무료 영입, 또는 이야기 완료 후 매일 20% 확률로 등장(사망하거나 배신당하면 영입 불가)</yexiaoyang.album.vanilla_eleanor.recruit>
+  <yexiaoyang.album.vanilla_serpico.bio>부패에 절대 굴하지 않고 내부 비리를 고발한 보안대원. 빗발치는 총탄 속에서도 죽음을 피하고 적의 약점을 모조리 드러낸다.</yexiaoyang.album.vanilla_serpico.bio>
+  <yexiaoyang.album.vanilla_serpico.recruit>장관과 대통령은 첫 방문 시 무료 영입 가능. 내부 고발자 이야기 완료 후 매일 20% 확률로 등장(전사하면 영입 불가)</yexiaoyang.album.vanilla_serpico.recruit>
+  <yexiaoyang.album.vanilla_lou.bio>유령처럼 신출귀몰하기로 악명 높은 폭파 전문가. 영입하면 폭탄 게임을 완전히 그만두고 적진을 초토화한다.</yexiaoyang.album.vanilla_lou.bio>
+  <yexiaoyang.album.vanilla_lou.recruit>대화로 영입(대통령은 무료로 보호해 주고 영입 가능, 장관은 비용 할인), 또는 이야기 완료 후 매일 20% 확률로 등장(전사하거나 체포되면 영입 불가)</yexiaoyang.album.vanilla_lou.recruit>
+  <yexiaoyang.album.vanilla_butcher.bio>커다란 정육칼 한 자루로 암시장을 공포에 떨게 한 냉혈한 도살자. 아군이 되면 복수를 위한 추격을 그만두고 부상당한 적을 처치하며 식량을 조달한다.</yexiaoyang.album.vanilla_butcher.bio>
+  <yexiaoyang.album.vanilla_butcher.recruit>방문 시 대화로 영입, 또는 휴전이나 첫 만남 후 매일 20% 확률로 등장(소여에게 살해되거나 체포되면 영입 불가)</yexiaoyang.album.vanilla_butcher.recruit>
+  <yexiaoyang.album.vanilla_bailey.bio>중층 구역의 화물 운송로를 꿰뚫고 있는 노련한 밀수꾼. 팀의 최대 운반량을 크게 늘리고 거점 간 교역 때마다 추가 수익을 올린다.</yexiaoyang.album.vanilla_bailey.bio>
+  <yexiaoyang.album.vanilla_bailey.recruit>수배 중 찾아왔을 때 대화로 영입, 또는 첫 만남 후 매일 20% 확률로 등장(영입 거절 후 5%, 체포되면 영입 불가)</yexiaoyang.album.vanilla_bailey.recruit>
+  <yexiaoyang.album.vanilla_arthur.bio>화려한 말솜씨로 암시장을 누비는 신사 사기꾼. 싸게 사서 비싸게 팔고, 남몰래 물건을 훔치고, 위기에서 유유히 빠져나가는 데 능하다.</yexiaoyang.album.vanilla_arthur.bio>
+  <yexiaoyang.album.vanilla_arthur.recruit>수배 중 찾아왔을 때 대화로 영입, 또는 첫 만남 후 매일 20% 확률로 등장(영입 거절 후 5%, 체포되면 영입 불가)</yexiaoyang.album.vanilla_arthur.recruit>
+  <yexiaoyang.album.vanilla_odin.bio>주파수 51189의 무기 거래 채널을 지키는 뼛속까지 무기상인 사나이. 팀 전체의 탄약 소모를 줄이고 인접한 아군의 사격 명중률을 높여 준다.</yexiaoyang.album.vanilla_odin.bio>
+  <yexiaoyang.album.vanilla_odin.recruit>수배 중 찾아왔을 때 대화로 영입, 또는 첫 만남 후 매일 20% 확률로 등장(영입 거절 후 5%, 체포되면 영입 불가)</yexiaoyang.album.vanilla_odin.recruit>
+  <yexiaoyang.album.vanilla_li.bio>하층 구역에 숨어 불법 약물을 합성하는 약제사. 매 턴 인접한 아군을 치료하고 의약품을 추가로 조제한다.</yexiaoyang.album.vanilla_li.bio>
+  <yexiaoyang.album.vanilla_li.recruit>수배 중 찾아왔을 때 대화로 영입, 또는 첫 만남 후 매일 20% 확률로 등장(영입 거절 후 5%, 체포되면 영입 불가)</yexiaoyang.album.vanilla_li.recruit>
+  <yexiaoyang.album.vanilla_juan.bio>세제를 밀수하다 수배 명단에 오른 결벽증 사나이. 거점 청소 속도를 크게 높이고 튼튼한 몸과 끈기로 최전선을 지킨다.</yexiaoyang.album.vanilla_juan.bio>
+  <yexiaoyang.album.vanilla_juan.recruit>수배 중 찾아왔을 때 대화로 영입, 또는 첫 만남 후 매일 20% 확률로 등장(영입 거절 후 5%, 체포되면 영입 불가)</yexiaoyang.album.vanilla_juan.recruit>
+  <yexiaoyang.album.vanilla_john_smith.bio>착오로 수배된 정체불명의 ‘평범한 사람’. 놀라운 기동력과 추가 행동점으로 전장을 종횡무진 누비는 예측 불허의 복병이다.</yexiaoyang.album.vanilla_john_smith.bio>
+  <yexiaoyang.album.vanilla_john_smith.recruit>방문 시 영입(장관과 대통령은 잘못 내려진 수배를 해제할 수 있음), 또는 첫 만남 후 매일 20% 확률로 등장(영입 거절 후 5%, 체포되면 영입 불가)</yexiaoyang.album.vanilla_john_smith.recruit>
+  <yexiaoyang.album.vanilla_leroy.bio>보안대원까지 사칭하는 대담한 사기꾼. 기습으로 강력한 선제공격을 가하고 능청스러운 연기로 삼엄한 경비를 뚫는다.</yexiaoyang.album.vanilla_leroy.bio>
+  <yexiaoyang.album.vanilla_leroy.recruit>수배 중 찾아왔을 때 대화로 영입, 또는 첫 만남 후 매일 20% 확률로 등장(영입 거절 후 5%, 체포되면 영입 불가)</yexiaoyang.album.vanilla_leroy.recruit>
+  <yexiaoyang.album.vanilla_case_enjoyer.bio>매 전투를 전리품 상자 열듯 즐기는 열혈 수집가. 전투 시작 시 무작위로 뽑은 희귀도에 따라 폭발적인 화력을 발휘할 수도 있어 위험만큼 보상도 크다.</yexiaoyang.album.vanilla_case_enjoyer.bio>
+  <yexiaoyang.album.vanilla_case_enjoyer.recruit>대중문화 모드 활성화 필요. 방문 시 영입, 또는 첫 만남 후 매일 20% 확률로 등장(영입 거절 후 5%)</yexiaoyang.album.vanilla_case_enjoyer.recruit>
+  <yexiaoyang.album.vanilla_foodie.bio>우주 정거장의 온갖 별미를 맛보러 떠도는 미식가. 배낭에 든 음식의 종류가 많을수록 화력이 강해진다.</yexiaoyang.album.vanilla_foodie.bio>
+  <yexiaoyang.album.vanilla_foodie.recruit>대중문화 모드 활성화 필요. 방문 시 영입, 또는 첫 만남 후 매일 20% 확률로 등장(영입 거절 후 5%)</yexiaoyang.album.vanilla_foodie.recruit>
+  <yexiaoyang.album.vanilla_retired_farmer.bio>은퇴한 뒤에도 농사일을 잊지 못하는 노련한 수경 재배 농부. 구역에 주둔하면 매일 꾸준히 식량을 추가로 생산한다.</yexiaoyang.album.vanilla_retired_farmer.bio>
+  <yexiaoyang.album.vanilla_retired_farmer.recruit>거래하러 찾아왔을 때 대화로 영입, 또는 첫 만남 후 매일 20% 확률로 등장(영입 거절 후 5%)</yexiaoyang.album.vanilla_retired_farmer.recruit>
+  <yexiaoyang.album.vanilla_retired_chemist.bio>산전수전 다 겪고 은퇴한 노련한 화학자. 전투 중 강산으로 적의 방어구를 부식시키고 작전이 끝나면 희귀 화학 시약을 회수한다.</yexiaoyang.album.vanilla_retired_chemist.bio>
+  <yexiaoyang.album.vanilla_retired_chemist.recruit>거래하러 찾아왔을 때 대화로 영입, 또는 첫 만남 후 매일 20% 확률로 등장(영입 거절 후 5%)</yexiaoyang.album.vanilla_retired_chemist.recruit>
+  <yexiaoyang.album.vanilla_retired_aquafarmer.bio>우주 정거장의 물 순환 체계를 속속들이 아는 은퇴한 양식 전문가. 구역의 번영도를 높이고 교역 수익을 늘려 준다.</yexiaoyang.album.vanilla_retired_aquafarmer.bio>
+  <yexiaoyang.album.vanilla_retired_aquafarmer.recruit>거래하러 찾아왔을 때 대화로 영입, 또는 첫 만남 후 매일 20% 확률로 등장(영입 거절 후 5%)</yexiaoyang.album.vanilla_retired_aquafarmer.recruit>
+</LanguageData>

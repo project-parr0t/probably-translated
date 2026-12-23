@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.perk.security_minister.name>보안대장</yexiaoyang.perk.security_minister.name>
+  <yexiaoyang.perk.security_minister.desc>2레벨 지휘소를 건설하고 보안대 본부를 점령한 상태에서 하층 구역 보안대장으로 새 게임을 시작합니다. 처음부터 보안대장 신분으로 기본 게임의 스토리를 진행하며 스토리 캐릭터들에게 영향을 미칠 수 있습니다.
+게임 시작 후 7일 동안은 상층 구역이 공격해 오지 않습니다. (《영지와 혁명》 모드를 처음 플레이하는 분께는 권장하지 않습니다.)
+— 《영지와 혁명》 모드 제공</yexiaoyang.perk.security_minister.desc>
+  <yexiaoyang.perk.security_minister.applied_notice>보안대장으로 게임을 시작했습니다. 1레벨 방 전체(의수 제작실 포함)와 2레벨 지휘소를 갖추고 하층 구역 전역과 보안대를 장악했으며, 10레벨 병사 15명과 초기 보급품도 준비되었습니다. 처음 {days}일 동안은 상층 구역이 공격해 오지 않습니다.</yexiaoyang.perk.security_minister.applied_notice>
+  <yexiaoyang.perk.security_minister.intro.01>안녕하세요, 보안대장님.</yexiaoyang.perk.security_minister.intro.01>
+  <yexiaoyang.perk.security_minister.intro.02>제가 남긴 안내 문구는 읽어 보셨겠죠?</yexiaoyang.perk.security_minister.intro.02>
+  <yexiaoyang.perk.security_minister.intro.03>처음 플레이하는 분은 이 특성을 선택하지 말라고 써 둔 거 말이에요.</yexiaoyang.perk.security_minister.intro.03>
+  <yexiaoyang.perk.security_minister.intro.04>왜냐하면, 정말이지...</yexiaoyang.perk.security_minister.intro.04>
+  <yexiaoyang.perk.security_minister.intro.05>이 모드에서는 튜토리얼로 아무런 도움도 드리지 않을 거거든요.</yexiaoyang.perk.security_minister.intro.05>
+  <yexiaoyang.perk.security_minister.intro.06>이 모드를 처음 플레이하시는 거라면,</yexiaoyang.perk.security_minister.intro.06>
+  <yexiaoyang.perk.security_minister.intro.07>기본 방식으로 게임을 시작하시길 강력히 권해 드려요.</yexiaoyang.perk.security_minister.intro.07>
+  <yexiaoyang.perk.security_minister.intro.08>그럼 즐겁게 플레이하세요.</yexiaoyang.perk.security_minister.intro.08>
+  <yexiaoyang.perk.security_minister.intro.09>이 모드에서는 초반 진행이 훨씬 빨라지고,</yexiaoyang.perk.security_minister.intro.09>
+  <yexiaoyang.perk.security_minister.intro.10>기본 게임 캐릭터들의 스토리에도 개입할 수 있어요.</yexiaoyang.perk.security_minister.intro.10>
+  <yexiaoyang.perk.security_minister.intro.11>엘리너 같은 캐릭터들 말이죠.</yexiaoyang.perk.security_minister.intro.11>
+  <yexiaoyang.perk.security_minister.intro.12>어쩌면 정말로 영양과 기술과 누군가 사이에서 하나만 골라야 할 필요가 없을지도 모르겠네요?</yexiaoyang.perk.security_minister.intro.12>
+</LanguageData>

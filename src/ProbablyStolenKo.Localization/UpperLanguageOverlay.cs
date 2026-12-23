@@ -44,17 +44,21 @@ namespace ProbablyStolenKo
         private readonly Dictionary<TMP_Text, WantedVisual> _cards = new Dictionary<TMP_Text, WantedVisual>();
         private readonly List<TMP_Text> _cardTexts = new List<TMP_Text>();
         private readonly List<TMP_Text> _obsoleteWanted = new List<TMP_Text>();
+        private IReadOnlyDictionary<string, string> _overlayEntries;
         [ThreadStatic] private static string _producer;
         [ThreadStatic] private static PaperBookRegistry.Entry _pendingBook;
         [ThreadStatic] private static PaperPageData _pendingPage;
 
-        internal void Apply(LoadedMod loaded)
+        internal void Apply(LoadedMod loaded) => Apply(loaded, null);
+
+        internal void Apply(LoadedMod loaded, IReadOnlyDictionary<string, string> overlayEntries)
         {
             if (_harmony != null) return;
             if (loaded == null || loaded.Manifest == null || loaded.Manifest.ID != TargetModId || loaded.Assembly == null ||
                 !MatchesSource())
                 throw new InvalidOperationException("Unsupported Upper Levels display binding.");
             _owner = loaded;
+            _overlayEntries = overlayEntries;
             var harmony = new Harmony("probably-stolen-ko-localization.upper-display");
             try
             {
@@ -89,6 +93,7 @@ namespace ProbablyStolenKo
                 Patch(harmony, Required(typeof(PaperBookRegistry), "Register", new[] { typeof(string), typeof(PaperBookData), typeof(string) }), postfix: nameof(Registered));
                 Patch(harmony, Required(ModReflect.FindType("UpperLevels.PrivateExchange"), "OpenPaper", Type.EmptyTypes), prefix: nameof(ExchangeStart), finalizer: nameof(ProducerEnd));
                 Patch(harmony, Required(ModReflect.FindType("UpperLevels.Professions.NavyAmmoPressGuide"), "OpenPaper", Type.EmptyTypes), prefix: nameof(AmmoStart), finalizer: nameof(ProducerEnd));
+                Patch(harmony, Required(ModReflect.FindType("UpperLevels.Professions.Expedition.Lexicon"), "T", new[] { typeof(string), typeof(object[]) }), prefix: nameof(ExpeditionText));
                 _harmony = harmony;
             }
             catch
@@ -103,7 +108,7 @@ namespace ProbablyStolenKo
         {
             var bytes = ModHelper.ReadModFileBytes(TargetModId, "UpperLevels.dll");
             if (bytes == null) return false;
-            const string expected = "e2f7a151e04e5f953cbbf9dd8db7f03656e540bfbddd56899be7cd2f0612f996";
+            const string expected = "12acca146e21926081677695157ee1ea1b914f3f001f8e089f25b8f70102102c";
             const string hex = "0123456789abcdef";
             using (var hash = SHA256.Create())
             {
@@ -163,6 +168,7 @@ namespace ProbablyStolenKo
             _seeded = new ConditionalWeakTable<PaperBookRegistry.Entry, Edited>();
             _visuals.Clear(); _wantedOriginals = null;
             _owner = null; _active = null; _allGirls = null; _requestRebuild = null;
+            _overlayEntries = null;
             _setTitle = _renamePage = null;
             _producer = null; _pendingBook = null; _pendingPage = null; _korean = false; _refreshRequested = false;
         }
@@ -170,6 +176,18 @@ namespace ProbablyStolenKo
         private bool Enabled => _owner != null && _owner.IsEnabled && _owner.Manifest != null && _owner.Manifest.ID == TargetModId;
         private bool Korean => Enabled && _korean && LocHelper.GetCurrentLocaleCode() == "ko";
         private bool ActiveKorean => Korean && _active();
+
+        private static bool ExpeditionText(string key, object[] args, ref string __result)
+        {
+            var current = _current;
+            if (current == null || !current._korean || string.IsNullOrEmpty(key)) return true;
+            var entries = current._overlayEntries;
+            if (entries == null || !entries.TryGetValue(key, out var template)) return true;
+            __result = args == null || args.Length == 0
+                ? template
+                : string.Format(System.Globalization.CultureInfo.InvariantCulture, template, args);
+            return false;
+        }
         private PaperEditor Editor => ModReflect.GetStatic<PaperEditor>(typeof(PaperEditorWindow), "editor");
 
         private static MethodInfo Required(Type type, string name, Type[] args) =>
@@ -971,7 +989,16 @@ namespace ProbablyStolenKo
                 new LabelRule("Page 4", "페이지 4"),
                 new LabelRule("Page 5", "페이지 5"),
             }),
-            new BookRule("ul_broker_guide", "8b25ef2bbb7911faf65c055017d826f106b3ba9d0314a447d7f801bec6e0deaf", new LabelRule("中间客行规手册", "중개인 실무 안내서"), new[]
+            new BookRule("ul_broker_guide", "ab36a10ed6bd259dd03c97b23f49a767c85eff5efcfaf83a656a4f797a78785e", new LabelRule("中间客行规手册", "중개인 실무 안내서"), new[]
+            {
+                new LabelRule("Page 1", "페이지 1"),
+                new LabelRule("Page 2", "페이지 2"),
+                new LabelRule("Page 3", "페이지 3"),
+                new LabelRule("Page 4", "페이지 4"),
+                new LabelRule("Page 5", "페이지 5"),
+                new LabelRule("Page 6", "페이지 6"),
+            }),
+            new BookRule("ul_exp_guide", "b8639ca9c60ecd8cee905fa034663bb577d3ad45d410d4202f980fedc5d2b606", new LabelRule("探险家操作手册", "탐험가 조작 매뉴얼"), new[]
             {
                 new LabelRule("Page 1", "페이지 1"),
                 new LabelRule("Page 2", "페이지 2"),
@@ -981,12 +1008,6 @@ namespace ProbablyStolenKo
                 new LabelRule("Page 6", "페이지 6"),
                 new LabelRule("Page 7", "페이지 7"),
                 new LabelRule("Page 8", "페이지 8"),
-                new LabelRule("Page 9", "페이지 9"),
-                new LabelRule("Page 10", "페이지 10"),
-                new LabelRule("Page 11", "페이지 11"),
-                new LabelRule("Page 12", "페이지 12"),
-                new LabelRule("Page 13", "페이지 13"),
-                new LabelRule("Page 14", "페이지 14"),
             }),
             new BookRule("ul_newcomer_guide", "a135831f2f3a9c4199d3fcdeab38fefd67acdb922c90016defd3f444badbd490", new LabelRule("开店守则", "상점 운영 안내서"), new[]
             {

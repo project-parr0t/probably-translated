@@ -1,8 +1,10 @@
 using System;
 using System.Collections.Generic;
+using System.IO;
 using System.Reflection;
 using System.Reflection.Emit;
 using HarmonyLib;
+using Newtonsoft.Json.Linq;
 
 namespace ProbablyStolenKo
 {
@@ -12,14 +14,22 @@ namespace ProbablyStolenKo
     {
         internal const string TargetModId = "user.realtimeclock";
         private const string Owner = "probably-stolen-ko-localization.clock-display";
+        private const string ClockGlyphsPath = "loading-ui/clock-ko-glyphs.json";
+        private static string _extraChars;
+        private static short[] _extraInfo;
+        private static byte[] _extraBits;
+        private static Type _glyphFont;
         private Harmony _harmony;
+        private Type _glyphData;
 
-        internal void Apply(LoadedMod loaded)
+        internal void Apply(LoadedMod loaded) => Apply(loaded, null);
+
+        internal void Apply(LoadedMod loaded, string manifestId)
         {
             if (_harmony != null) return;
             if (loaded == null || loaded.Assembly == null) throw new ArgumentNullException(nameof(loaded));
             if (loaded.Manifest == null || loaded.Manifest.ID != TargetModId) return;
-            Type settings = null, window = null, view = null;
+            Type settings = null, window = null, view = null, glyphData = null, glyphFont = null;
             // The producers are private. Use the game's prerequisite-scoped metadata API,
             // never Assembly.GetTypes/GetMethod or an invocation into foreign internals.
             foreach (var type in ModReflect.Types(TargetModId))
@@ -30,6 +40,8 @@ namespace ProbablyStolenKo
                     case "ClockSettings": settings = type; break;
                     case "AlarmWindow": window = type; break;
                     case "AlarmArt+View": view = type; break;
+                    case "GlyphData": glyphData = type; break;
+                    case "GlyphFont": glyphFont = type; break;
                 }
             }
             if (settings == null || window == null || view == null)
@@ -41,10 +53,20 @@ namespace ProbablyStolenKo
                 Patch(harmony, window, "Duration", new[] { typeof(double) }, typeof(string), nameof(Duration));
                 Patch(harmony, window, "TimeText", new[] { typeof(DateTime), typeof(bool) }, typeof(string), nameof(TimeText));
                 Patch(harmony, window, "Fill", new[] { view }, typeof(void), nameof(Fill));
+                if (!string.IsNullOrEmpty(manifestId) && glyphData != null && glyphFont != null)
+                {
+                    LoadExtraGlyphs(manifestId);
+                    var read = ModReflect.Target(glyphData, "Read", new[] { typeof(BinaryReader) });
+                    _glyphFont = glyphFont;
+                    harmony.Patch(read, postfix: new HarmonyMethod(typeof(ClockDisplayOverlay), nameof(ExtendSmallFontResult)));
+                    _glyphData = glyphData;
+                    ModReflect.SetStatic(_glyphData, "_small", null);
+                }
                 _harmony = harmony;
             }
             catch
             {
+                ClearExtraGlyphs();
                 harmony.UnpatchAll(Owner);
                 throw;
             }
@@ -55,6 +77,59 @@ namespace ProbablyStolenKo
             if (_harmony == null) return;
             _harmony.UnpatchAll(Owner);
             _harmony = null;
+            ClearExtraGlyphs();
+            if (_glyphData != null)
+            {
+                ModReflect.SetStatic(_glyphData, "_small", null);
+                _glyphData = null;
+            }
+        }
+
+        private static void LoadExtraGlyphs(string manifestId)
+        {
+            var json = ModHelper.ReadModFileText(manifestId, ClockGlyphsPath);
+            var root = JObject.Parse(json);
+            var chars = (string)root["chars"];
+            var infoArray = root["info"] as JArray;
+            var bitsBase64 = (string)root["bits"];
+            if (string.IsNullOrEmpty(chars) || infoArray == null || infoArray.Count != chars.Length * 5 || string.IsNullOrEmpty(bitsBase64))
+                throw new FormatException("Clock Korean glyph data is invalid.");
+            var info = new short[infoArray.Count];
+            for (int i = 0; i < info.Length; i++) info[i] = (short)infoArray[i];
+            var bits = Convert.FromBase64String(bitsBase64);
+            _extraChars = chars;
+            _extraInfo = info;
+            _extraBits = bits;
+        }
+
+        private static void ClearExtraGlyphs()
+        {
+            _extraChars = null;
+            _extraInfo = null;
+            _extraBits = null;
+            _glyphFont = null;
+        }
+
+        private static void ExtendSmallFontResult(ref object __result)
+        {
+            var glyphFont = _glyphFont;
+            var extraChars = _extraChars;
+            var extraInfo = _extraInfo;
+            var extraBits = _extraBits;
+            if (__result == null || glyphFont == null || extraChars == null || extraInfo == null || extraBits == null) return;
+            var ascent = ModReflect.Get<int>(__result, "Ascent");
+            var descent = ModReflect.Get<int>(__result, "Descent");
+            var chars = ModReflect.Get<string>(__result, "_chars");
+            if (ascent != 31 || descent != 8 || chars == null || chars.Length <= 20 || chars.IndexOf(extraChars[0]) >= 0) return;
+            var info = ModReflect.Get<short[]>(__result, "_info");
+            var bits = ModReflect.Get<byte[]>(__result, "_bits");
+            var mergedInfo = new short[info.Length + extraInfo.Length];
+            Buffer.BlockCopy(info, 0, mergedInfo, 0, info.Length * sizeof(short));
+            Buffer.BlockCopy(extraInfo, 0, mergedInfo, info.Length * sizeof(short), extraInfo.Length * sizeof(short));
+            var mergedBits = new byte[bits.Length + extraBits.Length];
+            Buffer.BlockCopy(bits, 0, mergedBits, 0, bits.Length);
+            Buffer.BlockCopy(extraBits, 0, mergedBits, bits.Length, extraBits.Length);
+            __result = ModReflect.New(glyphFont, new object[] { ascent, descent, chars + extraChars, mergedInfo, mergedBits });
         }
 
         private static void Patch(Harmony harmony, Type type, string name, Type[] parameters,

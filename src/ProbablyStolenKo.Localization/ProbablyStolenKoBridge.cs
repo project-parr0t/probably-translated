@@ -276,7 +276,7 @@ namespace ProbablyStolenKo
             }
             if (loaded.Manifest.ID == ClockDisplayOverlay.TargetModId)
             {
-                try { _clockDisplayOverlay.Apply(loaded); }
+                try { _clockDisplayOverlay.Apply(loaded, _manifest.ID); }
                 catch (Exception error) { _log.Error("Clock display overlay failed: " + error.Message); }
             }
             if (loaded.Manifest.ID == "ProbablySmokers")
@@ -326,7 +326,7 @@ namespace ProbablyStolenKo
             {
                 try
                 {
-                    _upperLanguageOverlay.Apply(loaded);
+                    _upperLanguageOverlay.Apply(loaded, workshopPayload?.Entries);
                     _hasLocalizedViewTargets = true;
                 }
                 catch (Exception error) { _log.Error("Upper Levels display overlay failed: " + error.Message); }

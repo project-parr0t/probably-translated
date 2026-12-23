@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.prestige.lou1.label>공화국의 유령</yexiaoyang.prestige.lou1.label>
+  <yexiaoyang.prestige.lou1.description>성계 최고의 폭파 유령. 영입 시 이 위신을 기본으로 보유한다. 시한폭탄이 든 선물 상자로 적을 폭파하고, 연막으로 공격을 피하며, 상층 구역의 적을 처형하고 궁지에 몰리면 몸을 숨긴다.</yexiaoyang.prestige.lou1.description>
+  <yexiaoyang.prestige.mentor1.label>쌍열총의 노대가</yexiaoyang.prestige.mentor1.label>
+  <yexiaoyang.prestige.mentor1.description>전당포와 전장에서 전설로 통하는 노장. 영입 시 이 위신을 기본으로 보유한다. 노쇠한 몸의 한계를 극복하고 정교한 반동 제어와 실전 교습, 노련한 보물 감정 솜씨로 분대 전체를 이끈다.</yexiaoyang.prestige.mentor1.description>
+  <yexiaoyang.prestige.joe1.label>암흑가의 재벌</yexiaoyang.prestige.joe1.label>
+  <yexiaoyang.prestige.joe1.description>우주 정거장의 합법 시장과 암시장을 모두 장악한 막후의 큰손. 「돈만 보면 눈이 번쩍」으로 인한 외근 중개 수수료가 사라지고, 모든 영지의 수익과 거점 번영도 상한, 주둔 생산량, 무역 차익이 증가하며 건설 비용이 절감된다.</yexiaoyang.prestige.joe1.description>
+</LanguageData>

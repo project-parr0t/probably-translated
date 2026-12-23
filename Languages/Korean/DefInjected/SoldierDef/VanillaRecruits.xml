@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.Soldier.vanilla_landlord.label>빈틈없는 건물주</yexiaoyang.Soldier.vanilla_landlord.label>
+  <yexiaoyang.Soldier.vanilla_landlord.description>한때 매주 꼬박꼬박 찾아와 월세를 독촉하던 전당포 건물주. 이제는 지휘소의 자산 관리를 총괄한다.</yexiaoyang.Soldier.vanilla_landlord.description>
+  <yexiaoyang.Soldier.vanilla_mentor.label>노련한 스승</yexiaoyang.Soldier.vanilla_mentor.label>
+  <yexiaoyang.Soldier.vanilla_mentor.description>가게를 꾸려 나가는 법부터 목숨을 지키는 법까지 하나하나 가르쳐 준 전당포의 대선배. 쌍열 산탄총을 들면 여전히 녹슬지 않은 실력을 뽐낸다.</yexiaoyang.Soldier.vanilla_mentor.description>
+  <yexiaoyang.Soldier.vanilla_joe.label>암시장 중개인</yexiaoyang.Soldier.vanilla_joe.label>
+  <yexiaoyang.Soldier.vanilla_joe.description>정보에 밝고 발이 넓은 지하 거래소의 중개인. 언제나 빠져나갈 구멍과 돈 벌 궁리를 찾아낸다.</yexiaoyang.Soldier.vanilla_joe.description>
+  <yexiaoyang.Soldier.vanilla_sawyer.label>암시장 청소부</yexiaoyang.Soldier.vanilla_sawyer.label>
+  <yexiaoyang.Soldier.vanilla_sawyer.description>묵직한 쇠지렛대를 들고 남의 골칫거리를 처리해 주는 암시장의 무법자. 몸값만 맞으면 도살자와도 맞붙을 배짱이 있다.</yexiaoyang.Soldier.vanilla_sawyer.description>
+  <yexiaoyang.Soldier.vanilla_jackson.label>우주 정거장 발명가</yexiaoyang.Soldier.vanilla_jackson.label>
+  <yexiaoyang.Soldier.vanilla_jackson.description>모듈 개량과 자동 기계에 푹 빠진 괴짜 공학 박사. 전장에서도 장갑 기계를 뜯어내는 솜씨가 일품이다.</yexiaoyang.Soldier.vanilla_jackson.description>
+  <yexiaoyang.Soldier.vanilla_cartel_handler.label>전직 카르텔 집행관</yexiaoyang.Soldier.vanilla_cartel_handler.label>
+  <yexiaoyang.Soldier.vanilla_cartel_handler.description>한때 카르텔을 대신해 할당량을 채우라며 집집마다 찾아다니던 냉혹한 거리의 간부. 이제는 당신 편에 서서 그 철완으로 당신의 구역을 빈틈없이 관리한다.</yexiaoyang.Soldier.vanilla_cartel_handler.description>
+  <yexiaoyang.Soldier.vanilla_blackmailer.label>정보 갈취범</yexiaoyang.Soldier.vanilla_blackmailer.label>
+  <yexiaoyang.Soldier.vanilla_blackmailer.description>남의 치부를 잡아 돈을 뜯어내며 살아온 독한 여자. 당신의 휘하에 들어온 뒤로는 정보 수집과 심리전에서 단연 으뜸가는 전문가가 됐다.</yexiaoyang.Soldier.vanilla_blackmailer.description>
+  <yexiaoyang.Soldier.vanilla_georgio.label>폐기장 길잡이</yexiaoyang.Soldier.vanilla_georgio.label>
+  <yexiaoyang.Soldier.vanilla_georgio.description>늘 ‘액체 행운’ 한 병을 품고 다니는 낙천적이고 쾌활한 오랜 친구. 아무리 막막한 고철 더미 속에서도 어김없이 기적을 찾아낸다.</yexiaoyang.Soldier.vanilla_georgio.description>
+  <yexiaoyang.Soldier.vanilla_lun.label>하층 구역 순경</yexiaoyang.Soldier.vanilla_lun.label>
+  <yexiaoyang.Soldier.vanilla_lun.description>하층 구역의 지저분한 거리에서 묵묵히 자리를 지켜 온 고참 순경. 통증과 진통제 중독에서 벗어나기만 하면 누구보다 든든하다.</yexiaoyang.Soldier.vanilla_lun.description>
+  <yexiaoyang.Soldier.vanilla_eleanor.label>망명한 개혁가</yexiaoyang.Soldier.vanilla_eleanor.label>
+  <yexiaoyang.Soldier.vanilla_eleanor.description>한때 상층 구역의 부유한 집안에서 자란 상속녀. 어머니의 실종에 얽힌 진실을 밝히고 영양과의 유전 정보를 모두에게 개방하고자 무기를 들었다.</yexiaoyang.Soldier.vanilla_eleanor.description>
+  <yexiaoyang.Soldier.vanilla_serpico.label>정의로운 내부 고발자</yexiaoyang.Soldier.vanilla_serpico.label>
+  <yexiaoyang.Soldier.vanilla_serpico.description>부패를 눈감아 주느니 차라리 경찰서 전체에 맞서길 택한 젊은 경찰관. 그 신념만큼은 결코 흔들리지 않는다.</yexiaoyang.Soldier.vanilla_serpico.description>
+  <yexiaoyang.Soldier.vanilla_lou.label>전설의 수배자</yexiaoyang.Soldier.vanilla_lou.label>
+  <yexiaoyang.Soldier.vanilla_lou.description>공화국 요원들이 온 성역을 뒤지며 쫓는 폭파와 변장의 천재. 당신을 ‘영양과’라고 부르는 위험한 동료다.</yexiaoyang.Soldier.vanilla_lou.description>
+  <yexiaoyang.Soldier.vanilla_butcher.label>냉혈한 도살자</yexiaoyang.Soldier.vanilla_butcher.label>
+  <yexiaoyang.Soldier.vanilla_butcher.description>커다란 뼈칼을 휘두르며 하층 구역 전체를 공포에 떨게 한 악귀. 이제는 오직 당신의 적에게만 그 흉포한 본성을 드러낸다.</yexiaoyang.Soldier.vanilla_butcher.description>
+  <yexiaoyang.Soldier.vanilla_bailey.label>중층 구역 밀수꾼</yexiaoyang.Soldier.vanilla_bailey.label>
+  <yexiaoyang.Soldier.vanilla_bailey.description>중층 구역과 하층 구역을 오가며 물건을 빼돌리는 베테랑 밀수꾼. 손발이 빠르고 눈치가 밝은 데다 발도 넓다.</yexiaoyang.Soldier.vanilla_bailey.description>
+  <yexiaoyang.Soldier.vanilla_arthur.label>멋쟁이 사기꾼</yexiaoyang.Soldier.vanilla_arthur.label>
+  <yexiaoyang.Soldier.vanilla_arthur.description>말솜씨가 청산유수인 말쑥한 차림의 사기꾼. 협상 테이블에 앉아서도, 경비병의 눈을 피해 잠입할 때도 물 만난 고기처럼 활약한다.</yexiaoyang.Soldier.vanilla_arthur.description>
+  <yexiaoyang.Soldier.vanilla_odin.label>저항군 노장</yexiaoyang.Soldier.vanilla_odin.label>
+  <yexiaoyang.Soldier.vanilla_odin.description>주파수 51189를 지키는 저항군의 군수 장교. 총격전에서는 매서운 화력을 뽐내며 탄약 보급에도 정통하다.</yexiaoyang.Soldier.vanilla_odin.description>
+  <yexiaoyang.Soldier.vanilla_li.label>은둔 약사</yexiaoyang.Soldier.vanilla_li.label>
+  <yexiaoyang.Soldier.vanilla_li.description>중독 치료제 ‘노모어’를 개발한 천재 지하 화학자. 전장에서는 분대원들의 생명을 책임지는 든든한 의무병이다.</yexiaoyang.Soldier.vanilla_li.description>
+  <yexiaoyang.Soldier.vanilla_juan.label>근면한 노동자</yexiaoyang.Soldier.vanilla_juan.label>
+  <yexiaoyang.Soldier.vanilla_juan.description>한때 생활고에 시달리다 가벼운 범죄에 손을 댄 가정적인 남자. 이제는 안정적인 월급을 받으며 당신을 위해 쉴 새 없이 일한다.</yexiaoyang.Soldier.vanilla_juan.description>
+  <yexiaoyang.Soldier.vanilla_john_smith.label>거리의 그래피티 화가</yexiaoyang.Soldier.vanilla_john_smith.label>
+  <yexiaoyang.Soldier.vanilla_john_smith.description>우주 정거장에서 가장 흔한 이름을 가진 탓에 엉뚱하게 수배된 무고한 행인. 발이 워낙 빠른 데다 인파에 섞이면 보안대도 알아보지 못할 만큼 평범한 얼굴이다.</yexiaoyang.Soldier.vanilla_john_smith.description>
+  <yexiaoyang.Soldier.vanilla_leroy.label>가짜 보안관</yexiaoyang.Soldier.vanilla_leroy.label>
+  <yexiaoyang.Soldier.vanilla_leroy.description>가짜 경찰 배지와 두꺼운 낯짝으로 거리를 누비는 사기꾼. 시치미를 뚝 떼고 허세를 부려 적의 검문소도 버젓이 통과한다.</yexiaoyang.Soldier.vanilla_leroy.description>
+  <yexiaoyang.Soldier.vanilla_case_enjoyer.label>상자깡 마니아</yexiaoyang.Soldier.vanilla_case_enjoyer.label>
+  <yexiaoyang.Soldier.vanilla_case_enjoyer.description>상자깡에 푹 빠져 머릿속엔 온통 황금 아이템 뽑을 생각뿐이다. 총격전에서도 믿는 건 오직 그날의 뽑기 운뿐이다.</yexiaoyang.Soldier.vanilla_case_enjoyer.description>
+  <yexiaoyang.Soldier.vanilla_foodie.label>우주 미식가</yexiaoyang.Soldier.vanilla_foodie.label>
+  <yexiaoyang.Soldier.vanilla_foodie.description>맛있는 음식을 찾아 우주 정거장 곳곳을 누비는 미식가다. 배낭에 간식이 많을수록 더 신이 나서 싸운다.</yexiaoyang.Soldier.vanilla_foodie.description>
+  <yexiaoyang.Soldier.vanilla_retired_farmer.label>은퇴한 농부</yexiaoyang.Soldier.vanilla_retired_farmer.label>
+  <yexiaoyang.Soldier.vanilla_retired_farmer.description>평생 농사를 지어 온 우직한 노인이다. 쇳덩어리로 둘러싸인 우주 정거장에서도 곡식으로 곳간을 가득 채울 만큼 풍년을 일궈 낸다.</yexiaoyang.Soldier.vanilla_retired_farmer.description>
+  <yexiaoyang.Soldier.vanilla_retired_chemist.label>은퇴한 화학자</yexiaoyang.Soldier.vanilla_retired_chemist.label>
+  <yexiaoyang.Soldier.vanilla_retired_chemist.description>경험이 풍부한 약제 및 화학 전문가다. 구역 생산량을 늘리는 일도, 장갑을 녹이는 부식성 약품을 조제하는 일도 능숙하다.</yexiaoyang.Soldier.vanilla_retired_chemist.description>
+  <yexiaoyang.Soldier.vanilla_retired_aquafarmer.label>은퇴한 양식업자</yexiaoyang.Soldier.vanilla_retired_aquafarmer.label>
+  <yexiaoyang.Soldier.vanilla_retired_aquafarmer.description>우주 정거장의 대규모 수경 재배 시설과 양어장을 관리하던 야무진 아주머니다. 보급품 관리부터 식량 배급, 가격 흥정까지 못 하는 게 없다.</yexiaoyang.Soldier.vanilla_retired_aquafarmer.description>
+</LanguageData>

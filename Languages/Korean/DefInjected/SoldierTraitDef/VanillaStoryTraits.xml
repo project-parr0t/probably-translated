@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.trait.vs_landlord_deed.label>집주인의 장부</yexiaoyang.trait.vs_landlord_deed.label>
+  <yexiaoyang.trait.vs_landlord_deed.description>우주 정거장 구석구석에서 임대료를 쥐어짜는 요령을 꿰뚫고 있어, 거점에 주둔하거나 세금을 징수할 때 더 많은 수익을 올린다.</yexiaoyang.trait.vs_landlord_deed.description>
+  <yexiaoyang.trait.vs_landlord_deed.effect>주둔 중인 거점의 일일 생산량 +25%, 해당 거점 호감도 매일 -2. 세금 징수 임무 시 크레딧 35% 추가 획득.</yexiaoyang.trait.vs_landlord_deed.effect>
+  <yexiaoyang.trait.vs_landlord_vending.label>자판기 네트워크</yexiaoyang.trait.vs_landlord_vending.label>
+  <yexiaoyang.trait.vs_landlord_vending.description>복도 모퉁이마다 자판기를 들여놓고 아는 사람도 심어 뒀다.</yexiaoyang.trait.vs_landlord_vending.description>
+  <yexiaoyang.trait.vs_landlord_vending.effect>거래 시 판매가 +12%, 구매 할인율 +10%. 아군 거점에 주둔 시 매일 밤 80크레딧 추가 획득.</yexiaoyang.trait.vs_landlord_vending.effect>
+  <yexiaoyang.trait.vs_landlord_stingy.label>구두쇠</yexiaoyang.trait.vs_landlord_stingy.label>
+  <yexiaoyang.trait.vs_landlord_stingy.description>파견될 때마다 경비를 선불로 요구하면서도, 정작 자선 활동에 돈을 쓸 때는 어떻게든 비용을 30%나 깎아 낸다.</yexiaoyang.trait.vs_landlord_stingy.description>
+  <yexiaoyang.trait.vs_landlord_stingy.effect>주둔 외 임무에 파견할 때마다 150크레딧 추가 소모. 자선 임무 시 크레딧 소모량 30% 감소.</yexiaoyang.trait.vs_landlord_stingy.effect>
+  <yexiaoyang.trait.vs_mentor_veteran.label>구식 교관</yexiaoyang.trait.vs_mentor_veteran.label>
+  <yexiaoyang.trait.vs_mentor_veteran.description>옛 전당포 시절부터 살아남은 고참으로, 힘겹게 터득한 생존 비결을 젊은 동료들에게 아낌없이 전수한다.</yexiaoyang.trait.vs_mentor_veteran.description>
+  <yexiaoyang.trait.vs_mentor_veteran.effect>같은 팀 동료의 경험치 획득량 +40%, 자신의 경험치 획득량 -20%. 전술 전투 시 주변 2칸 이내 아군의 명중률 +10%, 피해량 +10%.</yexiaoyang.trait.vs_mentor_veteran.effect>
+  <yexiaoyang.trait.vs_mentor_shotgun.label>쌍열 산탄총 전문가</yexiaoyang.trait.vs_mentor_shotgun.label>
+  <yexiaoyang.trait.vs_mentor_shotgun.description>불청객을 상대하려고 늘 계산대 밑에 번쩍이도록 닦아 놓은 쌍열 산탄총을 숨겨 뒀다.</yexiaoyang.trait.vs_mentor_shotgun.description>
+  <yexiaoyang.trait.vs_mentor_shotgun.effect>장전된 총기 장착 시 화력 +25%, 첫 총기 공격 피해량 +30%. 전술 전투 시 산탄총 공격 피해량 추가 +25%.</yexiaoyang.trait.vs_mentor_shotgun.effect>
+  <yexiaoyang.trait.vs_mentor_aging.label>노쇠한 몸</yexiaoyang.trait.vs_mentor_aging.label>
+  <yexiaoyang.trait.vs_mentor_aging.description>나이가 들어 먹는 양은 줄었지만, 몸도 예전만큼 맷집이 좋지 않다.</yexiaoyang.trait.vs_mentor_aging.description>
+  <yexiaoyang.trait.vs_mentor_aging.effect>생존력 -10%, 파견 시 식량 소모량 -5.</yexiaoyang.trait.vs_mentor_aging.effect>
+  <yexiaoyang.trait.vs_joe_fixer.label>지하 세계의 중개인</yexiaoyang.trait.vs_joe_fixer.label>
+  <yexiaoyang.trait.vs_joe_fixer.description>지하 거래소에서 오랜 세월 잔뼈가 굵어, 아무리 궁지에 몰려도 남몰래 빠져나갈 길을 안다.</yexiaoyang.trait.vs_joe_fixer.description>
+  <yexiaoyang.trait.vs_joe_fixer.effect>절도 발각 확률 -25%. 발각되더라도 전투 없이 안전하게 탈출한다.</yexiaoyang.trait.vs_joe_fixer.effect>
+  <yexiaoyang.trait.vs_joe_network.label>중개인의 인맥</yexiaoyang.trait.vs_joe_network.label>
+  <yexiaoyang.trait.vs_joe_network.description>층마다 정보원과 자신에게 신세를 진 구매자들이 있어, 눈총을 덜 받으면서도 거래로 짭짤한 수익을 올린다.</yexiaoyang.trait.vs_joe_network.description>
+  <yexiaoyang.trait.vs_joe_network.effect>거래 시 판매가 +15%, 구매 할인율 +15%, 적대 행위로 인한 평판 손실 -25%.</yexiaoyang.trait.vs_joe_network.effect>
+  <yexiaoyang.trait.vs_joe_fee.label>중개 수수료</yexiaoyang.trait.vs_joe_fee.label>
+  <yexiaoyang.trait.vs_joe_fee.description>제 몫을 챙겨 주지 않으면 손가락 하나 까딱하지 않지만, 돈만 두둑이 쥐여 주면 약해진 상대를 가차 없이 끝장낸다.</yexiaoyang.trait.vs_joe_fee.description>
+  <yexiaoyang.trait.vs_joe_fee.effect>주둔 외 임무에 파견할 때마다 200크레딧 추가 소모. 전술 전투 시 부상당했거나 표식이 있는 대상에게 주는 피해량 +15%.</yexiaoyang.trait.vs_joe_fee.effect>
+  <yexiaoyang.trait.vs_sawyer_cleaner.label>암시장의 청소부</yexiaoyang.trait.vs_sawyer_cleaner.label>
+  <yexiaoyang.trait.vs_sawyer_cleaner.description>돈을 받고 남의 골칫거리를 신속하고 깔끔하게 처리해 준다.</yexiaoyang.trait.vs_sawyer_cleaner.description>
+  <yexiaoyang.trait.vs_sawyer_cleaner.effect>약탈 시 크레딧 획득량 +30%. 전투 승리 시 적의 초기 전투력의 35%에 해당하는 크레딧 추가 획득(최대 2500크레딧). 전술 전투에서 근접 공격으로 적 처치 시 턴당 1회 AP 15 회복.</yexiaoyang.trait.vs_sawyer_cleaner.effect>
+  <yexiaoyang.trait.vs_sawyer_crowbar.label>뼈를 부수는 쇠지렛대</yexiaoyang.trait.vs_sawyer_crowbar.label>
+  <yexiaoyang.trait.vs_sawyer_crowbar.description>그가 묵직한 산업용 쇠지렛대를 들면 깡패들도 기관단총을 마주할 때보다 더 겁을 먹는다.</yexiaoyang.trait.vs_sawyer_crowbar.description>
+  <yexiaoyang.trait.vs_sawyer_crowbar.effect>근접 화력 +35%, 고정 수치로 120 추가 증가. 전술 전투에서 근접 공격 명중 시 대상의 다음 턴 AP -10.</yexiaoyang.trait.vs_sawyer_crowbar.effect>
+  <yexiaoyang.trait.vs_sawyer_infamous.label>악명 높은 해결사</yexiaoyang.trait.vs_sawyer_infamous.label>
+  <yexiaoyang.trait.vs_sawyer_infamous.description>하층 구역에서 감히 소여와 한 테이블에 앉아 차를 마실 사람은 없다.</yexiaoyang.trait.vs_sawyer_infamous.description>
+  <yexiaoyang.trait.vs_sawyer_infamous.effect>자선 임무 수행 불가. 외근 시 대상 거점 호감도 -8, 타 세력 영토에서 활동 시 호감도 추가 -10.</yexiaoyang.trait.vs_sawyer_infamous.effect>
+  <yexiaoyang.trait.vs_jackson_engineer.label>우주 정거장의 발명가</yexiaoyang.trait.vs_jackson_engineer.label>
+  <yexiaoyang.trait.vs_jackson_engineer.description>그가 개량한 설계도를 쓰면 값비싼 부품을 대폭 아끼고 공사 기간도 크게 줄일 수 있다.</yexiaoyang.trait.vs_jackson_engineer.description>
+  <yexiaoyang.trait.vs_jackson_engineer.effect>건설 자재 소모량 -25%, 건설 시 크레딧 소모량 -20%, 건설 기간 -1일(최소 1일).</yexiaoyang.trait.vs_jackson_engineer.effect>
+  <yexiaoyang.trait.vs_jackson_scanner.label>오그 스캐너</yexiaoyang.trait.vs_jackson_scanner.label>
+  <yexiaoyang.trait.vs_jackson_scanner.description>직접 만든 전자기 분석기를 들고 다니며 메크와 기업제 방어구의 취약 부위를 정확히 찾아낸다.</yexiaoyang.trait.vs_jackson_scanner.description>
+  <yexiaoyang.trait.vs_jackson_scanner.effect>총기 화력 +15%. 전술 전투에서 메크와 상층 구역/기업 소속 적에게 주는 피해 +30%. 매 턴 시작 시 자신과 인접한 아군 메크의 HP를 각각 최대 HP의 10%만큼 회복한다.</yexiaoyang.trait.vs_jackson_scanner.effect>
+  <yexiaoyang.trait.vs_jackson_scholar.label>실험실 붙박이</yexiaoyang.trait.vs_jackson_scholar.label>
+  <yexiaoyang.trait.vs_jackson_scholar.description>오랜 세월 회로와 모듈을 들여다보며 밤을 지새운 탓에 몸싸움에는 영 소질이 없다.</yexiaoyang.trait.vs_jackson_scholar.description>
+  <yexiaoyang.trait.vs_jackson_scholar.effect>생존력 -15%, 근접 화력 -25%.</yexiaoyang.trait.vs_jackson_scholar.effect>
+  <yexiaoyang.trait.vs_cartel_quota.label>할당량 감독관</yexiaoyang.trait.vs_cartel_quota.label>
+  <yexiaoyang.trait.vs_cartel_quota.description>카르텔의 냉혹한 주간 실적 관리 방식을 거점 운영에 그대로 도입했다.</yexiaoyang.trait.vs_cartel_quota.description>
+  <yexiaoyang.trait.vs_cartel_quota.effect>주둔 거점의 일일 생산량 +35%, 대신 해당 거점의 호감도 매일 -5. 매주 월요일 상점에 꿈버섯 3개와 일반 화학 물질 1개를 무료로 배달하며, 약물은 일절 받아 가지 않는다(인물 정보에서 끌 수 있음).</yexiaoyang.trait.vs_cartel_quota.effect>
+  <yexiaoyang.trait.vs_cartel_racket.label>카르텔식 갈취</yexiaoyang.trait.vs_cartel_racket.label>
+  <yexiaoyang.trait.vs_cartel_racket.description>말이 안 통하면 판을 뒤엎는다. 이게 바로 카르텔식 외교다.</yexiaoyang.trait.vs_cartel_racket.description>
+  <yexiaoyang.trait.vs_cartel_racket.effect>공격 피해 +18%, 약탈 시 획득 크레딧 +25%, 대신 파견 시 대상 거점 호감도 -10.</yexiaoyang.trait.vs_cartel_racket.effect>
+  <yexiaoyang.trait.vs_cartel_rut.label>비싼 몫</yexiaoyang.trait.vs_cartel_rut.label>
+  <yexiaoyang.trait.vs_cartel_rut.description>옛 두목들과는 결별했지만, 제 몫을 꼬박꼬박 챙기는 버릇은 여전하다.</yexiaoyang.trait.vs_cartel_rut.description>
+  <yexiaoyang.trait.vs_cartel_rut.effect>주둔 시 매일 밤 유지비 +200크레딧, 파견 시마다 비용 +150크레딧.</yexiaoyang.trait.vs_cartel_rut.effect>
+  <yexiaoyang.trait.vs_blackmailer_dirt.label>약점 수첩</yexiaoyang.trait.vs_blackmailer_dirt.label>
+  <yexiaoyang.trait.vs_blackmailer_dirt.description>그녀의 작은 수첩에는 말단 관리부터 상인, 장교에 이르기까지 온갖 사람의 약점을 쥘 만한 비밀이 빼곡하다.</yexiaoyang.trait.vs_blackmailer_dirt.description>
+  <yexiaoyang.trait.vs_blackmailer_dirt.effect>절도 발각 확률 -20%, 구매 할인율 +15%, 보안대에서 구매 시 추가 15% 할인.</yexiaoyang.trait.vs_blackmailer_dirt.effect>
+  <yexiaoyang.trait.vs_blackmailer_extort.label>심리적 압박</yexiaoyang.trait.vs_blackmailer_extort.label>
+  <yexiaoyang.trait.vs_blackmailer_extort.description>방아쇠를 당기기 직전, 상대의 급소를 찌르는 협박 한마디로 전의를 흔든다.</yexiaoyang.trait.vs_blackmailer_extort.description>
+  <yexiaoyang.trait.vs_blackmailer_extort.effect>약탈 시 획득 크레딧 +20%. 전술 전투에서 공격에 맞은 적은 해당 라운드가 끝날 때까지 주는 피해가 20% 감소한다.</yexiaoyang.trait.vs_blackmailer_extort.effect>
+  <yexiaoyang.trait.vs_blackmailer_paranoid.label>의심 많은 외톨이</yexiaoyang.trait.vs_blackmailer_paranoid.label>
+  <yexiaoyang.trait.vs_blackmailer_paranoid.description>남을 함정에 빠뜨리는 데 익숙한 만큼, 동료가 뒤통수를 치지 않을까 늘 경계한다.</yexiaoyang.trait.vs_blackmailer_paranoid.description>
+  <yexiaoyang.trait.vs_blackmailer_paranoid.effect>팀원 1명당 전투 화력 -10%(최대 -30%). 단, 전술 전투에서 인접한 아군이 없으면 원거리 피해 +15%.</yexiaoyang.trait.vs_blackmailer_paranoid.effect>
+  <yexiaoyang.trait.vs_georgio_luck.label>병에 담긴 행운</yexiaoyang.trait.vs_georgio_luck.label>
+  <yexiaoyang.trait.vs_georgio_luck.description>오랜 친구 조르지오는 늘 술병 속에 행운이 깃들어 있다고 장담한다. 그런데 신기하게도 총알이 번번이 그를 아슬아슬하게 비껴간다.</yexiaoyang.trait.vs_georgio_luck.description>
+  <yexiaoyang.trait.vs_georgio_luck.effect>받는 피해 -12%, 잔해 수색 시 재료 획득량 +35%. 매일 '병에 담긴 행운' 1병을 생산한다(인물 정보에서 끌 수 있음). 전술 전투에서 명중률 +10%, 피격 시 20% 확률로 해당 공격의 피해가 절반으로 감소한다.</yexiaoyang.trait.vs_georgio_luck.effect>
+  <yexiaoyang.trait.vs_georgio_scavenger.label>폐기장 길잡이</yexiaoyang.trait.vs_georgio_scavenger.label>
+  <yexiaoyang.trait.vs_georgio_scavenger.description>어느 고철 더미 밑에 쓸 만한 물건이 숨어 있는지, 어느 지하 수로가 지름길인지 조르지오는 눈을 감고도 훤히 안다.</yexiaoyang.trait.vs_georgio_scavenger.description>
+  <yexiaoyang.trait.vs_georgio_scavenger.effect>배낭 용량 +8칸, 파견 및 주둔 시 식량 소모량 각각 -10.</yexiaoyang.trait.vs_georgio_scavenger.effect>
+  <yexiaoyang.trait.vs_georgio_heart.label>따뜻한 마음씨</yexiaoyang.trait.vs_georgio_heart.label>
+  <yexiaoyang.trait.vs_georgio_heart.description>차라리 자신이 저녁을 굶을지언정 하층 구역 이웃들을 쥐어짜는 일은 절대 하지 않는다.</yexiaoyang.trait.vs_georgio_heart.description>
+  <yexiaoyang.trait.vs_georgio_heart.effect>징세 임무 수행 불가. 자선 활동 시 하층 구역 평판 추가 +12, 파견 시 대상 거점 호감도 +6.</yexiaoyang.trait.vs_georgio_heart.effect>
+  <yexiaoyang.trait.vs_lun_patrol.label>베테랑 순찰대원</yexiaoyang.trait.vs_lun_patrol.label>
+  <yexiaoyang.trait.vs_lun_patrol.description>오랜 세월 거리를 순찰하며 익힌 진형 유지 능력 덕분에 구역 방어선을 굳건히 지켜낸다.</yexiaoyang.trait.vs_lun_patrol.description>
+  <yexiaoyang.trait.vs_lun_patrol.effect>생존력 +15%, 주둔 거점 방어 화력 +20%, 거점 포위전 버티기 기간 +1일.</yexiaoyang.trait.vs_lun_patrol.effect>
+  <yexiaoyang.trait.vs_lun_inspector.label>금지품 단속관</yexiaoyang.trait.vs_lun_inspector.label>
+  <yexiaoyang.trait.vs_lun_inspector.description>보안대의 보급로는 물론 하층 구역 범죄자들이 즐겨 쓰는 수법까지 훤히 꿰고 있다.</yexiaoyang.trait.vs_lun_inspector.description>
+  <yexiaoyang.trait.vs_lun_inspector.effect>보안대와 거래 시 판매가 +20%, 구매 할인율 +20%. 전술 전투에서 공격 명중 시 대상의 다음 턴 AP -8, 갱단/하층 구역 소속 적에게 주는 피해 +20%.</yexiaoyang.trait.vs_lun_inspector.effect>
+  <yexiaoyang.trait.vs_lun_addiction.label>진통제 의존증</yexiaoyang.trait.vs_lun_addiction.label>
+  <yexiaoyang.trait.vs_lun_addiction.description>오래된 부상과 끝없는 교대 근무 탓에 값비싼 진통제에 의존해야만 근무를 버틸 수 있다.</yexiaoyang.trait.vs_lun_addiction.description>
+  <yexiaoyang.trait.vs_lun_addiction.effect>화력 -10%, 주둔 유지비 매일 밤 +120크레딧. (시냅레스트나 보안대장의 보살핌으로 중독을 치료하면 ‘중독 극복’으로 진화)</yexiaoyang.trait.vs_lun_addiction.effect>
+  <yexiaoyang.trait.vs_lun_recovered.label>중독 극복</yexiaoyang.trait.vs_lun_recovered.label>
+  <yexiaoyang.trait.vs_lun_recovered.description>약물 중독의 그늘에서 완전히 벗어난 룬 경관은 전성기 시절의 예리한 판단력과 체력을 되찾았다.</yexiaoyang.trait.vs_lun_recovered.description>
+  <yexiaoyang.trait.vs_lun_recovered.effect>생존력 +20%, 화력 +15%, 주둔 거점의 호감도 매일 +4.</yexiaoyang.trait.vs_lun_recovered.effect>
+  <yexiaoyang.trait.vs_eleanor_nutrifruit.label>영양 과일 혁신가</yexiaoyang.trait.vs_eleanor_nutrifruit.label>
+  <yexiaoyang.trait.vs_eleanor_nutrifruit.description>상층 구역의 식량 작물 유전자 독점을 깨고 하층 구역에서 더는 누구도 굶주리지 않게 하겠다고 다짐했다.</yexiaoyang.trait.vs_eleanor_nutrifruit.description>
+  <yexiaoyang.trait.vs_eleanor_nutrifruit.effect>자선 활동 시 번영도 +15, 하층 구역 평판 +15, 주둔 시 생산량 +20%. 보유 거점에 주둔하면 매일 밤 번영도 +2, 식량 포인트 +25.</yexiaoyang.trait.vs_eleanor_nutrifruit.effect>
+  <yexiaoyang.trait.vs_eleanor_perfume.label>신경 활성 향수</yexiaoyang.trait.vs_eleanor_perfume.label>
+  <yexiaoyang.trait.vs_eleanor_perfume.description>어머니가 남긴 특제 향수는 적의 조준을 미묘하게 흐트러뜨리고 자신의 반사 신경을 안정시킨다.</yexiaoyang.trait.vs_eleanor_perfume.description>
+  <yexiaoyang.trait.vs_eleanor_perfume.effect>받는 피해 -15%. 전술 전투에서 엘리너를 공격하는 적의 명중률 -20%, 피격 후 생존 시 즉시 AP +10.</yexiaoyang.trait.vs_eleanor_perfume.effect>
+  <yexiaoyang.trait.vs_eleanor_defiance.label>저항하는 상속녀</yexiaoyang.trait.vs_eleanor_defiance.label>
+  <yexiaoyang.trait.vs_eleanor_defiance.description>온실 속 화초 같던 귀한 집 딸에서 저항자로 거듭난 그녀는 상층 구역의 권력자와 기업 무장 세력을 가차 없이 공격한다.</yexiaoyang.trait.vs_eleanor_defiance.description>
+  <yexiaoyang.trait.vs_eleanor_defiance.effect>공격 피해 +15%, 전투 경험치 +25%. 전술 전투에서 상층 구역, 기업, 보안대 소속 적에게 주는 피해 +30%.</yexiaoyang.trait.vs_eleanor_defiance.effect>
+  <yexiaoyang.trait.vs_serpico_whistle.label>내부 고발자</yexiaoyang.trait.vs_serpico_whistle.label>
+  <yexiaoyang.trait.vs_serpico_whistle.description>부패를 세상에 드러내기 위해 모든 것을 걸며, 전장에서도 적의 약점을 낱낱이 파헤친다.</yexiaoyang.trait.vs_serpico_whistle.description>
+  <yexiaoyang.trait.vs_serpico_whistle.effect>주둔 거점의 호감도 매일 +8, 자선 활동 시 하층 구역 평판 +10, 외근 대상 거점의 호감도 +8. 전술 전투에서 공격이 명중하면 대상의 약점이 드러나 해당 라운드 동안 아군에게 받는 피해 +20%.</yexiaoyang.trait.vs_serpico_whistle.effect>
+  <yexiaoyang.trait.vs_serpico_unyielding.label>불굴의 의지</yexiaoyang.trait.vs_serpico_unyielding.label>
+  <yexiaoyang.trait.vs_serpico_unyielding.description>피투성이로 길바닥에 쓰러져도 숨이 붙어 있는 한 절대 증거 봉투를 놓거나 굴복하지 않는다.</yexiaoyang.trait.vs_serpico_unyielding.description>
+  <yexiaoyang.trait.vs_serpico_unyielding.effect>생존력 +20%, 첫 피격 시 받는 피해 -35%. 전술 전투마다 1회, 치명적인 피해를 받아도 HP 1로 생존하고 AP +15.</yexiaoyang.trait.vs_serpico_unyielding.effect>
+  <yexiaoyang.trait.vs_serpico_incorruptible.label>청렴결백</yexiaoyang.trait.vs_serpico_incorruptible.label>
+  <yexiaoyang.trait.vs_serpico_incorruptible.description>더러운 일은 단호히 거절하지만, 그 청렴함 덕에 분대 작전에 대한 대중의 반발도 누그러진다.</yexiaoyang.trait.vs_serpico_incorruptible.description>
+  <yexiaoyang.trait.vs_serpico_incorruptible.effect>절도 및 징세 임무 수행 불가. 소속 분대의 적대 행동으로 인한 평판 손실 -20%.</yexiaoyang.trait.vs_serpico_incorruptible.effect>
+  <yexiaoyang.trait.vs_lou_ghost.label>공화국의 유령</yexiaoyang.trait.vs_lou_ghost.label>
+  <yexiaoyang.trait.vs_lou_ghost.description>지문도 남기지 않고 어떤 정권에도 얽매이지 않는 그녀는 웃음기 어린 포연처럼 경계망을 빠져나간다.</yexiaoyang.trait.vs_lou_ghost.description>
+  <yexiaoyang.trait.vs_lou_ghost.effect>화력 +25%, 첫 총기 공격 피해 +40%, 절도 발각 확률 -35%, 발각돼도 교전 없이 탈출. 전술 전투에서 적의 반응 공격에 면역, 보안대 및 상층 구역 소속 적에게 주는 피해 +20%. 전투마다 1회, 치명적인 피해를 받아도 HP 1로 생존하고 연막 회피 상태에 돌입(적 명중률 -25%).</yexiaoyang.trait.vs_lou_ghost.effect>
+  <yexiaoyang.trait.vs_lou_saboteur.label>폭파와 위장</yexiaoyang.trait.vs_lou_saboteur.label>
+  <yexiaoyang.trait.vs_lou_saboteur.description>그녀는 아무런 의심도 들지 않는 평범한 사물함에도 시한폭탄 하나쯤은 꼭 숨겨 둔다.</yexiaoyang.trait.vs_lou_saboteur.description>
+  <yexiaoyang.trait.vs_lou_saboteur.effect>공격 피해 +20%, 탄약 회수율 35%(최대 6발). 전술 전투에서 매 라운드 첫 공격 시 대상과 인접한 적에게 30%의 폭발 피해를 준다.</yexiaoyang.trait.vs_lou_saboteur.effect>
+  <yexiaoyang.trait.vs_lou_wanted.label>지명 수배 1순위</yexiaoyang.trait.vs_lou_wanted.label>
+  <yexiaoyang.trait.vs_lou_wanted.description>그녀가 지나가기만 해도 우주 정거장 곳곳의 경보기가 저절로 울릴 정도다.</yexiaoyang.trait.vs_lou_wanted.description>
+  <yexiaoyang.trait.vs_lou_wanted.effect>자선 임무 수행 불가. 외근 시 대상 거점의 호감도 -10, 적대 세력의 영토에서는 추가로 호감도 -15.</yexiaoyang.trait.vs_lou_wanted.effect>
+  <yexiaoyang.trait.vs_butcher_cleaver.label>뼈 절단용 식칼</yexiaoyang.trait.vs_butcher_cleaver.label>
+  <yexiaoyang.trait.vs_butcher_cleaver.description>묵직한 식칼을 내리치면 장갑판도 뼈도 고깃덩이처럼 단번에 갈라진다.</yexiaoyang.trait.vs_butcher_cleaver.description>
+  <yexiaoyang.trait.vs_butcher_cleaver.effect>근접 화력 +50%, 추가로 고정 수치 +180, 처형 확률 +18%. 전술 전투에서 HP가 50% 미만인 적에게 주는 근접 피해 +35%, 가한 근접 피해의 15%만큼 HP 회복.</yexiaoyang.trait.vs_butcher_cleaver.effect>
+  <yexiaoyang.trait.vs_butcher_dread.label>피비린내 나는 공포</yexiaoyang.trait.vs_butcher_dread.label>
+  <yexiaoyang.trait.vs_butcher_dread.description>앞치마에 지워지지 않는 검붉은 얼룩만 봐도 적들은 방아쇠를 당기기도 전에 두 손을 벌벌 떤다.</yexiaoyang.trait.vs_butcher_dread.description>
+  <yexiaoyang.trait.vs_butcher_dread.effect>생존력 +25%, 기존 방식의 전투에서 적 처치 시 추격 공격 +1회. 전술 전투에서 적 처치 시 AP +15, 주위 2칸 이내 적의 명중률 -15%.</yexiaoyang.trait.vs_butcher_dread.effect>
+  <yexiaoyang.trait.vs_butcher_stalker.label>피의 갈증</yexiaoyang.trait.vs_butcher_stalker.label>
+  <yexiaoyang.trait.vs_butcher_stalker.description>사냥과 정육점 장사에만 관심이 있지만, 전투에서 이기고 돌아올 때면 언제나 ‘신선한 식량’을 챙겨 온다.</yexiaoyang.trait.vs_butcher_stalker.description>
+  <yexiaoyang.trait.vs_butcher_stalker.effect>자선 및 무역 임무 수행 불가. 외근 시 거점 호감도 -15, 적지에서 호감도 -20, 주둔 시 식량 소비량 +20. 분대에 합류한 상태로 전투에서 승리하면 식량 포인트 120 추가 획득.</yexiaoyang.trait.vs_butcher_stalker.effect>
+  <yexiaoyang.trait.vs_bailey_smuggler.label>중층 구역 밀수꾼</yexiaoyang.trait.vs_bailey_smuggler.label>
+  <yexiaoyang.trait.vs_bailey_smuggler.description>묵직한 밀수품 상자를 화물칸 이중 격벽 사이에 감쪽같이 숨긴다.</yexiaoyang.trait.vs_bailey_smuggler.description>
+  <yexiaoyang.trait.vs_bailey_smuggler.effect>배낭 용량 +10칸, 절도 발각 확률 -20%, 거래 판매가 +12%.</yexiaoyang.trait.vs_bailey_smuggler.effect>
+  <yexiaoyang.trait.vs_bailey_fence.label>장물아비의 직감</yexiaoyang.trait.vs_bailey_fence.label>
+  <yexiaoyang.trait.vs_bailey_fence.description>한눈에 장물의 제값을 알아보며, 거래에서 손해 보는 법이 없다.</yexiaoyang.trait.vs_bailey_fence.description>
+  <yexiaoyang.trait.vs_bailey_fence.effect>구매 할인율 +15%, 약탈 시 크레딧 획득량 +20%, 파견 대상 거점 호감도 -5.</yexiaoyang.trait.vs_bailey_fence.effect>
+  <yexiaoyang.trait.vs_arthur_charmer.label>달변가</yexiaoyang.trait.vs_arthur_charmer.label>
+  <yexiaoyang.trait.vs_arthur_charmer.description>말 몇 마디로 천하의 구두쇠도 웃으며 지갑을 열게 만든다.</yexiaoyang.trait.vs_arthur_charmer.description>
+  <yexiaoyang.trait.vs_arthur_charmer.effect>거래 판매가 +18%, 구매 할인율 +12%, 파견 시 대상 거점 호감도 +8.</yexiaoyang.trait.vs_arthur_charmer.effect>
+  <yexiaoyang.trait.vs_arthur_conman.label>감쪽같은 손놀림</yexiaoyang.trait.vs_arthur_conman.label>
+  <yexiaoyang.trait.vs_arthur_conman.description>주먹을 주고받기보다는 말솜씨로 상대의 주의를 돌리고 금고 열쇠를 슬쩍하는 쪽을 선호한다.</yexiaoyang.trait.vs_arthur_conman.description>
+  <yexiaoyang.trait.vs_arthur_conman.effect>절도 발각 확률 -40%, 생존력 -10%.</yexiaoyang.trait.vs_arthur_conman.effect>
+  <yexiaoyang.trait.vs_odin_quartermaster.label>반군 군수관</yexiaoyang.trait.vs_odin_quartermaster.label>
+  <yexiaoyang.trait.vs_odin_quartermaster.description>51189 채널의 배후에서 무기 보급을 총괄한다. 전장에서 탄약이 떨어져 총성이 멎는 일은 없다.</yexiaoyang.trait.vs_odin_quartermaster.description>
+  <yexiaoyang.trait.vs_odin_quartermaster.effect>총기 화력 +30%, 탄약 회수율 40%(최대 8발). 전술 전투 시 인접 아군의 원거리 피해량 +15%.</yexiaoyang.trait.vs_odin_quartermaster.effect>
+  <yexiaoyang.trait.vs_odin_rebel.label>저항군 고참병</yexiaoyang.trait.vs_odin_rebel.label>
+  <yexiaoyang.trait.vs_odin_rebel.description>좁은 복도에서 수없이 총격전을 치르며 단련된 덕에 전투가 치열할수록 투지가 불타오른다.</yexiaoyang.trait.vs_odin_rebel.description>
+  <yexiaoyang.trait.vs_odin_rebel.effect>공격 피해량 +18%, 주둔 시 방어 화력 +20%, 전투 경험치 +20%.</yexiaoyang.trait.vs_odin_rebel.effect>
+  <yexiaoyang.trait.vs_odin_zealot.label>혁명 광신도</yexiaoyang.trait.vs_odin_zealot.label>
+  <yexiaoyang.trait.vs_odin_zealot.description>세금이라면 질색하며, 현장에서 주워 모은 폐자재로 방어 시설을 유지하는 데 능하다.</yexiaoyang.trait.vs_odin_zealot.description>
+  <yexiaoyang.trait.vs_odin_zealot.effect>징세 임무 수행 불가. 타 세력 거점에서 활동 시 호감도 -12, 주둔 유지에 필요한 자재 -25%.</yexiaoyang.trait.vs_odin_zealot.effect>
+  <yexiaoyang.trait.vs_li_nomore.label>노모어 특제 처방</yexiaoyang.trait.vs_li_nomore.label>
+  <yexiaoyang.trait.vs_li_nomore.description>직접 갓 조제한 강력한 안정제를 늘 지니고 다니며, 전투 중에도 동료의 상처를 빠르게 치료한다.</yexiaoyang.trait.vs_li_nomore.description>
+  <yexiaoyang.trait.vs_li_nomore.effect>자신의 생존력 +15%, 팀원의 생존력 +20%. 전술 전투에서 자신의 턴이 시작될 때마다 자신과 인접 아군의 체력을 각자 최대 체력의 10%만큼 회복한다.</yexiaoyang.trait.vs_li_nomore.effect>
+  <yexiaoyang.trait.vs_li_chemist.label>지하 약사</yexiaoyang.trait.vs_li_chemist.label>
+  <yexiaoyang.trait.vs_li_chemist.description>약을 짓고 무료 진료를 하는 데는 능하지만, 주먹다짐은 영 적성에 맞지 않는다.</yexiaoyang.trait.vs_li_chemist.description>
+  <yexiaoyang.trait.vs_li_chemist.effect>주둔 시 생산량 +20%, 자선 활동 시 번영도 +10, 근접 화력 -15%.</yexiaoyang.trait.vs_li_chemist.effect>
+  <yexiaoyang.trait.vs_juan_breadwinner.label>가족의 생계를 책임지는 가장</yexiaoyang.trait.vs_juan_breadwinner.label>
+  <yexiaoyang.trait.vs_juan_breadwinner.description>가족의 끼니와 약값을 벌기 위해 아무리 힘들고 더러운 일도 군말 없이 해낸다.</yexiaoyang.trait.vs_juan_breadwinner.description>
+  <yexiaoyang.trait.vs_juan_breadwinner.effect>폐품 수집 시 자재 획득량 +30%, 파견 및 주둔 시 식량 소모량 각각 -10. 청소 임무 수행 시 크레딧과 자재를 30% 추가로 획득한다.</yexiaoyang.trait.vs_juan_breadwinner.effect>
+  <yexiaoyang.trait.vs_juan_scrappy.label>악바리 생존자</yexiaoyang.trait.vs_juan_scrappy.label>
+  <yexiaoyang.trait.vs_juan_scrappy.description>집에서 기다리는 가족을 생각하면 아무리 얻어맞아도 쉽게 쓰러지지 않는다.</yexiaoyang.trait.vs_juan_scrappy.description>
+  <yexiaoyang.trait.vs_juan_scrappy.effect>첫 피격 시 받는 피해량 -30%, 피해 감소율 +10%, 자신의 경험치 획득량 +30%.</yexiaoyang.trait.vs_juan_scrappy.effect>
+  <yexiaoyang.trait.vs_smith_graffiti.label>거리의 낙서꾼</yexiaoyang.trait.vs_smith_graffiti.label>
+  <yexiaoyang.trait.vs_smith_graffiti.description>보안대 순찰조를 가뿐히 따돌리고도 도망치는 길에 벽에다 조롱 섞인 낙서까지 남길 여유가 있다.</yexiaoyang.trait.vs_smith_graffiti.description>
+  <yexiaoyang.trait.vs_smith_graffiti.effect>적대 세력 평판 손실 -30%, 절도 발각 확률 -15%. 전술 전투 시 최대 AP +10, 한 칸 이동에 소모되는 AP -2.</yexiaoyang.trait.vs_smith_graffiti.effect>
+  <yexiaoyang.trait.vs_smith_everyman.label>흔하디흔한 얼굴</yexiaoyang.trait.vs_smith_everyman.label>
+  <yexiaoyang.trait.vs_smith_everyman.description>정거장 사람 절반은 이 '존 스미스'와 비슷하게 생겼다. 보안대 순찰조도 그를 눈앞에 두고 그냥 지나친다.</yexiaoyang.trait.vs_smith_everyman.description>
+  <yexiaoyang.trait.vs_smith_everyman.effect>먼저 공격하기 전까지 적 보안대가 그를 무시한다. 생존력 +10%, 자신의 경험치 획득량 +25%.</yexiaoyang.trait.vs_smith_everyman.effect>
+  <yexiaoyang.trait.vs_leroy_imposter.label>신분 위장의 달인</yexiaoyang.trait.vs_leroy_imposter.label>
+  <yexiaoyang.trait.vs_leroy_imposter.description>진짜와 똑같이 만든 말끔한 보안대 제복을 입으면 진짜 보안대원조차 그를 불러 세우기 전에 잠시 망설인다.</yexiaoyang.trait.vs_leroy_imposter.description>
+  <yexiaoyang.trait.vs_leroy_imposter.effect>먼저 공격하기 전까지 적 보안대원에게 무시당함. 절도 발각 확률 -30%, 보안대 구매 할인율 +20%.</yexiaoyang.trait.vs_leroy_imposter.effect>
+  <yexiaoyang.trait.vs_leroy_badge.label>호가호위</yexiaoyang.trait.vs_leroy_badge.label>
+  <yexiaoyang.trait.vs_leroy_badge.description>가짜 신분증을 내밀며 으름장을 놓는 솜씨가 제법이지만, 동네 사람들에겐 그 허세가 통하지 않는다.</yexiaoyang.trait.vs_leroy_badge.description>
+  <yexiaoyang.trait.vs_leroy_badge.effect>주둔 시 방어 화력 +250, 파견지 호감도 -6. 전술 전투마다 첫 공격은 당황한 상대의 허를 찔러 피해량 +20%.</yexiaoyang.trait.vs_leroy_badge.effect>
+  <yexiaoyang.trait.vs_case_gacha.label>금빛 뽑기 마니아</yexiaoyang.trait.vs_case_gacha.label>
+  <yexiaoyang.trait.vs_case_gacha.description>그에게는 총을 한 발 쏠 때마다 상자를 하나씩 여는 셈이다. 금색이 뜨면 적을 날려 버리고, 흰색이 뜨면 허공만 가른다.</yexiaoyang.trait.vs_case_gacha.description>
+  <yexiaoyang.trait.vs_case_gacha.effect>약탈 시 획득 크레딧 +25%. 전술 전투에서 공격할 때마다 등급을 무작위로 뽑음: 금색 20%(피해량 +80%), 보라색 35%(피해량 +25%), 파란색 30%(기본 피해량), 흰색 15%(피해량 -25%).</yexiaoyang.trait.vs_case_gacha.effect>
+  <yexiaoyang.trait.vs_case_hoarder.label>상자 수집광</yexiaoyang.trait.vs_case_hoarder.label>
+  <yexiaoyang.trait.vs_case_hoarder.description>배낭을 걸어 다니는 창고처럼 꽉꽉 채우고 다닌다. 다만 열쇠를 몇 개씩 더 사려는 충동은 좀처럼 참지 못한다.</yexiaoyang.trait.vs_case_hoarder.description>
+  <yexiaoyang.trait.vs_case_hoarder.effect>배낭 용량 +12칸. 주둔 외 임무에 파견할 때마다 100크레딧 추가 소모.</yexiaoyang.trait.vs_case_hoarder.effect>
+  <yexiaoyang.trait.vs_foodie_gourmet.label>우주 미식가</yexiaoyang.trait.vs_foodie_gourmet.label>
+  <yexiaoyang.trait.vs_foodie_gourmet.description>배낭에 우주 정거장 곳곳의 별미가 가득하면 얼굴에 생기가 넘친다.</yexiaoyang.trait.vs_foodie_gourmet.description>
+  <yexiaoyang.trait.vs_foodie_gourmet.effect>배낭에 든 음식의 종류당 자신의 화력 +6%, 생존력 +8%(최대 6종, 화력 +36% / 생존력 +48%).</yexiaoyang.trait.vs_foodie_gourmet.effect>
+  <yexiaoyang.trait.vs_foodie_appetite.label>대식가 관광객</yexiaoyang.trait.vs_foodie_appetite.label>
+  <yexiaoyang.trait.vs_foodie_appetite.description>우주 정거장의 별미를 두루 맛보려고 초대형 보온 가방을 메고 다니며, 먹는 양도 거뜬히 두 사람 몫이다.</yexiaoyang.trait.vs_foodie_appetite.description>
+  <yexiaoyang.trait.vs_foodie_appetite.effect>배낭 용량 +6칸, 파견 및 주둔 시 식량 소모량 각각 +15.</yexiaoyang.trait.vs_foodie_appetite.effect>
+  <yexiaoyang.trait.vs_farmer_harvest.label>풍년을 부르는 농부</yexiaoyang.trait.vs_farmer_harvest.label>
+  <yexiaoyang.trait.vs_farmer_harvest.description>그가 정성껏 돌보는 수경 재배 시설에서는 언제나 상자마다 넘치도록 풍성한 수확물이 나온다.</yexiaoyang.trait.vs_farmer_harvest.description>
+  <yexiaoyang.trait.vs_farmer_harvest.effect>주둔 거점 생산량 +30%, 주둔 시 기본 식량 소모량 -50%. 소유 거점에 주둔하면 매일 밤 식량 40포인트 추가 생산.</yexiaoyang.trait.vs_farmer_harvest.effect>
+  <yexiaoyang.trait.vs_farmer_rustic.label>꾸밈없는 인품</yexiaoyang.trait.vs_farmer_rustic.label>
+  <yexiaoyang.trait.vs_farmer_rustic.description>오랜 세월을 견딘 나무뿌리처럼 몸이 튼튼하고, 어느 동네에서나 이웃들에게 평판이 좋다.</yexiaoyang.trait.vs_farmer_rustic.description>
+  <yexiaoyang.trait.vs_farmer_rustic.effect>생존력 +15%, 파견 시 식량 소모량 -10, 주둔 거점 호감도 매일 +4.</yexiaoyang.trait.vs_farmer_rustic.effect>
+  <yexiaoyang.trait.vs_chemist_reagent.label>베테랑 약제사</yexiaoyang.trait.vs_chemist_reagent.label>
+  <yexiaoyang.trait.vs_chemist_reagent.description>그녀가 직접 배합한 안정제와 촉매는 현장 응급처치와 공학 작업의 효율을 모두 높여 준다.</yexiaoyang.trait.vs_chemist_reagent.description>
+  <yexiaoyang.trait.vs_chemist_reagent.effect>같은 팀 동료의 생존력 +15%, 건설 자재 소모량 -20%, 주둔 거점 생산량 +20%.</yexiaoyang.trait.vs_chemist_reagent.effect>
+  <yexiaoyang.trait.vs_chemist_fumes.label>부식성 증기</yexiaoyang.trait.vs_chemist_fumes.label>
+  <yexiaoyang.trait.vs_chemist_fumes.description>수십 년간 강산 증기를 들이마셔 폐가 상했지만, 그녀가 탄두에 바른 부식제는 장갑마저 거뜬히 녹여 버린다.</yexiaoyang.trait.vs_chemist_fumes.description>
+  <yexiaoyang.trait.vs_chemist_fumes.effect>공격 피해량 +15%, 생존력 -10%. 전술 전투에서 원거리 공격 적중 시 대상의 장갑을 부식시켜 해당 라운드 동안 대상이 받는 모든 피해 +15%.</yexiaoyang.trait.vs_chemist_fumes.effect>
+  <yexiaoyang.trait.vs_aqua_tide.label>수산 양식 전문가</yexiaoyang.trait.vs_aqua_tide.label>
+  <yexiaoyang.trait.vs_aqua_tide.description>우주 정거장의 급수 순환 체계와 단백질 양식 수조를 훤히 꿰고 있어 생산량을 늘리는 데다 시세에도 밝아 거래 이윤까지 높인다.</yexiaoyang.trait.vs_aqua_tide.description>
+  <yexiaoyang.trait.vs_aqua_tide.effect>주둔 거점 생산량 +25%, 교역 판매가 +15%, 주둔 시 기본 식량 소모량 -40%.</yexiaoyang.trait.vs_aqua_tide.effect>
+  <yexiaoyang.trait.vs_aqua_ration.label>비축 건량</yexiaoyang.trait.vs_aqua_ration.label>
+  <yexiaoyang.trait.vs_aqua_ration.description>외출할 때면 언제나 직접 말린 생선과 방수 배낭을 챙긴다. 짐도 넉넉히 담을 수 있고 허기도 잘 견딘다.</yexiaoyang.trait.vs_aqua_ration.description>
+  <yexiaoyang.trait.vs_aqua_ration.effect>배낭 용량 +6칸, 파견 시 식량 소모량 -10, 생존력 +15%.</yexiaoyang.trait.vs_aqua_ration.effect>
+  <yexiaoyang.trait.prestige_lou_1.label>시한 선물 상자</yexiaoyang.trait.prestige_lou_1.label>
+  <yexiaoyang.trait.prestige_lou_1.description>루가 직접 배선을 연결하고 리본까지 묶은 소형 시한폭탄. 적들이 한데 모이면 어김없이 제시간에 꽃을 피운다.</yexiaoyang.trait.prestige_lou_1.description>
+  <yexiaoyang.trait.prestige_lou_1.effect>매 라운드 첫 공격 적중 시 대상과 그 주변 1칸 내 모든 적에게 35%의 폭발 피해를 주고, 피해를 입은 적의 다음 턴 행동 포인트를 10 감소시킴.</yexiaoyang.trait.prestige_lou_1.effect>
+  <yexiaoyang.trait.prestige_lou_2.label>연막 속 환영</yexiaoyang.trait.prestige_lou_2.label>
+  <yexiaoyang.trait.prestige_lou_2.description>총알이 꿰뚫는 건 언제나 루가 연막 속에 남긴 잔상뿐이다.</yexiaoyang.trait.prestige_lou_2.description>
+  <yexiaoyang.trait.prestige_lou_2.effect>적의 반응 사격과 반격에 면역. 루를 대상으로 한 적의 명중률 -15%. 공격을 회피하거나 사망 방지 효과가 발동할 때마다 즉시 AP 15 회복.</yexiaoyang.trait.prestige_lou_2.effect>
+  <yexiaoyang.trait.prestige_lou_3.label>역전의 처형</yexiaoyang.trait.prestige_lou_3.label>
+  <yexiaoyang.trait.prestige_lou_3.description>기업과 권력자들의 경비가 삼엄할수록 루의 입꼬리는 더 높이 올라간다.</yexiaoyang.trait.prestige_lou_3.description>
+  <yexiaoyang.trait.prestige_lou_3.effect>보안대, 중층 기업, 상층 구역 소속 적에게 주는 피해 +30%. HP가 50% 미만일 때 모든 전술 행동의 AP 소모량 -20%.</yexiaoyang.trait.prestige_lou_3.effect>
+  <yexiaoyang.trait.prestige_lou_4.label>폐허의 잔불</yexiaoyang.trait.prestige_lou_4.label>
+  <yexiaoyang.trait.prestige_lou_4.description>온 구역이 루를 쫓아도 루는 전리품으로 불룩해진 자루를 둘러메고 유유히 사라진다.</yexiaoyang.trait.prestige_lou_4.description>
+  <yexiaoyang.trait.prestige_lou_4.effect>전투당 1회, 치명적인 피해를 받아도 HP 1로 살아남아 짙은 연막 속에 은신(이번 라운드 회피율 +35%). 약탈로 획득하는 크레딧 +25%, 절도 발각 확률 -25%.</yexiaoyang.trait.prestige_lou_4.effect>
+  <yexiaoyang.trait.prestige_mentor_1.label>노련한 반동 제어</yexiaoyang.trait.prestige_mentor_1.label>
+  <yexiaoyang.trait.prestige_mentor_1.description>수십 년간 몸에 밴 솜씨 덕에 산탄 한 발 한 발이 교본처럼 정확하게 꽂힌다.</yexiaoyang.trait.prestige_mentor_1.description>
+  <yexiaoyang.trait.prestige_mentor_1.effect>산탄총이나 소총 사용 시 피해 +35%, 명중률 +15%. 35% 확률로 탄약을 소모하지 않음(전투당 최대 8회).</yexiaoyang.trait.prestige_mentor_1.effect>
+  <yexiaoyang.trait.prestige_mentor_2.label>전장 강의</yexiaoyang.trait.prestige_mentor_2.label>
+  <yexiaoyang.trait.prestige_mentor_2.description>총탄이 빗발치는 전장에서 노교관이 차분히 건네는 조언 한마디가 신병의 반년 치 훈련보다 값지다.</yexiaoyang.trait.prestige_mentor_2.description>
+  <yexiaoyang.trait.prestige_mentor_2.effect>2칸 이내 모든 아군의 명중률 +12%, 피해 +15%. 임무 종료 시 함께한 분대원 전원의 경험치 획득량 +25%.</yexiaoyang.trait.prestige_mentor_2.effect>
+  <yexiaoyang.trait.prestige_mentor_3.label>가게의 보배</yexiaoyang.trait.prestige_mentor_3.label>
+  <yexiaoyang.trait.prestige_mentor_3.description>하층 구역 상인이라면 누구나 이 노장에게 한 수 접고 들어간다.</yexiaoyang.trait.prestige_mentor_3.description>
+  <yexiaoyang.trait.prestige_mentor_3.effect>거래 임무에서 판매 수익 +18%, 구매 비용 -12%. 주둔한 거점에서 매일 크레딧 +60, 번영도 +2.</yexiaoyang.trait.prestige_mentor_3.effect>
+  <yexiaoyang.trait.prestige_mentor_4.label>녹슬지 않은 솜씨</yexiaoyang.trait.prestige_mentor_4.label>
+  <yexiaoyang.trait.prestige_mentor_4.description>쌍열 산탄총을 들고 제자 앞을 가로막고 선 노인은 스무 살로 돌아간 듯 싸운다.</yexiaoyang.trait.prestige_mentor_4.description>
+  <yexiaoyang.trait.prestige_mentor_4.effect>‘노쇠’ 페널티 제거, 최대 HP +20%. 매 라운드 처음 공격받을 때 받는 피해가 25% 감소하고, 2칸 이내에서 부상이 가장 심한 아군의 HP를 해당 아군의 최대 HP의 10%만큼 회복시킴.</yexiaoyang.trait.prestige_mentor_4.effect>
+  <yexiaoyang.trait.prestige_joe_1.label>암시장 거래망</yexiaoyang.trait.prestige_joe_1.label>
+  <yexiaoyang.trait.prestige_joe_1.description>하층 구역의 전당포부터 중층 구역의 화물 부두까지, 뒷거래로 화물이 오갈 때마다 그의 주머니에 남몰래 배당금이 들어온다.</yexiaoyang.trait.prestige_joe_1.description>
+  <yexiaoyang.trait.prestige_joe_1.effect>조 와일드가 소속되어 있는 동안 모든 보유 영토의 일일 크레딧, 식량, 재료 생산량 +10%. ‘돈에 눈이 멀어’ 특성으로 부과되는 파견 중개 수수료 200크레딧 면제.</yexiaoyang.trait.prestige_joe_1.effect>
+  <yexiaoyang.trait.prestige_joe_2.label>호황을 부르는 중개인</yexiaoyang.trait.prestige_joe_2.label>
+  <yexiaoyang.trait.prestige_joe_2.description>그는 다 쓰러져 가는 뒷골목을 땅값이 금값인 불야성의 상점가로 탈바꿈시키는 법을 훤히 안다.</yexiaoyang.trait.prestige_joe_2.description>
+  <yexiaoyang.trait.prestige_joe_2.effect>조 와일드가 소속되어 있는 동안 모든 보유 구역의 번영도 상한 +30(200→230). 조가 주둔한 거점은 번영도 상한이 추가로 70 증가하며(최대 300), 매일 번영도 +4, 현지 호감도 +5.</yexiaoyang.trait.prestige_joe_2.effect>
+  <yexiaoyang.trait.prestige_joe_3.label>황금 거점</yexiaoyang.trait.prestige_joe_3.label>
+  <yexiaoyang.trait.prestige_joe_3.description>조는 어느 구역을 맡든 운영비를 최소한으로 줄이면서 밤마다 수익을 늘려 나간다.</yexiaoyang.trait.prestige_joe_3.description>
+  <yexiaoyang.trait.prestige_joe_3.effect>보유 거점에 주둔 시 현지 생산량 +30%, 매일 밤 150크레딧 추가 획득, 주둔 시 기본 식량 소모량 -50%, 건물 유지에 필요한 재료 소모량 -50%.</yexiaoyang.trait.prestige_joe_3.effect>
+  <yexiaoyang.trait.prestige_joe_4.label>면세 통로</yexiaoyang.trait.prestige_joe_4.label>
+  <yexiaoyang.trait.prestige_joe_4.description>밀수 화물 명세서와 시공업자들이 찔러 주는 뒷돈 덕에 거래든 징세든 건설이든 손대는 족족 큰돈을 벌어들인다.</yexiaoyang.trait.prestige_joe_4.description>
+  <yexiaoyang.trait.prestige_joe_4.effect>거래 시 판매가 +20%, 구매 할인율 +15%, 징세로 획득하는 크레딧 +50%, 거점 건설에 필요한 크레딧과 재료 -25%, 건설 기간 -1일.</yexiaoyang.trait.prestige_joe_4.effect>
+</LanguageData>

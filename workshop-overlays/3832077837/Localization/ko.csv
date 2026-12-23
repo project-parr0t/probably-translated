@@ -929,3 +929,4 @@ reloading_press_du_12,12게이지 열화우라늄 산탄
 reloading_press_du_25,25mm 열화우라늄 유탄
 reloading_press_tooltip_military,군용 등급 (+{0}%)
 reloading_press_tooltip_du,열화우라늄 (+{0}%)
+hose_fed_by_rate,호스: {0}에서 초당 {1} mL씩 공급받는 중

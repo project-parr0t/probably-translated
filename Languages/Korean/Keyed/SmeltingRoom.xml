@@ -7,4 +7,8 @@
   <yexiaoyang.ui.smelting.withdraw_flux_tooltip>이 용광로에 들어 있는 융제의 양입니다. 클릭하면 융제가 기계 투입 칸으로 돌아갑니다. 고급 융제는 제련할 때 소모되지 않습니다.</yexiaoyang.ui.smelting.withdraw_flux_tooltip>
   <yexiaoyang.ui.smelting.flux_withdrawn>꺼낸 융제: {count}개.</yexiaoyang.ui.smelting.flux_withdrawn>
   <yexiaoyang.ui.smelting.no_flux>융제를 꺼내지 못했습니다. 용광로 내용물과 기계 투입 칸의 빈자리를 확인하세요.</yexiaoyang.ui.smelting.no_flux>
+  <yexiaoyang.ui.smelting.advanced_flux_slot>고급 융제</yexiaoyang.ui.smelting.advanced_flux_slot>
+  <yexiaoyang.ui.smelting.basic_flux_slot>기본 융제</yexiaoyang.ui.smelting.basic_flux_slot>
+  <yexiaoyang.ui.smelting.advanced_flux_slot_tooltip>고급 융제 슬롯: 재사용 가능한 고급 융제를 넣는 칸입니다. 이 용광로에서만 순도 보너스가 적용되며, 제련 시 소모되지 않습니다.</yexiaoyang.ui.smelting.advanced_flux_slot_tooltip>
+  <yexiaoyang.ui.smelting.basic_flux_slot_tooltip>기본 융제 슬롯: 기본 융제를 넣는 칸입니다. 이 용광로에서 제련할 때 주괴의 순도가 높아지는 경우에만 소모됩니다.</yexiaoyang.ui.smelting.basic_flux_slot_tooltip>
 </LanguageData>
