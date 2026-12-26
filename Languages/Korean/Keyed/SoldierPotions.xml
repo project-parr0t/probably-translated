@@ -10,4 +10,16 @@
   <yexiaoyang.soldiers.potions.reset_done>초기화가 완료됐어요. 삭제된 특성과 직업을 다시 선택할 수 있어요.</yexiaoyang.soldiers.potions.reset_done>
   <yexiaoyang.soldiers.potions.reset_done_manual>초기화가 완료됐어요. 특성 자동 선택이 꺼졌으니 이제 직접 다시 고를 수 있어요.</yexiaoyang.soldiers.potions.reset_done_manual>
   <yexiaoyang.soldiers.potions.preserve_done>선택한 특성이 영구 보존됐어요.</yexiaoyang.soldiers.potions.preserve_done>
+  <yexiaoyang.soldiers.potions.styx_title>망각의 강물</yexiaoyang.soldiers.potions.styx_title>
+  <yexiaoyang.soldiers.potions.styx_choose_mode>이 병사는 현재 위신 특성을 {count}개 보유하고 있습니다. 초기화할 항목을 선택하세요.</yexiaoyang.soldiers.potions.styx_choose_mode>
+  <yexiaoyang.soldiers.potions.styx_reset_traits>일반 특성 초기화</yexiaoyang.soldiers.potions.styx_reset_traits>
+  <yexiaoyang.soldiers.potions.styx_reset_prestige>위신 특성 재선택 ({count}개)</yexiaoyang.soldiers.potions.styx_reset_prestige>
+  <yexiaoyang.soldiers.potions.styx_respec_title>위신 특성 재선택</yexiaoyang.soldiers.potions.styx_respec_title>
+  <yexiaoyang.soldiers.potions.styx_respec_select>선택</yexiaoyang.soldiers.potions.styx_respec_select>
+  <yexiaoyang.soldiers.potions.styx_respec_confirm>재선택 확정</yexiaoyang.soldiers.potions.styx_respec_confirm>
+  <yexiaoyang.soldiers.potions.styx_respec_prev>이전</yexiaoyang.soldiers.potions.styx_respec_prev>
+  <yexiaoyang.soldiers.potions.styx_respec_picked>선택한 특성: {picked}</yexiaoyang.soldiers.potions.styx_respec_picked>
+  <yexiaoyang.soldiers.potions.styx_respec_warning>위신 특성 {count}개를 모두 다시 선택합니다. 레벨과 일반 특성은 유지됩니다. 확정하면 망각의 강물 한 병을 소모합니다.</yexiaoyang.soldiers.potions.styx_respec_warning>
+  <yexiaoyang.soldiers.potions.respec_prestige_unchanged>선택한 위신 특성이 기존과 동일하여 물약을 소모하지 않았습니다.</yexiaoyang.soldiers.potions.respec_prestige_unchanged>
+  <yexiaoyang.soldiers.potions.respec_prestige_done>위신 특성 재선택이 완료되었습니다.</yexiaoyang.soldiers.potions.respec_prestige_done>
 </LanguageData>

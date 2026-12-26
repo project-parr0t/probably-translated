@@ -13,4 +13,8 @@
   <yexiaoyang.supply082.missing>조건에 맞고 지급할 수 있는 물품을 찾지 못했습니다.</yexiaoyang.supply082.missing>
   <yexiaoyang.supply082.done>조건에 맞는 물품 {count}/{requested}개를 지급했습니다.</yexiaoyang.supply082.done>
   <yexiaoyang.supply082.failed>물품 {count}개를 지급한 뒤 보급이 중단됐습니다. 로그를 확인하세요.</yexiaoyang.supply082.failed>
+  <yexiaoyang.supply082.extract_overflow>중량 초과 물품 꺼내기</yexiaoyang.supply082.extract_overflow>
+  <yexiaoyang.supply082.overflow_done>중량 초과 물품 {count}개를 보관함으로 옮겼습니다.</yexiaoyang.supply082.overflow_done>
+  <yexiaoyang.supply082.overflow_partial>중량 초과 물품 {moved}개를 보관함으로 옮겼습니다. 나머지 {remaining}개는 보관함 공간이 부족해 옮기지 못했습니다.</yexiaoyang.supply082.overflow_partial>
+  <yexiaoyang.supply082.overflow_full>보관함 공간이 부족해 중량 초과 물품을 꺼낼 수 없습니다.</yexiaoyang.supply082.overflow_full>
 </LanguageData>

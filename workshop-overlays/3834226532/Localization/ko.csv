@@ -1,11 +1,10 @@
-dsp_no_trash_description,쓰레기통이 밀수 은닉처로 개조되어 청소 서비스가 더 이상 비우지 않습니다. 폐점 전에 카운터 밖에 물건을 두면 그대로 가져갑니다.
+dsp_no_trash_description,"쓰레기통이 밀수용 비밀 수납칸으로 개조됩니다. 버릴 물건을 넣어 둘 수 있는 측면 패널이 생깁니다.\n지하 거래소는 매일 밤 두 번 열리며, 참여 여부를 선택할 수 있습니다."
 dsp_cellar_description,"양조 기간이 1일 줄고, 완성된 술은 3일 숙성됩니다."
 dsp_picky_customers_description,손님들이 특이한 요구를 더 자주 합니다.
 dsp_never_empty_handed_description,밤에 다른 장소에 다녀온 뒤 가게로 돌아왔을 때 주머니가 하나 이상 비어 있으면 15 크레딧을 얻습니다. 배낭 칸은 세지 않습니다.
 dsp_prohibition_description,모든 술이 저위험 밀수품으로 취급됩니다. 발효 중인 술은 50 크레딧에 팔리며 주류·담배류로 취급됩니다.
 dsp_tobacco_tax_description,담배에 소매가 50% 할증이 붙습니다. 다만 그 할증분의 20%만 받습니다.
 dsp_scav_drone_description,주머니가 두 개 늘어납니다. 탐색할 때 쓰레기를 얻을 확률이 낮아집니다.
-dsp_trust_fund_description,매주 목요일에 50 크레딧을 받습니다.
 dsp_snake_oil_description,전분 계열 드림 더스트 20병을 가지고 시작합니다. 이들은 밀수품으로 취급되지 않습니다.
 dsp_mutual_choice_description,손님이 거래 없이 떠나면 대기열에 새 손님이 1명 추가됩니다(하루 최대 2번).
 dsp_watermelon_merge_description,"종류와 크기가 같은 작물 두 개를 합쳐 더 큰 하나를 만들 수 있습니다. 다만 블룸베리는 합치면 오히려 작아집니다. 두 작물의 가치, 열량, 성분은 합산됩니다."
@@ -108,8 +107,6 @@ dsp_cracker_tag,Perks: Probably Fun
 dsp_cracker_supplies_4,서로 다른 보급 상자 2개와 각 유형에 맞는 암호 디시퀀서 칩
 dsp_cracker_supplies_5,친구와 다른 판매자들이 상자를 판매합니다.
 dsp_service_professional_tooltip,원한을 품은 자들이 더 이상 당신을 괴롭히지 못하게 합니다.
-dsp_trust_fund_name,신탁 기금
-dsp_trust_fund_paid,신탁 기금: 목요일 지급액 {0} 크레딧이 입금되었습니다.
 dsp_charm_mushroom_description,드림 캡과 나이트메어 캡에 식품과 마약 태그가 붙습니다. 드림 캡에 커피콩을 사용하면 나이트메어 캡으로 바뀝니다.
 dsp_hydro_need_tap,배관 수경재배: 식물은 슬롯에 있지만 수도관이 아직 연결되지 않아 자라지 않습니다. 수도관 업그레이드(거터플로 상시 공급 또는 러스트워터 상시 공급)를 해금하세요. 연결하면 다시 자랍니다.
 dsp_poet_admirer_name,시인 흠모자
@@ -236,7 +233,6 @@ dsp_ration_choice_amount,{0} 크레딧
 dsp_ration_choice_none,"아뇨, 괜찮아요."
 dsp_ration_courier_again,더 필요하신가요? 식품 할당량이 아직 {0} 남아 있어요.
 dsp_ration_courier_hello,이번 주 배급 식품을 가져왔어요. 식품 할당량이 {0} 남아 있어요. 얼마나 구매하시겠어요?
-dsp_ration_donate,기부
 dsp_ration_recycler_intro,저는 푸드뱅크 책임자예요. 배급소 분소에 남은 식품을 다시 사들여요. 매입 예산이 다 떨어지면 기부도 환영해요. 기부하시면 식품 할당량을 늘리는 데도 도움이 돼요.
 dsp_ration_week_log,"배급소 분소: 이번 주 할당량 +{0}, 현재 {1}."
 dsp_shutter_morning_failed,"오늘 아침 정산 중 오류가 발생했습니다. 배당금 지급, 감정서 발급 등 일부 정산 항목이 반영되지 않았을 수 있습니다. 상점은 정상적으로 열 수 있습니다."
@@ -405,12 +401,8 @@ dsp_vendetta_removed,원한: 전문가가 문제를 해결했습니다. 이 특�
 dsp_blood_donor_menu,헌혈하기
 dsp_blood_donor_daily,하루 한 번
 dsp_blood_donor_already,오늘은 이미 헌혈했습니다.
-dsp_revolutionary_influence_name,혁명군의 영향력
-dsp_revolutionary_influence_description,혁명군 평판이 20을 넘으면 오딘이 거래를 마친 후 3일 뒤에 일어날 이벤트를 계획하고 그 내용을 알려줍니다.
 dsp_cracker_name,상자깡꾼
 dsp_cracker_supplies_6,기본 상점 매력도가 50 감소합니다.
-dsp_revolutionary_influence_slip_title,혁명군의 정보
-dsp_revolutionary_influence_slip_body,오딘은 떠나기 전 목소리를 낮췄습니다. 3일 안에 혁명군이 움직입니다 — “{0}”. 달력에 이미 표시되어 있습니다.
 dsp_scav_drone_name,고물 수집 드론
 dsp_snake_oil_name,뱀기름
 dsp_charm_mushroom_name,매혹 버섯
@@ -528,8 +520,6 @@ dsp_hydro_tt_up_output,출력 구역 ({0}): {1}/{2}
 dsp_hydro_tt_up_seeds,씨앗 슬롯 ({0}): {1}/{2}
 dsp_service_underground_trade,지하 거래
 dsp_service_underground_trade_hint,먼저 청소 서비스를 켜야 합니다.
-dsp_sunday_name,일요일
-dsp_sunday_description,"매일 손님이 한 명 더 오지만, 일요일에는 일반 손님이 오지 않습니다. 일요일에는 와인 한 병을 받고 그날 하루 동안 '행운아' 특성이 적용됩니다."
 dsp_career_advice_name,진로 상담 서비스
 dsp_career_advice_description,게임 시작 시 특성 슬롯 상한이 1개 줄어듭니다. 전문 상담사가 진로를 잘못 선택할 가능성을 모조리 없애 준 덕분입니다. 후원사의 광고 덕분에 이 특성은 긍정 특성으로 표시됩니다.
 dsp_vanessa_1_4,우린 이거 필요 없어. 가져가.
@@ -647,3 +637,26 @@ dsp_option_scav_drone_auto,스캐빈저 드론: 자동 수집
 dsp_option_scav_drone_auto_tooltip,켜기: 아래에 설정한 간격으로 드론이 폐기장에서 자동으로 폐품을 수집하고 압축합니다. 압축된 블록은 곧바로 손에 들어옵니다. 끄기: 드론이 수집과 압축을 모두 중단합니다.
 dsp_option_scav_drone_interval,스캐빈저 드론 작동 간격(초)
 dsp_option_scav_drone_interval_tooltip,"자동 수집 간격을 초 단위로 설정합니다(1~30초, 기본값 5초). 간격이 너무 짧으면 드론이 자주 작동해 수집 횟수가 빠르게 소진됩니다."
+dsp_berserker_wake_log,어젯밤 술에 취해 쓰러졌다가 오늘 아침 {0}에서 깨어났습니다.
+dsp_fracture_days_description,야간 활동을 할 수 없습니다.\n{0}일 후 이 특성이 제거됩니다.
+dsp_fracture_description,야간 활동을 할 수 없습니다.\n14일 후 이 특성이 제거됩니다.
+dsp_fracture_name,골절
+dsp_no_trash_discard,버리기
+dsp_option_jackie_ring_len,재키: 전화벨 울림 시간 기본값 사용
+dsp_option_vanessa_off,바네사(AI 모듈 상인) 비활성화
+dsp_pipeline_description,낡은 수납 코디네이터 1개와 낡은 투입 호퍼·배출 호퍼 3쌍을 가지고 시작합니다.
+dsp_pipeline_name,생산 라인
+dsp_protective_amnesia_description,매일 5% 확률로 이 특성과 특성 목록에서 바로 다음에 오는 특성이 함께 제거됩니다. 이 확률은 매일 1%포인트씩 증가합니다.
+dsp_protective_amnesia_name,까먹는 게 약
+dsp_the_defect_description,"「학습 알고리즘」 효과가 붙은 낡은 품질 모듈, 효율 모듈, 성능 모듈을 각 1개씩 가지고 시작합니다."
+dsp_the_defect_name,고장 난 기계
+dsp_guerrilla_outpost_name,게릴라 거점
+dsp_guerrilla_outpost_description,매일 가게 문을 닫기 전에 혁명군 한 명이 거래하러 찾아옵니다.\n혁명군 평판이 20을 초과하면 오딘이 거래를 마친 뒤 2~4일 후에 벌어질 사건을 계획하고 그 내용을 알려 줍니다.
+dsp_guerrilla_outpost_slip_title,혁명군 첩보
+dsp_guerrilla_outpost_slip_body,오딘이 떠나기 직전 목소리를 낮춰 귀띔했다. 2~4일 뒤 혁명군이 움직인다. ‘{0}’ 일정은 이미 달력에 표시해 두었다.
+dsp_crazy_thursday_name,광란의 목요일
+dsp_crazy_thursday_description,"매주 수요일마다 배급소에 도둑이 듭니다.\n매주 목요일에는 음식 도둑, 소매치기, 도둑이 한 명씩 장물을 팔러 찾아옵니다."
+dsp_crazy_thursday_burglary_log,광란의 목요일: 수요일에 배급소에 도둑이 들어 재고 {0}개를 도난당했습니다.
+dsp_parish_priest_name,본당 신부
+dsp_parish_priest_description,음식을 우클릭해 하층 구역 주민들에게 나눠 주면 음식의 열량에 따라 평판을 얻습니다.\n하층 구역 평판 특전의 효과가 두 배가 됩니다. 하층 구역 평판 1점당 매일 와일드의 호의 1점을 얻습니다.
+dsp_parish_priest_menu,음식 나눠 주기

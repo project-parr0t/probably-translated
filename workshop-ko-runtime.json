@@ -10,7 +10,7 @@
     "ps-fishing-gameplay": {
       "workshop_item_id": "3829110153",
       "csv_path": "workshop-overlays/3829110153/Localization/ko.csv",
-      "entry_count": 4890
+      "entry_count": 4775
     },
     "Pen_mod_pipette": {
       "workshop_item_id": "3829409725",
@@ -35,17 +35,17 @@
     "visual_probe_20261031_three": {
       "workshop_item_id": "3830798369",
       "csv_path": "workshop-overlays/3830798369/Localization/ko.csv",
-      "entry_count": 246
+      "entry_count": 352
     },
     "tobacco_expansion": {
       "workshop_item_id": "3832840208",
       "csv_path": "workshop-overlays/3832840208/Localization/ko.csv",
-      "entry_count": 537
+      "entry_count": 538
     },
     "ai.emporium": {
       "workshop_item_id": "3832941698",
       "csv_path": "workshop-overlays/3832941698/Localization/ko.csv",
-      "entry_count": 2670
+      "entry_count": 2673
     },
     "gunsmith_expansion": {
       "workshop_item_id": "3834619049",
@@ -69,12 +69,12 @@
     "upper_levels": {
       "workshop_item_id": "3838944803",
       "csv_path": "workshop-overlays/3838944803/Localization/ko.csv",
-      "entry_count": 13845
+      "entry_count": 14686
     },
     "traits_probably_fun": {
       "workshop_item_id": "3834226532",
       "csv_path": "workshop-overlays/3834226532/Localization/ko.csv",
-      "entry_count": 649
+      "entry_count": 662
     },
     "combat_contracts": {
       "workshop_item_id": "3834364038",
@@ -123,8 +123,28 @@
     "upper.blackglove": {
       "workshop_item_id": "3833407098",
       "csv_path": "workshop-overlays/3833407098/Localization/ko.csv",
-      "entry_count": 1907
+      "entry_count": 1938
+    },
+    "probably_nuclear": {
+      "workshop_item_id": "3831882679",
+      "csv_path": "workshop-overlays/3831882679/Localization/ko.csv",
+      "entry_count": 78
+    },
+    "chip_slot_expansion": {
+      "workshop_item_id": "3830758908",
+      "csv_path": "workshop-overlays/3830758908/Localization/ko.csv",
+      "entry_count": 1121
+    },
+    "smart_sheriff": {
+      "workshop_item_id": "3850578994",
+      "csv_path": "workshop-overlays/3850578994/Localization/ko.csv",
+      "entry_count": 533
+    },
+    "tank.nativebar": {
+      "workshop_item_id": "3841828673",
+      "csv_path": "workshop-overlays/3841828673/Localization/ko.csv",
+      "entry_count": 720
     }
   },
-  "entry_count": 31452
+  "entry_count": 34784
 }

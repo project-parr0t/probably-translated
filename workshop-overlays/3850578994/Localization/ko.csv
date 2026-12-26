@@ -1,0 +1,533 @@
+sting_intro_1,"이봐요, 좀 팔 만한 물건이 있는데요."
+sting_intro_2,"어쩌다 보안대 키카드를 몇 장 구했는데, 관심 있어요?"
+sting_gloat_1,"(문밖을 향해 손을 흔든다.) 대장님, 이제 끝났습니다! 제가 뭐랬습니까? 이 가게 주인, 욕심이 보통이 아니라니까요. 하하하!"
+cfg_enabled,함정 수사 활성화
+cfg_chance,함정 수사 발생 확률(%)
+cfg_cooldown,함정 수사 간격(일)
+item_pass_name,보안대 검사 면제 카드
+item_pass_desc,보안대 내부에서 흘러나온 임시 통행증. 이게 있으면 정기 검사를 피할 수 있다고 한다.
+item_pass_flavor,가장자리가 살짝 끈적인다. 꼭 누군가의 서랍에서 슬쩍 꺼내 온 것 같다.
+cop_intro_1,원래 오늘은 누가 와서 여기 진열대를 싹 뒤집어 놓을 예정이었어요.
+cop_intro_2,그런데 전 굳이 서로 얼굴 붉히는 걸 좋아하지 않거든요. 마침 여기 오늘 하루 편하게 넘길 수 있는 카드가 한 장 있어요.
+cop_intro_3,아니면 드림 더스트 한 병쯤 가지고 계시면 이야기가 더 쉬워지죠.
+cop_choice_pass,카드 구입하기 ({0} 크레딧)
+cop_choice_pass_desc,이 카드가 있으면 오늘 하루는 편하게 넘길 수 있다고 한다.
+cop_choice_dust,드림 더스트 한 병 건네기
+cop_choice_dust_desc,이걸 주면 오늘 일은 그걸로 끝이라고 한다.
+cop_choice_refuse,됐어요. 원칙대로 하시죠.
+cop_choice_refuse_desc,진짜 검사관이 오도록 한다.
+cop_pass_reply,"그래야죠! 카드는 잘 챙겨 두세요. 그런데 솔직히, 구린 데가 없으면 이런 카드를 왜 사겠어요?"
+cop_pass_after,(문밖을 향해 턱짓한다.) 곧 제 동료가 들어올 거예요.
+cop_dust_reply,"하하하, 아이고, 사장님. 참 말이 잘 통하시네요. 좋아요, 이건 제가 받고 오늘 일은 여기서 끝내죠."
+cop_dust_after,(병을 주머니에 넣고 문밖을 향해 손짓한다.) 제 동료가 사장님이랑 잠깐 얘기 좀 하고 싶대요.
+cop_refuse_reply,좋아요. 그럼 원칙대로 하죠. 제 동료가 곧 올 거예요.
+cfg_special_enabled,‘말이 통하는’ 특수 보안대원 활성화
+cfg_pass_price,검사 면제 카드 가격
+officer_note_jeff,책임질 일은 피하고 수색도 대충 해치우는 신참.
+officer_note_valentine,닳고 닳은 베테랑. 돈만 두둑이 쥐여 주면 뭐든 협상할 수 있다.
+officer_note_huang,마약 사건을 여럿 해결한 원칙주의자. 선물도 청탁도 통하지 않는다.
+officer_note_page,눈썰미가 예리하다. 특히 돈이 오가는 일에는 더 그렇다. 전직 마약 수사관이라는 소문이 있다.
+officer_note_carlson,인정사정없이 증거만 따진다. 전임 가게 주인도 이 사람 손에 걸려 망했다는 소문이 있다.
+officer_note_none,아직 사건을 맡은 수사관이 없다.
+officer_transfer,당신의 사건이 {0}에게 이관되었습니다.
+officer_record_progress,수사 진행도: {0}/100
+cfg_officer_enabled,담당 수사관별 성격 활성화
+officer_inspect_intro,수사관 {0}입니다. 이제부터 당신 사건은 제가 맡습니다.
+trait_name,더 영리해진 보안관
+trait_desc,보안대에 만만치 않은 수사관 다섯 명이 새로 부임했다고 한다. 전임 가게 주인도 이들에게 걸려 망했다던데...
+record_crime_total,누적 범죄 기록
+crime_cat_smuggling,밀수
+crime_cat_bribery,뇌물 공여
+crime_cat_stolen,장물 취급
+crime_cat_fraud,사기
+crime_cat_endangerment,공공 안전 위협
+crime_cat_other,기타
+op_slip_name,첩보 쪽지
+op_slip_arrived,누군가 인벤토리에 쪽지 한 장을 몰래 넣어 뒀습니다.
+op_block_night,하층 구역에 계엄령이 내려져 야간 외출이 금지되었습니다.
+op_start_crackdown,정거장 전역에서 집중 단속이 시작되었습니다. 이번 주에는 보안대원 누구도 뇌물을 받지 않습니다.
+op_start_sec_martial_law,계엄령이 발효되었습니다. 오늘 밤부터 야간 외출이 금지됩니다.
+op_start_sec_raid_revolution,보안대가 혁명군을 소탕하느라 바빠져 검사가 느슨해졌습니다.
+op_slip_crackdown_v_title,쪽지 한 장
+op_slip_crackdown_v_body,"이봐, 친구. 윗선에서 이번엔 제대로 벼르고 있어.\n{1}부터 정거장 전역에서 {0}일 동안 집중 단속을 벌인대.\n그동안은 누구 돈이든 안 받는다더군. 나도 이번엔 겁나서 못 받겠어.\n너도 몸조심해.\n—— 발렌틴"
+op_slip_crackdown_a_title,편지 한 통
+op_slip_crackdown_a_body,{1}부터 보안대가 정거장 전역에서 {0}일 동안 집중 단속을 벌인다.\n이번엔 아무도 감히 돈을 못 받을 거야. 우리 중에 제일 돈 밝히는 발렌틴조차도.\n난 전할 말 다 했어. 믿든 말든 알아서 해.\n—— 보안대 내부 정보원
+op_slip_sec_martial_law_title,하층 구역 계엄령 공고
+op_slip_sec_martial_law_body,"하층 구역 상인 전원에게 알린다.\n{1}부터 본 구역에 {0}일간 계엄령을 선포한다.\n통행금지 시간에는 일체 외출을 금하며, 각 거리마다 검문소를 설치한다.\n위반자는 보안대 업무 방해로 처벌한다.\n— 보안대 하층 구역 지휘부"
+op_slip_sec_raid_revolution_title,전단지
+op_slip_sec_raid_revolution_body,"동지에게\n{1} 보안대가 우리 은신처를 덮칠 예정이라 며칠간은 동지를 챙겨 줄 여력이 없소.\n그만큼 보안대의 검문도 느슨해질 테니, 한 건 하기엔 좋은 기회요.\n— 하층 구역 혁명군"
+op_when_days,{0}일 후
+op_when_today,오늘
+op_start_sec_increase_patrols,거리 순찰이 강화됐다. 검문이 잦아지겠지만 거리에는 사람도 더 많이 다닌다.
+op_start_sec_raid_black_market,보안대가 암시장 소탕에 나섰다. 요 며칠은 장물을 귀신같이 알아본다.
+op_start_sec_budget_increase,보안대 예산이 승인됐다. 이번 주에는 검문이 더 잦아질 것이다.
+op_slip_sec_increase_patrols_title,쪽지
+op_slip_sec_increase_patrols_body,"요 며칠 보안대 놈들이 파리 떼처럼 들끓어. 가만히 서 있기만 해도 빤히 쳐다본다니까.\n듣자 하니 {1} 검문소를 세워서 {0}일 동안 운영할 거라더군.\n참 나, 손님이 몰리는 날이 며칠이나 된다고 그마저도 저놈들이 다 망쳐 놓네.\n— 골목 어귀 노점상"
+op_slip_sec_raid_black_market_title,종이쪽지
+op_slip_sec_raid_black_market_body,며칠 동안은 우릴 찾아오지 마.\n{1} 보안대가 우리 은신처를 덮칠 거라 {0}일은 몸을 사려야 해.\n네가 가진 물건 중에 출처가 구린 건 일단 치워 둬. 지금은 놈들도 알아보거든.\n— 암시장의 오랜 지인
+op_slip_sec_budget_increase_title,보안대 내부 공지
+op_slip_sec_budget_increase_body,얼마 전 지휘부에서 보안대원들의 활동 예산을 늘려 줬다.\n{1}부터 검문 일정이 더 빡빡해지고 거리에서 감시하는 눈도 늘어날 거다.\n요 며칠은 실수하지 마라.\n— 보안대 내부 정보원
+faction_news_sec_1,보안대 인력이 늘면서 거리의 검문소도 덩달아 늘었다.
+faction_news_sec_2,요즘 보안대의 감시가 삼엄하다. 길을 다닐 때도 조심해야 한다.
+faction_news_rev_1,최근 혁명군이 신병을 모집하면서 골목에 낯선 얼굴이 많아졌다.
+faction_news_rev_2,혁명군은 이제 숨을 생각도 없다. 대낮에도 떼 지어 거리를 활보한다.
+faction_news_bm_1,물건을 팔러 찾아오는 사람이 늘었다. 암시장이 다시 활기를 띠고 있다.
+faction_news_bm_2,"이제 암시장에선 뭐든 구할 수 있지만, 값을 깎기는 어려워졌다."
+faction_news_unrest_1,요즘 하층 구역이 심상치 않다. 며칠이 멀다 하고 사람들이 길을 막아선다.
+faction_news_unrest_2,하층 구역의 분위기가 폭발 직전이다. 밤이면 멀리서 뭔가를 때려 부수는 소리가 들린다.
+faction_news_ul_1,상층 구역에서 하층 구역 사정에 관심을 보이기 시작했다. 상황을 살피러 사람까지 내려보냈다.
+faction_news_ul_2,상층 구역에서 이번엔 작정하고 하층 구역 관리에 나섰다. 물가까지 주시하고 있다.
+faction_sum_sec_up,요즘 보안대의 단속이 갈수록 심해진다.
+faction_sum_sec_down,요즘 보안대의 단속이 느슨해졌다.
+faction_sum_rev_up,혁명군의 기세가 날로 커진다.
+faction_sum_rev_down,혁명군이 잠잠해졌다.
+faction_sum_bm_up,암시장이 다시 활기를 띤다.
+faction_sum_bm_down,암시장이 다소 한산해졌다.
+faction_sum_unrest_up,하층 구역이 갈수록 어수선해진다.
+faction_sum_unrest_down,하층 구역이 조금 안정을 되찾았다.
+faction_sum_ul_up,상층 구역에서 이쪽을 대하는 태도가 한결 부드러워졌다.
+faction_sum_ul_down,상층 구역에서 이쪽을 영 달가워하지 않는다.
+officer_intro_jeff_1,"저, 저는 제프라고 해요. 오늘 처음 실습 나왔는데요. 대장님이 여기 한번 살펴보라고 하셔서요."
+officer_intro_jeff_2,저기… 계산대 위에 있으면 안 되는 물건은 없죠? 잠깐만 둘러볼게요.
+officer_check_jeff,제가 검사는 이번이 처음이라… 혹시 물건을 잘못 건드려서 망가뜨리더라도 좀 봐주세요…
+officer_accept_jeff,"네, 네! 그럼 시작할게요…"
+officer_search_jeff_1,어… 이 서랍 안엔 별거 없겠죠…?
+officer_result_jeff_cleared,"아, 아무것도 없네요? 다행이다… 보고서 써야 하는 줄 알았어요."
+officer_result_jeff_cleared_2,"그, 그럼 이만 갈게요… 보고서엔 ‘이상 없음’이라고 적어 둘게요."
+officer_result_jeff_warning,이거… 금지품에 해당하나요? 일단 기록해 둘게요…
+officer_result_jeff_warning_2,다음번엔 저도 진짜로 보고서를 써야 해요.
+officer_result_jeff_seizure,"이, 이건 제가 압수해야 해요… 절 원망하진 마세요. 보안대 규정이 그렇거든요."
+officer_result_jeff_fine,"이, 이건 허용 한도를 넘었어요. 벌금 고지서를 끊어야겠는데요…"
+officer_result_jeff_arrest,"저, 저도 체포하고 싶진 않은데요. 이번엔 정말 그냥 넘어갈 수가 없어요…"
+officer_intro_valentine_1,"발렌틴이야. 뭐, 우리 구면이라면 구면이지."
+officer_intro_valentine_2,"규정대로라면 수색을 해야지. 뭐, 규정은 규정이고 사람 사는 데 융통성이란 게 있잖아… 마침 오늘은 담뱃값도 없는데, 이걸 어쩐다?"
+officer_check_valentine,"어디, 오늘은 눈치 좀 챙기나 볼까? 어떻게 해야 하는지 알지?"
+officer_accept_valentine,좋아. 그럼 원칙대로 하자고.
+officer_search_valentine_1,"쯧, 계산대가 생각보다 깨끗한데?"
+officer_search_valentine_2,재촉하지 마. 난 천천히 살펴볼 테니까.
+officer_result_valentine_cleared,"쯧, 아주 깨끗하네. 그래, 오늘은 네가 운이 좋았다."
+officer_result_valentine_cleared_2,"다음엔 내 몫으로 담배 한 갑 빼놓는 거 잊지 마라, 동생."
+officer_result_valentine_warning,이깟 거야 뭐… 못 본 걸로 해 주지. 다음엔 그렇게 뻔히 보이는 데 두지 마.
+officer_result_valentine_seizure,이건 내 사무실에서 느긋하게 즐겨야겠군.
+officer_result_valentine_fine,"거봐, 진작 돈을 냈으면 서로 좋았잖아."
+officer_result_valentine_arrest,날 원망하진 마. 이번엔 돈으로도 못 빠져나가.
+officer_bribe_valentine_offer,{0}크레딧. 당장 내놔. 두 번 말하게 하지 말고.
+officer_bribe_valentine_paid,난 올해 아무것도 못 봤어.
+officer_bribe_valentine_nightlog,어젯밤 수색하러 온 보안대원은 정말로 보고서에 아무것도 적지 않았다.
+officer_bribe_valentine_choice,(돈을 건넨다)
+officer_intro_huang_1,보안대 과장 황입니다. 정기 검사를 나왔습니다.
+officer_intro_huang_2,"뭘 줘도 받지 않고, 해명도 듣지 않습니다. 모든 일은 규정대로 처리합니다."
+officer_check_huang,검사에 협조해 주십시오. 계산대를 여십시오.
+officer_accept_huang,좋습니다.
+officer_search_huang_1,"계산대, 서랍, 수납장. 하나씩 확인하겠습니다."
+officer_result_huang_cleared,이 정거장 시민들이 다들 당신 같으면 좋겠습니다.
+officer_result_huang_cleared_2,앞으로도 지금처럼 해 주십시오.
+officer_result_huang_warning,하급 금지 물품이 발견됐습니다. 구두 경고 1회입니다.
+officer_result_huang_warning_2,다음에도 이런 물건이 나오면 규정상 가장 무거운 처분을 내리겠습니다.
+officer_result_huang_seizure,금지 물품은 압수하겠습니다. 경고 1회입니다.
+officer_result_huang_seizure_2,이번 일은 전부 개인 기록에 남습니다.
+officer_result_huang_fine,보안대 규정에 따라 상당한 액수의 벌금을 납부하셔야 합니다.
+officer_result_huang_arrest,당신을 체포합니다. 협조하십시오.
+officer_result_huang_arrest_2,연행해.
+officer_intro_page_1,"보안대 분대장 페이지예요. 거래 내역을 좀 봤는데, 요 며칠 꽤 짭짤하셨겠어요?"
+officer_intro_page_2,이웃들 말로는 요즘 녹색 옷을 입은 사람들이랑 검은 옷을 입은 사람들하고 거래하신다던데요.
+officer_check_page,숨기는 게 없는데 긴장할 이유가 있겠어요? 안 그래요?
+officer_accept_page,그럼 사양 않고 좀 뒤져 볼게요.
+officer_search_page_1,천천히 하죠. 오늘은 시간도 많으니까요.
+officer_result_page_cleared,"어라, 정말 깨끗하네요. 좋아요, 오늘은 통과예요."
+officer_result_page_warning,이런 걸 대놓고 내놔요? 제가 어지간히 우습나 봐요.
+officer_result_page_seizure,이건 제가 가져갈게요. 이번엔 좀 뼈저리게 느끼셨으면 좋겠네요.
+officer_result_page_seizure_2,벌써부터 아까워하지 마세요. 아직 더 숨겨 둔 거 다 알아요.
+officer_result_page_fine,고작 벌금이잖아요. 이 정도는 내실 수 있죠? 다음번에 밀린 것까지 한꺼번에 계산할 일은 없었으면 좋겠네요.
+officer_result_page_arrest,천천히 놀아 드리겠다고 했죠? 그런데 이젠 끝장이네요.
+officer_intro_carlson_1,수석 조사관 칼슨이다. 내 이름을 듣는 것도 아마 이번이 마지막이겠군...
+officer_intro_carlson_2,요즘 뒷돈을 꽤 챙겼더군. 우리 보안대 전원의 월급을 다 합친 것보다 많던데.
+officer_check_carlson,"게다가 이 가게, 구린내가 진동하는군. 비밀 수납칸이랑 포스터 뒤에 뭘 숨겨 놨을지 모르겠어."
+officer_accept_carlson,이 가게 전 주인도 내 손에 걸려들었다는 거 아나?
+officer_search_carlson_2,아까보다 심장이 빨리 뛰는군.
+officer_result_carlson_cleared,흠... 이렇게 깔끔하게 처리했다고? 나중에 그 왕 씨한테 좀 물어봐야겠군.
+officer_result_carlson_cleared_2,너무 좋아하지 마. 또 올 테니까.
+officer_result_carlson_warning,하급 금지 물품? 이게 다일 리가 없는데...
+officer_result_carlson_seizure,압수는 절차상 하는 것뿐이다. 이런 물건엔 관심 없어.
+officer_result_carlson_fine,벌금 부과는 그저 형식적인 절차다. 내 관심사는 따로 있어.
+officer_result_carlson_arrest,이 가게 전 주인도 내가 직접 감옥에 처넣었지. 이제 한 명 더 늘었군.
+sawyer_slip_title,소여의 쪽지
+sawyer_slip_body,물건은 가져갔어. 대금으로 식량 배급표 {0}점어치를 수거함에 넣어 뒀어. 누구한테 팔았는지는 묻지 마. — 소여
+sawyer_order_title,물건을 찾는 사람이 있어
+sawyer_order_body,"{1} {0}개가 필요해. {2}일 안에 뒷문 쪽 수거함에 넣어 둬. 밤에 와서 확인할게. 식량 배급표 {3}점어치를 주고, 나도 신세 한 번 진 걸로 치지."
+fence_box_name,비밀 수거함
+fence_box_desc,뒷문 옆 벽의 헐거운 판 뒤에 숨겨진 수거함. 뭐든 넣을 수 있지만 소여는 장물 표시가 붙은 물건과 쪽지에 적힌 물건만 가져간다. 수색을 피할 수 있을 거란 기대는 하지 말자.
+fence_stamp_name,보안대 전용 식량 배급표 ({0}점)
+fence_stamp_desc,보안대 직인이 찍힌 식량 배급표. 배급소 창구에서는 받아 주지 않지만 배급 포인트는 진짜다. 소여가 대체 어디서 구했는지 모르겠다.
+recycle_company_name,재활용 회사
+recycle_courier_name,재활용 회사 배달원
+recycle_phone_1,재활용 회사입니다. 판지든 유리든 죽은 사람 뼈든 다 받습니다.
+recycle_phone_2,빈 병이 필요하시다고요? 한 상자에 {0}크레딧입니다. 내일 가게로 배달해 드리겠습니다.
+recycle_choice_yes,빈 병 {0}개 ({1}크레딧)
+recycle_choice_no,다음에.
+recycle_yes_line,좋아요. 내일 아침에 사람 보낼게요.
+recycle_no_line,돈이 생기면 다시 전화해요.
+recycle_courier_line,빈 병 가져왔어요. 계산대 위에 뒀어요.
+recycle_courier_done,개수 세어 보세요. 모자라면 저한테 전화하시고요.
+recycle_up_title,재활용 업체 전화번호
+recycle_up_desc,조 와일드는 하층 구역 서쪽의 재활용 처리장 사람들과 아는 사이다. 마침 그쪽에 처분할 빈 병이 좀 있다고 한다. 구매하면 재활용 업체의 전화번호를 바로 얻는다.
+recycle_tab,재활용
+recycle_group_label,확장 콘텐츠
+recycle_card_title,전화번호
+recycle_card_body,"재활용 업체, 3320"
+recycle_card_sign,조 와일드
+legacy_box_name,비밀 수령함
+legacy_box_desc,소여가 뒷문 쪽에 설치해 둔 비밀 수령함이다. 그 일은 전부 보류됐으니 남은 건 알아서 처리하자.
+legacy_stamp_name,보안대 전용 식량 배급표
+legacy_stamp_desc,보안대 문장이 찍힌 식량 배급표다. 배급 포인트만큼은 진짜다.
+meat_company_name,서부 육가공 공장
+meat_courier_name,육가공 공장 배달원
+meat_phone_1,서부 육가공 공장이요.
+meat_phone_2,"생고기 한 상자에 {0}크레딧. 결제는 지금, 배달은 내일 아침이에요."
+meat_choice_yes,한 상자 ({0}크레딧)
+meat_choice_no,다음에.
+meat_yes_line,적어 뒀어요. 내일 아침에 사람 갈 거예요.
+meat_no_line,마음 정하고 다시 전화해요.
+meat_poor_line,크레딧이 모자라요? 그럼 남의 시간 뺏지 마요.
+meat_cooldown_1,이번 주 몫은 이미 드렸잖아요.
+meat_cooldown_2,{0}일 뒤에 다시 전화해요.
+meat_courier_line,고기는 상자 안에 있어요. 아직 차가워요.
+meat_courier_done,신선할 때 드세요.
+meat_up_title,서부 육가공 공장 전화번호
+meat_up_desc,조 와일드는 서부 육가공 공장의 매입 담당자와 친분이 있다. 구매하면 공장에 직접 전화해 생고기를 주문할 수 있다. 고기가 어디서 났는지는 묻지 말자.
+meat_group_label,확장 콘텐츠
+meat_card_title,전화번호
+meat_card_body,"서부 육가공 공장, 3321"
+meat_card_sign,조 와일드
+recycle_poor_line,크레딧이 모자라요? 그럼 다 모으면 다시 전화해요.
+recycle_cooldown_1,이번 주 빈 병은 벌써 배달해 드렸어요.
+recycle_cooldown_2,{0}일 뒤에 다시 전화해요.
+recycle_intro_1,재활용 업체예요.
+recycle_intro_2,와일드 씨한테 전화하실 거라고 미리 얘기 들었어요.
+recycle_intro_3,빈 병이야 한두 개로는 돈이 안 되죠.
+recycle_intro_4,한 상자에 일곱 개씩이에요. 전화로 주문하시면 다음 날 아침에 가게로 배달해 드려요.
+recycle_intro_5,내일은 일단 한 상자 보내 드릴게요. 첫 상자는 공짜예요.
+meat_intro_1,서부 육가공 공장이요.
+meat_intro_2,와일드가 말한 사람이 그쪽이에요?
+meat_intro_3,우린 고기가 어디서 났는지 안 물어요. 무게만 달죠.
+meat_intro_4,한 상자에 생고기 세 덩이. 전화로 주문하면 다음 날 아침에 가게로 배달해요.
+meat_intro_5,우선 한 상자 보내 줄게요. 그건 우리가 내죠.
+item_food_crate_name,식량 상자
+item_food_crate_desc,"먹을 게 가득 든 싸구려 플라스틱 상자다. 잠금장치는 없다. 누가 담았는지, 어디서 왔는지 라벨에는 한 글자도 적혀 있지 않다."
+item_food_crate_flavor,손잡이에 낀 기름때가 라벨보다 두껍다.
+fridge_mentor_1,요즘 상층 구역에선 상온에 보관한 고기에 바이러스가 있을지도 모른다는 소문이 돌아.
+fridge_mentor_2,냉장고에 술만 넣어 두지 마. 지금이 돈 벌 기회라고.
+fridge_mentor_3,요즘은 고기를 얼려서 팔면 값을 훨씬 더 받을 수 있거든.
+fridge_mentor_4,진열장에 냉동 고기랑 시원하게 식힌 음료를 놓으면 손님이 더 많이 올 거야.
+fridge_mentor_5,진열장에 냉동 고기가 조금이라도 있어야 해. 시원한 음료만으론 안 돼.
+fridge_mentor_6,그리고 진열장에 금지품은 놓지 마.
+fridge_note_title,멘토의 메모: 냉동식품
+fridge_note_body,"이제 냉동 칸에 고기도 얼릴 수 있어.\n냉장 칸에 넣어 둔 건 15% 정도, 냉동 칸에 넣어 둔 건 30% 더 비싸게 팔 수 있지.\n진열장엔 냉동 고기가 조금이라도 있어야 해. 시원한 음료만 놓으면 손님이 와도 빈손으로 돌아가거든.\n진열장에 냉동식품이나 시원한 음료를 하나 놓을 때마다 하루에 배고픈 손님이 한 명씩 더 와. 최대 {0}명까지야.\n셔터를 올리기 전에 진열을 마쳐 둬. 셔터를 올린 뒤에 놓은 건 다음 날부터 효과가 있어.\n그리고 진열장에 금지품은 놓지 마."
+fridge_note_desc,멘토가 남긴 메모. 온통 냉장고에 관한 이야기다.
+fridge_note_signature,- 멘토
+collector_name,수집가
+collector_up_title,수집가의 전화번호
+collector_up_desc,조 와일드는 오래된 테이프를 사들이는 수집가를 알고 있습니다. 이 인맥을 구매하면 와일드가 수집가의 전화번호를 알려 줍니다. 수집가는 완전한 세트만 사들입니다.
+collector_card_label,하층 구역 수집가
+collector_unlocked_notify,뒷방에 수집가의 연락처 카드가 놓였습니다.
+collector_card_body,"수집가, 3322."
+collector_card_title,전화번호
+collector_card_sign,조 와일드
+collector_intro_1,와일드 말대로 전화가 왔군.
+collector_intro_2,난 오래된 테이프를 사들여. 아무거나 받는 건 아니야.
+collector_intro_3,"같은 테이프로 온전한 것, 파손된 것, 부식된 것. 이 세 가지가 다 필요해."
+collector_intro_4,한 세트를 다 모아 오면 세 개의 값을 합친 금액의 다섯 배를 주지.
+collector_intro_5,하나라도 빠지면 전화하지 마.
+collector_phone_1,가져왔나?
+collector_phone_2,내가 원하는 건 한 세트야. 세 개 모두.
+collector_choice_sell,한 세트 다 모았어요.
+collector_choice_no,아직이요.
+collector_pickup_wait,내일 아침에 가지러 갈 사람이 있어. 기다려.
+collector_missing,세 개가 다 있어야지. 다 모으면 다시 연락해.
+collector_pickup_ok,좋아. 내일 아침에 사람을 보내지. 돈은 그때 주겠어.
+collector_no_line,그럼 내 시간 뺏지 마.
+collector_courier_name,수집가의 심부름꾼
+collector_courier_line,수집가가 그 테이프 세트를 가져오라고 해서 왔어요.
+collector_courier_empty,"수집가한테 여기 테이프 한 세트가 있다고 들었는데, 어디 있죠?"
+collector_courier_done,{0} 송금했어요. 확인해 보세요.
+collector_courier_done_empty,그럼 돌아가서 그렇게 전할게요.
+collector_paid_notify,수집가가 {0}크레딧을 지급했습니다.
+meatlover_name,고기 애호가
+meatlover_up_title,고기 애호가
+meatlover_up_desc,"와일드가 고기만 사들이는 수집가를 소개해 줍니다. 온갖 종류의 생고기를 한 점씩, 종류가 겹치지 않게 사들입니다. 듣자 하니 두 배의 값을 쳐 준다고 합니다. 수집가의 연락처 카드를 받습니다."
+meatlover_card_body,"고기 애호가, 3323."
+meatlover_card_title,전화번호
+meatlover_card_sign,조 와일드
+meatlover_unlocked_notify,뒷방에 고기 애호가의 연락처 카드가 놓였습니다.
+meatlover_intro_1,와일드 말대로 전화가 왔군.
+meatlover_intro_2,난 생고기를 사들여. 고기라면 종류는 안 가리지.
+meatlover_intro_3,모든 종류를 한 점씩. 생선은 고기로 안 쳐.
+meatlover_intro_4,빠짐없이 다 모아 오면 두 배로 쳐 주지.
+meatlover_intro_5,한 종류라도 빠지면 전화하지 마.
+meatlover_phone_1,고기는 가져왔나?
+meatlover_phone_2,어디 보자… 종류별로 한 점씩이야. 생선은 끼워 넣지 마.
+meatlover_choice_yes,여기 다 있어요.
+meatlover_choice_no,아직 좀 모자라요.
+meatlover_pickup_wait,내일 아침에 가지러 갈 사람이 있어. 기다려.
+meatlover_missing,빠진 것부터 채워 와. 같은 고기로 머릿수만 채우지 말고.
+meatlover_pickup_ok,좋아. 내일 아침에 사람을 보내지. 돈은 그때 주겠어.
+meatlover_no_line,그럼 내 시간 뺏지 마.
+meatlover_courier_name,고기 애호가의 심부름꾼
+meatlover_courier_line,고기 애호가가 보냈어요. 그 고기 세트 받으러 왔어요.
+meatlover_courier_empty,"고기 애호가 말로는 여기 고기 세트가 있다던데, 어디 있죠?"
+meatlover_courier_done,"돈은 보냈어요, {0}. 금액 확인해 보세요."
+meatlover_courier_done_empty,그럼 돌아가서 그렇게 전할게요.
+meatlover_paid_notify,고기 애호가가 {0}크레딧을 지불했습니다.
+module_ration,배급제
+module_livelihood,민생 지수
+module_counterfeit,위조 배급표와 배급 비리
+module_blackmarket_legacy,기존 암시장 물품(호환용)
+module_thief_stock,암시장 재고 보충
+module_recycle,재활용 회사
+module_meat,서부 구역 육가공 공장
+module_customer_ledger,고객 장부
+module_drug_pact,약사의 유통망
+module_fence_pact,장물아비의 유통망
+module_collector,하층 구역 진귀품 수집가
+module_meat_lover,고기 애호가
+module_fridge_food,냉장고: 냉동 상품과 손님 유치
+cfg_faction_system,세력별 영향력이 실제로 변동하도록 설정(기본 게임에서는 작동하지 않음)
+cfg_faction_growth,혁명군과 암시장이 매일 얻는 영향력 점수
+cfg_faction_mod_scale,작전으로 인한 세력 영향력 감소량의 실제 적용 비율(%)
+cfg_event_effects,세력 이벤트가 손님 수 / 일일 증거량 / 검문 대기시간에 영향(1단계 효과)
+cfg_ration_strength,"배급: 혜택 강도(0~100, 기본값 70)"
+cfg_ration_limit,배급: 품목별 일일 구매 한도
+cfg_ration_take_home,배급: 구매한 물품을 뒷창고로 바로 배송(잭슨 박사와 동일)
+cfg_livelihood_step,민생 지수: 하루 최대 변동 폭
+cfg_livelihood_initial,민생 지수: 새 게임 시작 시 초기값
+cfg_fridge_cap,"냉장고: 진열장에 냉동 고기가 있으면 냉동 상품 1개당 매일 식품 손님 1명 추가(일일 상한 설정, 냉장 상품은 기본 게임 규칙 적용, 0 = 꺼짐)"
+cfg_thief_rep_mult,암시장 상인: 평판에 따른 추가 재고 배율(%)(100 = 기본 게임)
+cfg_thief_extra_chance,소매치기 / 식품 도둑: 재고를 1개 더 보충할 확률(%)
+cfg_recycle_price,재활용 회사: 빈 병 한 상자 가격(크레딧)
+cfg_recycle_bottles,재활용 회사: 상자당 빈 병 개수(기본값 7)
+cfg_recycle_cooldown,재활용 회사: 재주문까지 걸리는 일수
+cfg_meat_price,육가공 공장: 신선한 고기 한 상자 가격(크레딧)
+cfg_meat_portions,육가공 공장: 상자당 생고기 조각 수(기본값 3)
+cfg_meat_cooldown,육가공 공장: 재주문까지 걸리는 일수
+ration_notice_name,하층 구역 배급 공고
+ration_notice_desc,보안대 하층 구역 배급관리소에서 게시한 공고문이다.
+ration_notice_flavor,"이번 달부터 하층 구역 주민은 배급소에서 식량 배급표로 배급품을 교환할 수 있습니다.\n\n1. 지역 구호용 식량 배급표는 7일마다 한 번씩 지급합니다. 액면가는 지역 사정에 따라 달라지며, 배급표는 상점 뒷창고로 직접 배송합니다.\n2. 배급소는 매일 저녁 운영하며, 식량 배급표로만 교환할 수 있습니다. 수량이 한정되어 있어 재고 소진 시 배급을 마감합니다.\n3. 식량 배급표는 유가증권으로, 타인에게 양도하거나 액면가보다 낮은 가격에 판매할 수 있습니다.\n4. 식량 배급표를 위조·변조하거나 위조 배급표를 소지 또는 사용하다 적발되면 해당 배급표 액면가의 두 배에 해당하는 벌금이 부과되며, 위반 사실은 보안대 기록에 남습니다.\n\n- 보안대 하층 구역 배급관리소"
+ration_notice_notify,가게 셔터에 붙어 있던 《하층 구역 배급 공고》를 뒷창고에 보관했습니다.
+ration_news_up,하층 구역 민생 회복세
+ration_news_down,하층 구역 민생에 빨간불
+ration_news_flat,하층 구역 배급 정상 운영
+ration_news_desc,"지역 민생 지수 {0}({1}), 배급소 재고 보충량 ×{2}, 품목별 일일 구매 한도 {3}개."
+ration_tier_1,곤궁
+ration_tier_2,보통
+ration_tier_3,안정
+ration_tier_4,번영
+ration_subsidy_emergency,긴급 배급
+ration_subsidy_relief,지역 구호
+ration_subsidy_notify,{0}: 액면가 {1}의 식량 배급표가 뒷창고에 도착했습니다.
+ration_pack_notify,포장 후 뒷창고로 보낸 물품: {0}
+ration_scav_notify,"쓰레기장: 오늘 밤 부상 위험 없음, 수색 횟수 +5"
+lv_factor_food,식량 공급
+lv_factor_job,일자리와 소득
+lv_factor_security,치안
+lv_factor_coverage,배급 수혜율
+lv_factor_service,공공 서비스
+lv_reason_drag,가장 큰 약점: {0} ({1})
+lv_reason_support,가장 큰 강점: {0} ({1})
+lv_reason_up,주요 원인: {0} 개선 ({1} → {2})
+lv_reason_down,주요 원인: {0} 하락 ({1} → {2})
+fake_stamp_officer_1,오늘 배급소에서 위조 식량 배급표가 무더기로 적발됐습니다. 그중 몇 장은 이 가게에서 흘러나온 것으로 확인됐습니다.
+fake_stamp_officer_2,지침서 규정에 따라 납부하실 벌금은 {0}입니다.
+fake_stamp_officer_pay,(벌금을 건넨다)
+fake_stamp_officer_refuse,(벌금 납부를 거부한다)
+fake_stamp_officer_pay_reply,금액 확인했습니다. 다시는 이런 일이 없도록 하십시오.
+fake_stamp_officer_pay_after,(그는 돈을 안주머니에 넣고 고개를 끄덕인다.)
+fake_stamp_officer_refuse_reply,벌금을 내실 형편이 안 된다면 지침서 규정에 따라 미납 내역을 기록에 남기겠습니다.
+fake_stamp_officer_refuse_after,(그는 수첩에 한 줄 적고 돌아서서 나간다.)
+fake_stamp_officer_pay_desc,벌금을 납부하면 이 일은 여기서 끝납니다.
+fake_stamp_officer_refuse_desc,납부를 거부하면 벌금은 그대로 기록에 남습니다. 보안대 평판 -3.
+fake_stamp_reject_amount,이 식량 배급표는 액면가가 일치하지 않습니다
+fake_stamp_reject_chip,이 식량 배급표는 식별 칩 정보가 일치하지 않습니다
+fake_stamp_reject_notify,배급소 창구: {0}. 교환할 수 없습니다.
+underlevels_tab_label,하층 구역
+drugpact_card_label,약사의 유통망
+drugpact_1_title,와일드의 인맥
+drugpact_1_desc,와일드가 하층 구역에서 마약을 취급하는 약사 몇 명을 소개해 줍니다. 마약 판매 시 기록되는 범죄 금액이 15% 감소합니다.
+drugpact_2_title,장부 세탁
+drugpact_2_desc,와일드가 사람을 시켜 보안대가 보관하는 장부에서 거래 내역을 지워 줍니다. 마약 판매 시 기록되는 범죄 금액이 20% 감소합니다.
+drugpact_3_title,공급부터 판매까지
+drugpact_3_desc,와일드가 물건을 들여오는 일부터 파는 일까지 유통망 전체를 손봐 줍니다. 마약 판매 시 기록되는 범죄 금액이 30% 감소합니다.
+drugpact_status_none,적용 중인 효과: 없음 (아직 구매한 단계가 없습니다)
+drugpact_status,적용 중인 효과: 마약 판매 범죄 금액 -{0}%
+fencepact_card_label,장물아비의 유통망
+fencepact_1_title,장물아비의 인맥
+fencepact_1_desc,와일드가 하층 구역에서 장물을 취급하는 중개인 몇 명을 소개해 줍니다. 장물 판매 시 기록되는 범죄 금액이 15% 감소합니다.
+fencepact_2_title,출처 세탁
+fencepact_2_desc,와일드가 물건의 출처를 합법적으로 보이도록 서류를 꾸며 줍니다. 장물 판매 시 기록되는 범죄 금액이 20% 감소합니다.
+fencepact_3_title,판로 확보
+fencepact_3_desc,"와일드가 장물 인수부터 보관, 판매까지 모든 단계를 미리 손써 둡니다. 장물 판매 시 기록되는 범죄 금액이 30% 감소합니다."
+fencepact_status_none,적용 중인 효과: 없음 (아직 구매한 단계가 없습니다)
+fencepact_status,적용 중인 효과: 장물 판매 범죄 금액 -{0}%
+ledger_up_title,와일드의 고객 장부
+ledger_up_desc,와일드에게는 여객 정거장에서 매일 고객들이 어디서 오는지 파악하는 지인들이 있습니다. 이 서비스를 구매하면 고객층 패널에서 고객 수에 영향을 미치는 요인을 정확히 확인할 수 있습니다.
+ledger_group_label,확장 콘텐츠
+ledger_unlocked_notify,이제 고객층 패널에서 고객 장부를 확인할 수 있습니다.
+ledger_line_intro,고객 수: 입문 기간에는 무작위 고객이 방문하지 않습니다.
+ledger_line_plain,"고객 수: 무작위 {0}명 (기본 {1}명, 추가 보정 없음)"
+ledger_line_mods,고객 수: 무작위 {0}명 (기본 {1}명 + 순찰 {2}명 + 사건 {3}명)
+ledger_line_events,사건 효과: {0}
+ledger_line_showcase,"진열장: 상품 {0}종, 구매자 최대 {1}명"
+ledger_line_buyer,구매자 서비스: 구매자 +1명
+ledger_line_seller,판매자 서비스: 공급업자 +1명
+ledger_event_sep,", "
+recycle_notify_card,뒷창고에 재활용 회사 전화 카드가 놓였습니다.
+meat_notify_card,뒷창고에 서부 구역 육가공 공장 전화 카드가 놓였습니다.
+record_crime_none,기록 없음
+record_crime_empty,기록된 범죄 없음
+crime_line_sep,: 
+ration_stock_suffix,| 오늘 구매 가능 수량: {0}개
+module_specimen_collector,표본 수집가
+specimen_up_title,표본 수집가의 전화번호
+specimen_up_desc,"와일드가 기이한 표본을 수집하는 사람을 소개해 줍니다. 소문에 따르면 정거장 곳곳을 뒤지며 엄청나게 큰 쥐 한 마리와 초대형 뉴트리프루트 한 개를 찾고 있다는데, 정거장에 정말 그런 것들이 있을까요……"
+specimen_unlocked_notify,뒤쪽 창고에 표본 수집가의 전화번호가 적힌 카드가 놓였습니다.
+specimen_name,표본 수집가
+specimen_card_body,"표본 수집가, 3324."
+specimen_card_title,전화번호
+specimen_card_sign,조 와일드
+specimen_intro_1,와일드가 자네한테서 전화가 올 거라더군.
+specimen_intro_2,난 좀처럼 보기 힘든 것들을 수집하네.
+specimen_intro_3,무게가 적어도 1kg은 나가는 쥐 한 마리. 그리고 초대형 뉴트리프루트 한 개.
+specimen_intro_4,"두 가지 다 구하면 전화하게. 2,000크레딧을 주지."
+specimen_intro_5,어디서나 볼 수 있는 물건으로 날 속일 생각은 말게.
+specimen_phone_1,물건은 구했나?
+specimen_phone_2,1kg 이상 나가는 쥐와 초대형 뉴트리프루트. 둘 다 있어야 하네.
+specimen_choice_yes,둘 다 여기 있어요.
+specimen_choice_no,아직이요.
+specimen_pickup_wait,내일 아침에 사람을 보낼 테니 기다리게.
+specimen_missing,"두 가지 다 갖춘 게 아니잖나. 쥐는 1kg 이상 나가야 하고, 뉴트리프루트는 초대형이어야 하네."
+specimen_pickup_ok,좋아. 내일 아침에 사람이 찾아갈 걸세. 돈도 그때 주지.
+specimen_no_line,그럼 내 시간 뺏지 말게.
+specimen_courier_name,표본 수집가가 보낸 수거원
+specimen_courier_line,표본 수집가가 보내서 쥐랑 뉴트리프루트를 받으러 왔어요.
+specimen_courier_empty,"표본 수집가 말로는 여기 물건이 있다던데, 어디 있죠?"
+specimen_courier_done,"송금했어요. {0}, 맞는지 확인해 보세요."
+specimen_courier_done_empty,그럼 돌아가서 그렇게 전할게요.
+specimen_paid_notify,표본 수집가가 {0}크레딧을 지급했습니다.
+meatlover_cooldown_line,{0}일 뒤에 다시 와.
+specimen_done_line,난 이미 한 세트 받았네. 딱 한 세트만 받기로 했잖나.
+module_lottery_gamble,복권 위원회 인맥
+lottery_up_title,복권 위원회와의 연줄
+lottery_up_desc,조 와일드는 하층 구역 복권 위원회에 아는 사람이 몇 있습니다. 이 업그레이드를 구매하면 즉시 복권을 이용할 수 있습니다. 하층 구역에는 이런 값싼 오락으로 시름을 잊는 사람이 셀 수 없이 많습니다. 그가 찾아올 때 들고 오는 상자에는 복권만 들어 있는 게 아닙니다.
+lottery_group_label,추가 콘텐츠
+lottery_box_ask,발밑에 있는 그 상자엔 뭐가 들었어요?
+lottery_intro_1,과일이야.
+lottery_intro_2,가는 길에 누구한테 좀 갖다 주려고.
+lottery_intro_3,한 판 할래? 홀짝 맞히기.
+lottery_intro_4,상자에 든 과일 개수가 홀수인지 짝수인지 맞혀 봐. 맞히면 건 돈의 두 배를 줄게. 틀리면 그 돈은 내 거고.
+lottery_intro_5,나오기 전에 대충 담은 거라 나도 세어 본 적 없어.
+lottery_choice_play,한 판 하죠.
+lottery_choice_skip,됐어요.
+lottery_skip_reply,맘대로 해.
+lottery_stake_pick,"50, 150, 500크레딧 중에 골라 봐."
+lottery_stake_50,50크레딧 걸게요.
+lottery_stake_150,150크레딧 걸게요.
+lottery_stake_500,500크레딧 걸게요.
+lottery_parity_pick,"좋아. 홀, 짝?"
+lottery_parity_odd,홀이요.
+lottery_parity_even,짝이요.
+lottery_parity_word_odd,홀
+lottery_parity_word_even,짝
+lottery_reveal,(상자 뚜껑을 열고 과일을 하나씩 꺼내 세어 본다.) ……{0}개.
+lottery_reveal_fallback,(그가 상자 뚜껑을 열고 과일을 하나씩 천천히 세어 본다.)
+lottery_verdict_win,{2}개. {0}. 맞혔어. 여기 {1}크레딧 받아.
+lottery_verdict_lose,{2}개. {0}. 틀렸어. 돈도 과일도 내가 챙길게.
+lottery_verdict_fallback,그가 과일을 다 센다.
+lottery_again,한 판 더 할래?
+lottery_rounds_done,오늘은 여기까지야. 위원회에서 기다리고 있거든.
+lottery_retry,한 판 더요.
+lottery_stop,오늘은 이만할게요.
+lottery_stop_reply,그래.
+lottery_num_11,열한 개
+lottery_num_12,열두 개
+lottery_num_13,열세 개
+lottery_num_14,열네 개
+lottery_num_15,열다섯 개
+lottery_num_16,열여섯 개
+lottery_num_17,열일곱 개
+lottery_num_18,열여덟 개
+lottery_num_19,열아홉 개
+lottery_num_20,스무 개
+item_gamble_crate_name,과일 상자
+item_gamble_crate_desc,봉인된 플라스틱 상자. 들어 올리면 안에서 과일이 이리저리 굴러다니는 소리가 난다.
+item_gamble_crate_flavor,옆면에 손으로 쓴 쪽지가 테이프로 붙어 있다. ‘묻지 말 것. 흔들지 말 것.’
+lottery_crate_setup,(그가 상자 세 개를 카운터 위에 나란히 옮겨 놓는다)
+lottery_reveal_open,(그가 상자 하나를 카운터 한가운데로 밀어 놓고 뚜껑을 비집어 연다) 다 셌어?
+lottery_choice_done,다 셌어요.
+lottery_notify_win,맞혔습니다. 순이익: {0}크레딧.
+lottery_notify_lose,틀렸습니다. {0}크레딧을 잃었습니다.
+lottery_box_option,다른 놀이는 없어요?
+lottery_box_intro_1,있지.
+lottery_box_intro_2,상자 열기.
+lottery_box_intro_3,한 상자에 130크레딧이야.
+lottery_box_intro_4,나중에 말이 안 나오게 규칙부터 적어 줄게.
+lottery_box_offer,다 읽어 봤어? 그래도 할래?
+lottery_box_play,할게요.
+lottery_box_decline,안 할래요.
+lottery_box_decline_reply,마음대로 해. 종이는 너 가져.
+lottery_box_ready,(그가 상자를 카운터 위에 올려놓고 뚜껑 밑에 손가락을 건다)
+lottery_box_again,한 상자 더 열어 주세요.
+lottery_box_stop,이만할게요.
+lottery_box_stop_reply,그래.
+lottery_box_tier_empty,빈 상자
+lottery_box_tier_junk,잡동사니
+lottery_box_tier_good,좋은 물건
+lottery_box_tier_jackpot,대박
+lottery_box_result_empty,(그가 상자 뚜껑을 연다) 비었네. 거기 종이에도 적혀 있잖아.
+lottery_box_result_junk,(그가 상자를 열고 물건 하나를 꺼낸다) 네 거야.
+lottery_box_result_good,(그가 상자에서 제법 괜찮은 물건을 하나 꺼낸다) 받아 둬.
+lottery_box_result_jackpot,(그가 잠시 멈칫하더니 물건을 이쪽으로 밀어 준다) ……네 거야.
+lottery_box_notify,상자 열기 결과: {0}
+lottery_box_paper_title,상자 열기 규칙
+lottery_box_paper_sign,— 하층 구역 복권위원회
+lottery_box_paper_body,"한 상자에 130크레딧. 상자마다 물건은 딱 하나만 들어 있습니다. 끝까지 읽고 결정하세요.\n\n싸구려 (12~30크레딧 상당) 30%\n잡동사니 (46~85크레딧 상당) 41%\n좋은 물건 (100~200크레딧 상당) 25%\n대박 (300~850크레딧 상당) 4%\n\n상자를 여는 즉시 결과가 확정되며, 환불 및 교환은 불가합니다."
+lottery_box_tier_cheap,싸구려
+lottery_box_result_cheap,(그가 상자를 열고 흔들어 물건 하나를 털어 낸다) 이거 하나가 다야. 받아.
+lottery_menu,그래. 또 볼일 있어?
+lottery_menu_leave,"아뇨, 그게 다예요."
+lottery_menu_leave_reply,알겠어요.
+lottery_gamble_title,복권위원회: 과일 홀짝 맞히기
+lottery_gamble_desc,조 와일드가 복권위원회 사람들을 설득해 가게로 오게 했습니다. 이들이 밀봉한 과일 상자를 가져오면 돈을 걸고 안에 든 과일 개수가 홀수인지 짝수인지 맞혀 보세요. 상자 뚜껑도 직접 열고 과일도 직접 셉니다. 판돈은 그 자리에서 정산합니다.
+lottery_box_title,복권위원회: 상자 열기
+lottery_box_desc,"복권위원회 물품 지급 담당자들이 상자를 열어 볼 기회를 줍니다. 상자 하나에 130크레딧이며, 물건은 딱 하나만 나옵니다. 규칙은 종이에 적혀 있으니 먼저 읽어 보세요. 상자에서 나온 물건은 그대로 가져가면 됩니다."
+backdoor_title,배급소의 뒷문
+backdoor_desc,조 와일드는 배급소 보안대에 아는 사람이 좀 있습니다. 듣자 하니 윗분들 눈에 차지 않는 물건을 대신 처분해 줄 사람이 필요하다더군요. 이 서비스를 구매하면 배급소의 ‘하급 물품’을 영구적으로 구매할 수 있습니다.
+backdoor_mid_title,배급소의 ‘비밀’
+backdoor_mid_desc,배급소는 이미 오래전부터 속까지 썩어 있었습니다. 그저께 압수한 ‘금지품’이 어느새 다른 모습으로 진열대에 올라와 있군요. 이 서비스를 구매하면 배급소의 ‘중급 물품’을 영구적으로 구매할 수 있습니다.
+backdoor_high_title,‘주민 복지 시설’
+backdoor_high_desc,애초에 배급소는 주민 복지 시설이 아니었습니다. 상층 구역과 보안대가 체면을 지키며 거래할 수 있는 창구에 불과했죠. 이 서비스를 구매하면 배급소의 ‘고급 물품’을 영구적으로 구매할 수 있습니다.
+backdoor_card_label,배급소 인맥
+backdoor_gate_open,뒷문이 열려 있습니다.
+backdoor_gate_met,보안대 평판 {0}. {1} 초과 조건을 충족했습니다.
+backdoor_gate_missing,보안대 평판 {0}. {1}보다 높아야 합니다.
+backdoor_buy_notify,구매 완료: {0}. 물건은 뒤쪽 창고에 있습니다.
+backdoor_limit_notify,뒷문에서는 하루에 최대 {0}개까지 구매할 수 있습니다. 오늘은 한도에 도달했으니 내일 아침에 다시 오세요.
+backdoor_alias_energy_credit_dis,가정용 배터리
+backdoor_alias_wine_yeast_red,발효 식물
+backdoor_alias_dream_cap_seed,고향에서 온 버섯
+backdoor_alias_stun_baton,모기 퇴치기
+backdoor_alias_printed_gun,플라스틱 장난감
+backdoor_alias_handmade_pistol,수제 장난감
+backdoor_alias_small_pistol_ammo,소형 부품
+backdoor_alias_smoke_grenade,소화기
+backdoor_alias_flashbang_grenade,조명 용품
+backdoor_alias_pheromone_perfume,향수 견본
+backdoor_alias_dream_cap,고향에서 온 건조 식품
+backdoor_alias_unlicensed_phagimycin_pill,알약(라벨 없음)
+backdoor_alias_heavy_handmade_pistol,수제 균형추
+backdoor_alias_revolver,바퀴 달린 공구
+backdoor_alias_smg,가는 강철 파이프
+backdoor_alias_shotgun,굵은 강철 파이프
+backdoor_alias_c4,영화 촬영용 소품
+backdoor_alias_nightmare_cap,고향에서 온 건조 식품
+backdoor_alias_fanta_pill,진통제
+backdoor_alias_nightmare_dust,한약
+backdoor_alias_system_capped_neural_core,반도체 칩

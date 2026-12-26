@@ -6,6 +6,27 @@
 
 `parr0t-release-checkpoint.json` retains release ID `local-r30` for SDK compatibility, but its source inventory now includes the directly reviewed 2026-11-18 target identities. The tracked runtime JSON and CSV files remain authoritative for runtime composition; the checkpoint supplies deterministic source/target fingerprints and must be updated together with those payloads rather than used to reconstruct them.
 
+## 1.0.64 mod updates
+
+This release adds support for 5 brand-new Steam Workshop mods and integrates incremental updates across tracked Workshop mods under base game `1.0.2.2`, using local OpenCodex `gpt-6.3-astra` (`reasoning_effort="high"`, `8,273 + 1,640 = 9,913` translated/reviewed items with 0 failures):
+- New Workshop mods (5):
+  - `Probably Nuclear` (`3831882679`) `v1.1`
+  - `Gabrielle's Workshop` (`3830758908`, `chip_slot_expansion`) `v0.20.361`
+  - `Truer Underlevels` (`3850578994`, `smart_sheriff`) `v1.0.3`
+  - `Chemical Commissions` (`3841914295`, `workspace.chemical_commissions`) `v0.20.12`
+  - `Probably Bartender: Mixology Expansion` (`3841828673`, `tank.nativebar`) `v0.2.1130` (with zero-capability `NativeBarOverlay.cs` using `DeepClone()` postfixes on `StoryboardText::Encounter/Resolve/Authored/Insertions`, `LocalizedText::Translate`, and `StoryboardVisitInsertions::Apply` / `ModDialogue::Create`; `7,361` `display_replacements`)
+- Updated Workshop mods:
+  - `Upper Levels: Probably DLC` (`3838944803`) `v0.9.42.0 → v0.9.43.0` (`+809` CSV keys to `14,686`, `UpperLanguageOverlay.cs` DLL SHA-256 `85094a2b9578234f9eb0148c3f5522769ba9a8fdd92f3525931adbe1e2f56a04`, updated `ul_auctioneer_guide` Page 1..7 and `ul_exp_guide` Page 1..16 hashes)
+  - `Vanilla Food Expansion` (`3830798369`) `v0.3.10 → v0.3.24` (`+106` medical CSV keys to `352`, `MedicalText|Get` + `NpcCardItems` + medical debug labels, `entry_count` `481`)
+  - `Probably Stolen: Claims & Uprisings` (`3841509159`) `v1.25.1 → v1.25.5` (`+101` XML keys across 7 files, `178` XML files / `6,557` keys, FastWey Spanish credit in manifest description)
+  - `Probably Smokers` (`3847469289`) `v0.6.34 → v0.6.36` (`+3` `BuildHitechRoller`, `+147` `Loc|T` entries from `en.csv`, `+2` `Patch_HumidorTooltip|Prefix` fragments, `entry_count` `643`)
+  - `Smart Inventory Arrange` (`3829206666`) `v3.17.89 → v3.17.90` (remapped 6 `SettingsRuntime+<>c|<Initialize>b__92_{2,3,5,6,14,22}` → `b__94_{2,3,5,6,14,22}` lambdas)
+  - `Perks: Probably Fun` (`3834226532`) `v0.9.977 → v0.9.1009` (`+10` / changed `dsp_no_trash_description` / `-9` CSV keys to `662`)
+  - `Fence Career Expansion` (`3833407098`) `v1.0.1007 → v1.0.1037` (`+7` CSV keys to `1,938`)
+  - `Unbox Moment` (`3830643693`) `v1.5.4 → v1.5.5`, `Tobacco Expansion` (`3832840208`) `v0.5.4.4 → v0.5.4.7`, `GoFishing` (`3829110153`) `v2.8.1 → v2.8.2`, `Pen's Pipette` (`3829409725`) `v1.2.6 → v1.2.7`, `Brewing Expansion` (`3829730904`) `v3.6.8.8 → v3.6.8.9`, `AI Emporium` (`3832941698`) `v1.3.98 → v1.3.99`, `Station Events` (`3833966506`) `v1.6.0 → v1.6.1`, `Storage Bay Appearance` (`3837983447`) `v1.2.9 → v1.2.10`
+
+Offline verification passed on the built artifact (`ProbablyStolenKo.Localization.dll`, SHA-256 `48e982a8767c049f7db82f777f220e186e65cae539405879efe3d89f895cf3ac`) with zero build warnings or errors: `GeneratedManagedBindings.cs` (`routes=2252 bindings=1422 static_patches=1422 unsupported=0 refresh=7`), `HarmonyCompatibility` (`default-permission-scan=ok capabilities=0 hard-flags=0 pending=0 deprecated=0 refused=false`, `workshop=34784`, `managed_targets=50`, `managed=39493`, `upper-joe-card=ok`), `SmokersStartup` (live `ProbablySmokers 0.6.36`), `audit_workshop_coverage.py` (`missing=0`), `managed_source_guard.py` (`installed=48 absent_optional=2`), and Claims XML parity (`178` files / `6,557` keys, `bom=0 crlf=0`). User-verified local test (`Player.log` `2026-12-27 03:42:52`) confirmed `Probably Translated v1.0.64` initialized (`running=True`, `trust=Updated`, `caps=none`, `work=225/225`; the expected `1.0.2.2` trust-layer catch on `ModUIManager.LoadErrorLine` is logged safely without failing load). `<Capabilities />` remains empty.
+
 ## 1.0.63 mod updates
 
 This release supports base game `1.0.2.2` (`manifest.xml` `<GameVersions>` includes `1.0.2`), integrates 13 Steam Workshop mod updates, and fixes Korean glyph rendering and missing options strings in `Real Time Clock` (`3833083602` `v1.6.0`), using local OpenCodex `gpt-6.3-astra` (`reasoning.effort="high"`, `6,231` translated/reviewed items: `6,224` mod-update items + `7` Real Time Clock options strings, with 0 failures):

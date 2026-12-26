@@ -108,7 +108,7 @@ namespace ProbablyStolenKo
         {
             var bytes = ModHelper.ReadModFileBytes(TargetModId, "UpperLevels.dll");
             if (bytes == null) return false;
-            const string expected = "12acca146e21926081677695157ee1ea1b914f3f001f8e089f25b8f70102102c";
+            const string expected = "85094a2b9578234f9eb0148c3f5522769ba9a8fdd92f3525931adbe1e2f56a04";
             const string hex = "0123456789abcdef";
             using (var hash = SHA256.Create())
             {
@@ -981,13 +981,15 @@ namespace ProbablyStolenKo
                 new LabelRule("Page 5", "페이지 5"),
                 new LabelRule("Page 6", "페이지 6"),
             }),
-            new BookRule("ul_auctioneer_guide", "3cdd39373ba7a42e2e75e2820e98a550dff9a21bcb68ae5302f99ea1c9358642", new LabelRule("典藏私拍手册", "개인 경매 안내서"), new[]
+            new BookRule("ul_auctioneer_guide", "eed9f5d3d46c6731e7e9d3ea63fcdd205c4b99b59c56c0ce91ead8ebc29bb6f0", new LabelRule("典藏私拍手册", "개인 경매 안내서"), new[]
             {
                 new LabelRule("Page 1", "페이지 1"),
                 new LabelRule("Page 2", "페이지 2"),
                 new LabelRule("Page 3", "페이지 3"),
                 new LabelRule("Page 4", "페이지 4"),
                 new LabelRule("Page 5", "페이지 5"),
+                new LabelRule("Page 6", "페이지 6"),
+                new LabelRule("Page 7", "페이지 7"),
             }),
             new BookRule("ul_broker_guide", "ab36a10ed6bd259dd03c97b23f49a767c85eff5efcfaf83a656a4f797a78785e", new LabelRule("中间客行规手册", "중개인 실무 안내서"), new[]
             {
@@ -998,7 +1000,7 @@ namespace ProbablyStolenKo
                 new LabelRule("Page 5", "페이지 5"),
                 new LabelRule("Page 6", "페이지 6"),
             }),
-            new BookRule("ul_exp_guide", "b8639ca9c60ecd8cee905fa034663bb577d3ad45d410d4202f980fedc5d2b606", new LabelRule("探险家操作手册", "탐험가 조작 매뉴얼"), new[]
+            new BookRule("ul_exp_guide", "f2f1014e454eec7ca8f397c9cdecdf5140c1fc813aaf0ba5ee64dde6863542a4", new LabelRule("探险家操作手册", "탐험가 조작 매뉴얼"), new[]
             {
                 new LabelRule("Page 1", "페이지 1"),
                 new LabelRule("Page 2", "페이지 2"),
@@ -1008,6 +1010,14 @@ namespace ProbablyStolenKo
                 new LabelRule("Page 6", "페이지 6"),
                 new LabelRule("Page 7", "페이지 7"),
                 new LabelRule("Page 8", "페이지 8"),
+                new LabelRule("Page 9", "페이지 9"),
+                new LabelRule("Page 10", "페이지 10"),
+                new LabelRule("Page 11", "페이지 11"),
+                new LabelRule("Page 12", "페이지 12"),
+                new LabelRule("Page 13", "페이지 13"),
+                new LabelRule("Page 14", "페이지 14"),
+                new LabelRule("Page 15", "페이지 15"),
+                new LabelRule("Page 16", "페이지 16"),
             }),
             new BookRule("ul_newcomer_guide", "a135831f2f3a9c4199d3fcdeab38fefd67acdb922c90016defd3f444badbd490", new LabelRule("开店守则", "상점 운영 안내서"), new[]
             {

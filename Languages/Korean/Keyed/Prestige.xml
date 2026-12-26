@@ -10,4 +10,43 @@
   <yexiaoyang.prestige.none>명성을 부여할 수 없습니다.</yexiaoyang.prestige.none>
   <yexiaoyang.prestige.test_result>병사 {count}명의 20레벨 명성 테스트 준비를 마쳤습니다. {failed}명은 준비에 실패했습니다.</yexiaoyang.prestige.test_result>
   <yexiaoyang.ui.console.prestige_test_help>예샤오위, 다람쥐 노노, 아르타니스를 무료로 모집하고 20레벨까지 올립니다. 아직 선택하지 않은 직업과 특성은 무작위로 배정되며, 부정적인 특성이 나올 수도 있습니다.</yexiaoyang.ui.console.prestige_test_help>
+  <yexiaoyang.prestige.prev_page>이전</yexiaoyang.prestige.prev_page>
+  <yexiaoyang.prestige.next_page>다음</yexiaoyang.prestige.next_page>
+  <yexiaoyang.prestige.status.protected>보호받는 중</yexiaoyang.prestige.status.protected>
+  <yexiaoyang.prestige.status.coop>협공</yexiaoyang.prestige.status.coop>
+  <yexiaoyang.prestige.status.shackles>속박</yexiaoyang.prestige.status.shackles>
+  <yexiaoyang.prestige.status.ascend>축적</yexiaoyang.prestige.status.ascend>
+  <yexiaoyang.prestige.status.hardline>강경 노선</yexiaoyang.prestige.status.hardline>
+  <yexiaoyang.prestige.status.stealth>은신</yexiaoyang.prestige.status.stealth>
+  <yexiaoyang.prestige.status.disarmed>무장 해제</yexiaoyang.prestige.status.disarmed>
+  <yexiaoyang.prestige.status.silenced>침묵</yexiaoyang.prestige.status.silenced>
+  <yexiaoyang.prestige.status.sabotaged>파괴됨</yexiaoyang.prestige.status.sabotaged>
+  <yexiaoyang.prestige.status.blind>실명</yexiaoyang.prestige.status.blind>
+  <yexiaoyang.prestige.status.juggernaut>불굴</yexiaoyang.prestige.status.juggernaut>
+  <yexiaoyang.prestige.status.radiation>방사선</yexiaoyang.prestige.status.radiation>
+  <yexiaoyang.prestige.status.ap_surcharge>AP 소모량 +10%</yexiaoyang.prestige.status.ap_surcharge>
+  <yexiaoyang.prestige.status.mech_sync>동기화된 메카</yexiaoyang.prestige.status.mech_sync>
+  <yexiaoyang.prestige.status.mech_soul>강철의 혼</yexiaoyang.prestige.status.mech_soul>
+  <yexiaoyang.prestige.status.spy_defect>포섭됨</yexiaoyang.prestige.status.spy_defect>
+  <yexiaoyang.prestige.status.labor_stage>영웅의 무대</yexiaoyang.prestige.status.labor_stage>
+  <yexiaoyang.prestige.status.labor_aura>방어 시설의 보호</yexiaoyang.prestige.status.labor_aura>
+  <yexiaoyang.prestige.status.gambler_win>주사위 대결 승리</yexiaoyang.prestige.status.gambler_win>
+  <yexiaoyang.prestige.status.gambler_pending>속임수 사용 가능</yexiaoyang.prestige.status.gambler_pending>
+  <yexiaoyang.prestige.status.gambler_grand>그랜드 슬램</yexiaoyang.prestige.status.gambler_grand>
+  <yexiaoyang.prestige.dice.result>주사위 대결: {mine} 대 {foe}</yexiaoyang.prestige.dice.result>
+  <yexiaoyang.prestige.dice.cheat>속임수 적용 후: {mine} 대 {foe}</yexiaoyang.prestige.dice.cheat>
+  <yexiaoyang.settlement.toggle.artisan_temper>매일 밤 배낭 속 무기 단련</yexiaoyang.settlement.toggle.artisan_temper>
+  <yexiaoyang.soldier.artisan_temper>단련된 칼날: +{percent}%</yexiaoyang.soldier.artisan_temper>
+  <yexiaoyang.prestige.artwork.name>예술 작품</yexiaoyang.prestige.artwork.name>
+  <yexiaoyang.prestige.status.story_offside>오프사이드</yexiaoyang.prestige.status.story_offside>
+  <yexiaoyang.prestige.status.story_clear>쉽고 명쾌한 설명</yexiaoyang.prestige.status.story_clear>
+  <yexiaoyang.prestige.status.story_immerse>생생한 현장감</yexiaoyang.prestige.status.story_immerse>
+  <yexiaoyang.prestige.status.gunner_barrage>집중 포격</yexiaoyang.prestige.status.gunner_barrage>
+  <yexiaoyang.prestige.status.gunner_lockout>집중 포격 후 재정비</yexiaoyang.prestige.status.gunner_lockout>
+  <yexiaoyang.prestige.status.gunner_vuln>집중 포격 취약</yexiaoyang.prestige.status.gunner_vuln>
+  <yexiaoyang.prestige.status.electro_surge>전자기 폭주</yexiaoyang.prestige.status.electro_surge>
+  <yexiaoyang.prestige.status.electro_disabled>전자기 과부하</yexiaoyang.prestige.status.electro_disabled>
+  <yexiaoyang.prestige.chess.grant>대전략: [{piece}] 획득</yexiaoyang.prestige.chess.grant>
+  <yexiaoyang.prestige.chess.bind>신의 한 수: [{piece}] 영구 귀속</yexiaoyang.prestige.chess.bind>
+  <yexiaoyang.prestige.chess.draw>스테일메이트: 치명적 피해 무효화, [{piece}] 상실</yexiaoyang.prestige.chess.draw>
 </LanguageData>

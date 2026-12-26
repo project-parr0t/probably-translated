@@ -1,0 +1,78 @@
+corpo_name_cybersun,사이버선 인더스트리
+corpo_name_donk,동크 주식회사
+corpo_name_gorlex,골렉스 약탈단
+corpo_name_interdyne,인터다인 제약
+corpo_name_self,S.E.L.F.
+corpo_name_waffle,와플 주식회사
+dialog_ex_syndicate_agent_1,"이 물건들, 전 이제 쓸 일이 없는데 그쪽은 필요할지도 모른다더군요."
+dialog_ex_syndicate_agent_2,엉뚱한 사람 손에 넘어가지 않게 조심해요. 그랬다간 놈들도 알아챌 테니까요.
+dialogue_ammo_caseless,.22구경 무탄피탄
+item_22mm_mag_smg,22mm 기관단총 탄창
+item_22mm_mag_smg_desc,.22mm 권총탄 35발이 들어간다. C-20R용으로 제작되었다.
+item_c20r,C20-R
+item_c20r_desc,.22구경 탄약을 사용한다. .22구경 기관단총 탄창만 장착할 수 있다.
+item_c20r_flavor,신디케이트가 보유한 수많은 전쟁 무기 중 하나.
+item_cobra,코브라
+item_cobra_desc,특제 .22구경 무탄피탄을 사용한다.
+item_cobra_flavor,소리 없이 암살을 수행하도록 설계된 소음 권총.
+item_cybersun_pen,사이버선 펜
+item_cybersun_pen_desc,드라이버로 사용할 수 있다.
+item_cybersun_pen_flavor,첨단 기술과 하드라이트 펜촉으로 잉크를 지우고 문서를 위조할 수 있다.
+item_emag,EMAG
+item_emag_desc,모든 잠금장치를 해제한다.
+item_emag_flavor,신디케이트의 상징과도 같은 EMAG.
+item_energy_sword,에너지 검
+item_energy_sword_flavor,수많은 신디케이트 요원이 휘둘러 온 대표적인 무기. 켜는 순간 달갑지 않은 이목을 끌 게 뻔하다.
+item_holoparasite_injector,홀로기생체 주사기
+item_holoparasite_injector_flavor,사이버선의 자랑거리. 생명공학으로 만들어 낸 기생체를 피부 밑에 이식한다. 이 기생체는 하드라이트 수호자를 구현해 숙주를 보호한다.
+item_hyperzine_injector,하이퍼진 주사기
+item_hyperzine_injector_flavor,인터다인에서 여러 전투용 각성제를 혼합해 만든 강력한 약물. 옥시모어보다 약효가 훨씬 강하다.
+item_implanter,임플란트 이식기
+item_implanter_flavor,신디케이트의 다양한 피하 임플란트 중 하나가 들어 있다.
+item_interdyne_herbals,인터다인 허벌스
+item_interdyne_herbals_flavor,약물을 첨가한 담배.
+item_light_pistol_ammo_caseless,.22 SR 탄약(무탄피)
+item_light_pistol_ammo_caseless_flavor,코브라용으로 제작된 .22구경 무탄피탄 한 줌.
+item_light_pistol_ammo_caseless_label,.22구경 무탄피탄
+item_minibomb,소형 폭탄
+item_minibomb_flavor,쉽게 숨길 수 있는 수류탄. 폭발 범위는 좁지만 위력은 가공할 만하다.
+item_nuke_disk,핵무기 인증 디스크
+item_nuke_disk_flavor,지금 하려는 일이 정말 그만한 가치가 있다고 확신하는가?
+item_suspicious_toolbox,수상한 공구 상자
+item_suspicious_toolbox_flavor,"공구를 담는 용도로도, 사람 머리를 힘껏 후려치는 용도로도 쓰도록 설계되었다."
+item_syndicate_box,신디케이트 무기 보급 상자
+item_syndicate_box_desc,신디케이트 로고가 그려진 잠긴 상자. 보급품이 가득 들어 있다. 정거장의 일반 키카드로는 열기 어려워 보인다.
+item_syndicate_box_flavor,엄격히 금지된 신디케이트 장비가 가득한 상자. 소지만 해도 정거장에 대한 반역죄가 성립한다.
+item_syndicate_business_card,신디케이트 명함
+item_syndicate_business_card_flavor,신디케이트 로고가 찍힌 작은 종잇조각.
+item_syndicate_gas_mask,신디케이트 방독면
+item_syndicate_gas_mask_flavor,바이저에는 충격을 견디고 강한 빛으로부터 착용자의 눈을 보호하는 특수 소재가 쓰였다.
+item_syndicate_soap,신디케이트 비누
+item_syndicate_soap_flavor,향이 좋은 비누다. 신디케이트 로고가 찍혀 있어 금지품으로 분류된다.
+item_telecrystal,텔레크리스탈
+item_telecrystal_flavor,안에 깃든 에너지로 웅웅거리며 희미한 붉은빛을 낸다.
+item_throwing_knife,투척용 단검
+item_throwing_knife_flavor,공기 저항을 줄이도록 설계한 가벼운 단검이다. 칼끝이 날카로워 방어구도 뚫을 수 있다.
+item_uplink,업링크
+item_uplink_desc,텔레크리스탈을 신디케이트의 고가 물품으로 교환할 수 있다.
+item_uplink_flavor,낡은 무전기
+machine_uplink_alt_name_ammo_caseless,.22구경 무탄피탄
+machine_uplink_category_guns,총기
+machine_uplink_category_medical,의료용품
+machine_uplink_category_other,기타
+machine_uplink_category_tools,도구
+machine_uplink_category_weapons,무기
+machine_uplink_info,\n업링크 카탈로그를 열어\n교환할 물품을 선택하세요.
+machine_uplink_info_full,\n물품을 교환할 수 없습니다.\n이전 물품을 먼저 꺼내세요.
+machine_uplink_info_insufficient,\n물품을 교환할 수 없습니다.\n텔레크리스탈이 부족합니다.
+machine_uplink_info_success,\n교환이 완료되었습니다.\n받은 물품: {0}
+machine_uplink_redeem_button,{0} - {1}TC
+name_ex_syndicate_agent,전직 신디케이트 요원
+string_configure,설정
+string_info,정보
+string_input,투입구
+string_output,배출구
+string_select_item,물품 선택
+string_selection,선택한 물품
+string_success,성공
+string_warning,경고

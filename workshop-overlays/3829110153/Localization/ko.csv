@@ -1666,9 +1666,7 @@ item.gf_big_eye_fish.short,주싱에서 온 기계 물고기입니다. 둥근 �
 item.gf_blazing_chili_pepper.flavor,맵기가 강하도록 특별히 재배한 고추입니다. 조금만 넣어도 요리 전체를 아주 맵게 만들 수 있습니다.
 item.gf_blazing_chili_pepper.name,불타는 고추
 item.gf_blazing_chili_pepper.short,물고기를 보존하는 데 사용할 수 있습니다.
-item.gf_blue_crystal_fish_fillet.flavor,
 item.gf_blue_crystal_fish_fillet.name,푸른 수정어 살점
-item.gf_blue_crystal_fish_fillet.short,푸른 수정어에서 잘라 낸 얼음빛 푸른 살점입니다.
 item.gf_blue_crystal_fish.flavor,만지면 확연히 차갑습니다.
 item.gf_blue_crystal_fish.name,푸른 수정어
 item.gf_blue_crystal_fish.short,몸속에 반투명한 푸른 결정이 생깁니다. 살은 평범하지만 몸속의 얼음 결정이 진짜 보물입니다.
@@ -1756,72 +1754,6 @@ item.gf_copper_eel.short,주싱에서 온 기계 물고기입니다. 감긴 구�
 item.gf_double_hook_fishing_rod.flavor,바늘이 두 개 달린 개량형 낚싯대입니다. 구조가 단순해 무거운 하중은 견디지 못합니다.
 item.gf_double_hook_fishing_rod.name,쌍바늘 낚싯대
 item.gf_double_hook_fishing_rod.short,성공하면 물고기 두 마리를 잡는 쌍바늘 낚싯대입니다. 간편 낚시 특성이 있으면 장착한 채 폐품 수집 중 낚시할 수 있습니다. 포획 확률: 50%. 실패하면 일반 폐품 수집을 진행합니다. 기본 원정 포획 확률: 60%.
-item.gf_dried_blue_crystal_fish.flavor,말렸는데도 범상치 않은 물건임이 분명합니다.
-item.gf_dried_blue_crystal_fish.name,말린 푸른 수정어
-item.gf_dried_blue_crystal_fish.short,바람에 말린 푸른 수정어입니다.
-item.gf_dried_electric_eel.flavor,이제 갑자기 전기 충격을 주지는 않습니다... 아마도요.
-item.gf_dried_electric_eel.name,말린 빛고기
-item.gf_dried_electric_eel.short,바람에 말린 빛고기입니다.
-item.gf_dried_ferrite_jellyfish.flavor,
-item.gf_dried_ferrite_jellyfish.name,말린 페라이트 해파리
-item.gf_dried_ferrite_jellyfish.short,말린 페라이트 해파리.
-item.gf_dried_glass_fish.flavor,말린 뒤에도 반투명하고 얇은 살이 흐린 유리처럼 보인다.
-item.gf_dried_glass_fish.name,말린 유리어
-item.gf_dried_glass_fish.short,바람에 말린 유리어.
-item.gf_dried_golden_fish.flavor,말렸는데도 범상치 않은 물건임이 분명하다.
-item.gf_dried_golden_fish.name,말린 황금어
-item.gf_dried_golden_fish.short,바람에 말린 황금어.
-item.gf_dried_goldfish.flavor,
-item.gf_dried_goldfish.name,말린 금붕어
-item.gf_dried_goldfish.short,말린 금붕어.
-item.gf_dried_horned_swordfish.flavor,좋은 소식은 먹을 수 있다는 것이다. 나쁜 소식은 이가 고생한다는 것이다.
-item.gf_dried_horned_swordfish.name,말린 뿔황새치
-item.gf_dried_horned_swordfish.short,바람에 말린 뿔황새치.
-item.gf_dried_large_yellow_croaker.flavor,"단단하고 감칠맛 나는 살로, 오래 보관할 수 있다. 유용한 비상식량이다."
-item.gf_dried_large_yellow_croaker.name,말린 부세
-item.gf_dried_large_yellow_croaker.short,바람에 말린 부세.
-item.gf_dried_lofurin.flavor,
-item.gf_dried_lofurin.name,말린 로푸린
-item.gf_dried_lofurin.short,말린 로푸린.
-item.gf_dried_muspels_son.flavor,
-item.gf_dried_muspels_son.name,말린 무스펠의 아들
-item.gf_dried_muspels_son.short,말린 무스펠의 아들.
-item.gf_dried_niorun.flavor,
-item.gf_dried_niorun.name,말린 니오룬
-item.gf_dried_niorun.short,말린 니오룬.
-item.gf_dried_purifier_fish.flavor,물주머니는 쪼그라들고 단단하면서 살짝 짭짤한 살만 남았다.
-item.gf_dried_purifier_fish.name,말린 정화어
-item.gf_dried_purifier_fish.short,바람에 말린 정화어.
-item.gf_dried_rainbow_fish.flavor,한때 선명했던 빛깔은 바랬다. 비싼 관상어를 말려 버리니 조금 아깝게 느껴진다.
-item.gf_dried_rainbow_fish.name,말린 무지개어
-item.gf_dried_rainbow_fish.short,바람에 말린 무지개어.
-item.gf_dried_rans_nightmare.flavor,
-item.gf_dried_rans_nightmare.name,말린 란의 악몽
-item.gf_dried_rans_nightmare.short,바람에 말린 란의 악몽.
-item.gf_dried_ratfish.flavor,"살은 많지 않지만, 말리면 놀랄 만큼 단단해지고 오래 보관할 수 있다."
-item.gf_dried_ratfish.name,말린 은상어
-item.gf_dried_ratfish.short,바람에 말린 은상어.
-item.gf_dried_redtail_fish.flavor,눈에 띄는 붉은 꼬리는 말린 뒤에도 선명하다.
-item.gf_dried_redtail_fish.name,말린 붉은꼬리어
-item.gf_dried_redtail_fish.short,바람에 말린 붉은꼬리어.
-item.gf_dried_sardine.flavor,오래 보관할 수 있어 믿음직한 식량이 된다.
-item.gf_dried_sardine.name,말린 정어리
-item.gf_dried_sardine.short,바람에 말린 정어리.
-item.gf_dried_small_yellow_croaker.flavor,작지만 풍미가 가득하고 보관하기도 쉽다.
-item.gf_dried_small_yellow_croaker.name,말린 참조기
-item.gf_dried_small_yellow_croaker.short,바람에 말린 참조기.
-item.gf_dried_space_rocket_fish.flavor,
-item.gf_dried_space_rocket_fish.name,말린 우주로켓어
-item.gf_dried_space_rocket_fish.short,말린 우주로켓어.
-item.gf_dried_star_puffer.flavor,
-item.gf_dried_star_puffer.name,말린 별복어
-item.gf_dried_star_puffer.short,말린 별복어.
-item.gf_dried_volcanic_fish.flavor,말린 뒤에도 발열 기관은 계속 작동한다.
-item.gf_dried_volcanic_fish.name,말린 화산어
-item.gf_dried_volcanic_fish.short,바람에 말린 화산어.
-item.gf_dried_wuzhiqi.flavor,
-item.gf_dried_wuzhiqi.name,말린 무지기
-item.gf_dried_wuzhiqi.short,말린 무지기.
 item.gf_drip_coffee_box.flavor,
 item.gf_drip_coffee_box.name,상자 포장 드립 커피
 item.gf_drip_coffee_box.short,일회용 종이 필터에 포장된 휴대용 커피. 간편하게 내릴 수 있으면서 커피 본연의 향을 간직했다.
@@ -1843,9 +1775,7 @@ item.gf_durable_shiny_bait.short,두 번 클릭하면 원정 장비 보관함으
 item.gf_eleanor_pocket_watch.flavor,
 item.gf_eleanor_pocket_watch.name,엘리너의 회중시계
 item.gf_eleanor_pocket_watch.short,"상층 구역의 엘리너 아가씨가 쓰던 것으로, 하층 구역에 온 뒤 잃어버렸다고 한다."
-item.gf_electric_eel_fillet.flavor,
 item.gf_electric_eel_fillet.name,빛고기 살코기
-item.gf_electric_eel_fillet.short,아직도 가끔 꿈틀거린다. 그저 신경 반사이기를 바란다.
 item.gf_electric_eel.flavor,
 item.gf_electric_eel.name,빛고기
 item.gf_electric_eel.short,특수 기관에서 강력한 전류를 만들어 낸다. 다루기 전에 완전히 죽었는지 반드시 확인하자.
@@ -1873,9 +1803,7 @@ item.gf_energy_fish.short,주싱에서 온 기계 물고기. 에너지 저장 �
 item.gf_ferrite_granules.flavor,"철빛 회색 알갱이들이 서로 뭉치며, 때로는 자기장을 따라 짧은 줄을 이룬다."
 item.gf_ferrite_granules.name,페라이트 알갱이
 item.gf_ferrite_granules.short,페라이트 해파리의 갓에서 분리한 알갱이. 일반 전자 부품과 조합해 에너지 배터리를 만들 수 있다.
-item.gf_ferrite_jellyfish_fillet.flavor,
 item.gf_ferrite_jellyfish_fillet.name,녹슨 금빛 해파리 조각
-item.gf_ferrite_jellyfish_fillet.short,페라이트 해파리를 썰어 만든 조각.
 item.gf_ferrite_jellyfish.flavor,부드러운 촉수가 희미한 자기장에 흔들린다.
 item.gf_ferrite_jellyfish.name,페라이트 해파리
 item.gf_ferrite_jellyfish.short,"링관에서 서식하는 해파리로, 갓에 페라이트 입자가 침전되어 있다."
@@ -1925,22 +1853,17 @@ item.gf_glass_bait.flavor,
 item.gf_glass_bait.name,유리 미끼
 item.gf_glass_bait.short,두 번 클릭해 원정 장비 보관함으로 옮깁니다. 내구도: 15. 거대 물고기 그림자 포획 성공 확률이 +25%p 증가합니다.
 item.gf_glass_fish_fillet.name,유리어 살코기
-item.gf_glass_fish_fillet.short,물고기를 손질해 얻은 생살코기.
 item.gf_glass_fish.flavor,
 item.gf_glass_fish.name,유리어
 item.gf_glass_fish.short,거의 투명한 몸 안으로 장기와 뼈가 훤히 보인다.
 item.gf_gold.flavor,
 item.gf_gold.name,금
 item.gf_gold.short,황금어에서 얻은 천연 금.
-item.gf_golden_fish_fillet.flavor,
 item.gf_golden_fish_fillet.name,황금어 살코기
-item.gf_golden_fish_fillet.short,황금어에서 잘라 낸 금빛 살코기.
 item.gf_golden_fish.flavor,물고기 한 마리의 가치가 매우 높다.
 item.gf_golden_fish.name,황금어
 item.gf_golden_fish.short,금속성 비늘을 지닌 매우 희귀한 물고기. 몸속에서 소량의 천연 금도 발견된다.
-item.gf_goldfish_fillet.flavor,
 item.gf_goldfish_fillet.name,유금 살코기
-item.gf_goldfish_fillet.short,금붕어를 썬 살코기.
 item.gf_goldfish.flavor,낚싯바늘을 감아 올리기도 전에 늘 유유히 헤엄쳐 달아난다.
 item.gf_goldfish.name,금붕어
 item.gf_goldfish.short,얕은 물의 뿌리 사이에서 금빛과 붉은빛 비늘을 번뜩이는 작은 물고기.
@@ -1974,9 +1897,7 @@ item.gf_large_yellow_croaker.short,살이 통통해 고기를 넉넉히 얻을 �
 item.gf_ledx_transilluminator.flavor,
 item.gf_ledx_transilluminator.name,LEDX 피부 투과 조명기
 item.gf_ledx_transilluminator.short,피부 아래 정맥의 위치를 정확히 찾는 의료 기기.
-item.gf_lofurin_fillet.flavor,
 item.gf_lofurin_fillet.name,진홍 꽃잎 살코기
-item.gf_lofurin_fillet.short,로푸린을 썬 살코기.
 item.gf_lofurin.flavor,물 밖에서도 비늘의 은은한 윤기가 유지된다.
 item.gf_lofurin.name,로푸린
 item.gf_lofurin.short,"꼬리는 거즈처럼 물속을 떠다니고, 층층이 겹친 비늘은 작은 꽃잎을 닮았다."
@@ -1992,9 +1913,7 @@ item.gf_military_radio.short,보존 상태가 좋고 여러 주파수로 신호�
 item.gf_moonshine_runner.flavor,
 item.gf_moonshine_runner.name,사나운 러너 밀주
 item.gf_moonshine_runner.short,"은신처에서 만든 고급 밀주로, 여섯 번 증류해 세심하게 가공한 알코올 도수 79%의 술이다. 술을 마시면 슬픈 결과를 맞을 수도 있다는 점을 잊지 말자."
-item.gf_muspels_son_fillet.flavor,
 item.gf_muspels_son_fillet.name,용융화염 살코기
-item.gf_muspels_son_fillet.short,얇게 썬 무스펠의 아들 살코기.
 item.gf_muspels_son.flavor,"비늘이 갑옷처럼 몸을 뒤덮고 있으며, 만져 보면 거친 바위 같다."
 item.gf_muspels_son.name,무스펠의 아들
 item.gf_muspels_son.short,붉은 비늘 무늬는 몸을 따라 흐르는 불씨를 닮았다.
@@ -2004,9 +1923,7 @@ item.gf_nautilite_grinder.short,흰색 연마 헤드를 나우틸라이트 절�
 item.gf_nightmare_sac.flavor,짙은 보랏빛 주머니 속에 아직 가시지 않은 꿈을 닮은 침전물이 담겨 있다.
 item.gf_nightmare_sac.name,악몽 주머니
 item.gf_nightmare_sac.short,"란의 악몽에서 꺼낸 주머니로, 나이트메어 더스트를 가공하는 데 사용한다."
-item.gf_niorun_fillet.flavor,
 item.gf_niorun_fillet.name,보랏빛 광채 살코기
-item.gf_niorun_fillet.short,니오룬을 썬 살코기.
 item.gf_niorun.flavor,유령처럼 물속을 미끄러지듯 나아가 자주 눈에 띄지 않는다.
 item.gf_niorun.name,니오룬
 item.gf_niorun.short,"위압적으로 보이지만, 몸 대부분은 날개 같은 지느러미다."
@@ -2049,33 +1966,22 @@ item.gf_processing_station.short,생선 내장과 기타 재료를 가공하는 
 item.gf_purification_sac.flavor,
 item.gf_purification_sac.name,정화 주머니
 item.gf_purification_sac.short,더러운 물을 걸러 비교적 깨끗한 물을 저장하는 정화어의 특수 주머니.
-item.gf_purifier_fish_meat.flavor,염장 생선을 만들기에 좋다.
 item.gf_purifier_fish_meat.name,정화어 살코기
-item.gf_purifier_fish_meat.short,약간 창백한 살코기. 정화어만의 특성 덕분에 보기 드문 고급 식재료다.
 item.gf_purifier_fish.flavor,염장 생선을 만들기에 좋다.\n
 item.gf_purifier_fish.name,정화어
 item.gf_purifier_fish.short,배에 달린 큰 물주머니가 물을 걸러 비교적 깨끗한 물을 저장한다.
-item.gf_purple_fillet.flavor,가난했던 옛 시절을 떠올리게 한다.
 item.gf_purple_fillet.name,보라색 생선살
-item.gf_purple_fillet.short,역겨워!
-item.gf_rainbow_fillet.flavor,나눠 먹자고 권하면 친구가 묘한 눈길로 바라봅니다.
-item.gf_rainbow_fillet.name,무지개 생선살
-item.gf_rainbow_fillet.short,참 이상한 색깔입니다. 정말 먹어도 될까요?
 item.gf_rainbow_fish.flavor,
 item.gf_rainbow_fish.name,무지개어
 item.gf_rainbow_fish.short,상층 구역 주민들에게 인기 있는 애완 물고기다. 먹기보다는 파는 편이 나을지도 모른다.
-item.gf_rans_nightmare_fillet.flavor,
 item.gf_rans_nightmare_fillet.name,악몽 생선살
-item.gf_rans_nightmare_fillet.short,란의 악몽에서 잘라 낸 생선살.
 item.gf_rans_nightmare.flavor,악몽을 불러오는 듯하며 불운의 상징으로 여겨진다.
 item.gf_rans_nightmare.name,란의 악몽
 item.gf_rans_nightmare.short,몸빛이 어두워 강바닥과 거의 구별되지 않는다.
 item.gf_rat_dung_bait.flavor,
 item.gf_rat_dung_bait.name,쥐똥 미끼
 item.gf_rat_dung_bait.short,두 번 클릭해 원정 장비 보관함으로 옮깁니다. 내구도: 15. 핏빛 물고기 그림자 포획 성공 확률이 25%포인트 증가합니다.
-item.gf_ratfish_fillet.flavor,
 item.gf_ratfish_fillet.name,은상어 생선살
-item.gf_ratfish_fillet.short,은상어에서 잘라 낸 분홍빛 생선살.
 item.gf_ratfish.flavor,늘 바위틈이나 진흙 속에 숨어 지낸다.
 item.gf_ratfish.name,은상어
 item.gf_ratfish.short,바닥 가까이에 머무는 작은 물고기.
@@ -2088,9 +1994,7 @@ item.gf_reagent_synthesizer.short,"미리 준비한 액체에 보조제를 섞�
 item.gf_redtail_fin.flavor,
 item.gf_redtail_fin.name,붉은꼬리 지느러미
 item.gf_redtail_fin.short,붉은꼬리어에게서 온전하게 잘라 낸 질긴 꼬리지느러미.
-item.gf_redtail_fish_fillet.flavor,
 item.gf_redtail_fish_fillet.name,붉은꼬리어 살코기
-item.gf_redtail_fish_fillet.short,붉은꼬리어에서 잘라 낸 두툼한 살코기.
 item.gf_redtail_fish.flavor,탁한 물속에서도 선명한 붉은 꼬리가 눈에 띈다.
 item.gf_redtail_fish.name,붉은꼬리어
 item.gf_redtail_fish.short,"선명한 붉은 꼬리와 강한 근육, 풍부한 살점을 지닌 대형 육식 물고기."
@@ -2104,7 +2008,6 @@ item.gf_salted_fish.flavor,
 item.gf_salted_fish.name,염장 생선
 item.gf_salted_fish.short,생선을 밀봉한 통조림에 넣어 소금에 절였습니다. 매우 짜고 오래 보관할 수 있습니다.
 item.gf_sardine_fillet.name,정어리 생선살
-item.gf_sardine_fillet.short,생선에서 발라낸 생살코기입니다.
 item.gf_sardine.flavor,기름에 담근 생선을 만드는 데 좋다.
 item.gf_sardine.name,정어리
 item.gf_sardine.short,떼를 지어 사는 작은 물고기입니다.
@@ -2133,7 +2036,6 @@ item.gf_shiny_bait.flavor,
 item.gf_shiny_bait.name,반짝이 미끼
 item.gf_shiny_bait.short,두 번 클릭해 원정 장비 보관함으로 옮깁니다. 내구도: 15. 낚시에 성공한 뒤 보물 상자를 얻을 확률이 15%포인트 증가합니다.
 item.gf_small_yellow_croaker_fillet.name,참조기 살코기
-item.gf_small_yellow_croaker_fillet.short,생선에서 발라낸 생살코기.
 item.gf_small_yellow_croaker.flavor,
 item.gf_small_yellow_croaker.name,참조기
 item.gf_small_yellow_croaker.short,흔한 작은 물고기다. 살은 많지 않지만 빈손보다는 낫다.\n
@@ -2143,9 +2045,7 @@ item.gf_snakehead.short,양식 수조에서 기르고 번식시킬 수 있는 �
 item.gf_solid_gold_lighter.flavor,
 item.gf_solid_gold_lighter.name,순금 라이터
 item.gf_solid_gold_lighter.short,24캐럿 순금으로 만든 라이터. 뚜껑이 부드럽게 열리고 튼튼하다. 불을 붙이는 일조차 호사스럽게 느껴진다.
-item.gf_space_rocket_fish_fillet.flavor,
 item.gf_space_rocket_fish_fillet.name,별비행 생선살
-item.gf_space_rocket_fish_fillet.short,우주로켓어를 썰어 만든 살코기입니다.
 item.gf_space_rocket_fish.flavor,한 차례 빠르게 질주하고 나면 수면에는 흰 궤적만 잠시 남는다.
 item.gf_space_rocket_fish.name,우주로켓어
 item.gf_space_rocket_fish.short,"링관에 서식하는 방추형 물고기로, 유선형 몸과 꼬리가 작은 로켓을 닮았습니다."
@@ -2158,9 +2058,7 @@ item.gf_spicy_pickled_fish.short,고추로 절인 생선입니다. 매운맛이 
 item.gf_star_fruit.flavor,꿈결 같은 맛이 강렬한 기억을 남깁니다... 말로는\n표현할 수 없는 느낌입니다.
 item.gf_star_fruit.name,별의 열매
 item.gf_star_fruit.short,먹는 이에게 힘을 주는 신비한 과일.
-item.gf_star_puffer_fillet.flavor,
 item.gf_star_puffer_fillet.name,별복어 필레
-item.gf_star_puffer_fillet.short,별복어를 썰어 만든 살코기입니다.
 item.gf_star_puffer.flavor,놀라면 몸을 부풀려 작은 가시 행성처럼 변한다.
 item.gf_star_puffer.name,별복어
 item.gf_star_puffer.short,"둥글고 통통한 물고기로, 별 모양 무늬가 어두운 물속에서 희미하게 빛납니다."
@@ -2185,9 +2083,7 @@ item.gf_swordfish_rostrum.short,황새치 머리에서 온전하게 잘라 낸 �
 item.gf_transparent_membrane.flavor,
 item.gf_transparent_membrane.name,투명한 막
 item.gf_transparent_membrane.short,유리어에서 온전하게 벗겨 낸 투명한 막입니다. 유연하고 미세한 구멍이 가득합니다.
-item.gf_volcanic_fish_fillet.flavor,매운 생선을 만들기에 좋습니다.\n
 item.gf_volcanic_fish_fillet.name,화산어 살코기
-item.gf_volcanic_fish_fillet.short,선명한 붉은색에 따뜻합니다. 석탄 맛이 난다고 합니다.
 item.gf_volcanic_fish.flavor,매운 생선을 만들기에 좋습니다.\n
 item.gf_volcanic_fish.name,화산어
 item.gf_volcanic_fish.short,비정상적으로 발달한 발열 기관이 죽은 뒤에도 한동안 따뜻함을 유지합니다.
@@ -2200,15 +2096,11 @@ item.gf_worm_mash.short,지렁이를 갈아 반죽처럼 만든 육류 사료입
 item.gf_worm.flavor,
 item.gf_worm.name,사육 지렁이
 item.gf_worm.short,생선살과 부산물로 지렁이를 기릅니다.
-item.gf_wuzhiqi_fillet.flavor,
 item.gf_wuzhiqi_fillet.name,푸른 물결 생선살
-item.gf_wuzhiqi_fillet.short,무지기를 썰어 만든 살코기입니다.
 item.gf_wuzhiqi.flavor,밝은 외눈이 뿌리 아래에서 수면을 바라봅니다. 무언가를 엿보는 듯합니다.
 item.gf_wuzhiqi.name,무지기
 item.gf_wuzhiqi.short,강력한 지느러미 다리로 뒤엉킨 뿌리를 밀어낼 수 있는 대형 수생 생물입니다.
-item.gf_yellow_croaker_fillet.flavor,
 item.gf_yellow_croaker_fillet.name,황민어 생선살
-item.gf_yellow_croaker_fillet.short,싱싱하고 통통한 생선회 한 접시.
 item.pstide_mechanical_key.name,기계 열쇠
 item.pstide_return_cargo_box.flavor,
 item.pstide_return_cargo_box.name,낚시 귀환 화물 상자
@@ -3255,15 +3147,6 @@ reagent.waterControlHelp,"버튼으로 1ml씩 조정하고, 값을 클릭해 0�
 reagent.waterEditor,이번 추가분의 용매량 설정
 reagent.waterMaterial,물
 reagent.waterQualityNotice,용매에 원래 있던 불순물은 함께 물약에 들어갑니다. 물의 품질은 순도와 부작용 특성에 영향을 줍니다.
-recipe.drying.gf_dried_ferrite_jellyfish.21.name,건조 페라이트 해파리
-recipe.drying.gf_dried_goldfish.13.name,건조 금붕어
-recipe.drying.gf_dried_lofurin.19.name,건조 로푸린
-recipe.drying.gf_dried_muspels_son.17.name,건조 무스펠의 아들
-recipe.drying.gf_dried_niorun.20.name,건조 니오룬
-recipe.drying.gf_dried_rans_nightmare.18.name,건조 란의 악몽
-recipe.drying.gf_dried_space_rocket_fish.15.name,우주로켓어 건조
-recipe.drying.gf_dried_star_puffer.14.name,건조 별복어
-recipe.drying.gf_dried_wuzhiqi.16.name,건조 무지기
 recipe.processing.advanced_flux_agent.23.name,제련용 융제 (고급)
 recipe.processing.aquascan.14.name,수질 스캐너
 recipe.processing.black_injector.10.name,시냅레스트 주사기
@@ -4878,8 +4761,7 @@ fce_6b3ad8ad264fa5fde00faa4b8c036a32ad3b7761003176c7d8c0171dd2d00ffd,활성 상�
 fce_e93f1b900e038b4ca9108b40289c784ed4b8b3cfb6ff69367811512e089001a8,조리대 보유 필요
 fce_532cac3027c41b4eba94c67817bf943cf6ca7d801f50e6db0edfca1a0485d81c,고객에게 연락
 fce_a8a3efcf89ad0955927baecaed3c411ff2efa863b61df77d945ea4d9420a5bdd,요리점 개업 세트를 수령했습니다. 전시한 요리업 허가증이 활성화되면 야간 서비스에서 ‘고객에게 연락’을 선택해 다음 날 방문을 예약하세요.
-fce_0b0a364ec14394518dcfc639c8aa37558cd6baaeb0962c65a506b0dedb14f230,"요리사 협회 발급 · 활성화해 진열한 뒤 야간 서비스를 통해 손님 예약 접수
-평판: {0}"
+fce_0b0a364ec14394518dcfc639c8aa37558cd6baaeb0962c65a506b0dedb14f230,요리사 협회 발급 · 활성화해 진열한 뒤 야간 서비스를 통해 손님 예약 접수\n평판: {0}
 fce_af2c1ca35962ba06046f3b7509d10eb6f811b1da9aa4721655c1a26d7524ed9c,요리사 협회 발급 기념 증서 · 가게 평판 표시용 · 손님 예약 시 전시 불필요\n평판: {0}
 fce_d872d3afe0c25f13a711c7da10fc1b11a58d0d10c354d9887cb2510bf7075c1f,"요리사 협회가 발급한 기념 증서로, 이 가게의 현재 평판이 기록되어 있습니다. 이 증서를 소유하거나 전시하지 않아도 손님 예약을 받을 수 있습니다."
 fce_f164c899d183cb202226fe9372b803867184d63aff4860e253c0cb2f488432f5,이 가게의 평판을 기록한 기념 증서입니다. 소유하거나 전시해도 손님 예약에는 영향을 주지 않습니다.
@@ -4889,3 +4771,5 @@ fce_2c55b47296c8e46538e42d6ac427291d9b6adfbac20a22d6f38726ca1b3dbae5,기존 일�
 fce_9aa5b81222925ccde2d9b33833447650d3558bd6f828d2632f4e4f1f63b620f1,"이 옵션을 켜면 매일 밤 요리 손님에게 무료로 연락해 다음 날 방문을 예약해요. 당일 완료하지 못한 일반 주문은 밤이 지나면 만료되고, 이 옵션이 켜져 있으면 다음 날 새 주문이 생성돼요."
 fce_bff3394b02cf450148429cb8e7043f3aebe5186948416e62174b6242e1e55e9d,금붕어: 살이 연하고 부드러워 찜으로 먹기 좋아요. 다만 현재 금붕어를 주재료로 우선 선택하는 레시피는 없어요.\n별복어: 살이 탄탄해서 소금에 절인 뒤 튀기기 좋아요. 다만 현재 별복어를 주재료로 우선 선택하는 레시피는 없어요.\n우주로켓물고기: 살이 치밀해서 기름에 재운 뒤 튀기기 좋아요. 다만 현재 우주로켓물고기를 주재료로 우선 선택하는 레시피는 없어요.
 fce_cf8cc7e9e2e405611f7dee1d7da1d73bb8633b4fc76207e025667e440a0d3244,로푸린: 외형이 온전할수록 가치가 높아요. 살이 연하고 부드러워서 요리한다면 찜이 좋아요.\n니오룬: 날개막이 귀하고 살은 적어요. 회나 찜으로 먹기 좋아요.\n페라이트해파리: 젤리 같은 몸에 미네랄이 풍부해요. 살짝 데쳐 먹기 좋지만 회로 먹기에는 적합하지 않아요. 현재 페라이트해파리를 주재료로 우선 선택하는 레시피는 없어요.
+item.gf_rainbow_fish_fillet.name,무지개물고기 살
+item.gf_snakehead_fillet.name,가물치 살

@@ -49,6 +49,7 @@ namespace ProbablyStolenKo
         private readonly UpperLanguageOverlay _upperLanguageOverlay = new UpperLanguageOverlay();
         private readonly ClaimsDisplayOverlay _claimsDisplayOverlay = new ClaimsDisplayOverlay();
         private readonly FishingDisplayOverlay _fishingDisplayOverlay = new FishingDisplayOverlay();
+        private readonly NativeBarOverlay _nativeBarOverlay = new NativeBarOverlay();
         private readonly ModLoadErrorOverlay _modLoadErrorOverlay = new ModLoadErrorOverlay();
         private bool _hasLocalizedViewTargets;
         private ModLog _log;
@@ -380,6 +381,11 @@ namespace ProbablyStolenKo
             if (_managedCatalog == null || !_managedCatalog.Targets.TryGetValue(loaded.Manifest.ID, out managedTarget)) return;
             try
             {
+                if (loaded.Manifest.ID == NativeBarOverlay.TargetModId)
+                {
+                    try { _nativeBarOverlay.Apply(managedTarget.DisplayReplacements); }
+                    catch (Exception error) { _log.Error("NativeBar display overlay failed: " + error.Message); }
+                }
                 if (loaded.Manifest.ID == KitchenLanguageOverlay.TargetModId)
                     _kitchenLanguageOverlay.Apply(_managedCatalog.KitchenKorean);
                 else
@@ -457,6 +463,8 @@ namespace ProbablyStolenKo
                 catch (Exception error) { _log.Error("Upper Levels display overlay removal failed: " + error.Message); }
                 try { _claimsDisplayOverlay.Restore(); }
                 catch (Exception error) { _log.Error("Claims display overlay removal failed: " + error.Message); }
+                try { _nativeBarOverlay.Restore(); }
+                catch (Exception error) { _log.Error("NativeBar display overlay removal failed: " + error.Message); }
                 try { _fishingDisplayOverlay.Restore(); }
                 catch (Exception error) { _log.Error("Fishing display overlay removal failed: " + error.Message); }
                 _modLoadErrorOverlay.Restore();

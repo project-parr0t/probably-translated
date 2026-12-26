@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData targetMod="yexiaoyang.InteriorExpansion">
+  <yexiaoyang.council.treaty.reminder_open_shop_sheep>중층 구역의 마지막 거점을 점령했습니다. 가게 셔터를 올리고 예샤오양을 만나 앞으로 있을 평화 회담에 대해 알아보세요.</yexiaoyang.council.treaty.reminder_open_shop_sheep>
+  <yexiaoyang.council.treaty.reminder_open_shop_council>중층 구역을 해방했습니다. 가게 셔터를 올리고 정거장 최고 의회 특사 마셜을 만나 조약에 서명하세요.</yexiaoyang.council.treaty.reminder_open_shop_council>
+  <yexiaoyang.council.treaty.reminder_upgrade_base>최고 의회와 조약을 체결했습니다. 지휘소 → 개조에서 군사 지휘 기지로 무료 업그레이드해 별 지도를 잠금 해제하세요.</yexiaoyang.council.treaty.reminder_upgrade_base>
+  <yexiaoyang.ui.warehouse.recover_receiver>수신기 찾기/재지급</yexiaoyang.ui.warehouse.recover_receiver>
+  <yexiaoyang.ui.warehouse.recover_receiver_tooltip>현재 저장 파일에 창고 수신기가 남아 있는지 확인합니다. 분실한 경우 보관실에 새 수신기 하나를 무료로 지급합니다.</yexiaoyang.ui.warehouse.recover_receiver_tooltip>
+  <yexiaoyang.ui.warehouse.receiver_unavailable>현재 보관실이나 수신기를 이용할 수 없습니다.</yexiaoyang.ui.warehouse.receiver_unavailable>
+  <yexiaoyang.ui.warehouse.receiver_drag_blocked>먼저 드래그 중인 물품을 내려놓으세요.</yexiaoyang.ui.warehouse.receiver_drag_blocked>
+  <yexiaoyang.ui.warehouse.receiver_restored>초과 물품 보관함에서 창고 수신기를 찾아 보관실로 옮겼습니다.</yexiaoyang.ui.warehouse.receiver_restored>
+  <yexiaoyang.ui.warehouse.receiver_overflow>보관실이 가득 차서 수신기를 초과 물품 보관함에 임시 보관했습니다. 공간을 확보한 뒤 보관실을 다시 열어 수령하세요.</yexiaoyang.ui.warehouse.receiver_overflow>
+  <yexiaoyang.ui.warehouse.receiver_in_warehouse>창고 수신기는 현재 보관실에 있습니다.</yexiaoyang.ui.warehouse.receiver_in_warehouse>
+  <yexiaoyang.ui.warehouse.receiver_in_shop>창고 수신기는 현재 가게 카운터 위나 배낭 안에 있습니다.</yexiaoyang.ui.warehouse.receiver_in_shop>
+  <yexiaoyang.ui.warehouse.receiver_on_soldier>창고 수신기는 현재 병사 {name}의 배낭에 있습니다.</yexiaoyang.ui.warehouse.receiver_on_soldier>
+  <yexiaoyang.ui.warehouse.receiver_elsewhere>창고 수신기는 현재 다른 방이나 위탁 판매 창고에 보관되어 있습니다.</yexiaoyang.ui.warehouse.receiver_elsewhere>
+  <yexiaoyang.ui.warehouse.receiver_reissued>기존 수신기를 찾을 수 없어 보관실에 새 창고 수신기 하나를 무료로 지급했습니다.</yexiaoyang.ui.warehouse.receiver_reissued>
+  <yexiaoyang.ui.cluster.overflow_warehouse>초과분 보관실 이송</yexiaoyang.ui.cluster.overflow_warehouse>
+  <yexiaoyang.ui.cluster.overflow_warehouse_on>초과분 이송: 켜짐</yexiaoyang.ui.cluster.overflow_warehouse_on>
+  <yexiaoyang.ui.cluster.overflow_warehouse_off>초과분 이송: 꺼짐</yexiaoyang.ui.cluster.overflow_warehouse_off>
+  <yexiaoyang.ui.cluster.overflow_warehouse_tooltip>자동 처리가 켜진 상태에서 기계 배출구와 완제품 창고가 모두 가득 차면 초과 생산물을 보관실로 자동 이송합니다.</yexiaoyang.ui.cluster.overflow_warehouse_tooltip>
+  <yexiaoyang.ui.cluster.overflow_warehouse_missing>초과분 이송을 켜려면 먼저 보관실 건설을 완료하세요.</yexiaoyang.ui.cluster.overflow_warehouse_missing>
+  <yexiaoyang.ui.brewing.reason_no_ready_bottle>발효 칸에 발효를 시작할 수 있는 술병이 없습니다.</yexiaoyang.ui.brewing.reason_no_ready_bottle>
+  <yexiaoyang.ui.brewing.reason_yeast_already_or_blocked>발효 칸의 술병에 이미 효모가 들어 있거나 사용할 수 없는 물품이 들어 있습니다.</yexiaoyang.ui.brewing.reason_yeast_already_or_blocked>
+  <yexiaoyang.ui.brewing.reason_no_yeast>원료 창고, 기계 투입구, 배낭에 사용할 수 있는 효모가 없습니다.</yexiaoyang.ui.brewing.reason_no_yeast>
+  <yexiaoyang.ui.brewing.reason_low_water>발효를 시작하려면 먼저 술병에 물을 750ml 이상 채우세요.</yexiaoyang.ui.brewing.reason_low_water>
+  <yexiaoyang.ui.brewing.reason_no_fruit>원료 창고, 기계 투입구, 배낭에 있는 양조용 과일이 부족합니다.</yexiaoyang.ui.brewing.reason_no_fruit>
+  <yexiaoyang.soldiers.potions.click_to_unlock>(잠김: 클릭하면 구원주 한 병을 소모해 잠금을 해제합니다.)</yexiaoyang.soldiers.potions.click_to_unlock>
+  <yexiaoyang.soldiers.potions.unlock_title>특성 잠금 해제</yexiaoyang.soldiers.potions.unlock_title>
+  <yexiaoyang.soldiers.potions.confirm_unlock_body>‘{trait}’ 특성의 잠금을 해제하시겠습니까? 구원주 한 병을 소모하며, 이후 이 특성을 잊거나 초기화할 수 있습니다.</yexiaoyang.soldiers.potions.confirm_unlock_body>
+  <yexiaoyang.soldiers.potions.unlock_confirm>잠금 해제</yexiaoyang.soldiers.potions.unlock_confirm>
+  <yexiaoyang.soldiers.potions.unlock_done>특성 잠금을 해제했습니다.</yexiaoyang.soldiers.potions.unlock_done>
+  <yexiaoyang.soldiers.ui.select_soldier_hint>왼쪽에서 병사를 선택하면 인사 기록과 장비, 아직 선택하지 않은 특성 및 전직 항목을 확인할 수 있습니다.</yexiaoyang.soldiers.ui.select_soldier_hint>
+  <yexiaoyang.district.ui.resume_battle>전투 재개</yexiaoyang.district.ui.resume_battle>
+  <yexiaoyang.district.ui.retreat_stuck_battle>철수 및 분대 복귀</yexiaoyang.district.ui.retreat_stuck_battle>
+  <yexiaoyang.district.ui.retreat_stuck_confirm>전투에 정상적으로 복귀할 수 없거나 전투 초기화에 문제가 생긴 경우, 강제로 철수해 전투에 묶인 병사들을 복귀시킬 수 있습니다. 영구 전사는 발생하지 않습니다. 철수하시겠습니까?</yexiaoyang.district.ui.retreat_stuck_confirm>
+  <yexiaoyang.district.ui.battle_open_failed>전투 화면을 불러오지 못했습니다. 아래 버튼을 눌러 전투에서 철수하고 분대를 복귀시킬 수 있습니다.</yexiaoyang.district.ui.battle_open_failed>
+</LanguageData>

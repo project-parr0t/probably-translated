@@ -1,4 +1,4 @@
-﻿psfood.buck_a_slice.name,벅어슬라이스(즉석 피자 파우치)
+psfood.buck_a_slice.name,벅어슬라이스(즉석 피자 파우치)
 psfood.buck_a_slice.description,두꺼운 도우에 치즈 소스와 합성 고기 조각을 얹은 봉지 포장 즉석 피자. 가장 저렴한 패스트푸드입니다.
 psfood.kang_tao_mapo_tofu.name,캉타오 마파두부
 psfood.kang_tao_mapo_tofu.description,부드러운 두부를 얼얼하고 매운 고추기름에 담그고 합성 다진 고기를 얹었습니다. 캉타오 중국식 구내식당의 익숙한 레시피를 이제 쟁반 단위로 판매합니다.
@@ -244,3 +244,109 @@ psfood.drink_ext_28.name,한밤의 얼그레이 밀크티
 psfood.drink_ext_28.description,얼그레이와 순수 우유로 만든 즉석 음용 밀크티.
 psfood.jiangnan_osmanthus_cake.name,진공 포장 장난 계화떡
 psfood.jiangnan_osmanthus_cake.description,"아시아 장난 지역의 계화떡으로, 신선도를 위해 진공 포장했습니다. 정거장의 부유한 아시아·태평양 출신 주민들이 즐겨 먹는 간식입니다."
+psfood.med_maxdoc.name,맥스닥
+psfood.med_maxdoc.description,흔히 볼 수 있는 의료용 흡입기.
+psfood.med_maxdoc_military.name,군용 맥스닥
+psfood.med_maxdoc_military.description,규제 약물이 들어 있는 의료용 흡입기.
+psfood.med_maxdoc_alpha.name,맥스닥-α
+psfood.med_maxdoc_alpha.description,파나의 소염 성분이 30mg 들어 있다.
+psfood.med_bandage.name,속효성 항균 지혈 붕대
+psfood.med_suture.name,휴대용 상처 봉합기
+psfood.med_suture.description,어떤 환경에서도 믿고 쓸 수 있는 장비.
+psfood.med_antiseptic.name,군용 소독 세척액
+psfood.med_antiseptic.description,오염된 상처를 씻어 내는 광범위 소독제.
+psfood.med_gauze.name,개인용 소염 거즈 팩
+psfood.med_adrenaline.name,플래티넘 아드레날린 주사기
+psfood.med_adrenaline.description,유효기간이 없는 아드레날린.
+psfood.med_rad_blocker.name,광범위 방사선 차단제
+psfood.med_neural_inhibitor.name,신경 거부 반응 억제제
+psfood.med_neural_inhibitor.description,사이버웨어 이식으로 인한 사이버 정신병을 예방한다.
+psfood.med_tissue_gel.name,주사용 조직 재생 젤
+psfood.med_tissue_gel.description,끝이 뭉툭한 긴 주삿바늘이 달려 있어 상처 깊숙이 젤을 직접 주입할 수 있다.
+psfood.med_antitoxin.name,광범위 항독소 혈청
+psfood.med_platinum_kit.name,트라우마 팀 플래티넘 구급 키트
+psfood.med_defib_pads.name,휴대용 자동 제세동 패드
+psfood.med_defib_pads.description,경고: 의료 목적 외 사용 금지!
+psfood.med_microinjector.name,복구용 나노봇 주사액
+psfood.med_microinjector.description,조직을 재생하는 나노봇이 들어 있다.
+psfood.med_blood_oxygen.name,휴대용 혈중 산소 보충통
+psfood.med_blood_oxygen.description,산소를 운반하는 과불화탄소 유제가 들어 있다.
+psfood.med_pain_spray.name,피하 진통 스프레이
+psfood.med_clamp.name,군용 외상 지혈 겸자
+psfood.med_interface_cleanser.name,사이버웨어 포트 세척 겸용 윤활제
+psfood.med_plasma_pouch.name,범용 합성 혈장 팩
+psfood.med_plasma_pouch.description,모든 혈액형에 사용할 수 있는 합성 혈장.
+psfood.med_dialysis_pump.name,독소 투석 여과 펌프
+psfood.med_dialysis_pump.description,휴대할 수 있는 응급용 고속 투석 장비.
+psfood.med_silver_card.name,트라우마 팀 실버 카드
+psfood.med_silver_card.description,일회용 카드.
+psfood.med_gold_card.name,트라우마 팀 골드 카드
+psfood.med_gold_card.description,트라우마 팀 구조대가 2시간 내에 도착한다.
+psfood.med_platinum_card.name,트라우마 팀 플래티넘 카드
+psfood.med_platinum_card.description,인간끼리 벌이는 싸움이라면 이거 하나로 충분하다...
+psfood.med_biohazard_kit.name,군용 생화학 외상 구급함
+psfood.med_organ_canister.name,표식 없는 장기 보존통
+psfood.med_organ_canister.description,나도 모르겠어... 아무튼 먹지는 마.
+psfood.med_synapse_repair.name,인공 시냅스 복구제
+psfood.med_synapse_repair.description,에덴 의료산업에서 제조했다.
+psfood.med_resuscitation.name,전술용 과부하 억제정
+psfood.med_resuscitation.description,과부하나 총상으로 뒤따르는 어지럼증을 예방한다.
+psfood.med_stemcell_gel.name,암시장 줄기세포 바이오젤
+psfood.med_stemcell_gel.description,에덴 궤도 의료 정거장에서 만든 놀라운 물건. 장기가 스스로 회복되도록 해 준다.
+psfood.med_pana.name,파나 만능 소염정
+psfood.med_pana.description,"에덴 궤도 의료 정거장에서 만든 실험용 약품. 원래는 미세중력 환경에서 고위험 감염에 대처하기 위해 개발됐다. 급성 감염, 조직 괴사, 사이버웨어 거부 반응으로 인한 염증을 빠르게 억제한다."
+psfood.med_black_lace.name,블랙 레이스
+psfood.med_black_lace.description,불법 약물이 들어 있는 맥스닥.
+psfood.med_oxygen_booster.name,산소 부스터
+psfood.med_oxygen_booster.description,고압 산소를 미세 캡슐에 담은 주사제. 혈중 산소 농도와 조직 산소 공급량을 순식간에 생리적 한계까지 끌어올린다.
+psfood.med_memory_tabs.name,기억력 강화정
+psfood.med_memory_tabs.description,해마의 시냅스 활동을 대폭 촉진합니다!
+psfood.med_synapse_tabs.name,시냅스 가속정
+psfood.med_synapse_tabs.description,경고: 산데비스탄과 함께 사용하지 마십시오.
+psfood.med_sedative_tabs.name,속효성 진정제
+psfood.med_alert_tabs.name,군용 각성제
+psfood.med_alert_tabs.description,먹고 나니 머리가 좀 뾰족해진 것 같나요?
+psfood.med_holo_patch.name,일회용 홀로그램 진단 패치
+psfood.med_calibration_chip.name,사이버웨어 신경 보정 칩
+psfood.med_cornea_patch.name,인공 각막 복구 필름
+psfood.med_cornea_patch.description,안구만 남아 있다면 트라우마 팀이 다 고칠 수 있다.
+psfood.med_locator.name,트라우마 팀 비상 위치 발신기
+psfood.med_locator.description,“비상시에만 당기십시오.”
+psfood.med_skin_patch.name,합성 피부 복구 패치
+psfood.med_oxygen_mask.name,의료용 초소형 산소마스크
+psfood.med_oxygen_mask.description,3시간 동안 산소를 공급하는 일회용 마스크.
+psfood.med_blood_analyzer.name,휴대용 혈액 분석기
+psfood.med_culture_box.name,재생 조직 배양 용기
+psfood.med_external_heart.name,체외 인공 심장
+psfood.med_external_heart.description,트라우마 팀이 들고 다니는 예비 심장.
+psfood.med_eternal_heart.name,실험용 휴대형 심장 “라자루스”
+psfood.med_eternal_heart.description,핵융합 전지로 작동하는 체외 심장.
+psfood.medical.dialogue.med_intro,"이봐, 본부에 유효 기간이 얼마 안 남은 물자가 좀 쌓여서 말이야. 지나가는 길에 약이랑 응급 구조 카드 좀 팔러 왔어. 명함은 여기 둘게."
+psfood.medical.dialogue.med_intro_retry,어제는 헛걸음했는데 오늘은 드디어 문 열었네? 물건 좀 볼래?
+psfood.medical.dialogue.med_arrival_01,"이봐, 오늘은 꽤 좋은 물건을 구했어. 한번 봐."
+psfood.medical.dialogue.med_arrival_02,본부에서 또 재고를 터네. 나야 일 줄어서 좋지.
+psfood.medical.dialogue.med_arrival_03,창고에서 먼지만 쌓이던 물건이야. 이왕이면 푼돈이라도 건져야지.
+psfood.medical.dialogue.med_arrival_04,방금 퇴근했어. 가는 길에 잠깐 들렀지.
+psfood.medical.dialogue.med_arrival_05,트라우마 팀 물건이야. 정품이지. 가격은 직접 확인해.
+psfood.medical.dialogue.med_arrival_06,"젠장, 오늘만 벌써 세 구역을 돌았어. 얼른 골라."
+psfood.medical.dialogue.med_arrival_07,이번엔 새 물건도 좀 챙겨 왔어. 내가 안 챙겨 준단 소리는 마.
+psfood.medical.dialogue.med_arrival_08,"늘 하던 대로 하자고. 넌 물건 고르고, 난 돈 받고."
+psfood.medical.dialogue.med_buy_01,거래 성사. 다시 들고 갈 수고는 덜었네.
+psfood.medical.dialogue.med_buy_02,돈만 들어오면 됐지. 또 봐.
+psfood.medical.dialogue.med_buy_03,"좋아, 남은 건 내가 알아서 처리할게."
+psfood.medical.dialogue.med_no_buy_01,안 사? 그럼 다음 가게로 가야겠네.
+psfood.medical.dialogue.med_no_buy_02,참 잘됐네. 또 괜히 이걸 다 들고 왔잖아.
+psfood.medical.dialogue.med_no_buy_03,맘대로 해. 어차피 이거 살 사람은 많으니까.
+psfood.medical.dialogue.med_phone_greeting,어? 용건만 말해.
+psfood.medical.dialogue.med_phone_accept,"좋아, 내일 가져다줄게."
+psfood.medical.dialogue.med_phone_busy,지금은 바빠. 며칠 뒤에 다시 전화해.
+psfood.medical.dialogue.med_chat_01,어제 만난 플래티넘 회원은 자기 카드 번호도 기억 못 하더라. 돈이 존나 많긴 한가 봐.
+psfood.medical.dialogue.med_chat_02,"회사에서 이번 분기 복지 혜택을 늘렸다더라. 그래, 커피 쿠폰 딱 한 장 더 주더군."
+psfood.medical.dialogue.med_chat_03,이딴 데서 오래 일하다 보니 쉬는 날에도 어딜 가야 할지 모르겠어.
+psfood.medical.dialogue.med_chat_04,여긴 적어도 몇 시에 출근하나 지켜보는 사람은 없지? 좀 부럽네.
+psfood.medical.dialogue.name,트라우마 팀
+psfood.medical.dialogue.choice_trade,물건 좀 보여 줘.
+psfood.medical.dialogue.choice_chat,요즘 어때?
+psfood.medical.dialogue.choice_ready,골라 봐.
+psfood.npc_card_trauma.name,트라우마 팀 명함
+psfood.npc_card_trauma.description,연락처: 91185

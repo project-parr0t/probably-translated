@@ -174,4 +174,7 @@
   <yexiaoyang.command.tutorial.factory_intro.10>너무 느리다 싶으면 건설 메뉴에서 보조 조립대를 지어. 그럼 여러 작업을 한꺼번에 할 수 있어.</yexiaoyang.command.tutorial.factory_intro.10>
   <yexiaoyang.command.tutorial.factory_intro.11>조립이 끝나면 병사 명부에서 찾아봐. 단, 무력을 쓰는 임무에만 보낼 수 있어.</yexiaoyang.command.tutorial.factory_intro.11>
   <yexiaoyang.command.shortcut.enter>지휘소 들어가기</yexiaoyang.command.shortcut.enter>
+  <yexiaoyang.command.tutorial.equip_missing.01>......?</yexiaoyang.command.tutorial.equip_missing.01>
+  <yexiaoyang.command.tutorial.equip_missing.02>뭐야, 내 {screwdriver}하고 {bandage} 다 어디 갔지? 방금 분명 네 보관함에 넣어 뒀는데.</yexiaoyang.command.tutorial.equip_missing.02>
+  <yexiaoyang.command.tutorial.equip_missing.03>에이, 됐다. 이번엔 그냥 병사 배낭에 바로 넣어야겠어.</yexiaoyang.command.tutorial.equip_missing.03>
 </LanguageData>

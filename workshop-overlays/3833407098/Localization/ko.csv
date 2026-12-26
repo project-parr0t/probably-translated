@@ -1328,14 +1328,11 @@ bg_chen_favor_settle_2,이 향수는 내가 집에서 훔쳐 온 거야. 이 향
 bg_chen_favor_settle_3,앞으로 네 물건은 제값에 살게. 한 푼도 깎지 않을게.
 bg_chen_hello_favor,내가 꼬박꼬박 적어 뒀어. 이제 {0}크레딧만 더 채우면 돼. 오늘은 뭐 좋은 거 있어?
 bg_chen_hello_free,이제 네 물건값을 안 깎아도 꽤 짭짤하게 벌어. 너도 나한테 팔 맛이 나지?
-bg_item_chen_treasure_desc,"루비가 박힌 낡은 보석함입니다. 잠금쇠에는 천천 가문의 문장이 새겨져 있습니다.
-천천이 당신에게 담보로 맡긴 물건입니다."
+bg_item_chen_treasure_desc,루비가 박힌 낡은 보석함입니다. 잠금쇠에는 천천 가문의 문장이 새겨져 있습니다.\n천천이 당신에게 담보로 맡긴 물건입니다.
 bg_item_chen_treasure_name,천천이 깊숙이 간직해 둔 보물
 bg_item_mentor_note_desc,장물을 처분하는 요령이 휘갈겨 적힌 수첩입니다.
 bg_item_mentor_note_name,스승의 수첩: 장물 거래 확장 안내서
-bg_item_purple_perfume_desc,"사용하면 현재 손님과의 거래 수익이 50% 증가합니다. 향수 효과는 한 번에 한 종류만 적용됩니다.
-경지에 오른 조향사가 만든 향수지만, 환각을 일으키고 뇌에 영구적인 손상을 입히는 성분이 섞인 듯합니다.
-이 때문에 고위험 금지품으로 분류되었지만, 구하고 싶어도 좀처럼 손에 넣을 수 없는 향수입니다."
+bg_item_purple_perfume_desc,"사용하면 현재 손님과의 거래 수익이 50% 증가합니다. 향수 효과는 한 번에 한 종류만 적용됩니다.\n경지에 오른 조향사가 만든 향수지만, 환각을 일으키고 뇌에 영구적인 손상을 입히는 성분이 섞인 듯합니다.\n이 때문에 고위험 금지품으로 분류되었지만, 구하고 싶어도 좀처럼 손에 넣을 수 없는 향수입니다."
 bg_item_purple_perfume_flavor,등불 아래서 병 속의 보랏빛이 천천히 일렁입니다. 마치 그 안에서 누군가 숨을 쉬는 듯합니다.
 bg_item_purple_perfume_name,‘자수정’ 페로몬 향수
 bg_mentor_note_close,닫기
@@ -1908,3 +1905,34 @@ bg_santa_line_7,"이 산타가 자네 평판을 되찾아 주고, 정성껏 준�
 bg_santa_pending,공간이 부족해 선물을 지급하지 못했습니다. 공간을 비워 두시면 다음 손님 명단이 생성될 때 다시 지급합니다.
 bg_santa_full,먼저 공간을 비워 주세요. 선물은 개봉하지 않은 채로 보관됩니다.
 bg_santa_line_8,"호호호, 마음껏 즐기게."
+bg_bottle_goods_fine,고급 화염병
+bg_bottle_goods_normal,일반 화염병
+bg_bottle_goods_poor,저급 화염병
+bg_trade_rare,희귀 플라스틱 폭약
+bg_trade_space,인벤토리의 물품 옆에 완성품이나 돌려받을 재료를 놓을 공간을 확보하세요.
+bg_trade_stage,플라스틱 폭약 ({0}/4)
+bg_trade_ultra,초과학 플라스틱 폭약
+bg_wilde_goods_bonus,"잘했네. 보너스로 3,000크레딧을 주지."
+bg_wilde_goods_decline,의뢰 거절하기
+bg_wilde_goods_final,"이웃 양반, 역시 날 실망시키지 않는군. 자, 보상으로 10,000크레딧을 받게. 그리고 이 훈장은 내가 직접 자네에게 수여하는 거야."
+bg_wilde_goods_later,계속 준비하기
+bg_wilde_goods_line_1,"반갑네, 이웃 양반. 요즘 폭약을 좀 만들려는데 일손이 부족해서 말이야."
+bg_wilde_goods_line_2,그래서 자네한테 부탁 하나 하러 왔네. 이 설명서에 폭약 만드는 법이 적혀 있어.
+bg_wilde_goods_line_3,일반 플라스틱 폭약 세 개만 만들어 주게. 서두를 건 없어. 매주 수요일에 들를 테니 다 만들고 나면 다음 일을 맡기지.
+bg_wilde_goods_line_4,물론 그때 가서 거절해도 돼. 그러면 더는 자네를 귀찮게 하지 않겠네.
+bg_wilde_goods_medal,하층 구역 훈장
+bg_wilde_goods_medal_desc,와일드가 직접 수여한 훈장. 보유 중에는 와일드의 호의 획득량이 50% 증가합니다. 훈장을 받으면 하층 구역 갱단에 진 빚이 한 번에 한해 10% 줄어듭니다. 보유 중에는 완성된 폭약의 판매 가격이 50% 증가합니다.
+bg_wilde_goods_rare_bonus,"훌륭하군! 자네 덕분에 하층 구역에 공화국을 세우는 꿈에 한 걸음 더 다가섰네. 자, 보너스로 5,000크레딧을 받게."
+bg_wilde_goods_rare_remaining,희귀 폭약이 {0}개 더 필요합니다.
+bg_wilde_goods_rare_request,이제 폭약 만드는 법은 익혔겠지. 이번엔 희귀 폭약 세 개를 만들어 주게. 희귀 전자 부품이 들어가는 거 말이야.
+bg_wilde_goods_rare_weekly,매주 들르겠네. 언제든 거절해도 돼. 그러면 더는 자네를 귀찮게 하지 않지.
+bg_wilde_goods_remaining,일반 플라스틱 폭약이 {0}개 더 필요합니다.
+bg_wilde_goods_ultra_remaining,초과학 폭약이 {0}개 더 필요합니다.
+bg_wilde_goods_ultra_request,다음엔 초과학 폭약 세 개를 만들어 주게. 조건은 전과 같아. 매주 들르겠네.
+bg_mirror_name,돌리의 거울
+bg_mirror_desc,선택한 아이템 하나를 복제합니다. 사용한 거울은 소모됩니다.
+bg_mirror_space,복제본을 보관할 공간이 없습니다.
+bg_pandora_name,판도라의 상자
+bg_pandora_desc,더블 클릭하면 인벤토리에 있는 모든 ‘쓰레기’가 각각 기본 게임의 무작위 아이템으로 바뀝니다.
+bg_pandora_empty,인벤토리에 ‘쓰레기’가 없습니다.
+bg_pandora_space,공간을 확보한 후 다시 시도하십시오.

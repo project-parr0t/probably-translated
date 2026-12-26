@@ -1,0 +1,720 @@
+alcohol_light,저도수
+alcohol_none,무알코올
+alcohol_preference_light,도수는 낮게 해 주세요.
+alcohol_preference_none,무알코올로 부탁해요.
+alcohol_preference_strong,술은 꽤 세게 해 주세요.
+alcohol_strong,고도수
+dana_first_correct,"크으, 이 정도는 돼야지!|매운 닭 날개랑 궁합이 딱이네. 너 제법인데?"
+dana_first_order,매운 닭 날개만 먹자니 뭔가 아쉬운데.|가기 전에 네 솜씨 좀 볼까? 독하게 파일드라이버 한 잔 말아 줘.|일단 한 잔만!
+dana_first_wrong,내가 시킨 건 파일드라이버야.|레시피 다시 한번 봐. 제대로 만들어 올 때까지 기다려 줄 테니까.
+extra_reputation_drink_sale,음료 판매
+extra_reputation_favorite,선호 음료 · 거래 평판
+extra_reputation_heading,추가 평판
+item_drink_brandtini_quote,잘난 척하는 새끼들 열에 여덟은 이 술을 추천할 거다. 잘난 척하느라 바빠서 추천할 틈이 없다는 게 문제지만.
+item_drink_brandtini_tags,"달콤함, 고급스러움, 편안함."
+item_drink_mercuryblast_name,머큐리블라스트
+item_drink_mulan_tea_name,뮬란 티
+item_drink_mulan_tea_quote,누구나 탐내는 차로 빚은 술. 맛은 녹차지만 술기운은 위스키 못지않다. *키라* 미키 스페셜 에디션!
+item_drink_mulan_tea_tags,"쓴맛, 고급스러움, 강한 도수."
+jill_tutorial_angry,"...|너 일부러 나 엿 먹이는 거야?|아, 씨발. 재료 좀 그만 낭비해. 도구는 줄 테니까 나머진 알아서 해. 난 더 못 가르치겠다."
+jill_tutorial_exhaust_resupply,잠깐만. 지금 남은 재료로는 이거 한 잔도 못 만들어.|한번 섞은 술을 다시 재료로 되돌릴 순 없어. 좀 천천히 해.|재료는 조금 더 줄게. 붓기 전에 레시피부터 봐.
+jill_tutorial_exhaust_skip,...또 다 썼어?|여기까지만 하자. 더 가르치려면 돌아가서 재료부터 더 가져와야겠어.|그래도 자격증은 줄게. 매뉴얼도 네가 가져. 다음부턴 주문받기 전에 레시피부터 읽어 봐.
+jill_tutorial_resupply,...너 방금 재료 한 병을 통째로 개수대에 쏟아 버린 거야?|그거 싼 거 아니거든.|여분이 좀 있으니까 줄게. 아껴 써.
+line_AlmaUpgradeVisit_cs_188_10178,지난번에 말한 그 한 잔 마시러 왔어.
+line_AlmaUpgradeVisit_cs_191_10330,일단 지구는 아니야.
+line_AlmaUpgradeVisit_cs_192_10392,맛있는 술을 마실 수 있는 곳이지.
+line_AlmaUpgradeVisit_cs_216_11390,행복
+line_AlmaUpgradeVisit_cs_226_12116,레시피북이나 태블릿으로 재료 준비하기
+line_AlmaUpgradeVisit_cs_230_12401,오늘은 그냥 브랜티니 한 잔 크게 마시고 싶어.
+line_AlmaUpgradeVisit_cs_231_12494,대신 ‘행복’ 목록에서 한 잔 골라 줄래?
+line_AlmaUpgradeVisit_cs_243_13122,그건 다음에 마시자. 또 올게.
+line_AlmaUpgradeVisit_cs_244_13209,그럼 다음에 다시 올게. 네가 시간 날 때 봐 줄게.
+line_AlmaUpgradeVisit_cs_245_13313,그건 다음에 마실게. 설명서는 여기 뒀어. 재료만 채워 넣으면 바로 쓸 수 있어.
+line_AlmaUpgradeVisit_cs_253_13740,수집기는 좀 구해 봤어? 하나 뜯어 보고 싶어서 손이 근질근질하네.
+line_AlmaUpgradeVisit_cs_257_14015,알았어. 그럼 모레 다시 올게.
+line_AlmaUpgradeVisit_cs_258_14086,이틀 뒤에 다시 올게.
+line_AlmaUpgradeVisit_cs_261_14534,수분 수집기 ×1
+line_AlmaUpgradeVisit_cs_265_14773,고마워! 가서 바로 시험해 볼게.
+line_AlmaUpgradeVisit_cs_271_14982,가진 건 이게 다야
+line_AlmaUpgradeVisit_cs_317_17830,전자 부품 (일반) ×
+line_AlmaUpgradeVisit_cs_319_17957,"수질 스캐너 또는 화학 스캐너 ×1, 또는 미사용 수질 검사지 ×20"
+line_AlmaUpgradeVisit_cs_320_18028,"수질 스캐너 또는 화학 스캐너 ×1, 또는 미사용 수질 검사지 ×"
+line_AlmaUpgradeVisit_cs_324_18273,일반 전자 부품이 아직 두 개 모자라.
+line_AlmaUpgradeVisit_cs_325_18346,지난번에 준 건 내가 가지고 있어. 하나만 더 있으면 돼.
+line_AlmaUpgradeVisit_cs_328_18554,아직 안 쓴 수질 검사지가 {0}장 더 필요해. 수질 스캐너나 화학 스캐너를 빌려 줘도 되고.
+line_AlmaUpgradeVisit_cs_329_18726,나머지 부품 받으러 왔어. 카운터에 뭐 좀 준비해 뒀어?
+line_AlmaUpgradeVisit_cs_345_19550,"오늘은 이게 다야? 좋아, 나머지는 다음에 받으러 올게."
+line_AlmaUpgradeVisit_cs_346_19652,"좋아, 일단 이것부터 가져갈게. 다 모이면 그때 조립하지 뭐."
+line_AlmaUpgradeVisit_cs_347_19762,알았어. 그럼 며칠 뒤에 다시 올게.
+line_AlmaUpgradeVisit_cs_353_20032,이제 다 모였네. 스캐너는 다음에 올 때 돌려줄게.
+line_AlmaUpgradeVisit_cs_354_20137,이제 다 모였네. 검사지는 내가 가져갈게. 잘되길 빌어 줘.
+line_AlmaUpgradeVisit_cs_370_20785,스캐너 돌려주게 자리 좀 비워 줄래?
+line_AlmaUpgradeVisit_cs_371_20893,이제 자리 있어
+line_AlmaUpgradeVisit_cs_371_20944,어디 보자.
+line_AlmaUpgradeVisit_cs_372_21024,다음에 다시 와 줘
+line_AlmaUpgradeVisit_cs_375_21131,"자, 네 스캐너야. 카운터에 올려놨어."
+line_AlmaUpgradeVisit_cs_393_21890,어때? 꽤 편하지?
+line_AlmaUpgradeVisit_cs_395_22064,역시 프로는 다르네요. 고마워요.
+line_AlmaUpgradeVisit_cs_396_22149,그럼요. 이걸로 먹고사는데요.
+line_AlmaUpgradeVisit_cs_397_22225,"와, 알마는 진짜 신이야!"
+line_AlmaUpgradeVisit_cs_398_22299,아하하. 제가 그렇게 대단해요?
+line_AlmaUpgradeVisit_cs_399_22369,그렇게 띄워 준다고 제가 진짜 신이 되는 건 아니거든요.
+line_AlmaVisitText_cs_28_1441,‘행복’ 메뉴에서 한 잔 골라 주세요.
+line_AlmaVisitText_cs_40_2462,시간 되시면 브랜티니 한 잔 만들어 주실래요?
+line_AlmaVisitText_cs_71_5325,됐어요. 손님이 주문한 대로 재료를 준비하려면 태블릿 맨 위에 있는 ‘재료 자동 투입’을 누르세요.
+line_AlmaVisitText_cs_72_5436,직접 칵테일을 고르고 싶으면 해당 레시피를 열고 ‘재료 자동 투입’을 눌러요. 큰 잔으로 만들려면 그다음에 ‘큰 잔으로 만들기’를 누르면 돼요.
+line_AlmaVisitText_cs_73_5590,필요한 도구만 장착해 두면 재료를 준비할 때 얼음 넣기랑 숙성도 알아서 해 줘요. 셰이커는 여전히 직접 흔들어야 하지만요.
+line_AlmaVisitText_cs_75_5781,브랜티니 큰 잔으로 한 잔 부탁해. 한번 시험해 보자.
+line_AlmaVisitText_cs_76_5930,"지난번에 브랜티니 큰 잔으로 한 잔 해 주기로 한 거, 아직 안 잊었지? 재료는 레시피북이든 태블릿이든 편한 쪽으로 준비해."
+line_AlmaVisitText_cs_77_6108,그건 일단 놔둬. 방금 설치한 걸 시험해 보고 싶거든. 레시피북이나 태블릿으로 재료를 준비해서 한 잔 더 만들어 봐.
+line_DanaDialogue_cs_11_680,"호오, 이 술 제법 센데."
+line_DanaDialogue_cs_12_769,나 예전에 기업 마스코트로 일한 적도 있다? 질도 이 얘길 듣더니 한참을 빤히 쳐다보더라.
+line_DanaDialogue_cs_13_917,"그 인형탈이 코가 엄청 컸거든. 한번은 그걸 쓰고 아침을 사러 갔는데, 내 뒤에 줄 선 사람들이 다들 옆으로 몸을 기울여야 메뉴판이 보이는 거야."
+line_DanaDialogue_cs_14_1094,주인장이 찐만두를 하나 건네주길래 한입 베어 물려고 했지. 입으로 가져가다 말고 생각났어. 그 탈은 입을 꿰매 놨다는 게.
+line_DanaDialogue_cs_15_1254,"그때 찍힌 사진이 아직도 인터넷에 있어. 뭐라고 검색하면 되냐면… 아, 그냥 다음에 내가 찾아서 보여 줄게."
+line_DanaDialogue_cs_16_1373,"자, 여기 잔 받아. 또 보자고."
+line_DanaDialogue_cs_18_1514,"음, 술술 넘어가네."
+line_DanaDialogue_cs_19_1560,"혹시 ""붉은 혜성""이란 이름 들어봤나 모르겠네... 옛날에 내가 그랜드 슬램에서 프로레슬링을 할 때 쓰던 별명이야."
+line_DanaDialogue_cs_20_1717,내가 무슨 기술을 거는지 뻔히 보면서도 제 머리통이 깨지는 건 못 막더라고.
+line_DanaDialogue_cs_21_1869,이 동네에도 프로레슬링 경기가 있으려나...
+line_DanaDialogue_cs_22_2051,그 광경을 직접 봤으면 너도 분명 푹 빠졌을걸.
+line_DanaDialogue_cs_23_2152,그러고 보니 지금 길이 나 대신 가게를 보고 있네. 이만 돌아가야겠다. 잔은 여기 둘게. 또 봐.
+line_DanaDialogue_cs_25_2333,"저기, 나 좀 곤란하게 됐는데…"
+line_DanaDialogue_cs_26_2421,그거 화이트 나이트 헬멧이에요?
+line_DanaDialogue_cs_27_2509,하하하하하하하하!
+line_DanaDialogue_cs_28_2581,응. 이게 안 벗겨져.
+line_DanaDialogue_cs_29_2667,"그래, 그래. 참 재밌겠다."
+line_DanaDialogue_cs_30_2749,이 잠금쇠 풀 만한 거 좀 찾았어? 이젠 누가 캔 따는 소리만 들려도 부럽다니까.
+line_DanaDialogue_cs_32_2929,여기선 인터넷을 아무리 뒤져도 발키리형 화이트 나이트 헬멧 벗는 법이 안 나와.
+line_DanaDialogue_cs_33_3053,이거 망가뜨리면 세이한테 한 소리 제대로 들을 텐데.
+line_DanaDialogue_cs_34_3125,여기 뭐 쓸 만한 거 없어? 이거 보니까 어딘가에 나사가 있을 것 같은데.
+line_DanaDialogue_cs_35_3228,미안해요. 지금은 도와드리기 어렵겠어요.
+line_DanaDialogue_cs_37_3336,어… 없는 것보단 낫겠지.
+line_DanaDialogue_cs_38_3382,그거면 되겠는데.
+line_DanaDialogue_cs_39_3460,이 일은 질이랑 길한테 비밀로 하자…
+line_DanaDialogue_cs_42_3602,좋아. 옷깃에 안 묻게 조심해야겠네.
+line_DanaDialogue_cs_43_3671,"좋았어, 어디 한번 해 볼까…"
+line_DanaDialogue_cs_44_3716,딸깍.
+line_DanaDialogue_cs_45_3743,벗겨졌다! 손에 온통 기름이 묻었네.
+line_DanaDialogue_cs_46_3818,"오, 됐다. 덕분에 살았어."
+line_DanaDialogue_cs_47_3875,곧장 이리로 달려오느라 빈손으로 왔네. 다음에 좋은 거 하나 가져다줄게.
+line_DanaDialogue_cs_50_4045,"으, 좀 씻고 와야겠다."
+line_DanaDialogue_cs_53_4160,"아, 그래. 그럼 다른 가게에 가서 운을 시험해 봐야겠네."
+line_DanaDialogue_cs_55_4288,"어이, 장사는 잘돼?"
+line_DanaDialogue_cs_56_4361,"자, 지난번에 가져다준다던 거야. 내가 따로 아껴 둔 것 중에서도 좋은 놈이지."
+line_DanaDialogue_cs_57_4489,이걸로 칵테일도 만들 수 있어. 레시피에 적힌 플래너자이드 분량만큼 핫소스를 넣으면 돼.
+line_DanaDialogue_cs_58_4659,"다 쓰면 길한테 사. 배달 올 때마다 한 병씩 챙겨 오라고 해 뒀어. 자, 난 이만 가게 문 열러 가야겠다. 또 봐."
+line_DanaDialogue_cs_60_4905,이거 얼마나 나가는지 좀 봐 줄래? 다 끝나면 한잔할게.
+line_DanaDialogue_cs_62_5015,"어이, 이 사이버네틱 의수 좀 봐 줘."
+line_DanaDialogue_cs_63_5075,요즘 내 기계 팔이 자꾸 걸리거든. 수리점에선 이 의수에서 부품 몇 개 빼다 쓰면 된대.
+line_DanaDialogue_cs_64_5208,얼마쯤 하는 물건인지 알려 줘. 그래야 얼마를 부를지 감이 잡히지.
+line_DanaDialogue_cs_66_5330,좋아. 그 가격에 뭐라고 하나 한번 물어봐야겠어. 또 봐.
+line_DanaDialogue_cs_67_5469,감정 자격증 따면 그때 이 의수를 다시 가져올게.
+line_DanaDialogue_cs_68_5611,의수는 감정 안 해 줘? 알았어. 다음에 다시 올게.
+line_DanaDialogue_cs_69_5752,여긴 이걸 놓을 자리가 없네. 다음에 다시 가져올게.
+line_DanaDialogue_cs_71_5894,"음, 제법인데."
+line_DanaDialogue_cs_72_5929,이런 데도 너처럼 믿을 만한 가게 주인이 있다니 든든하네.
+line_DanaDialogue_cs_73_6049,이야기하다 보니 한잔하고 싶어지는데.
+line_DanaDialogue_cs_75_6152,느긋하게 즐길 만한 걸로 한 잔 줘.
+line_DanaDialogue_cs_76_6220,나도 왕년엔 그저 잘난 맛에 사는 개자식이었지.
+line_DanaDialogue_cs_77_6343,"음, 괜찮네… 근데 뭔가 좀 아쉬운데."
+line_DanaDialogue_cs_78_6468,한 잔 더 줘. 달달하면서 느긋하게 즐길 만한 걸로.
+line_DanaDialogue_cs_79_6605,오늘은 이쯤 마실게. 의수에 네가 매긴 값은 기억해 둘게. 또 보자.
+line_DanaDialogue_cs_7_220,"어이, 나 또 왔어. {0} 한 잔 말아 줄래?"
+line_DanaDialogue_cs_80_6758,"음, 바로 이거야. 다음에도 값을 매기기 애매한 물건이 생기면 너한테 가져올게."
+line_DanaDialogue_cs_81_6925,지난번에 그 의수에 얼마를 매겨 줬는지 아직 기억해. 오늘 한 잔 만들어 줄 시간 있어?
+line_DanaDialogue_cs_82_7066,"자, 이건 네 거야. 식량 배급표도 같이 받아 둬. 또 보자."
+line_DanaDialogue_cs_8_381,난 {0} 한 잔 시켰는데. 그걸로 다시 만들어 줄래?
+line_DanaDialogue_cs_9_524,"그래, 다음에 마시지 뭐. 어차피 나도 슬슬 가게로 돌아가야 해."
+line_DanaQuest_cs_369_18720,"아, {0} 한 잔 줄래?"
+line_DrinkOrderUI_cs_103_9158,서비스 음료
+line_DrinkOrderUI_cs_104_9299,서비스 · 용기를 주는 한 잔
+line_DrinkOrderUI_cs_105_9560,주문 조건 모두 충족  +25%
+line_DrinkOrderUI_cs_107_9796,보너스 조건 (선택)
+line_DrinkOrderUI_cs_109_10175,취향 보너스 (선택)
+line_DrinkOrderUI_cs_115_10600,"조건 하나 충족 시 +5%, 둘 다 충족 시 +10%"
+line_DrinkOrderUI_cs_119_10816,취향 보너스 (선택)
+line_DrinkOrderUI_cs_141_12273,음료 기부하기
+line_DrinkOrderUI_cs_149_12661,기부
+line_DrinkOrderUI_cs_19_1013,보통 잔
+line_DrinkOrderUI_cs_25_1648,큰 잔
+line_DrinkOrderUI_cs_29_2230,신선함 · 오늘 만든 음료
+line_DrinkOrderUI_cs_43_3192,큰 잔
+line_DrinkOrderUI_cs_46_3479,큰 잔
+line_DrinkOrderUI_cs_48_3683,수량: 한 잔
+line_DrinkOrderUI_cs_51_3842,수량: 한 잔
+line_DrinkOrderUI_cs_69_6584,답례 할인: 이번 방문에 한해 상품 10% 할인
+line_DrinkOrderUI_cs_70_6739,용기를 주는 한 잔 (선택)
+line_DrinkOrderUI_cs_70_6871,술을 받았습니다.
+line_DrinkOrderUI_cs_70_6915,서비스 · 알코올 음료 한 잔
+line_DrinkOrderUI_cs_72_7059,<u>다시 시도</u>
+line_DrinkOrderUI_cs_78_7576,<u>다른 날 만들기</u>
+line_DrinkOrderUI_cs_90_8132,음료 주문
+line_DrinkOrderUI_cs_93_8419,갓 만든 음료 · 어제 만든 음료는 불가
+line_DrinkOrderUI_cs_97_8635,추가 음료 (선택)
+line_DrinkOrderUI_cs_97_8679,음료 주문 조건
+line_GuestDialogueLocalization_cs_13_719,고마워요! 다음에 또 봐요.
+line_KiraFlairVisit_cs_102_5558,이번엔 플레어 바텐딩으로 한 잔 완성하는 걸 보고 싶어요.
+line_KiraFlairVisit_cs_234_13137,안녕하세요. 여기 잠깐 앉아도 될까요?
+line_KiraFlairVisit_cs_235_13197,리허설을 다시 해야 해요. 공연장을 딱 30분만 빌려줄 수 있대요. 그 뒤엔 짐을 내리는 분들이 써야 한다고요.
+line_KiraFlairVisit_cs_236_13348,짐 내리는 분들이랑 시간도 맞춰 봤어요. 노래도 메들리로 엮었으니 시간 안에 끝낼 수 있을 거예요.
+line_KiraFlairVisit_cs_237_13491,그래도 공연 중에 다 같이 참여할 수 있는 시간은 꼭 남겨 두고 싶어요.
+line_KiraFlairVisit_cs_238_13588,"그 플레어 바텐딩이라는 거, 하실 줄 아시죠? 저한테 한번 보여 주실래요?"
+line_KiraFlairVisit_cs_239_13690,어떻게 마무리하시는지 보고 싶어요.
+line_KiraFlairVisit_cs_241_13781,안녕하세요! 인사하러 잠깐 들렀어요.
+line_KiraFlairVisit_cs_242_13831,드디어 오늘 밤이 공연이에요.
+line_KiraFlairVisit_cs_243_13872,근데 아직도 조금 떨려서요...
+line_KiraFlairVisit_cs_244_13932,괜찮으시면 바텐더님만의 무대를 한 번 더 보여 주실래요?
+line_KiraFlairVisit_cs_258_14632,아! 이제 마이크를 어떻게 넘겨야 할지 알 것 같아요!
+line_KiraFlairVisit_cs_259_14712,저도 모르게 좀 들떴네요... 이럴 때면 꼭 차가 마시고 싶더라고요.
+line_KiraFlairVisit_cs_260_14831,또 글리치 시티에서 지내던 때가 생각나네요... 여기도 뮬란 티가 있으면 좋을 텐데...
+line_KiraFlairVisit_cs_261_14963,돌아가서 한 번 더 리허설해 볼게요. 다음에 봐요!
+line_KiraFlairVisit_cs_262_15052,"아, 지금은 좀 곤란하세요? 그럼 어쩔 수 없죠."
+line_KiraFlairVisit_cs_264_15188,저한테 이렇게 한 잔 만들어 주셔서 고마워요.
+line_KiraFlairVisit_cs_265_15249,마이크 테스트 때문에 다들 절 기다리고 있거든요.
+line_KiraFlairVisit_cs_266_15313,다음에도 꼭 한 번 더 공연을 보고 싶어요. 또 봐요!
+line_KiraFlairVisit_cs_271_15473,와... 정말 눈부셨어요!
+line_KiraFlairVisit_cs_272_15519,...이거 뮬란 티예요?
+line_KiraFlairVisit_cs_273_15569,제가 이걸 제일 좋아하는 줄 어떻게 아셨어요?
+line_KiraFlairVisit_cs_274_15632,잠깐만요. 어쩌면 우리 둘이 마음이 통한 걸지도 몰라요.
+line_KiraFlairVisit_cs_275_15707,영감을 주셔서 고마워요!
+line_KiraFlairVisit_cs_276_15760,이제 저도 어서 무대에 오르고 싶어요!
+line_KiraFlairVisit_cs_277_15827,공연장에서 네온사인을 하나 가져왔어요.
+line_KiraFlairVisit_cs_278_15890,여기 두면 더 잘 어울릴 것 같아서요. 제가 직접 사인도 했답니다!
+line_KiraFlairVisit_cs_281_16048,그리고 제 인이어를 찾아 주셔서 정말 다행이에요. 리허설 때 다시 끼니까 드디어 제 노랫소리가 또렷하게 들리더라고요.
+line_KiraFlairVisit_cs_283_16247,마이크 테스트하러 가 봐야겠어요. 또 봐요!
+line_KiraFlairVisit_cs_284_16302,예술의 힘을 절대 얕보지 마세요!
+line_KiraFlairVisit_cs_98_5279,플레어 바텐딩으로 한 잔 완성하기
+line_LouDebt_cs_34_2289,나한테 걸맞은 걸로 한 잔 줘. 날 취하게 만들 생각은 말고.
+line_LouDebt_cs_36_2402,나한테 걸맞은 걸로 한 잔 줘. 날 취하게 만들 생각은 말고.
+line_LouDebt_cs_37_2493,얼마나 정성을 들였는지 좀 볼까? 단순하고 재미없는 술은 딱 질색이거든.
+line_LouDebt_cs_38_2607,내 맘에 들면 이 한 잔으로 500은 깎아 줄게.
+line_LouDebt_cs_39_2696,그런 다음에 나머지 빚도 마저 계산하자고.
+line_LouDebt_cs_40_2782,나한테 걸맞은 걸로 한 잔 줘. 날 취하게 만들 생각은 말고.\n얼마나 정성을 들였는지 좀 볼까? 단순하고 재미없는 술은 딱 질색이거든.
+line_LouDebt_cs_53_3732,...이제야 좀 그럴듯하네. 제법 신경 썼잖아.
+line_LouDebt_cs_53_3828,빚에서 {0}만큼 빼 줄게.
+line_LouDebt_cs_53_3921,그런 다음에 나머지 빚도 마저 계산하자고.
+line_LouDebt_cs_53_3974,"이걸로 액수는 다 채웠네. 이제 마무리하자, 꼬마 뉴트리프루트야."
+line_LouDebt_cs_54_4109,"너... 몰래 도수 좀 높였지? 후후. 날 상대로 수작을 부리다니, 배짱도 좋네."
+line_LouDebt_cs_54_4210,됐어. 숫자들이 자꾸 눈앞에서 춤을 추네. 절반만 내고는 그게 가진 돈 전부라고 해.
+line_LouDebt_cs_54_4337,나머지는... 오늘 밤엔 계산하기 귀찮아.
+line_LouDebt_cs_55_4457,흠... 제법 재미있네. 그래도 내가 주문한 거랑은 좀 다른데.
+line_LouDebt_cs_55_4538,"술은 내가 갖고, 빚은 네가 그대로 안고 가."
+line_LouDebt_cs_55_4607,마실 만은 하네. 내가 주문한 거엔 조금 못 미치지만.
+line_LouDebt_cs_55_4661,"술은 내가 갖고, 빚은 네가 그대로 안고 가. 둘을 헷갈리진 말자고."
+line_LouDebt_cs_71_5630,"...절반. 응, 딱 절반이네. 봤지? 나 아직 계산할 줄 알아. 나머지는 오늘 밤 내 술친구 해 준 대가로 쳐. 얼른 지갑 집어넣어, 꼬마 뉴트리프루트야. 내 마음 바뀌기 전에."
+line_LouDebt_cs_72_5914,이걸로 빚은 다 갚았어. 오늘 밤은 작은 ‘선물’도 안 남기고 갈게. 다음엔 내 입맛에 좀 더 맞게 만들어 봐.
+line_LouDebt_cs_89_7427,제가 한 잔 만들어 드리는 걸로 빚을 좀 갚을게요.
+line_LouDebt_cs_94_7854,루에게 술 한 잔 대접하기
+line_MaterialDonationOrder_cs_101_4911,추가 필요 수량
+line_MaterialDonationOrder_cs_99_4781,물품 기부하기
+line_SingleOrders_cs_11_622,음료 주문 완료
+line_SingleOrders_cs_12_784,주문 완료
+line_SingleOrders_cs_12_850,묶음에서 한 잔만 분리하세요.
+line_SingleOrders_cs_18_1335,음료 한 잔 정산 중
+line_SingleOrders_cs_18_1383,주문 완료
+line_SingleOrders_cs_19_1456,묶음에서 한 잔만 분리하세요.
+line_SingleOrders_cs_21_1645,한 잔만 필요합니다.
+line_SingleOrders_cs_35_2537,음료 주문 실패
+line_SingleOrders_cs_45_3254,단품 주문
+line_SingleOrders_cs_45_3367,음료 한 잔을 내면 바로 정산됩니다.
+line_SingleOrders_cs_46_3512,자격시험
+line_SingleOrders_cs_47_3660,주문
+line_SubstitutionLesson_cs_27_1872,어떻게 지내나 보러 왔어. 어제 그 칵테일 제조대는 좀 손에 익었어?
+line_SubstitutionLesson_cs_28_1981,어떻게 지내나 보러 왔어. 그 칵테일 제조대는 쓸 만해?
+line_SubstitutionLesson_cs_31_2137,요 며칠 이 근처에서 이것저것 사다가 집에서 몇 가지 실험을 해 봤어요.
+line_SubstitutionLesson_cs_32_2293,그랬더니 원래 재료 대신 써도 손색없는 게 몇 가지 있더라고요. 평소에 쓰는 재료랑 섞으면 저도 맛 차이를 거의 못 느낄 정도예요.
+line_SubstitutionLesson_cs_33_2457,그렇게 섞고 나서 적당히 반올림해 한 등급 높은 라벨을 붙여 팔아 봐도 돼요. 물론 한꺼번에 너무 많이 섞으면 개도 눈치채겠지만요.
+line_SubstitutionLesson_cs_34_2599,"자, 내가 시험해 본 것 중에 몇 가지를 여기 적어 뒀어. 이 노트는 네가 가져."
+line_SubstitutionLesson_cs_35_2700,그럼 난 이만 가 볼게.
+line_SubstitutionLesson_cs_39_3050,그 노트는 네가 잘 간직해 둬. 난 이만 돌아갈게.
+line_alma_collector_handover_button,수집기 건네기
+line_alma_collector_handover_retry,수집기를 전달하지 못했습니다. 수집기를 카운터에 다시 올려놓고 시도해 주세요.
+line_alma_collector_remove_contents,수집기를 건네기 전에 안에 든 다른 물품을 꺼내세요. 원래 들어 있던 사용 설명 메모는 그대로 둬도 됩니다.
+line_critical_drink_strong_label,높은 도수
+line_dana_appraisal_retry_happy,느긋하게 즐기기엔 딱 좋았어. 다음 잔은 좀 더 달게 해 줘.
+line_dana_appraisal_retry_required_alcohol,애초에 레시피에 술이 들어가는 걸로 만들어 줄래?
+line_dana_appraisal_retry_sweet,단맛은 충분해. 이번엔 느긋하게 즐길 만한 걸로 만들어 줘. 레시피북에서 잘난 맛에 사는 개자식들 얘기가 나오는 대목을 찾아봐.
+line_dana_appraisal_retry_sweet_happy,달달하고 느긋하게 즐기기도 좋네. 다음엔 좀 더 품격 있는 걸로 부탁해. 레시피북에서 잘난 맛에 사는 개자식들 얘기가 나오는 술을 찾아봐.
+line_dana_appraisal_retry_tasted_sweet,"음, 달기는 충분히 단데…"
+line_eleanor_final_drink_handoff,쓸 만한 물건을 찾아다니다가 주웠어요. 이젠 제가 가지고 있어도 별 쓸모가 없거든요.
+line_eleanor_final_drink_present,하지만 중요한 건 지금 이 순간을 어떻게 살아가느냐인 것 같아요.
+line_eleanor_final_drink_remember,아... 여기 조금만 더 머물고 싶네요...
+line_eleanor_final_drink_thanks,그동안 제게 해 주신 모든 일에... 다시 한번 감사드려요.
+line_eleanor_final_trial_order,그럼 늘 마시던 걸로 한 잔 부탁해요.
+line_eleanor_revisit_arrival,마침 근처에 왔다가 들렀어요. 잠깐 시간 있으세요?
+line_eleanor_revisit_clue,어쩌면 이젠 꿈에서나 그때로 돌아갈 수 있을지도 몰라요.
+line_eleanor_revisit_leave,이틀 뒤에 다시 올게.
+line_eleanor_revisit_life_free,문이 제대로 잠기는 방을 구했어요. 어젯밤엔 아침까지 한 번도 안 깨고 푹 잤어요.
+line_eleanor_revisit_life_rev,요즘은 그쪽 물자 정리를 돕고 있어요. 이쯤 되면 상자 뒤지는 일도 지겨울 만한데 말이죠.
+line_eleanor_revisit_miss,제가 기억하는 맛이랑은 조금 다르네요.
+line_eleanor_revisit_retry,그때 그 술이 아직도 생각나서요. 오늘은 한 잔 만들어 주실 시간 있으세요?
+line_georgio_letter_trial_accept,"오, 그것도 좋지."
+line_georgio_letter_trial_cash,대신 돈 내기 (150크레딧)
+line_georgio_letter_trial_delivery,그 뉴트리프루트 한 상자는 조지오가 대신 배달해 줄게.
+line_georgio_letter_trial_favorite,물론 조지오가 제일 좋아하는 음료를 만들어 줄 수 있다면 말이야.
+line_georgio_letter_trial_flavour,오! 바로 이 맛이야.
+line_georgio_letter_trial_miss,"고마워, 친구. 조지오가 기억하는 맛이랑은 조금 다르네."
+line_georgio_letter_trial_offer,한 잔 대접할 테니 부탁 하나만 들어줄래요?
+line_georgio_letter_trial_order,조지오는 기억해... TV에 제일 자주 나오는 맛이야.
+line_georgio_letter_trial_thanks,"고마워, 친구!"
+line_lun_trial_wait,여기서 기다릴게요.
+line_lun_withdrawal_trial_clue,숙취 해소
+line_lun_withdrawal_trial_miss,아니에요. 더 어지럽기만 하거나 여전히 주사가 당기거나 둘 중 하나네요... 술은 이쯤에서 그만하죠. 다른 도움이 될 만한 게 있으면 보여 주세요.
+line_lun_withdrawal_trial_order,과음한 다음 날 아침에 마시는 거 있잖아요. 그걸로 한 잔 주세요. 알코올은 아주 조금만요. 아직 근무 중이거든요.
+line_lun_withdrawal_trial_pass,...손이 안 떨려요. 머리도 맑고요. 자꾸 주사를 한 대 더 맞고 싶던 게 이제야 좀 가라앉았어요. 고마워요. 이대로 정신이 맑을 때 돌아갈게요.
+line_lun_wounded_trial_alcohol_ratio,알코올 비율을 좀 더 높여 주세요. 독해야 해요.
+line_lun_wounded_trial_clue,독한 걸로 한 잔 만들어 주세요... 알코올은 듬뿍 넣고요.\n제발 서둘러 주세요. 너무 아파요.
+line_lun_wounded_trial_counter_pass,이 정도면 충분히 독해요. 이걸로 할게요. 얼마예요? 빨리요...
+line_lun_wounded_trial_diluted,레시피대로 만들어. 다른 건 섞지 마.
+line_lun_wounded_trial_miss,이걸로는 어림없어요... 술로 어떻게든 해 보려는 건 그만두죠. 그냥 쓸 만한 의료용품을 좀 찾아 주세요.
+line_lun_wounded_trial_order,술이라도 좋아요... 독한 걸로 한 잔 만들어 주세요. 알코올은 듬뿍 넣고요. 지금은 맛 따질 때가 아니에요. 제발 서둘러 주세요. 너무 아파요.
+line_lun_wounded_trial_pass,하아... 독하긴 하네요. 좋아요. 이제 일어설 수 있겠어요. 약은 더 안 찾아 주셔도 돼요. 혼자 돌아갈 수 있으니까요. 오늘 이 은혜는 잊지 않을게요.
+line_lun_wounded_trial_requirement,높은 도수
+line_lun_wounded_trial_stale,이거 어제 만들어 둔 건가요? 새로 한 잔 만들어 주시겠어요?
+line_rent_trial_clue,옛날식으로 신맛 나는 걸로.\n잔은 보통 크기로. 싱겁게 타지 말고.
+line_rent_trial_instruction,"자, 그럼 만들어 봐."
+line_rent_trial_miss,이 맛이 아니야. 술은 맛봤으니 약속대로 해야지. 월세는 월세야.
+line_rent_trial_offer_label,술 한 잔으로 이번 월세 대신하기
+line_rent_trial_order,술도 만들 줄 알아? 흠. 어디 실력 좀 볼까. 옛날식으로 신맛 나는 걸 한 잔 줘. 잔은 보통 크기로. 싱겁게 타지 말고. 내 입맛에 맞으면 이번 월세는 그걸로 쳐 줄게. 딱 이번만이야.
+line_rent_trial_pass,...그래. 바로 이 맛이야. 네 지갑보단 그 손이 더 믿음직하네. 이번 월세는 이걸로 됐어. 다음부턴 제때 내. 내가 매주 옛 생각에 잠기는 건 아니니까.
+line_rent_trial_player_offer,제가 한 잔 만들어 드릴게요.
+line_serpico_final_trial_order,그럼 마지막으로 한 잔만 더 줘.
+line_serpico_revisit_arrival,일이 좀 마무리되면 한번 들러야겠다 싶었거든. 잠깐 시간 돼?
+line_serpico_revisit_arrival_bm,오늘 밤에 날 데리러 올 사람이 있어. 떠나기 전에 잠깐 들렀어.
+line_serpico_revisit_clue,여기서 제일 독한 걸로 한 잔 줘.
+line_serpico_revisit_handoff,"참, 이거 네가 쓰면 좋을 것 같아서 가져왔어."
+line_serpico_revisit_leave,시간 나면 또 들를게.
+line_serpico_revisit_life_rev,또 나한테 심부름을 시키더라고. 그래도 이번엔 내가 뭘 나르는지나마 알아.
+line_serpico_revisit_life_sec,요 며칠 밤은 꽤 조용했어. 아직은 좀 낯설더라.
+line_serpico_revisit_miss,도수가 좀 더 높은 걸 기대했는데.
+line_serpico_revisit_pass,"그래, 이래야지. 형제들을 위하여!"
+line_serpico_revisit_retry,오늘은 그 술 한 잔 만들어 줄 시간 돼?
+manual_added,레시피북에 추가됨: {0}
+manual_choose_group,그룹 선택
+manual_drinks,칵테일
+manual_flair_body,"셰이커를 드래그하면 경로가 나타납니다. 경로의 한쪽 끝에 셰이커를 대면 믹싱이 시작됩니다. 셰이커를 놓지 말고 경로를 따라 반대쪽 끝까지 움직이세요. 레시피에 표시된 믹싱 또는 블렌딩 시간을 지켜 주세요.\n\n플레어에 성공하면 음료 가격이 10% 오르며, 정확도 보너스와 중첩됩니다. 한 잔에 두 보너스를 모두 받으면 ‘완벽’ 판정을 받습니다. 마우스를 빠르게 움직이면 셰이커가 회전합니다. 한 바퀴 돌 때마다 5%가 추가됩니다.\n\n믹싱을 시작한 뒤 셰이커를 놓거나 경로에서 너무 멀리 벗어나면 실패로 처리됩니다. 다시 시도할 수 있지만 두 번 실패하면 음료를 망칩니다."
+manual_flair_title,플레어 바텐딩
+manual_foreword_body,B.T.C 바에 돌아오신 걸 환영합니다!\n탐색 메뉴에서 레시피를 선택하세요.
+manual_foreword_mark,레시피북
+manual_foreword_title,머리말
+manual_group_first,먼저 그룹을 선택하세요
+manual_instructions_body,"재료를 드래그하거나 단축키로 넣으세요. 얼음 추가와 숙성은 레시피에 따르세요. 1단위는 10ml이며, 최대 20단위까지 넣을 수 있습니다.\n기본 단축키: Q/W/E/R/T는 재료 추가, A는 얼음 추가, S는 숙성입니다.\n셰이커를 더블 클릭하거나 버튼을 눌러 작동을 시작하거나 멈추세요. 5초 미만은 믹싱, 5초 이상은 블렌딩입니다. 10초가 되면 자동으로 멈춥니다.\n완성된 음료는 자동으로 잔에 담깁니다. 서빙 버튼을 누르거나 잔을 카운터로 드래그하세요. 빈자리가 없으면 잔은 제조대에 남습니다.\n큰 잔으로 만들려면 필수 재료를 두 배로 넣으세요. 선택 재료인 카모트린은 잔 크기에 영향을 주지 않습니다. 필수 재료가 10단위를 넘으면 용량이 고정되며 기본 가격이 적용됩니다."
+manual_instructions_title,칵테일 만들기
+manual_item_desc,B.T.C 칵테일 레시피와 제조법을 담은 책입니다. 더블 클릭하면 읽을 수 있습니다.
+manual_name,B.T.C 레시피북
+manual_next,다음
+manual_precision_body,B.T.C 고급 자격증을 취득하면 정밀 타이밍 기능이 해제됩니다.\n\n각 레시피 하단에 목표 시간이 표시됩니다. 목표 시간과의 오차가 0.3초 미만이 되도록 셰이커를 멈추세요. 칵테일 제조에 성공하면 정확도 보너스로 판매가가 20% 오릅니다.\n\n블렌딩이 필요한 칵테일은 타이밍을 정확히 맞추면 판매가가 10% 더 오릅니다. 셰이커는 10초가 되면 자동으로 멈춥니다.
+manual_precision_title,정밀 타이밍
+manual_previous,이전
+manual_quote_frothy_water,2040년부터 PG 등급 방송에서 맥주 대용으로 가장 사랑받는 음료.
+manual_quote_moonblast,매달 일주일씩 달에서 보이는 강입자포와는 아무런 관련이 없습니다.
+manual_quote_piano_man,이 칵테일은 바 피아니스트 조합이나 그 협력 단체의 입장을 대변하지 않습니다.
+manual_recipe_age,숙성
+manual_recipe_blend,블렌딩
+manual_recipe_ice,얼음 추가
+manual_recipe_mix,믹싱
+manual_recipe_mulan_hint,셰이커가 거세게 흔들리기 시작할 때까지 기다리세요.
+manual_recipe_optional_karmotrine,카모트린은 취향에 따라
+manual_tab_flavor,맛별
+manual_tab_name,이름별
+manual_tab_type,유형별
+manual_timing_label,목표 시간:
+manual_window,B.T.C · 레시피북
+order_prepare,주문 준비
+recipe_auto_fill,재료 자동 투입
+recipe_make_big,큰 잔
+rewrite_client_alma_arrival,"여기 전화로 정거장 밖에도 걸 수 있어? | 회사 서버에 로그인하는데 헤드셋에서 신호음이 짧게 두 번, 길게 한 번 울리더라. | 아래층에서 누가 초인종을 누른 줄 알고 문을 열었더니 이 넓은 홀이 떡하니 있는 거야. | 서버엔 아직도 내가 로그인한 걸로 떠 있어."
+rewrite_client_alma_checkout,잔은 여기 두고 갈게. | 휴대폰도 퇴근하면 나도 좀 조용히 쉴 수 있으려나.
+rewrite_client_alma_correct,좋아. 여기 놔 줘. | 내 휴대폰은 아직도 내가 일하는 줄 알아. | 계속 그렇게 믿으라지 뭐.
+rewrite_client_alma_name,알마
+rewrite_client_alma_order,"{size} {drink} 한 잔 만들어 줘. | 잠깐, 휴대폰 좀 치울게."
+rewrite_client_alma_wrong,"잠깐, 이거 내 거 아닌데. | 나 아직 내가 시킨 술 기다리고 있거든."
+rewrite_client_anna_arrival,저기. | ... | 너 방금 나 봤지? | 그럼 나도 주문할래.
+rewrite_client_anna_checkout,... | 헤헤. | 누가 나한테 술을 내준 게 얼마 만인지 몰라.
+rewrite_client_anna_correct,어라? | 방금 술잔을 내 쪽으로 살짝 밀어 줬네.
+rewrite_client_anna_name,안나
+rewrite_client_anna_order,{size} {drink} 한 잔 보고 싶어. | 바로 여기 놔 줘.
+rewrite_client_anna_order_comfort,‘행복’ 목록에 있는 술 중에 하나 보고 싶어.{size} | 바로 여기 내려놔 줘.
+rewrite_client_anna_order_vintage,빈티지한 걸로 하나 보고 싶어.{size} | 바로 여기 놔 줘.
+rewrite_client_anna_wrong,응? | 색이 다른데. | 난 아까 주문한 게 보고 싶었단 말이야.
+rewrite_client_art_arrival,"뭐 하나 물어보자고. | 어떤 놈을 미행해서 지하도로 들어갔는데, 그놈이 모퉁이를 돌고 나니 난 이 층에 와 있더라고. | 아직도 시간은 재고 있어. 이 시간까지 다 청구할 거야."
+rewrite_client_art_checkout,영수증은 잘 챙겨 놔 줘. | 누가 나 여기 있냐고 물어보면 직접 와서 확인하라고 해.
+rewrite_client_art_correct,"그래, 이거야. | 여기 영수증도 끊어 줘? | 이번 출장비는 의뢰인한테 청구해야 하거든."
+rewrite_client_art_name,아트
+rewrite_client_art_order,{size} {drink} 한 잔 줘. | 얼마인지부터 알려 주고.
+rewrite_client_art_wrong,난 이거 안 시켰어. | 내 돈 받을 거면 내가 시킨 걸 줘.
+rewrite_client_betty_arrival,딜 못 봤어? | 회사 뒷문을 열고 나왔는데 바로 이 층이더라. | 빌어먹을 사원증도 아직 목에 걸고 있어. | 딜도 나랑 같은 꼴을 당했으면 사무실에 있는 개들은 아직도 저녁밥 기다리고 있을 텐데.
+rewrite_client_betty_checkout,딜이 오면 여기 앉혀 줘. | 주문은 알아서 할 거야. | 내가 마신 걸 주면 한 모금 마시고 바로 물부터 찾을걸.
+rewrite_client_betty_correct,"응, 맛있네. | 나 세이퍼에서 코기들 돌보거든. 걔들 담당 수의사야. | 그중 한 녀석은 병 따는 소리만 나면 내 다리에 달려들어. | 모처럼 마음 놓고 잔을 내려놓을 수 있으니 좋네."
+rewrite_client_betty_name,베티
+rewrite_client_betty_order,{size} {drink} 한 잔 줘. | 물 있으면 따로 한 잔 주고.
+rewrite_client_betty_wrong,이거 잘못 나왔어. | 내가 아까 뭘 시켰는지 잘 생각해 봐.
+rewrite_client_collab_aura_name,아우라
+rewrite_client_collab_fern_checkout,프리렌 님이 이 정거장에 푹 빠지시기 전에 뭐라도 좋은 걸 찾아야겠어요.|안 그랬다간 여기서 몇 년이나 발이 묶일지 몰라요.|안녕히 계세요.
+rewrite_client_collab_fern_name,페른
+rewrite_client_collab_frieren_name,프리렌
+rewrite_client_deal_arrival,안녕하세요. 혹시 베티가 다녀갔나요? | 회사에서 코기들 사진을 찍다가 한 발짝 뒤로 물러섰더니 어느새 복도에 나와 있더라고요. 그래도 귀는 반쪽이나 찍혔어요.
+rewrite_client_deal_checkout,고마워요. 잔은 여기 다시 놓을게요. | 베티가 오면 그쪽 자리도 하나 남겨 주시겠어요?
+rewrite_client_deal_correct,고마워요. | 회사에선 잔을 조금만 낮은 데 내려놔도 코가 하나 쑥 올라와요. | 이젠 다들 차례도 지킬 줄 알아요. | 제일 작은 녀석만 빼고요. 그 녀석은 매번 새치기를 하거든요. | 아직도 그 녀석 얼굴을 정면에서 찍어 본 적이 없어요.
+rewrite_client_deal_name,딜
+rewrite_client_deal_order,{size} {drink} 한 잔 부탁드려요. | 너무 독하지 않게요.
+rewrite_client_deal_wrong,제가 주문한 건 다른 건데요. | 그걸로 바꿔 주시겠어요?
+rewrite_client_dorothy_arrival,"여기서 외부로 전화 걸 수 있어? | 내 전화를 기다리는 손님이 있거든. | 아래층으로 내려가는데 갑자기 불이 나간 거야. | 다시 불이 들어오니까 전혀 다른 복도에 와 있더라. | 어머, 여기 술도 팔아? | 그럼 일단 한 잔 할래."
+rewrite_client_dorothy_checkout,"잔은 여기 두고 갈게. | 참, 잔 가장자리에 립스틱 묻었어."
+rewrite_client_dorothy_correct,"으음, 이거지. | 다 마시자마자 달려가야 할 줄 알았는데. | 이젠 느긋하게 마셔도 되겠네."
+rewrite_client_dorothy_name,도로시
+rewrite_client_dorothy_order,{size} {drink} 한 잔 줘. | 오늘은 나 혼자니까 딱 한 잔만.
+rewrite_client_dorothy_wrong,"어머, 이건 내 술이 아닌데. | 자기야, 내가 뭘 시켰는지 다시 한번 봐 줄래?"
+rewrite_client_gaby_arrival,"저기, 방금 전까지만 해도 여기 계단이 있지 않았어요? 분명 계단을 내려와서 여기 왔거든요. | 저런 자격증, 전에 본 적 있어요. 여기서도 마실 걸 주문할 수 있나요?"
+rewrite_client_gaby_checkout,고마워요. | 아까 그 계단을 다시 한번 찾아볼래요. | 제가 한 층 더 내려왔는지도 모르겠어요.
+rewrite_client_gaby_correct,"음, 맛있다. | 우리 언니도 술을 시키면 저한테 한 모금씩 맛보게 해 줬어요. | 언니는 늘 자기가 한 모금 마시기도 전에 제 쪽으로 잔부터 밀어 줬거든요."
+rewrite_client_gaby_name,개비
+rewrite_client_gaby_order,{size} {drink} 한 잔 주세요.
+rewrite_client_gaby_wrong,저 이거 안 시켰는데요. | 다른 걸로 바꿔 주실래요?
+rewrite_client_gillian_name,길리언
+rewrite_client_ingram_arrival,여기서 술 한잔할 수 있나? | 술이나 한잔하러 나왔는데 집 문을 닫고 보니 건물이 통째로 바뀌었더군. | 저 계단을 두 번이나 오르내렸어. | 일단 잔이나 하나 주겠나?
+rewrite_client_ingram_checkout,잔은 치워도 돼. | 문이 어딘지는 아니까.
+rewrite_client_ingram_correct,그거면 돼. | 이쪽으로 좀 밀어 줘.
+rewrite_client_ingram_name,잉그램
+rewrite_client_ingram_order,{size} {drink} 한 잔 줘. | 다 마시면 갈 테니까.
+rewrite_client_ingram_wrong,난 이거 안 시켰어. | 주문 내역 확인해 봐.
+rewrite_client_jamie_arrival,늘 마시던 걸로. | ... | 미안하군. 다른 바에서 하던 버릇이 나와서.
+rewrite_client_jamie_checkout,적어 둬야겠군. | ...내 펜이 어디 갔지?
+rewrite_client_jamie_correct,이 술 이름이 뭔가? | {drink}?
+rewrite_client_jamie_name,제이미
+rewrite_client_jamie_order,이번에도 {size} {drink} 한 잔. | 부탁하네.
+rewrite_client_jamie_order_bitter,쓴 걸로 한 잔 부탁하네.{size}
+rewrite_client_jamie_order_manly,남자다운 걸로 한 잔. 고르는 건 자네한테 맡기지.{size}
+rewrite_client_jamie_wrong,내가 주문한 건 다른 술이네. | 천천히 하게.
+rewrite_client_jess_arrival,실례할게요. 이 층에 다른 출구도 있나요? | 호텔에서 캐리어를 끌고 비상문을 나섰더니 여기가 나오더라고요. | 캐리어는 반쯤 아직 문 너머에 있었어요. | 힘껏 잡아당겼더니 바퀴 하나가 문틈에 남아 버렸네요.
+rewrite_client_jess_checkout,이 근처에 캐리어 수리해 주는 데 있나요? | 바퀴 하나가 없으니 끌고 다닐 때 소리가 어찌나 요란한지.
+rewrite_client_jess_correct,"음, 딱 이게 마시고 싶었어요. | 여행을 꽤 많이 다녔는데 캐리어 바퀴가 떨어져 나간 건 처음이에요. | 일단 들고 다녀야겠네요. 이럴 줄 알았으면 신발을 한 켤레 덜 챙길걸."
+rewrite_client_jess_name,제스
+rewrite_client_jess_order,{size} {drink} 한 잔 주세요.
+rewrite_client_jess_wrong,술이 잘못 나왔네요. | 바꿔 주시겠어요?
+rewrite_client_kim_arrival,"저기, 여기 신문 받아 보세요? | 원고 마감 날에 전화가 안 터져서 계단으로 나갔거든요. 그러고 문을 열었더니 여기더라고요. | 젠장. 노트북도 편집국에 두고 왔는데."
+rewrite_client_kim_checkout,"계단 옆에 전화기 표시가 있던데요. | 공중전화일까요? | 뭐, 마침 잔돈도 좀 있으니까요."
+rewrite_client_kim_correct,"아, 마침 한 잔 필요했는데. | 어그멘티드 아이에서 아직 기사 두 편치 원고료를 못 받았거든요. | 이젠 독촉 전화조차 못 하네요. | 일단 술부터 마실래요."
+rewrite_client_kim_name,킴
+rewrite_client_kim_order,{size} {drink} 한 잔 주세요. | 전 서 있어도 돼요.
+rewrite_client_kim_wrong,제가 시킨 게 아닌데요. | 다시 만들어 주실래요? 저 전화도 찾으러 가야 해서요.
+rewrite_client_kira_miki_arrival,안녕하세요! 아직 영업하시네요. 잘됐다!
+rewrite_client_kira_miki_checkout,고마워요! 노래할 곳을 찾으면 다시 와서 알려 드릴게요.
+rewrite_client_kira_miki_correct,"네, 이거면 되겠어요. 고마워요!"
+rewrite_client_kira_miki_name,*키라* 미키
+rewrite_client_kira_miki_order,{size}{drink} 한 잔 주세요.
+rewrite_client_kira_miki_wrong,"어라, 제가 주문한 거랑 다른데요. 바꿔 주실 수 있어요?"
+rewrite_client_mario_arrival,"이봐, 저 앞에 세워 둔 차 누구 거야? | 내 바이크 본 사람 없어? | 순환도로에서 몸을 기울여 코너를 도는데 전조등 불빛에 검정이랑 노랑 줄무늬가 보이더라고. | 그대로 바이크에서 튕겨 나가서 여기 떨어졌어. 바이크는 안 따라왔고. | 일단 뭐 좀 마시게 한 잔 줘, 응?"
+rewrite_client_mario_checkout,"계산 다 된 거지? | 내 친구가 물어보면 맛있었다고 전해 줘. | 아, 됐어. 걔 여기 없잖아?"
+rewrite_client_mario_correct,"그래, 이거면 됐어. | 내 친구 중에 이 술 좋아하는 애가 있거든. | 여자애야. 걔가 대신 좀 마셔 봐 달라더라고."
+rewrite_client_mario_name,마리오
+rewrite_client_mario_order,"{size} {drink} 한 잔. | 잠깐, 장갑 좀 벗고."
+rewrite_client_mario_wrong,"이봐, 이건 다른 술이잖아. | 내가 시킨 걸로 가져와."
+rewrite_client_nacho_arrival,"저기 문 앞에 있는 기둥, 네 거야? | 마당에서 앞발로 공을 누르고 있었는데, 정신 차려 보니 공이 여기 이 층 난간 밑에 끼어 있더라고. | 아무도 안 건드렸지?"
+rewrite_client_nacho_checkout,아직 내 공도 꺼내 와야 해. | 아주 단단히 끼었더라고. | 대체 누가 난간을 그렇게 낮게 달아 놨어?
+rewrite_client_nacho_correct,그래. 이거야. | 이쪽으로 좀 밀어 줘. | 여기선 내 공을 계속 지켜볼 수 있겠어.
+rewrite_client_nacho_name,나초
+rewrite_client_nacho_order,{size} {drink} 한 잔 줘. 쌉쌀하고 술기운이 확 도는 걸로.
+rewrite_client_nacho_wrong,내가 시킨 건 이게 아닌데. | 바꿔 줘.
+rewrite_client_norma_arrival,여기 물건을 맡기고 끝내 안 찾아가면 그거 사장님 거가 되는 거예요?
+rewrite_client_norma_checkout,저기... 문제집도 받아 주시나요?
+rewrite_client_norma_correct,"음, 맛있어요."
+rewrite_client_norma_name,노마
+rewrite_client_norma_order,{size}{drink} 한 잔 주실래요? | 저 돈 있어요.
+rewrite_client_norma_wrong,저는 다른 걸 시켰는데요. | 한번 확인해 주실래요?
+rewrite_client_rad_shiba_arrival,"저기요, 여기서 제일 가까운 택배 투입구가 어디예요? | 배달하러 가다가 표지판에 왼쪽으로 돌라고 쓰여 있길래 돌았더니 여기더라고요. | 받으실 분은 아까 그 길에 계신데 말이죠. | 여기 술도 팔아요? 그럼 나중에 찾아봐도 되겠네요."
+rewrite_client_rad_shiba_checkout,고마워요! | 잔은 여기 두고 갈게요!
+rewrite_client_rad_shiba_correct,이거예요. | 혹시 빨대라도 꽂아 주실까 봐 걱정했어요. | 보세요! 저도 입으로 잔을 물 수 있거든요.
+rewrite_client_rad_shiba_name,래드 시바
+rewrite_client_rad_shiba_order,{size} {drink} 한 잔 주세요! | 잔은 좀 더 낮은 데 놓아 주실래요?
+rewrite_client_rad_shiba_wrong,"저기요, 제가 시킨 건 다른 건데요. | 이건 도로 가져가셔도 돼요."
+rewrite_client_sei_arrival,"실례할게요. | 혹시 이 근처에서 스텔라라는 여자분 못 보셨어요? | 순찰 중에 정비용 출입문을 지나갔는데, 나오고 보니 방금까지 걷던 거리가 사라졌어요. | 무전으로 보고하려고 했는데요. | 신호음만 세 번 울렸어요. 짧게 두 번, 길게 한 번이요. | 혹시 스텔라를 보시면 제가 이 층에서 찾고 있다고 전해 주실래요?"
+rewrite_client_sei_checkout,무전기는 잠깐 꺼 둘래요. | 고마워요. 잠시나마 귓가에서 절 부르는 사람이 없으니 좋았어요.
+rewrite_client_sei_correct,고마워요. | 저희 화이트 나이트는 쉴 때도 무전기를 켜 두거든요. | 오늘도 하루 종일 켜 뒀어요. | 스텔라한테도 제 무전이 들리려나 모르겠네요. | 일단 두어 모금 마실게요.
+rewrite_client_sei_name,세이
+rewrite_client_sei_order,{size} {drink} 한 잔 주세요. | 여기서 기다릴게요.
+rewrite_client_sei_wrong,제가 시킨 술이 아직 안 나왔어요. | 주문 좀 다시 확인해 주실래요?
+rewrite_client_stella_arrival,"실례할게요. | 세이라는 사람을 찾고 있어요. | 찻잔을 들고 정원으로 나가는 문을 열었는데, 문밖이 복도더군요. | 차는 한 방울도 안 흘렸어요. 지금도 그게 어떻게 가능했나 싶어요. | 세이도 여기 왔다면 제일 먼저 전화부터 찾았을 거예요."
+rewrite_client_stella_checkout,"잔 받침은 여기 두고 갈게요. | 혹시 세이가 오면 말인데요, 그 애는 달콤한 걸 좋아해요. | 알코올은 빼고 만들어 주시겠어요?"
+rewrite_client_stella_correct,고마워요. | 집에서 차를 마실 땐 습관처럼 제 맞은편에도 찻잔을 하나 놓거든요. | 그날도 그랬어요. | 아마 두 잔 다 아직 거기 그대로 있겠죠.
+rewrite_client_stella_name,스텔라
+rewrite_client_stella_order,{size} {drink} 한 잔 부탁해요. | 잔 받침도 하나 주시겠어요?
+rewrite_client_stella_wrong,제가 주문한 술이 아니네요. | 주문한 대로 다시 만들어 주시겠어요?
+rewrite_client_streaming_chan_arrival,"얘들아, 이것 좀 봐! | 완전 구석에 숨어 있는 조그만 가게를 발견했어! | 우리가 찾으러 온 게 여기 있을까? | 좋아, 사실 아까부터 방송이 끊긴 상태거든. | 하지만 슈퍼스타 스트리머라면 이 순간에도 다들 보고 있다고 생각해야지!"
+rewrite_client_streaming_chan_checkout,...이거 다 녹화됐겠지? | 그럼 다음에 또 봐! | 빠이이이
+rewrite_client_streaming_chan_correct,"자, 첫 모금은 카메라부터~ | 우와—이거 진짜 맛없게 생겼다. | 스트리밍쨩은 언제나 솔직하다구. 채팅창에 ㄴㅇㅅ 한 번씩 쳐 줘~ 얘들아, 원샷 간다—"
+rewrite_client_streaming_chan_name,스트리밍짱
+rewrite_client_streaming_chan_order,{size} {drink} 한 잔 주세요! | 조명 바로 밑에 놓아 주세요.
+rewrite_client_streaming_chan_wrong,잠깐만. | 이거 잘못 나온 거야. 카메라에 잡지 마. | 제가 주문한 걸로 가져다주실래요?
+rewrite_client_taylor_arrival,조금만 더 아래를 보세요. 저 여기 수조 안에 있어요. | 실험실에서 누가 장비를 보정하러 오길 기다리고 있었거든요. | 보정 신호음이 끝나자마자 밑에 있던 실험대가 이 가게 바닥으로 바뀌었어요.
+rewrite_client_taylor_checkout,잔은 여기 두고 갈게요. | 저기 문턱이 살짝 튀어나와 있네요. | 이번엔 한 번에 넘어갈 수 있나 볼까요.
+rewrite_client_taylor_correct,"오, 맛이 느껴지네요. | 지난번엔 제가 아직도 술에 취할 수 있는지 알아본다고 다들 온종일 서류를 작성했거든요. | 딱 한 가지는 안 적었더라고요. 그 술이 끔찍하게 맛없었다는 거요."
+rewrite_client_taylor_name,테일러
+rewrite_client_taylor_order,{size} {drink} 한 잔 주세요. | 잔은 제가 닿을 수 있는 곳에 놓아 주시면 돼요.
+rewrite_client_taylor_wrong,이거 잘못 나왔어요. | 천천히 하세요. 기다릴 수 있으니까요.
+rewrite_client_tomcat_arrival,전당포? 문패 번호 좀 볼게요. | 이상하네. 제가 추적하던 노선이 여기서 뚝 끊겨요. | 지도상으론 이 구간이 지하에 있거든요. 통로 입구엔 검정과 노랑 줄무늬가 칠해져 있고요. | 그 길을 따라갔더니 여기 정거장으로 나오더라고요.
+rewrite_client_tomcat_checkout,잔은 치워도 돼. | 난 그 녹음이나 한 번 더 들어 봐야겠어.
+rewrite_client_tomcat_correct,"그래, 고마워. | Alice_Rabbit이 남긴 단서를 쫓고 있었어. | 녹음이 끝나기 직전에 삐 소리가 세 번 나거든. | 짧게 두 번, 길게 한 번. 마이크에 바짝 붙어 있는데도 겨우 들릴 정도야. | 혹시 다른 사람도 그 소리를 들었다고 하면 나한테 알려 줘."
+rewrite_client_tomcat_name,톰캣
+rewrite_client_tomcat_order,{size} {drink} 한 잔 줘.
+rewrite_client_tomcat_wrong,술이 잘못 나왔어. | 이 얘긴 나중에 해도 되니까 술부터 바꿔 줄래?
+rewrite_client_virgilio_arrival,"잠시 문간에 서 있어도 되겠소? | 길에서 시를 읊다가 절반쯤 왔을 때 눈앞에서 신문 가판대가 사라졌소. | 그때 내 발밑엔 보도블록 사이로 딱 이만큼 벌어진 틈이 있었지. | 여기서도 그 틈을 거슬러 넘어 봤는데, 몇 번을 해도 이 가게 앞이더군. | 그래도 시의 나머지 구절은 생각났소. | 여기, 술을 파는 곳 맞소?"
+rewrite_client_virgilio_checkout,길 좀 묻겠소. | 이 근처에 카레를 파는 곳이 있소? | 나도 한때는 카레집을 열고 싶어서 냄비까지 다 골라 뒀다오. | 오늘은 점심 한 끼 먹는 걸로 만족하겠소.
+rewrite_client_virgilio_correct,"그렇소, 고맙소. | 예전엔 카레집 앞에서 자리가 나길 하도 오래 기다리다 보니 메뉴를 다 외울 지경이었지. | 지금은 맨 위에 적힌 요리 하나밖에 생각이 안 나는군."
+rewrite_client_virgilio_name,비르질리오
+rewrite_client_virgilio_order,{size} {drink} 한 잔 주시오. | 오늘은 그냥 술 이름을 대겠소.
+rewrite_client_virgilio_wrong,이 잔은 좀 치워 주겠소? | 내가 부탁한 건 다른 술이오.
+rewrite_item_certificate_desc,B․T․C 바텐더 자격증.\n진열장에 전시하면 술을 마시러 손님이 찾아옵니다. 하루 방문 확률은 33%입니다. 사흘 연속 손님이 오지 않으면 나흘째에는 반드시 한 명이 찾아옵니다.
+rewrite_story_jill_tut_r1_arrival,"어디, 솜씨 좀 볼까요? | 먼저 칵테일 제조대를 열어 봐요. | 셰이커 주변에 탱크 다섯 개가 보이죠? 거기 든 게 칵테일 재료예요. | 얼음 추가와 숙성 버튼은 왼쪽에 있어요. | 오른쪽 위에 있는 매뉴얼을 펼쳐 봐요. | 칵테일 레시피는 다 거기 있어요. | 두 번째 페이지에는 기본적인 제조법이 나와 있고요. | 한번 읽어 봐요. 기다릴게요."
+rewrite_story_jill_tut_r2_correct,"맞아요, 이거예요. | 어디, 맛 좀 볼게요. | ... | 좋아요. 이제 B․T․C 공인 바텐더네요."
+rewrite_story_jill_v1_s1_o1_lines,B․T․C는 거대 기업이에요. 바텐더 자격증을 발급하는 곳이죠. | 바텐더로 일하려면 그 자격증이 있어야 해요. | 글리치 시티에서 자격증도 없이 바를 열었다간 큰일 나요.
+rewrite_story_jill_v1_s1_o3_lines,그냥 질이라고 불러요. | 바텐더예요. 어... 바텐더였다고 해야 하나. | 여기 어떻게 왔는지도 아직 모르겠는데 벌써 B․T․C에서 시키는 일을 하고 있네요.
+rewrite_story_jill_v2_checkout,"음. 가끔은 이렇게 바에 손님으로 앉아 보는 것도 좋네요. | 포어는 잘 지내고 있으려나... | 아, 포어는 제가 키우는 고양이예요. 단모종이죠. | 이만 가 볼게요."
+rewrite_ui_tutorial_body,칵테일 제조대 써 본 적 있어? 두어 잔 같이 만들면서 사용법을 알려 줄까?
+rewrite_ui_tutorial_no,쓸 줄 알아. 그냥 넘어가자.
+rewrite_ui_tutorial_yes,"좋아, 가르쳐 줘."
+sei_story_radio,스텔라 (무전)
+sei_story_salvage_report,청소부가 수거해 간 물건 대신 물품 {count}개를 남겼습니다.
+sei_story_sei_radio,세이 (무전)
+sei_story_ship_alcohol,이건 알코올이 들어 있네요. 무알코올로 한 잔 주실래요?
+sei_story_ship_booked,좋아요. 이 주문은 세이한테 맡길게요.
+sei_story_ship_bye,이만 갈게요. 그 코스터들은 문에서 좀 떨어진 곳에 두세요.
+sei_story_ship_closed,지금은 세이가 배달을 맡을 수 없습니다. 나중에 다시 주문하세요.
+sei_story_ship_confirm,어떤 방식으로 배송받으시겠습니까?
+sei_story_ship_cup,"네, 바로 이거예요."
+sei_story_ship_dana,다나가 주문하신 재료를 가져다달라고 해서 왔어요. 여기서 골라 보세요.
+sei_story_ship_drink,달콤한 걸로 한 잔 주실래요? 알코올은 빼고요.
+sei_story_ship_first,북부 터미널에서 여기까지 생각보다 금방 왔네요. 가방이 아직 따뜻해요.
+sei_story_ship_first_drink,슈거 러시 레귤러 사이즈로 한 잔 주세요. 알코올은 빼고요.
+sei_story_ship_mining,이건 GP 마이닝에서 받아 왔어요.
+sei_story_ship_normal,일반 배송 이용하기
+sei_story_ship_sei,세이에게 배달 부탁하기
+sei_story_ship_skip_drink,좋아요. 그럼 잠깐 앉았다 갈게요.
+sei_story_ship_skip_goods,알겠어요. 나머지는 다음에 가져올게요.
+sei_story_ship_tasted,"음, 달콤해라. 오는 내내 찬바람만 실컷 들이켰는데, 이제야 좀 살겠네요."
+sei_story_ship_wrong,"달콤한 게 마시고 싶었는데, 다른 걸로 바꿔 주실래요?"
+sei_story_ship_wrong_first,제가 주문한 건 알코올을 뺀 슈거 러시 레귤러 사이즈예요.
+station_desc,칵테일을 만드는 휴대용 제조대입니다. 공구 상자에 넣어 보관할 수 있습니다. 재료 슬롯에는 재료병과 물탱크를 장착할 수 있습니다. 제조대를 두 번 클릭하면 열립니다. 레시피와 사용법은 내장 설명서를 참조하세요.
+station_label_age,숙성
+station_label_empty,다시 시작
+station_label_ice,얼음
+station_label_manual,레시피
+station_label_pickup,서빙
+station_label_pour,따르기
+station_label_start,믹스
+station_label_stop_blend,블렌드 중지
+station_label_stop_mix,중지
+station_label_undo,실행 취소
+station_modules,모듈
+station_name,B.T.C 휴대용 칵테일 제조대
+station_settings,VA-11 Hall-A · 칵테일 제조 설정
+station_tooltip_age,숙성하기
+station_tooltip_ice,얼음 넣기
+station_tooltip_ingredients,다섯 가지 기본 재료 중 하나가 담긴 재료병 전용 슬롯
+station_tooltip_outlet,배출구 · 완성된 칵테일 잔을 꺼내면 셰이커가 돌아옵니다.
+station_tooltip_shaker,셰이커 · 제조대 내장 장비
+station_tooltip_slot,재료 슬롯 {0}
+supply_book_free,내일 배송 예약하기 (첫 샘플 무료)
+supply_book_paid,내일 배송 예약하기
+supply_booking_desc,내일 재료가 도착하면 그때 원하는 걸 고르세요.
+supply_booking_unavailable,이미 배송이 예약되어 있습니다. 다시 예약할 필요는 없습니다.
+supply_card_name,다나의 명함
+supply_gil_correct_01,"음, 이 맛은 여전하네요."
+supply_gil_correct_02,이런 곳에서 익숙한 술을 마시니 기분이 묘하네요.
+supply_gil_correct_03,여기 술값이요. 그럼 마저 일 보세요.
+supply_gil_deal,돈은 잘 받았어요. 일단 재료부터 챙겨 두세요.
+supply_gil_free_01,재료 배달 왔어요. 다나가 보냈어요. 질이 말한 새 바텐더가 맞죠?
+supply_gil_free_02,"여기 다 있어요. 다섯 종류로, 한 종류당 {volume} ml씩이에요. 확인해 보세요."
+supply_gil_free_03,이 샘플 다섯 개는 다나가 내는 거예요.
+supply_gil_free_04,천천히 정리하세요. 전 여기 좀 앉아 있을게요.
+supply_gil_leave,그럼 전 이만 돌아갈게요. 다음에 봐요.
+supply_gil_order_01,맥주 한 잔 부탁해요.
+supply_gil_order_02,술값은 제가 낼게요. 재료비랑은 따로 계산해 주세요.
+supply_gil_order_03,이거 다 마시고 갈 테니 그동안 배달 온 재료를 확인하시면 되겠네요.
+supply_gil_paid_01,다나가 보낸 재료 가져왔어요.
+supply_gil_paid_02,필요한 만큼만 고르세요. 나머지는 제가 도로 가져갈게요.
+supply_gil_paid_kit_one,바텐딩 키트도 하나 가져왔어요. 재료 다섯 종류가 한 팩씩 들어 있어요.
+supply_gil_paid_kit_two,이번엔 다섯 종류 다 큰 병으로 가져왔어요. 바텐딩 키트도 두 세트 있고요.
+supply_gil_repeat,재료는 아직 여기 있어요. 한번 더 살펴보세요.
+supply_gil_wrong_01,"맥주를 주문했는데, 이건 맥주가 아니네요."
+supply_gil_wrong_02,매뉴얼을 다시 한번 보세요. 전 급한 거 없어요.
+supply_hang_up,지금은 예약하지 않기
+supply_jill_card_01,"아, 맞다. 여기 명함 한 장 드릴게요."
+supply_jill_card_02,재료가 떨어지면 여기 적힌 번호로 전화해서 우리 보스를 찾으세요.
+supply_jill_card_03,"우리 보스, 꽤 거물이에요."
+supply_jill_card_04,번호는 제가 알려 줬다고 하시면 돼요.
+supply_jill_card_05,다만 보스가 누구한테 배달을 맡길지는...
+supply_jill_card_06,직접 만나 보면 알 거예요.
+supply_phone_booked_01,좋아. 내일 길한테 재료를 들려 보낼게.
+supply_phone_bye_01,알았어. 재료가 더 필요하면 다시 전화해.
+supply_phone_cooldown_01,아직은 다음 배달 예약을 받을 수가 없어. {days}일 뒤에 다시 전화해 줘.
+supply_phone_first_01,"여보세요, 다나야."
+supply_phone_first_02,"아, 질이 내 번호를 알려 줬어? 네 얘기는 질한테 들었어."
+supply_phone_gift_01,재료 다섯 가지를 한 봉지씩 샘플로 보내 줄게.
+supply_phone_here_01,길은 벌써 거기 도착했어. 길이랑 같이 필요한 걸 골라 봐.
+supply_phone_menu,배달 한 번 잡아 줄까?
+supply_phone_name,다나
+supply_phone_pending_01,이미 예약해 뒀어. 길이 {arrival} 재료를 가져다줄 거야.
+supply_phone_return_01,"여보세요, 다나야. 또 재료가 필요해?"
+supply_today,오늘
+supply_tomorrow,내일
+trait_bitter,쓴
+trait_bland,밍밍한
+trait_bubbly,톡 쏘는
+trait_burning,화끈한
+trait_classic,클래식한
+trait_classy,고급스러운
+trait_girly,여성적인
+trait_happy,마음이 편해지는
+trait_manly,남성적인
+trait_promo,홍보용
+trait_sobering,술이 깨는
+trait_soft,부드러운
+trait_sour,새콤한
+trait_spicy,매콤한
+trait_strong,독한
+trait_sweet,달콤한
+trait_vintage,복고풍
+upstream_cfg_debug_label,디버그 로그 출력
+upstream_cfg_debug_tip,끄기(기본값): 이 모드의 일반 진행 로그를 출력하지 않아 로그를 간결하게 유지합니다. 켜면 문제 해결에 필요한 상세 로그를 모두 출력합니다. 경고와 오류는 이 설정과 관계없이 항상 출력됩니다.
+upstream_cfg_scale_label,초상화 전체 축소율(>1 = 더 작게)
+upstream_cfg_scale_tip,"모든 초상화에 적용되는 축소 배율입니다. 1.0 = 기존 다나와 같은 픽셀 밀도, 1.25 = 전체 크기를 1/1.25로 축소합니다. 변경 사항은 게임을 다시 시작해야 적용됩니다."
+upstream_client_collab_fern_arrival,옆 행성에서 우주선을 몰고 막 돌아왔어요.|고고학은 쉬운 일이 아니에요.
+upstream_client_collab_fern_correct,생체 센서가 아주 괜찮다고 하네요.
+upstream_client_collab_fern_order,{size} {drink} 한 잔 주세요.|정말 폭발하면 좋겠네요. 그러면 우주 쓰레기 속에 쓸 만한 게 있는지 바로 살펴볼 수 있을 텐데요.
+upstream_client_collab_fern_wrong,생체 센서에서 경보가 울렸어요. 좋은 징조가 아니네요.
+upstream_client_collab_frieren_arrival,"직접 섞어 주는 술이지?|어디, 2천 년 전 그 맛이 떠오르는지 한번 볼까."
+upstream_client_collab_frieren_checkout,다음에 또 올게. 여긴 좋은 곳이야. 10년쯤 머물러도 좋겠어.
+upstream_client_collab_frieren_correct,"괜찮네.|‘파란 요정’이라고 할 만한 생물이라면 적어도 열 종류는 봤어.|날아다니는 귀여운 녀석들도 있고, 밤에 자는 사람을 덮치는 무서운 녀석들도 있어."
+upstream_client_collab_frieren_order,{size} {drink} 한 잔.
+upstream_client_collab_frieren_wrong,예상했던 것과는 조금 다르네.
+upstream_client_gillian_arrival,"음…… 전당포 안에 술집을 차리다니, 흥미롭군. | 면허 있는 바텐더에 무허가 상품이라. | 사장, 우리 둘이 꽤 닮았어."
+upstream_client_gillian_checkout,"술값은 여기 둘게. | 다음에 또 올게. 아무한테도 말하지 마. | 예전에 내가 만든 술만 마시던 오랜 친구가 하나 있었지. | 이젠 바텐더 일을 그만뒀지만, 가끔은 조용한 데서 좀 쉬고 싶어."
+upstream_client_gillian_correct,좋군. | 솜씨가 제법이야. | 내가 예전에 일하던 바 이름은 ‘VA-11 Hall-A’였어. | (VA-11 Hall-A: 원작에서 질이 일하는 바. 주인은 다나.) | 그 바의 좌우명은 이거였지. ‘술을 섞고 인생을 바꾼다.’
+upstream_client_gillian_order,{size} {drink} 한 잔. | 이상한 건 넣지 마.
+upstream_client_gillian_wrong,"내가 주문한 게 아니야. | 사장, 딴생각했어? 아니면 정거장 중력이 머릿속까지 휘저어 놨나?"
+upstream_client_size_big,큰 잔
+upstream_item_certificate_desc,"B․T․C 인증 바텐더 자격증입니다.\n진열장에 놓으면 글리치 시티의 손님들이 가게를 찾아옵니다.\n손님이 방문할 확률은 33%이며,\n최대 사흘 연속 손님이 없을 수 있고 나흘째에는 반드시 한 명이 방문합니다."
+upstream_item_certificate_name,B․T․C 바텐더 인증서
+upstream_item_drink_bad_touch_quote,우린 어차피 포유류에 불과하니까요.
+upstream_item_drink_bad_touch_tags,"시큼함, 고급스러움, 복고풍."
+upstream_item_drink_beer_quote,"전통 방식으로 양조한 맥주는 사치품이 되었지만, 이 음료는 진짜 맥주와 맛이 꽤 비슷합니다……"
+upstream_item_drink_beer_tags,"거품, 고급스러움, 복고풍."
+upstream_item_drink_bleeding_jane_quote,거울을 보며 이 음료 이름을 세 번 외치면 바보처럼 보일 겁니다.
+upstream_item_drink_bleeding_jane_tags,"매콤함, 클래식, 숙취 해소."
+upstream_item_drink_bloom_light_quote,이렇게까지 회갈색일 필요는 없는데……
+upstream_item_drink_bloom_light_tags,"매콤함, 선전용, 담백함."
+upstream_item_drink_blue_fairy_quote,한 모금만 마셔도 이가 파래집니다. 다 마신 뒤엔 이를 꼼꼼히 닦으세요.
+upstream_item_drink_blue_fairy_tags,"달콤함, 여성적, 부드러움."
+upstream_item_drink_cobalt_velvet_quote,콜라가 조금 남은 잔에 샴페인을 부은 듯한 맛입니다.
+upstream_item_drink_cobalt_velvet_tags,"거품, 고급스러움, 화끈함."
+upstream_item_drink_crevice_spike_quote,"술이 확 깨거나, 아예 정신을 잃거나. 둘 중 하나입니다."
+upstream_item_drink_crevice_spike_tags,"시큼함, 남성적, 숙취 해소."
+upstream_item_drink_fluffy_dream_quote,한두 모금이면 혀를 벨벳처럼 부드럽게 감쌉니다. 더 마시면 늦잠을 잘지도 모릅니다.
+upstream_item_drink_fluffy_dream_tags,"시큼함, 여성적, 부드러움."
+upstream_item_drink_fringe_weaver_quote,무수 알코올에 설탕 한 숟갈을 곁들인 맛입니다.
+upstream_item_drink_fringe_weaver_tags,"거품, 고급스러움, 강렬함."
+upstream_item_drink_frothy_water_quote,2040년 이래 부모 지도 등급 프로그램에서 가장 애용하는 맥주 대용품입니다.
+upstream_item_drink_frothy_water_tags,"거품, 클래식, 담백함."
+upstream_item_drink_grizzly_temple_quote,웬만해선 참고 마시기 힘든 맛입니다. 주문하는 손님은 대부분 이 술로 홍보한 영화의 팬입니다.
+upstream_item_drink_grizzly_temple_tags,"씁쓸함, 선전용, 담백함."
+upstream_item_drink_gut_punch_quote,"원래는 ‘내장으로 만든 펀치’라는 뜻이지만, 마시면 정말 배를 얻어맞은 듯한 느낌이 듭니다."
+upstream_item_drink_gut_punch_tags,"씁쓸함, 남성적, 강렬함."
+upstream_item_drink_marsblast_quote,한 모금이면 얼굴이 화성처럼 빨개집니다.
+upstream_item_drink_marsblast_tags,"매콤함, 남성적, 강렬함."
+upstream_item_drink_mercuryblast_quote,이 음료를 개발하는 동안 다친 온도계는 없습니다.
+upstream_item_drink_mercuryblast_tags,"시큼함, 고급스러움, 화끈함."
+upstream_item_drink_moonblast_quote,매달 일주일 동안 볼 수 있는 달의 강입자포와는 아무 관계도 없습니다.
+upstream_item_drink_moonblast_tags,"달콤함, 여성적, 편안함."
+upstream_item_drink_piano_man_quote,이 음료는 바 피아니스트 협회나 관련 단체의 견해를 대변하지 않습니다.
+upstream_item_drink_piano_man_tags,"시큼함, 선전용, 강렬함."
+upstream_item_drink_piano_woman_quote,"원래 이름은 프리티 우먼이었지만, 피아노 맨이라는 술이 있다면 피아노 우먼이라는 술도 있어야 한다는 항의가 많았습니다."
+upstream_item_drink_piano_woman_tags,"달콤함, 선전용, 편안함."
+upstream_item_drink_piledriver_quote,"혀는 그리 화끈거리지 않지만, 목이 아플 때는 마시지 않는 편이 좋습니다."
+upstream_item_drink_piledriver_tags,"씁쓸함, 남성적, 화끈함."
+upstream_item_drink_sparkle_star_quote,예전엔 정말로 반짝이는 음료였습니다. 그런데 피부 트러블을 호소하는 손님이 하도 많아서 이제는 반짝이지 않게 만듭니다.
+upstream_item_drink_sparkle_star_tags,"달콤함, 여성적, 편안함."
+upstream_item_drink_sugar_rush_quote,달콤하고 담백하며 과일 향이 납니다. 이보다 더 여성적인 음료는 없을 겁니다.
+upstream_item_drink_sugar_rush_tags,"달콤함, 여성적, 편안함."
+upstream_item_drink_sunshine_cloud_quote,맛도 향도 옛날 초코우유 그대로입니다. 캐러멜 맛이 난다는 사람도 있죠……
+upstream_item_drink_sunshine_cloud_tags,"씁쓸함, 여성적, 부드러움."
+upstream_item_drink_suplex_quote,파일 드라이버를 살짝 조정해 매운맛이 목구멍 대신 혀에서 느껴지게 했습니다.
+upstream_item_drink_suplex_tags,"씁쓸함, 남성적, 화끈함."
+upstream_item_drink_zen_star_quote,이렇게 균형 잡힌 레시피라면 맛도 좋을 것 같겠지만…… 천만의 말씀입니다.
+upstream_item_drink_zen_star_tags,"시큼함, 선전용, 담백함."
+upstream_item_station_desc,B․T․C 인증을 받은 표준 바텐딩 스테이션. 인증된 음료를 다양하게 만들 수 있습니다.
+upstream_item_station_italic,음료를 만들고~인생을 바꾸세요~
+upstream_item_station_name,B․T․C 바텐딩 스테이션
+upstream_story_dana_v1_s1_lines,"안녕하세요 | 다나 제인이에요. 다나라고 부르면 돼요 | 우리 가게 모범 직원인 질이 여기 다녀갔다면서요 | 잘하고 계신가 해서 들렀어요 | 아, 매운 닭 날개 좀 가져왔는데 먹어볼래요?"
+upstream_story_dana_v1_s1_o1_label,먹어볼게요
+upstream_story_dana_v1_s1_o1_lines,...... | 하하하 >v< 이 정도도 매워서 못 먹어요? | 전 왜 멀쩡하냐고요?| 전 세 배속이거든요!
+upstream_story_dana_v1_s1_o2_label,사양할게요
+upstream_story_dana_v1_s1_o2_lines,"아, 아쉽네요! 매운 닭 날개의 참맛을 모르시는 건 질이랑 똑같군요"
+upstream_story_dana_v1_s2_lines,그럼 이만 갈게요. 나중에 또 보러 올게요.
+upstream_story_dana_v2_arrival,"안녕하세요, 또 왔어요 | 오늘은 매운 닭 날개를 안 가져왔어요. 이 동네에선 어디서 사도 글리치 시티에서 먹던 그 맛이 안 나더라고요 | 뭐라도 한잔할게요"
+upstream_story_dana_v2_checkout,음... 나쁘지 않네요. 그래도 질만큼은 아니지만요.
+upstream_story_dana_v2_correct,"좋아요, 마셔볼게요."
+upstream_story_dana_v2_order,음... {size} {drink} 한 잔 주세요.
+upstream_story_dana_v2_wrong,"아뇨, 아뇨, 이게 아니에요."
+upstream_story_jill_tut_r1_arrival,이게 바텐딩 스테이션이에요. 솜씨를 한번 볼게요 | 우선 스테이션을 여세요 | 셰이커 주위에 보이는 게 다섯 가지 액상 재료예요 | 왼쪽에는 얼음 추가와 숙성 옵션이 있어요 | 위쪽에 있는 레시피를 열어보세요 | 이 책에서 모든 음료의 레시피를 찾아볼 수 있어요 | 두 번째 페이지엔 설명이 나와요 | 가볍게 훑어보세요
+upstream_story_jill_tut_r1_correct,"좋아 보이네요, 마셔볼게요 | ...... | 괜찮네요. 기본기는 문제가 없어요."
+upstream_story_jill_tut_r1_order,음... 먼저 {size} {drink} 한 잔 만들어 주세요.
+upstream_story_jill_tut_r1_wrong,어딘가 잘못됐어요. 제가 주문한 건 이게 아니에요 | 레시피와 설명을 다시 확인해 보세요
+upstream_story_jill_tut_r2_arrival,"좋아요 | 다음은 블렌딩이 필요한 음료예요 | 혼합 버튼을 눌러 셰이커를 작동하고, 5초 뒤 흔들림이 빨라지면 멈추기 버튼을 눌러 마쳐요 | 자세한 내용은 레시피 설명에도 있어요"
+upstream_story_jill_tut_r2_correct,"맞아요, 바로 이거예요 | 마셔볼게요 | ...... | 합격이에요. 이제 B․T․C 인증서를 드릴 수 있겠네요."
+upstream_story_jill_tut_r2_order,"자, 이제 {size} {drink} 한 잔 만들어 주세요."
+upstream_story_jill_tut_r2_wrong,어딘가 잘못됐어요. 제가 주문한 건 이게 아니에요 | 레시피와 설명을 다시 확인해 보세요
+upstream_story_jill_v1_day1,"술을 섞고, 인생을 바꾼다 | 여기 사장님이세요? | 여긴 글리치 시티 같진 않네요 | B․T․C에서 이 근처에 적당한 가게를 하나 골라 인증서를 발급하라고 했어요 | 여기라면…… 괜찮겠네요"
+upstream_story_jill_v1_day7,다시 왔어요 | 다시 한번 여쭤볼게요 | B․T․C 인증을 받으시겠어요?
+upstream_story_jill_v1_s1_o1_label,B․T․C 인증이 뭐죠?
+upstream_story_jill_v1_s1_o1_lines,거대 기업 B․T․C가 바텐더와 바를 인증하는 제도예요 | 이게 있어야 정식으로 바텐딩을 할 자격이 생겨요 | 글리치 시티에선 이 인증 없이 가게를 열면 골치 아파져요
+upstream_story_jill_v1_s1_o2_label,글리치 시티요?
+upstream_story_jill_v1_s1_o2_lines,"글리치 시티 | 제가 온 곳이에요 | 네온사인도 많고, 비도 많이 오고, 골칫거리도 많은 도시죠 | 전 거기서 바텐더로 일했어요 | 바 이름은 VA-11 Hall-A예요"
+upstream_story_jill_v1_s1_o3_label,누구시죠?
+upstream_story_jill_v1_s1_o3_lines,질이라고 부르면 돼요 | 전 바텐더예요... 어... 이젠 바텐더였다고 해야 하나? | 영문도 모르고 여기까지 끌려와서 어쩌다 보니 B․T․C 일까지 하게 됐다고 해 두죠
+upstream_story_jill_v1_s1_o4_label,더 물어볼 건 없어요
+upstream_story_jill_v1_s1_o4_lines,그럼 본론으로 갈게요 | B․T․C 인증을 받으면 정식으로 바텐딩을 할 수 있어요 | 바텐딩 스테이션도 드릴게요 | 인증서를 진열장에 올려두면 손님들이 알아서 찾아올 거예요 | ……인증을 받으시겠어요?
+upstream_story_jill_v1_s2_decline_day7,……그럼 여기까지네요
+upstream_story_jill_v1_s2_decline_label,거절
+upstream_story_jill_v1_s2_decline_lines,……알겠어요 | 며칠 뒤에 다시 물어볼게요
+upstream_story_jill_v1_s2_join_label,가입
+upstream_story_jill_v1_s2_join_lines,좋아요
+upstream_story_jill_v1_s2_join_tail,"여기 B․T․C 인증서예요 | 오늘부터 B․T․C 인증 바텐더예요 | 나중에 다시 들를게요 | 아, 제 보스인 다나를 만날 수도 있어요 | 다나가 가져오는 매운 닭 날개는 함부로 먹지 마세요 | 후회할 거예요"
+upstream_story_jill_v2_arrival,다시 왔어요. 여기서 한잔할게요.
+upstream_story_jill_v2_checkout,"음... 나쁘지 않아요. 역시 인증받은 바텐더답네요 | 포어는 잘 지내려나... | 포어요? 아, 제가 키우는 고양이 이름이에요. 털이 짧은 녀석이죠 | 그럼 갈게요"
+upstream_story_jill_v2_correct,"좋아요, 딱 제가 원한 거예요."
+upstream_story_jill_v2_order,{size} {drink} 한 잔 주세요.
+upstream_story_jill_v2_wrong,"아뇨, 제가 주문한 게 아니에요. B․T․C 바텐딩 안내서를 확인해 보세요."
+upstream_sys_bootstrap,로컬라이즈를 불러왔습니다
+upstream_sys_probe_format,플레이스홀더 확인: {0} / {1}
+upstream_ui_book_next,다음 페이지 ▶
+upstream_ui_book_page_hint,용어 설명
+upstream_ui_book_page_intro,소개
+upstream_ui_book_page_n,{0} / {1}페이지
+upstream_ui_book_page_scroll_tip,"마우스 휠로 페이지를 넘기거나, 좌우 방향키를 길게 눌러 연속으로 넘길 수 있습니다."
+upstream_ui_book_prev,◀ 이전 페이지
+upstream_ui_cup_big,(큰 잔)
+upstream_ui_cup_std,(보통 잔)
+upstream_ui_glitch_temp_desc,임시 정의 - {0}
+upstream_ui_glitch_temp_tags,임시 정의
+upstream_ui_label_big,큰 잔
+upstream_ui_scan_empty,(카운터가 비어 있음)
+upstream_ui_scan_error,(스캔 오류)
+upstream_ui_scan_no_counter,(카운터 용기를 찾을 수 없음)
+upstream_ui_scan_no_drink,(카운터에 만든 음료가 없음)
+upstream_ui_scan_wrong_cup,(잔 종류가 맞지 않음)
+upstream_ui_serve_body,"{0} {1} 한 잔을 손님에게 건넬까요?\n주문: {2} {3}\n「잘못 서빙함, 다시 하기」를 선택하면 카운터의 음료가 비워지고 손님의 주문은 유지됩니다."
+upstream_ui_serve_body_tutorial,"{0} {1} 한 잔을 손님에게 건넬까요?\n튜토리얼 음료를 올바르게 서빙하면 다음 단계로 진행합니다. 「잘못 서빙함, 다시 하기」를 선택하면 카운터가 비워집니다."
+upstream_ui_serve_no,"잘못 서빙함, 다시 하기"
+upstream_ui_serve_yes,서빙 확인
+upstream_ui_station_btn_mix,혼합
+upstream_ui_station_btn_recipes,레시피
+upstream_ui_station_btn_redo,다시 하기
+upstream_ui_station_btn_serve,서빙
+upstream_ui_station_btn_stop,멈추기
+upstream_ui_tutorial_body,모드 플레이 방법을 배워볼까요?\nVA-11 Hall-A 원작을 플레이했거나 다른 세이브에서 이 모드를 플레이했다면 건너뛰어도 됩니다.
+upstream_ui_tutorial_no,건너뛰기
+upstream_ui_tutorial_yes,튜토리얼 시작
+upstream_ui_word_client,손님
+upstream_ui_word_drink,음료

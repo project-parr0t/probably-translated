@@ -360,4 +360,7 @@
   <yexiaoyang.album.vanilla_retired_chemist.recruit>거래하러 찾아왔을 때 대화로 영입, 또는 첫 만남 후 매일 20% 확률로 등장(영입 거절 후 5%)</yexiaoyang.album.vanilla_retired_chemist.recruit>
   <yexiaoyang.album.vanilla_retired_aquafarmer.bio>우주 정거장의 물 순환 체계를 속속들이 아는 은퇴한 양식 전문가. 구역의 번영도를 높이고 교역 수익을 늘려 준다.</yexiaoyang.album.vanilla_retired_aquafarmer.bio>
   <yexiaoyang.album.vanilla_retired_aquafarmer.recruit>거래하러 찾아왔을 때 대화로 영입, 또는 첫 만남 후 매일 20% 확률로 등장(영입 거절 후 5%)</yexiaoyang.album.vanilla_retired_aquafarmer.recruit>
+  <yexiaoyang.vanilla.wanted.li.recruited_supply>사장님, 배합법을 개량하려면 일반 화학 원료나 규제 대상 화학 원료가 좀 더 필요해요. 여분이 있으면 제게 좀 팔아 주세요. 배합이 끝나면 완성품과 배합 노트를 가져올게요.</yexiaoyang.vanilla.wanted.li.recruited_supply>
+  <yexiaoyang.vanilla.wanted.li.recruited_finale>사장님, 드디어 개량 배합법을 완성했어요. 배합 노트와 완성된 주사기 두 개는 계산대 위에 올려뒀으니 잘 챙겨 두세요.</yexiaoyang.vanilla.wanted.li.recruited_finale>
+  <yexiaoyang.vanilla.wanted.odin.recruited_intro>전우! 이제 51189번 채널로 연락하시면 됩니다. 명함은 계산대 위에 놓아뒀습니다.</yexiaoyang.vanilla.wanted.odin.recruited_intro>
 </LanguageData>

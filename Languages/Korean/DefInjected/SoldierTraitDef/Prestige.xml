@@ -54,4 +54,217 @@
   <yexiaoyang.trait.prestige_aid_4.label>전장 구호 순찰</yexiaoyang.trait.prestige_aid_4.label>
   <yexiaoyang.trait.prestige_aid_4.description>아무리 요란한 포성도 도움을 청하는 전우의 목소리를 묻어 버릴 수는 없습니다.</yexiaoyang.trait.prestige_aid_4.description>
   <yexiaoyang.trait.prestige_aid_4.effect>턴 종료 시 자신을 제외한 아군 중 남은 체력 비율이 가장 낮은 2명의 체력을 각자 최대 체력의 15%만큼 회복시킵니다.</yexiaoyang.trait.prestige_aid_4.effect>
+  <yexiaoyang.trait.prestige_h1_1.label>일편단심</yexiaoyang.trait.prestige_h1_1.label>
+  <yexiaoyang.trait.prestige_h1_1.description>내 뒤로 오게.</yexiaoyang.trait.prestige_h1_1.description>
+  <yexiaoyang.trait.prestige_h1_1.effect>지원 효과를 받는 아군은 라오황의 보호를 받습니다(최대 1명). 라오황이 해당 아군이 받을 모든 피해와 부정적 효과를 대신 받습니다. 이때도 지과 반격이 발동하며, 지과 반격의 무기 제한이 사라집니다.</yexiaoyang.trait.prestige_h1_1.effect>
+  <yexiaoyang.trait.prestige_h1_2.label>금강불괴</yexiaoyang.trait.prestige_h1_2.label>
+  <yexiaoyang.trait.prestige_h1_2.description>이 늙은 몸도 아직은 제법 잘 버티는구먼.</yexiaoyang.trait.prestige_h1_2.description>
+  <yexiaoyang.trait.prestige_h1_2.effect>직접 공격으로 주는 피해와 자신이 받는 피해가 각각 60% 감소합니다. 피해를 받을 때 40% 확률로 최대 체력의 10%를 회복합니다. 한 번에 받는 피해는 최대 체력의 30%를 넘지 않습니다.</yexiaoyang.trait.prestige_h1_2.effect>
+  <yexiaoyang.trait.prestige_h1_3.label>빈틈없는 보살핌</yexiaoyang.trait.prestige_h1_3.label>
+  <yexiaoyang.trait.prestige_h1_3.description>내가 있는 한 자네들은 유탄 한 발 맞을 일 없네.</yexiaoyang.trait.prestige_h1_3.description>
+  <yexiaoyang.trait.prestige_h1_3.effect>라오황이 체력을 회복할 때마다 지원으로 보호 중인 아군도 회복량의 20%만큼 체력을 회복합니다. 라오황에게 적중한 공격은 다른 아군에게 관통 피해나 범위 피해를 주지 못합니다.</yexiaoyang.trait.prestige_h1_3.effect>
+  <yexiaoyang.trait.prestige_h1_4.label>일심협력</yexiaoyang.trait.prestige_h1_4.label>
+  <yexiaoyang.trait.prestige_h1_4.description>자네가 먼저 치게. 마무리는 내가 맡지.</yexiaoyang.trait.prestige_h1_4.description>
+  <yexiaoyang.trait.prestige_h1_4.effect>지원으로 보호받는 아군이 공격할 때마다 대상에게 합격이 1중첩 쌓입니다. 합격이 5중첩에 도달하면 라오황이 즉시 지과 반격을 1회 발동하고 중첩을 모두 제거합니다.</yexiaoyang.trait.prestige_h1_4.effect>
+  <yexiaoyang.trait.prestige_h2_1.label>천인합일</yexiaoyang.trait.prestige_h2_1.label>
+  <yexiaoyang.trait.prestige_h2_1.description>움직일 때도 멈출 때도 본심을 따르니, 세상의 소란에도 마음이 흔들리지 않습니다.</yexiaoyang.trait.prestige_h2_1.description>
+  <yexiaoyang.trait.prestige_h2_1.effect>지과 반격의 무기 제한이 사라집니다. 자신이 보유한 전용 특성 이외의 모든 특성의 긍정적 효과가 50% 증가하며, 모든 부정적 효과에 면역이 됩니다.</yexiaoyang.trait.prestige_h2_1.effect>
+  <yexiaoyang.trait.prestige_poly_1.label>월급 흡수 대법</yexiaoyang.trait.prestige_poly_1.label>
+  <yexiaoyang.trait.prestige_poly_1.description>상대의 힘을 빌려 되받아치고, 내친김에 기력까지 빼앗습니다.</yexiaoyang.trait.prestige_poly_1.description>
+  <yexiaoyang.trait.prestige_poly_1.effect>흡혈 효과가 하나라도 있으면 매 턴 처음으로 공격을 적중시킬 때 대상의 AP를 20% 흡수하고, 다음 턴에 대상의 모든 AP 소모량을 10% 증가시킵니다.</yexiaoyang.trait.prestige_poly_1.effect>
+  <yexiaoyang.trait.prestige_poly_2.label>소무상공</yexiaoyang.trait.prestige_poly_2.label>
+  <yexiaoyang.trait.prestige_poly_2.description>상대의 수를 읽고 받아치며, 여러 고수의 장점을 두루 익힙니다.</yexiaoyang.trait.prestige_poly_2.description>
+  <yexiaoyang.trait.prestige_poly_2.effect>주변 5칸 이내에 자신보다 화력이 높은 생존 아군이 있으면 그중 화력이 가장 높은 아군의 화력의 20%만큼 자신의 화력이 증가합니다.</yexiaoyang.trait.prestige_poly_2.effect>
+  <yexiaoyang.trait.prestige_poly_3.label>별식공</yexiaoyang.trait.prestige_poly_3.label>
+  <yexiaoyang.trait.prestige_poly_3.description>숨을 죽이고 정신을 집중해 고요함으로 움직임을 제압합니다.</yexiaoyang.trait.prestige_poly_3.description>
+  <yexiaoyang.trait.prestige_poly_3.effect>지난 턴에 이동도 공격도 하지 않았다면 이번 턴 시작 시 최대 체력의 20%를 회복하고 자신의 모든 액티브 스킬 재사용 대기시간이 1턴 감소합니다.</yexiaoyang.trait.prestige_poly_3.effect>
+  <yexiaoyang.trait.prestige_poly_4.label>구음진경</yexiaoyang.trait.prestige_poly_4.label>
+  <yexiaoyang.trait.prestige_poly_4.description>한발 늦게 나서서 상대를 제압하니, 철벽 같은 방어도 뚫어 냅니다.</yexiaoyang.trait.prestige_poly_4.description>
+  <yexiaoyang.trait.prestige_poly_4.effect>생존한 아군 중 자신이 가장 앞에 있지 않으면 주는 피해와 명중률이 각각 20% 증가하고, 대상의 방어력과 피해 감소율을 각각 15% 무시합니다.</yexiaoyang.trait.prestige_poly_4.effect>
+  <yexiaoyang.trait.prestige_krypton_1.label>과금이 곧 전투력</yexiaoyang.trait.prestige_krypton_1.label>
+  <yexiaoyang.trait.prestige_krypton_1.description>배낭을 한 칸 늘릴 때마다 전투력도 덩달아 오릅니다.</yexiaoyang.trait.prestige_krypton_1.description>
+  <yexiaoyang.trait.prestige_krypton_1.effect>배낭 용량이 30칸 증가합니다. 배낭 용량 1칸당 화력과 체력이 각각 0.1%씩 증가합니다(최대 20%).</yexiaoyang.trait.prestige_krypton_1.effect>
+  <yexiaoyang.trait.prestige_krypton_2.label>돈의 위력</yexiaoyang.trait.prestige_krypton_2.label>
+  <yexiaoyang.trait.prestige_krypton_2.description>돈만 있으면 장갑은 더 두꺼워지고 총알은 더 매서워집니다.</yexiaoyang.trait.prestige_krypton_2.description>
+  <yexiaoyang.trait.prestige_krypton_2.effect>사치품을 5개 이상 소지하면 주는 피해가 20% 증가하고 받는 피해가 20% 감소합니다.</yexiaoyang.trait.prestige_krypton_2.effect>
+  <yexiaoyang.trait.prestige_krypton_3.label>돈으로 기선 제압</yexiaoyang.trait.prestige_krypton_3.label>
+  <yexiaoyang.trait.prestige_krypton_3.description>일단 돈부터 쏟아부어 적의 방어선을 매수합니다.</yexiaoyang.trait.prestige_krypton_3.description>
+  <yexiaoyang.trait.prestige_krypton_3.effect>모든 적의 피격 확률과 받는 피해가 각각 10% 증가합니다(동일한 효과는 중첩되지 않습니다).</yexiaoyang.trait.prestige_krypton_3.effect>
+  <yexiaoyang.trait.prestige_krypton_4.label>명품은 기본</yexiaoyang.trait.prestige_krypton_4.label>
+  <yexiaoyang.trait.prestige_krypton_4.description>진정한 전사에게는 명품만이 어울립니다.</yexiaoyang.trait.prestige_krypton_4.description>
+  <yexiaoyang.trait.prestige_krypton_4.effect>사치품 태그가 붙은 장비(무기, 의약품 등)가 제공하는 화력과 체력 보너스가 20% 증가합니다.</yexiaoyang.trait.prestige_krypton_4.effect>
+  <yexiaoyang.trait.prestige_ascend_1.label>축적</yexiaoyang.trait.prestige_ascend_1.label>
+  <yexiaoyang.trait.prestige_ascend_1.description>먼저 무거운 짐을 견뎌야 비로소 고치를 깨고 나올 수 있습니다.</yexiaoyang.trait.prestige_ascend_1.description>
+  <yexiaoyang.trait.prestige_ascend_1.effect>전투 시작 시 족쇄를 9중첩 얻습니다(중첩당 주는 피해 3% 감소). 매 턴 종료 시와 적을 처치할 때마다 족쇄를 1중첩 제거하고 축적을 1중첩 얻습니다.</yexiaoyang.trait.prestige_ascend_1.effect>
+  <yexiaoyang.trait.prestige_ascend_2.label>융합</yexiaoyang.trait.prestige_ascend_2.label>
+  <yexiaoyang.trait.prestige_ascend_2.description>마음과 몸이 점차 하나가 되면서 몸놀림이 가벼워집니다.</yexiaoyang.trait.prestige_ascend_2.description>
+  <yexiaoyang.trait.prestige_ascend_2.effect>축적이 3중첩에 도달하면 모든 AP 소모량이 20% 감소하고 명중률이 20% 증가합니다.</yexiaoyang.trait.prestige_ascend_2.effect>
+  <yexiaoyang.trait.prestige_ascend_3.label>응집</yexiaoyang.trait.prestige_ascend_3.label>
+  <yexiaoyang.trait.prestige_ascend_3.description>힘이 한데 모여 실체를 이룹니다.</yexiaoyang.trait.prestige_ascend_3.description>
+  <yexiaoyang.trait.prestige_ascend_3.effect>축적이 6중첩에 도달하면 화력, 최대 생존력, 최대 AP가 각각 20% 증가합니다.</yexiaoyang.trait.prestige_ascend_3.effect>
+  <yexiaoyang.trait.prestige_ascend_4.label>첫 결실</yexiaoyang.trait.prestige_ascend_4.label>
+  <yexiaoyang.trait.prestige_ascend_4.description>아무리 깊은 절망 속에서도 꺾이지 않고 다시 일어섭니다.</yexiaoyang.trait.prestige_ascend_4.description>
+  <yexiaoyang.trait.prestige_ascend_4.effect>축적이 9중첩에 도달하면 주는 피해가 20% 증가하고 받는 피해가 20% 감소합니다. 아군 생존율이 40% 이하로 떨어지면 승천자의 모든 강화 효과가 50% 증가하며, 전투당 1회에 한해 치명적인 피해를 받으면 최대 체력의 50%로 부활합니다.</yexiaoyang.trait.prestige_ascend_4.effect>
+  <yexiaoyang.trait.prestige_mechlead_1.label>동기화</yexiaoyang.trait.prestige_mechlead_1.label>
+  <yexiaoyang.trait.prestige_mechlead_1.description>신경망이 연결되면 세 기체가 하나의 의지로 움직입니다.</yexiaoyang.trait.prestige_mechlead_1.description>
+  <yexiaoyang.trait.prestige_mechlead_1.effect>뉴타입으로 메카에 탑승한 후 조종사가 없는 아군 메카 2대를 추가로 선택해 동기화할 수 있습니다(0 AP, 전투당 1회). 동기화된 메카는 뉴타입의 강화 효과를 공유하며, 다른 조종사는 탑승할 수 없습니다.</yexiaoyang.trait.prestige_mechlead_1.effect>
+  <yexiaoyang.trait.prestige_mechlead_2.label>삼연성</yexiaoyang.trait.prestige_mechlead_2.label>
+  <yexiaoyang.trait.prestige_mechlead_2.description>세 기체가 대형을 이루면 어떤 공격도 견뎌 낼 수 있습니다.</yexiaoyang.trait.prestige_mechlead_2.description>
+  <yexiaoyang.trait.prestige_mechlead_2.effect>동기화된 메카들이 서로 2칸 이내에 있으면 받는 피해가 20% 감소하며, 피해를 균등하게 나누어 받습니다.</yexiaoyang.trait.prestige_mechlead_2.effect>
+  <yexiaoyang.trait.prestige_mechlead_3.label>안전장치</yexiaoyang.trait.prestige_mechlead_3.label>
+  <yexiaoyang.trait.prestige_mechlead_3.description>예비 조종석은 언제나 준비해 두세요.</yexiaoyang.trait.prestige_mechlead_3.description>
+  <yexiaoyang.trait.prestige_mechlead_3.effect>동기화된 메카는 턴 시작 시 최대 생존력의 20%를 회복합니다. 탑승 중인 메카가 파괴되면 동기화된 다른 메카 중 파괴되지 않은 기체로 자동으로 옮겨 탑니다.</yexiaoyang.trait.prestige_mechlead_3.effect>
+  <yexiaoyang.trait.prestige_mechlead_4.label>강철의 혼</yexiaoyang.trait.prestige_mechlead_4.label>
+  <yexiaoyang.trait.prestige_mechlead_4.description>마지막 남은 기체에 모든 의지가 깃듭니다.</yexiaoyang.trait.prestige_mechlead_4.description>
+  <yexiaoyang.trait.prestige_mechlead_4.effect>동기화된 메카가 1대만 남으면 해당 기체가 조종사의 화력, 생존력, AP, 회복, 피해 증가 및 피해 감소 보너스를 모두 물려받습니다. 마지막 기체가 파괴되면 조종사는 체력이 가득 찬 상태로 안전하게 탈출하며, 사이버 승천을 보유한 경우 즉시 해당 효과가 3회 발동합니다.</yexiaoyang.trait.prestige_mechlead_4.effect>
+  <yexiaoyang.trait.prestige_duty_1.label>강경 노선</yexiaoyang.trait.prestige_duty_1.label>
+  <yexiaoyang.trait.prestige_duty_1.description>상황이 혼란스러울수록 더 강하게 밀어붙이세요.</yexiaoyang.trait.prestige_duty_1.description>
+  <yexiaoyang.trait.prestige_duty_1.effect>턴 시작 시 또는 적을 1명 처치할 때마다 강경 노선을 5중첩 얻습니다(최대 25중첩). 중첩당 화력과 최대 생존력이 각각 1% 증가합니다.</yexiaoyang.trait.prestige_duty_1.effect>
+  <yexiaoyang.trait.prestige_duty_2.label>경무장</yexiaoyang.trait.prestige_duty_2.label>
+  <yexiaoyang.trait.prestige_duty_2.description>짐을 덜어 내면 더 빠르게 공격하고 더 날렵하게 피할 수 있습니다.</yexiaoyang.trait.prestige_duty_2.description>
+  <yexiaoyang.trait.prestige_duty_2.effect>모든 AP 소모량이 20% 감소하고 회피 확률이 15% 증가합니다.</yexiaoyang.trait.prestige_duty_2.effect>
+  <yexiaoyang.trait.prestige_duty_3.label>교란 무인기</yexiaoyang.trait.prestige_duty_3.label>
+  <yexiaoyang.trait.prestige_duty_3.description>교란 전파가 작전 공역 전체를 뒤덮었습니다.</yexiaoyang.trait.prestige_duty_3.description>
+  <yexiaoyang.trait.prestige_duty_3.effect>사용 기술(0 AP, 강경 노선 4중첩 소모, 재사용 대기시간 3턴): 1턴 동안 모든 적의 명중률을 20% 감소시킵니다.</yexiaoyang.trait.prestige_duty_3.effect>
+  <yexiaoyang.trait.prestige_duty_4.label>공대지 미사일</yexiaoyang.trait.prestige_duty_4.label>
+  <yexiaoyang.trait.prestige_duty_4.description>좌표 확인. 일제 타격을 준비합니다.</yexiaoyang.trait.prestige_duty_4.description>
+  <yexiaoyang.trait.prestige_duty_4.effect>사용 기술(0 AP, 강경 노선 5중첩 소모, 재사용 대기시간 4턴): 적 1명에게 최대 생존력의 30%만큼 피해를 주고 1턴 동안 무장 해제합니다(무기 공격 불가).</yexiaoyang.trait.prestige_duty_4.effect>
+  <yexiaoyang.trait.prestige_duty_5.label>저거너트</yexiaoyang.trait.prestige_duty_5.label>
+  <yexiaoyang.trait.prestige_duty_5.description>가장 튼튼한 방어구는 최전선에 선 전우에게 양보하세요.</yexiaoyang.trait.prestige_duty_5.description>
+  <yexiaoyang.trait.prestige_duty_5.effect>사용 기술(0 AP, 강경 노선 11중첩 소모, 재사용 대기시간 5턴): 2턴 동안 아군 1명이 주는 피해가 25% 증가하고 받는 피해가 25% 감소합니다.</yexiaoyang.trait.prestige_duty_5.effect>
+  <yexiaoyang.trait.prestige_duty_6.label>고에너지 타격</yexiaoyang.trait.prestige_duty_6.label>
+  <yexiaoyang.trait.prestige_duty_6.description>발사 승인. 저 아래 있는 이들에게 행운을 빕니다.</yexiaoyang.trait.prestige_duty_6.description>
+  <yexiaoyang.trait.prestige_duty_6.effect>사용 기술(0 AP, 강경 노선 25중첩 소모, 전투당 1회): 지정한 위치에서 5칸 이내의 모든 적에게 화력의 5배만큼 피해를 줍니다. 피해를 입은 적은 4턴 동안 매 턴 최대 생존력과 AP의 15%씩을 잃습니다.</yexiaoyang.trait.prestige_duty_6.effect>
+  <yexiaoyang.trait.prestige_spy_1.label>회유</yexiaoyang.trait.prestige_spy_1.label>
+  <yexiaoyang.trait.prestige_spy_1.description>액수만 맞으면 누구나 한 번쯤은 망설이기 마련입니다.</yexiaoyang.trait.prestige_spy_1.description>
+  <yexiaoyang.trait.prestige_spy_1.effect>사용 기술(100 AP, 500크레딧 / 식량 25 / 자재 25 소모, 재사용 대기시간 5턴): 적 1명이 다음 턴을 건너뛰게 합니다.</yexiaoyang.trait.prestige_spy_1.effect>
+  <yexiaoyang.trait.prestige_spy_2.label>은밀한 침투</yexiaoyang.trait.prestige_spy_2.label>
+  <yexiaoyang.trait.prestige_spy_2.description>어디에 있는지 아무도 모르는 것만큼 좋은 방어구는 없습니다.</yexiaoyang.trait.prestige_spy_2.description>
+  <yexiaoyang.trait.prestige_spy_2.effect>자신이 공격한 적이 없는 적은 다른 대상을 우선 공격합니다. 턴 시작 시 은폐를 2중첩 얻습니다(최대 2중첩). 은폐 1중첩당 피해를 1회 무효화합니다.</yexiaoyang.trait.prestige_spy_2.effect>
+  <yexiaoyang.trait.prestige_spy_3.label>정보 탈취</yexiaoyang.trait.prestige_spy_3.label>
+  <yexiaoyang.trait.prestige_spy_3.description>당신의 비장의 패는 진작에 제 책상 위에 올라와 있었습니다.</yexiaoyang.trait.prestige_spy_3.description>
+  <yexiaoyang.trait.prestige_spy_3.effect>사용 기술(50 AP, 재사용 대기시간 4턴): 1턴 동안 적 1명을 침묵 상태로 만들고(기술 사용 불가), 해당 적이 공격에 맞을 확률을 20% 증가시킵니다.</yexiaoyang.trait.prestige_spy_3.effect>
+  <yexiaoyang.trait.prestige_spy_4.label>파괴 공작</yexiaoyang.trait.prestige_spy_4.label>
+  <yexiaoyang.trait.prestige_spy_4.description>엄폐물은 그저 마음의 위안일 뿐입니다.</yexiaoyang.trait.prestige_spy_4.description>
+  <yexiaoyang.trait.prestige_spy_4.effect>사용 기술(75 AP, 재사용 대기시간 5턴): 적 1명이 1턴 동안 받는 피해가 35% 증가하고 엄폐물의 보호를 받지 못합니다. 같은 효과는 중첩되지 않습니다.</yexiaoyang.trait.prestige_spy_4.effect>
+  <yexiaoyang.trait.prestige_labor_1.label>공사 현장</yexiaoyang.trait.prestige_labor_1.label>
+  <yexiaoyang.trait.prestige_labor_1.description>여기에 벽을 세울 겁니다. 다들 비켜 주세요.</yexiaoyang.trait.prestige_labor_1.description>
+  <yexiaoyang.trait.prestige_labor_1.effect>사용 기술(80 AP): 인접한 빈칸에 1칸을 차지하는 강화 바리케이드를 건설합니다. 강화 바리케이드는 자신의 방어력과 받는 피해 감소율을 그대로 물려받고, 자신의 최대 체력의 30%만큼 체력을 추가로 얻습니다.</yexiaoyang.trait.prestige_labor_1.effect>
+  <yexiaoyang.trait.prestige_labor_2.label>산을 옮기는 힘</yexiaoyang.trait.prestige_labor_2.label>
+  <yexiaoyang.trait.prestige_labor_2.description>힘만 충분하다면 엄폐물도 끌고 다닐 수 있습니다.</yexiaoyang.trait.prestige_labor_2.description>
+  <yexiaoyang.trait.prestige_labor_2.effect>턴 시작 시 최대 체력의 20%를 회복합니다. 사용 기술(10 AP): 인접한 장애물을 앞으로 1칸 밉니다. 방어 시설은 턴당 최대 2칸까지 밀 수 있습니다.</yexiaoyang.trait.prestige_labor_2.effect>
+  <yexiaoyang.trait.prestige_labor_3.label>완공</yexiaoyang.trait.prestige_labor_3.label>
+  <yexiaoyang.trait.prestige_labor_3.description>벽 세 면을 이어 붙여야 비로소 제대로 된 요새라 할 수 있습니다.</yexiaoyang.trait.prestige_labor_3.description>
+  <yexiaoyang.trait.prestige_labor_3.effect>사용 기술(0 AP): 자신으로부터 2칸 이내에 있는 강화 바리케이드 3개를 합쳐 3칸을 차지하는 방어 시설 1개를 만듭니다. 방어 시설의 능력치는 바리케이드 3개의 능력치를 합한 값의 2배입니다.</yexiaoyang.trait.prestige_labor_3.effect>
+  <yexiaoyang.trait.prestige_labor_4.label>영웅의 무대</yexiaoyang.trait.prestige_labor_4.label>
+  <yexiaoyang.trait.prestige_labor_4.description>제가 만든 무대에 두 발을 단단히 딛고 서면 총알에도 눈이 달립니다.</yexiaoyang.trait.prestige_labor_4.description>
+  <yexiaoyang.trait.prestige_labor_4.effect>방어 시설 주변 1칸 이내에서는 이동해도 이동한 것으로 간주하지 않으며, 사거리가 1칸, 주는 피해와 명중률이 각각 15% 증가합니다. 방어 시설 주변 2칸 이내의 아군은 화력과 받는 피해 감소율이 각각 10% 증가합니다. 자신은 증가량이 각각 15%로 높아집니다.</yexiaoyang.trait.prestige_labor_4.effect>
+  <yexiaoyang.trait.prestige_manager_1.label>전략 실행</yexiaoyang.trait.prestige_manager_1.label>
+  <yexiaoyang.trait.prestige_manager_1.description>보고서를 깔끔하게 꾸미는 건 기본 중의 기본입니다.</yexiaoyang.trait.prestige_manager_1.description>
+  <yexiaoyang.trait.prestige_manager_1.effect>모든 건물의 정기 수익이 5% 증가하고 건설 비용이 5% 감소합니다. 같은 효과는 중첩됩니다.</yexiaoyang.trait.prestige_manager_1.effect>
+  <yexiaoyang.trait.prestige_manager_2.label>일상 운영</yexiaoyang.trait.prestige_manager_2.label>
+  <yexiaoyang.trait.prestige_manager_2.description>예산은 한 푼도 허투루 쓰지 않고 꼭 필요한 곳에 써야 합니다.</yexiaoyang.trait.prestige_manager_2.description>
+  <yexiaoyang.trait.prestige_manager_2.effect>모든 지역의 관계도와 번영도 획득량이 5% 증가합니다. 같은 효과는 중첩됩니다.</yexiaoyang.trait.prestige_manager_2.effect>
+  <yexiaoyang.trait.prestige_manager_3.label>팀 관리</yexiaoyang.trait.prestige_manager_3.label>
+  <yexiaoyang.trait.prestige_manager_3.description>팀을 잘 이끌려면 골칫거리부터 솎아 내야 합니다.</yexiaoyang.trait.prestige_manager_3.description>
+  <yexiaoyang.trait.prestige_manager_3.effect>모든 아군이 특성을 획득할 때 부정적인 특성이 나올 확률이 감소합니다. 같은 효과는 중첩됩니다.</yexiaoyang.trait.prestige_manager_3.effect>
+  <yexiaoyang.trait.prestige_manager_4.label>전문성</yexiaoyang.trait.prestige_manager_4.label>
+  <yexiaoyang.trait.prestige_manager_4.description>뛰어난 인재를 알아보려면 최고의 헤드헌터가 필요합니다.</yexiaoyang.trait.prestige_manager_4.description>
+  <yexiaoyang.trait.prestige_manager_4.effect>모집 목록에 특수 인물이 등장할 확률이 증가하고 모집 비용이 5% 감소합니다. 이 효과는 중첩됩니다. 모집에 성공하면 모집한 인물의 부정적인 특성을 최대 2개까지 무작위로 다른 특성으로 교체합니다. 새 특성은 부정적이지 않으며, 이 교체 효과는 중첩되지 않습니다.</yexiaoyang.trait.prestige_manager_4.effect>
+  <yexiaoyang.trait.prestige_gambler_1.label>통 큰 내기</yexiaoyang.trait.prestige_gambler_1.label>
+  <yexiaoyang.trait.prestige_gambler_1.description>한 판으로 승부를 가리죠. 따라오시겠습니까?</yexiaoyang.trait.prestige_gambler_1.description>
+  <yexiaoyang.trait.prestige_gambler_1.effect>사용 기술(75 AP, 턴당 1회): 적 1명과 6면체 주사위를 하나씩 굴려 대결합니다. 비기면 아무 일도 일어나지 않습니다. 승자는 이번 턴에 상대 화력과 AP의 25%를 얻고, 패자는 즉시 턴을 종료합니다.</yexiaoyang.trait.prestige_gambler_1.effect>
+  <yexiaoyang.trait.prestige_gambler_2.label>손장난</yexiaoyang.trait.prestige_gambler_2.label>
+  <yexiaoyang.trait.prestige_gambler_2.description>도박판 탁자 밑에는 언제나 더 침착한 손이 기다리고 있습니다.</yexiaoyang.trait.prestige_gambler_2.description>
+  <yexiaoyang.trait.prestige_gambler_2.effect>사용 기술(0 AP, 턴당 1회): 주사위 대결 결과가 마음에 들지 않으면 최대 체력의 50%를 소모해 자신의 주사위 눈을 -2~+3만큼 무작위로 변경합니다. 이때 주사위 눈의 최솟값은 3, 최댓값은 9로 높아집니다.</yexiaoyang.trait.prestige_gambler_2.effect>
+  <yexiaoyang.trait.prestige_gambler_3.label>그랜드 슬램</yexiaoyang.trait.prestige_gambler_3.label>
+  <yexiaoyang.trait.prestige_gambler_3.description>주사위가 멈추는 순간부터는 제가 규칙을 정합니다.</yexiaoyang.trait.prestige_gambler_3.description>
+  <yexiaoyang.trait.prestige_gambler_3.effect>주사위 대결에서 승리하면 주사위 눈에 따라 추가 효과를 얻습니다. 3~5는 체력과 AP를 각각 15% 회복합니다. 6은 추가로 상대를 1턴 동안 무장 해제합니다. 7~8은 여기에 더해 주는 피해가 10% 증가하고 받는 피해가 10% 감소합니다. 9는 앞의 모든 효과가 2배가 되고 추가 턴을 1회 얻습니다.</yexiaoyang.trait.prestige_gambler_3.effect>
+  <yexiaoyang.trait.prestige_gambler_4.label>화복은 한 끗 차이</yexiaoyang.trait.prestige_gambler_4.label>
+  <yexiaoyang.trait.prestige_gambler_4.description>오르내리는 폭이 커야 사는 맛도 짜릿한 법입니다.</yexiaoyang.trait.prestige_gambler_4.description>
+  <yexiaoyang.trait.prestige_gambler_4.effect>취권 특성이 있으면 피해량의 변동 범위가 60%~150%로 변경됩니다.</yexiaoyang.trait.prestige_gambler_4.effect>
+  <yexiaoyang.trait.prestige_gambler_5.label>하늘이 내린 행운</yexiaoyang.trait.prestige_gambler_5.label>
+  <yexiaoyang.trait.prestige_gambler_5.description>복권을 한 장 사면 운에 맡기는 거지만, 세 장 사면 전략입니다.</yexiaoyang.trait.prestige_gambler_5.description>
+  <yexiaoyang.trait.prestige_gambler_5.effect>베테랑 복권꾼 특성이 있을 때 당첨 번호를 가장 많이 맞힌 복권이 여러 장이면, 첫 장을 제외한 나머지 한 장당 보너스가 기본값의 20%씩 추가됩니다. 예를 들어 번호 3개를 맞힌 복권이 3장이면 보너스는 30% × 1.4 = 42%입니다.</yexiaoyang.trait.prestige_gambler_5.effect>
+  <yexiaoyang.trait.prestige_artisan_1.label>하늘과 함께 빚은 술</yexiaoyang.trait.prestige_artisan_1.label>
+  <yexiaoyang.trait.prestige_artisan_1.description>배낭 속에서 풍미가 서서히 깊어집니다. 때로는 술과 담배도 목숨을 살립니다.</yexiaoyang.trait.prestige_artisan_1.description>
+  <yexiaoyang.trait.prestige_artisan_1.effect>숙성 촉진기를 배낭에 넣을 수 있습니다. 배낭 전체에 숙성 촉진 효과가 적용되며 숙성 속도가 100% 증가합니다. 담배와 술은 음식과 의료품으로 동시에 취급됩니다.</yexiaoyang.trait.prestige_artisan_1.effect>
+  <yexiaoyang.trait.prestige_artisan_2.label>벼려낸 칼날</yexiaoyang.trait.prestige_artisan_2.label>
+  <yexiaoyang.trait.prestige_artisan_2.description>한밤중에 내리친 망치질 하나하나를 칼날은 기억합니다.</yexiaoyang.trait.prestige_artisan_2.description>
+  <yexiaoyang.trait.prestige_artisan_2.effect>매일 밤 배낭에 든 무기 하나당 식량 100과 자재 100을 소모해 기본 화력과 가격을 1%씩 높입니다. 인물 기록에서 개별적으로 켜거나 끌 수 있습니다. 이와 비슷한 다른 무기 강화 효과가 50% 증가합니다.</yexiaoyang.trait.prestige_artisan_2.effect>
+  <yexiaoyang.trait.prestige_artisan_3.label>무기 활용술</yexiaoyang.trait.prestige_artisan_3.label>
+  <yexiaoyang.trait.prestige_artisan_3.description>무기만 손에 쥐면 멀리서든 가까이서든 일격에 승부를 낼 수 있습니다.</yexiaoyang.trait.prestige_artisan_3.description>
+  <yexiaoyang.trait.prestige_artisan_3.effect>건 카타 특성이 있고 배낭에 근접 무기가 있으면 건 카타의 근접 공격 피해량이 감소하는 대신 110%로 적용됩니다. 검객 특성이 있고 배낭에 원거리 무기가 있으면 근접 공격 사거리가 1칸 증가합니다.</yexiaoyang.trait.prestige_artisan_3.effect>
+  <yexiaoyang.trait.prestige_artisan_4.label>쌍수 무장</yexiaoyang.trait.prestige_artisan_4.label>
+  <yexiaoyang.trait.prestige_artisan_4.description>양손에 쥔 두 무기가 한 치의 망설임도 없이 저마다의 박자로 울립니다.</yexiaoyang.trait.prestige_artisan_4.description>
+  <yexiaoyang.trait.prestige_artisan_4.effect>배낭에 근접 무기와 원거리 무기가 모두 있으면 각 유형에서 화력이 가장 높은 무기 하나씩을 골라 두 무기의 화력 합계의 75%를 화력 보너스로 적용합니다. 배낭에 동일한 무기가 2개 있으면 피해량과 명중률이 20% 증가하고 공격 시 AP 소모량이 25% 감소합니다(최소 10 AP).</yexiaoyang.trait.prestige_artisan_4.effect>
+  <yexiaoyang.trait.prestige_artist_1.label>영감 축적</yexiaoyang.trait.prestige_artist_1.label>
+  <yexiaoyang.trait.prestige_artist_1.description>상처 하나하나가 다음 붓질에 쓸 물감이 됩니다.</yexiaoyang.trait.prestige_artist_1.description>
+  <yexiaoyang.trait.prestige_artist_1.effect>피해를 받을 때마다 화력과 피해량이 5%씩 증가합니다(최대 10중첩). 운명 공유가 대상 주변 1칸 이내의 적에게 50%의 범위 피해를 주고 해당 적의 AP 회복량을 10% 감소시킵니다.</yexiaoyang.trait.prestige_artist_1.effect>
+  <yexiaoyang.trait.prestige_artist_2.label>작품 구상</yexiaoyang.trait.prestige_artist_2.label>
+  <yexiaoyang.trait.prestige_artist_2.description>피를 먹물 삼아 머릿속에 그려 온 모습을 지금 이 순간 화폭에 담아내세요.</yexiaoyang.trait.prestige_artist_2.description>
+  <yexiaoyang.trait.prestige_artist_2.effect>최대 AP 저장량이 100% 증가합니다. 사용 기술(0 AP, 재사용 대기시간 없음): 최대 체력의 18%를 소모해 AP를 20% 회복합니다. 이때 소모한 체력은 피해를 받은 것으로 간주합니다.</yexiaoyang.trait.prestige_artist_2.effect>
+  <yexiaoyang.trait.prestige_artist_3.label>감정의 개화</yexiaoyang.trait.prestige_artist_3.label>
+  <yexiaoyang.trait.prestige_artist_3.description>폭발은 곧 예술입니다. 폭발의 여운이 또 다른 폭발의 불씨가 됩니다.</yexiaoyang.trait.prestige_artist_3.description>
+  <yexiaoyang.trait.prestige_artist_3.effect>사용 기술(100 AP, 재사용 대기시간 없음): 인접한 빈칸에 예술 작품 1개를 만듭니다. 예술 작품은 체력이 1, 최대 AP가 100이며, 창작자의 화력과 피해량 보너스를 물려받고 이동만 할 수 있습니다. 예술 작품이 파괴되면 해당 작품과 주변 1칸 이내의 다른 예술 작품에서 창작자와 동일한 운명 공유 효과가 연쇄적으로 발동합니다.</yexiaoyang.trait.prestige_artist_3.effect>
+  <yexiaoyang.trait.prestige_story_1.label>일인극</yexiaoyang.trait.prestige_story_1.label>
+  <yexiaoyang.trait.prestige_story_1.description>한 입으로 천고의 사연을 풀어내고, 두 손으로 백만 대군을 호령한다.</yexiaoyang.trait.prestige_story_1.description>
+  <yexiaoyang.trait.prestige_story_1.effect>방랑 음유시인 특성의 AP 전달 비율이 2:1로 향상되고, 화력과 생존력 증가 효과가 2배가 됩니다(+20%).</yexiaoyang.trait.prestige_story_1.effect>
+  <yexiaoyang.trait.prestige_story_2.label>거두절미</yexiaoyang.trait.prestige_story_2.label>
+  <yexiaoyang.trait.prestige_story_2.description>말이 채 끝나기도 전에 듣는 이는 이미 한발 앞서 움직인다.</yexiaoyang.trait.prestige_story_2.description>
+  <yexiaoyang.trait.prestige_story_2.effect>방랑 음유시인의 강화 효과를 받은 아군은 선제 행동 효과도 얻습니다. 다음 차례가 적의 턴이라면 해당 아군이 먼저 자신의 턴을 진행합니다.</yexiaoyang.trait.prestige_story_2.effect>
+  <yexiaoyang.trait.prestige_story_3.label>명쾌한 설명</yexiaoyang.trait.prestige_story_3.label>
+  <yexiaoyang.trait.prestige_story_3.description>말이 명쾌하면 조준도 한결 정확해진다.</yexiaoyang.trait.prestige_story_3.description>
+  <yexiaoyang.trait.prestige_story_3.effect>방랑 음유시인의 강화 효과를 받은 아군은 명중률이 20% 증가하고, 다른 강화 효과의 지속시간이 1턴 늘어납니다.</yexiaoyang.trait.prestige_story_3.effect>
+  <yexiaoyang.trait.prestige_story_4.label>실감 나는 이야기</yexiaoyang.trait.prestige_story_4.label>
+  <yexiaoyang.trait.prestige_story_4.description>이야기가 어찌나 생생한지 정신을 차려 보면 어느새 격전 한복판이다.</yexiaoyang.trait.prestige_story_4.description>
+  <yexiaoyang.trait.prestige_story_4.effect>방랑 음유시인 특성으로 AP를 전달할 때 120 AP 이상을 소모하면, 지원받은 아군이 주는 피해가 25% 증가하고 받는 피해가 25% 감소하며, 액티브 스킬의 재사용 대기시간이 1턴 단축됩니다.</yexiaoyang.trait.prestige_story_4.effect>
+  <yexiaoyang.trait.prestige_gunner_1.label>장거리 타격</yexiaoyang.trait.prestige_gunner_1.label>
+  <yexiaoyang.trait.prestige_gunner_1.description>눈에 보인다면 사정거리 안이다.</yexiaoyang.trait.prestige_gunner_1.description>
+  <yexiaoyang.trait.prestige_gunner_1.effect>원거리 공격 사거리 +2, 명중률 +30%. 거포 특성이 있으면 이동 여부와 관계없이 해당 특성의 이로운 효과가 항상 적용됩니다.</yexiaoyang.trait.prestige_gunner_1.effect>
+  <yexiaoyang.trait.prestige_gunner_2.label>총탄 세례</yexiaoyang.trait.prestige_gunner_2.label>
+  <yexiaoyang.trait.prestige_gunner_2.description>탄피가 땅에 떨어지기도 전에 주변에 서 있는 놈은 하나도 없을 거다.</yexiaoyang.trait.prestige_gunner_2.description>
+  <yexiaoyang.trait.prestige_gunner_2.effect>원거리 공격으로 대상에게 피해를 주면 대상 주변 1칸 이내의 모든 적에게 해당 피해의 50%만큼 범위 피해를 줍니다.</yexiaoyang.trait.prestige_gunner_2.effect>
+  <yexiaoyang.trait.prestige_gunner_3.label>총알아, 날아라</yexiaoyang.trait.prestige_gunner_3.label>
+  <yexiaoyang.trait.prestige_gunner_3.description>멀리 날아갈수록 더 강하게 꽂힌다.</yexiaoyang.trait.prestige_gunner_3.description>
+  <yexiaoyang.trait.prestige_gunner_3.effect>원거리 공격 시 대상과의 거리 1칸당 주는 피해가 5% 증가합니다.</yexiaoyang.trait.prestige_gunner_3.effect>
+  <yexiaoyang.trait.prestige_gunner_4.label>총력 포격</yexiaoyang.trait.prestige_gunner_4.label>
+  <yexiaoyang.trait.prestige_gunner_4.description>탄창을 비워라. 나머지는 포연에 맡겨라.</yexiaoyang.trait.prestige_gunner_4.description>
+  <yexiaoyang.trait.prestige_gunner_4.effect>액티브 스킬(0 AP, 재사용 대기시간 4턴): 이번 턴에 화력이 25% 증가하고 공격 시 AP와 탄약 소모량이 2배가 됩니다. 공격이 명중할 때마다 대상이 받는 피해가 5%씩 증가합니다. 턴 종료 시 남은 AP가 모두 사라지며, 다음 턴에는 AP 회복량이 25% 감소하고 공격할 수 없습니다.</yexiaoyang.trait.prestige_gunner_4.effect>
+  <yexiaoyang.trait.prestige_electro_1.label>완전 충전</yexiaoyang.trait.prestige_electro_1.label>
+  <yexiaoyang.trait.prestige_electro_1.description>예비 배터리를 줄줄이 연결하면 몸에도 전기가 찌릿찌릿 흐른다.</yexiaoyang.trait.prestige_electro_1.description>
+  <yexiaoyang.trait.prestige_electro_1.effect>배낭에 든 일회용 이외의 모든 배터리의 주기당 총출력 4 kJ마다 AP 회복량이 1% 증가합니다. 최대 50회 중첩됩니다(+50%).</yexiaoyang.trait.prestige_electro_1.effect>
+  <yexiaoyang.trait.prestige_electro_2.label>에너지 변환</yexiaoyang.trait.prestige_electro_2.label>
+  <yexiaoyang.trait.prestige_electro_2.description>손에 전류가 흐르면 한 방에 실리는 힘도 커진다.</yexiaoyang.trait.prestige_electro_2.description>
+  <yexiaoyang.trait.prestige_electro_2.effect>휴대한 전류 변환기 1개당 화력이 5% 증가합니다. 최대 3회 중첩됩니다(+15%).</yexiaoyang.trait.prestige_electro_2.effect>
+  <yexiaoyang.trait.prestige_electro_3.label>에너지 장벽</yexiaoyang.trait.prestige_electro_3.label>
+  <yexiaoyang.trait.prestige_electro_3.description>자기 아크가 몸을 감싸니, 다가오는 적은 한 걸음 내딛기도 버겁다.</yexiaoyang.trait.prestige_electro_3.description>
+  <yexiaoyang.trait.prestige_electro_3.effect>소지한 초과학 에너지 전지 1개당 받는 피해가 5% 감소하고, 적이 자신을 공격할 때 소모하는 AP가 5% 증가합니다. 최대 4회(20%)까지 중첩됩니다.</yexiaoyang.trait.prestige_electro_3.effect>
+  <yexiaoyang.trait.prestige_electro_4.label>전자기 폭주</yexiaoyang.trait.prestige_electro_4.label>
+  <yexiaoyang.trait.prestige_electro_4.description>코일에 과부하를 걸어 단 한 방에 승부를 낸다.</yexiaoyang.trait.prestige_electro_4.description>
+  <yexiaoyang.trait.prestige_electro_4.effect>사용 기술(0 AP, 재사용 대기시간 4턴): 즉시 AP를 최대로 회복합니다. 이번 턴에는 피해량과 명중률이 30% 증가하고 공격 시 적의 반응 공격과 반격을 차단하지만, 공격에 소모하는 AP가 50% 증가합니다. 다음 턴에는 완전 충전, 에너지 전환, 에너지 장벽의 효과가 일시적으로 비활성화됩니다.</yexiaoyang.trait.prestige_electro_4.effect>
+  <yexiaoyang.trait.prestige_driver_1.label>난폭운전 면허</yexiaoyang.trait.prestige_driver_1.label>
+  <yexiaoyang.trait.prestige_driver_1.description>면허를 어떻게 땄는지는 묻지 마라.</yexiaoyang.trait.prestige_driver_1.description>
+  <yexiaoyang.trait.prestige_driver_1.effect>명중률, 피격 확률, 이동 시 AP 소모량이 모두 40% 감소합니다.</yexiaoyang.trait.prestige_driver_1.effect>
+  <yexiaoyang.trait.prestige_driver_2.label>북쪽으로 전속력</yexiaoyang.trait.prestige_driver_2.label>
+  <yexiaoyang.trait.prestige_driver_2.description>가속 페달을 끝까지 밟으니 다른 건 죄다 반 박자씩 느려진다.</yexiaoyang.trait.prestige_driver_2.description>
+  <yexiaoyang.trait.prestige_driver_2.effect>이동을 제외한 모든 행동의 AP 소모량이 50% 증가합니다.</yexiaoyang.trait.prestige_driver_2.effect>
+  <yexiaoyang.trait.prestige_driver_3.label>트럭 나가신다!</yexiaoyang.trait.prestige_driver_3.label>
+  <yexiaoyang.trait.prestige_driver_3.description>잘 봐. 이게 바로 코앞까지 달려가서 선수를 치는 법이야.</yexiaoyang.trait.prestige_driver_3.description>
+  <yexiaoyang.trait.prestige_driver_3.effect>적과 인접한 칸으로 이동하면 적 대신 자신이 먼저 반응 공격을 가합니다.</yexiaoyang.trait.prestige_driver_3.effect>
+  <yexiaoyang.trait.prestige_driver_4.label>위험의 질주</yexiaoyang.trait.prestige_driver_4.label>
+  <yexiaoyang.trait.prestige_driver_4.description>내달리는 속도가 빠를수록 등 뒤로 몰아치는 바람도 거세진다.</yexiaoyang.trait.prestige_driver_4.description>
+  <yexiaoyang.trait.prestige_driver_4.effect>자신의 반응 공격은 반드시 명중하며 피해량이 20% 증가합니다. 또한 근접 공격 시 발동하는 효과(검객, 지구전, 이동 공격, 기동 화력 증강 등)도 발동할 수 있습니다. 단, 정면 이외의 방향에서 받는 피해가 40% 증가합니다.</yexiaoyang.trait.prestige_driver_4.effect>
+  <yexiaoyang.trait.prestige_chess_1.label>대리의 신</yexiaoyang.trait.prestige_chess_1.label>
+  <yexiaoyang.trait.prestige_chess_1.description>대장이 자리를 지키니 나머지 말은 모두 뜻대로 부릴 수 있다.</yexiaoyang.trait.prestige_chess_1.description>
+  <yexiaoyang.trait.prestige_chess_1.effect>장기 기사 특성의 ‘장’ 효과가 자신에게 영구적으로 고정되며, 다른 장기 말의 효과는 더 이상 무작위로 바뀌지 않습니다.</yexiaoyang.trait.prestige_chess_1.effect>
+  <yexiaoyang.trait.prestige_chess_2.label>대전략</yexiaoyang.trait.prestige_chess_2.label>
+  <yexiaoyang.trait.prestige_chess_2.description>한번 둔 수는 무르지 않는다. 한 수 한 수에 기세가 실린다.</yexiaoyang.trait.prestige_chess_2.description>
+  <yexiaoyang.trait.prestige_chess_2.effect>사용 기술(60 AP, 재사용 대기시간 없음, 턴당 최대 2회): ‘장’을 제외하고 아직 아무도 보유하지 않은 장기 말 효과 중 1개를 무작위로 골라 아군 1명에게 1턴 동안 부여합니다. 자신은 대상으로 지정할 수 없습니다.</yexiaoyang.trait.prestige_chess_2.effect>
+  <yexiaoyang.trait.prestige_chess_3.label>신의 한 수</yexiaoyang.trait.prestige_chess_3.label>
+  <yexiaoyang.trait.prestige_chess_3.description>절묘한 한 수로 모든 제약을 떨쳐 낸다.</yexiaoyang.trait.prestige_chess_3.description>
+  <yexiaoyang.trait.prestige_chess_3.effect>아군이 같은 장기 말 효과를 2회 이상 얻으면 전투가 끝날 때까지 해당 아군에게 그 효과가 고정되며, 해당 장기 말의 부정적인 효과를 받지 않습니다.</yexiaoyang.trait.prestige_chess_3.effect>
+  <yexiaoyang.trait.prestige_chess_4.label>무승부</yexiaoyang.trait.prestige_chess_4.label>
+  <yexiaoyang.trait.prestige_chess_4.description>말 하나를 내주고 대장을 지켜 다시 한 판을 노린다.</yexiaoyang.trait.prestige_chess_4.description>
+  <yexiaoyang.trait.prestige_chess_4.effect>장기 말 효과를 보유한 아군이 치명적인 피해를 받으면 해당 피해를 무효화하고 생존력과 AP를 각각 30% 회복합니다. 대신 해당 장기 말 효과를 잃으며, 이번 전투에서는 대전략으로 그 효과를 다시 부여할 수 없습니다.</yexiaoyang.trait.prestige_chess_4.effect>
 </LanguageData>
